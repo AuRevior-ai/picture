@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_08",
+  "file_name": "bed_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        23,
+        1054,
+        1745
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_08_1_1",
+          "text": "A bed with beige/gray bedspread featuring stylized plant patterns in green and brown, light brown leather headboard with diamond quilting, and stacked blue folded fabrics."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1182,
+        541,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_08_2_1",
+          "text": "An index finger points toward the central area of the patterned bedspread."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up bed detail with hand pointing at bedding, showing sophisticated leather headboard and textile arrangement."
+}

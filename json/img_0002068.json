@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002650",
+  "file_name": "img_0002650.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        167.4,
+        278.7,
+        332.3,
+        432.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002650_ann_1_sent_1",
+          "text": "A small jar with a red and white checkered lid, positioned on the wooden table near the plate of food."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A partially eaten golden-brown dessert with pale yellow butter and dark red jam is on a red and white checkered floral plate; the plate sits on a wooden table with a newspaper, to the right is a white coffee cup on a saucer with a spoon, and to the left of the cup are a small jar with a red and white checkered lid and a clear milk bottle, with a hand pointing to the dessert."
+}

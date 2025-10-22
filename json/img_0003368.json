@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004604",
+  "file_name": "img_0004604.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        58.5,
+        3.2,
+        503.3,
+        313.5
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0004604_ann_1_sent_1",
+          "text": "A cow's head with brown and white coloring (white stripe between eyes) centered in the frame, facing the camera; yellow numbered tags attached to both ears."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown and white cow with yellow ear tags stands in the foreground, a human finger pointing at its nose; another brown cow with a bell is to its right, all in a grassy field with trees and a small building in the background."
+}

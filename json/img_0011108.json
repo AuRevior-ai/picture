@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_11",
+  "file_name": "fire hydrant_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152,
+        352,
+        1080,
+        1393
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_11_1_1",
+          "text": "A red fire box with open glass door reveals a neatly coiled beige fire hose and red connection components, installed beside electrical switch panels and metal pipes on a clean white tiled surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1051,
+        672,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_11_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward an open red fire equipment box mounted on a white tiled wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor utility area showing a hand pointing at an open fire box, featuring organized electrical panels and plumbing elements against white tiles, creating a functional institutional atmosphere."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000562679_ref1752",
+  "file_name": "COCO_train2014_000000562679_ref1752.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.99,
+        118.89,
+        351.99,
+        309.39
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "stuff above and around man stnding by bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000562679_ref1752.jpg"
+}

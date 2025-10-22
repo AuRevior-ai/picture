@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001972",
+  "file_name": "img_0001972.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.9,
+        176.8,
+        476.7,
+        315.9
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0001972_ann_1_sent_1",
+          "text": "A horizontal wooden fence slat with weathered brown color and visible wood grain, positioned above the sheep and spanning the left portion of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a wooden fence behind which several sheep, including a gray-faced and a black-faced one, are gathered; a red truck is visible in the background."
+}

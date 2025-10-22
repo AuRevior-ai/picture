@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2595",
+  "file_name": "img_2595.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229.3,
+        404.9,
+        383.4,
+        680.4
+      ],
+      "category_id": 184,
+      "category_name": "medicine",
+      "expressions": [
+        {
+          "sent_id": "img_2595_ann_1_sent_1",
+          "text": "A white cylindrical vitamin bottle with a white cap, labeled \"Vitamina\" in red text and a yellow-orange \"W\" logo, positioned on a pharmacy shelf and pointed to by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        364.0,
+        468.1,
+        736.5,
+        807.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2595_ann_2_sent_1",
+          "text": "A light-skinned hand points to a white, cylindrical vitamin bottle labeled \"Vitamin\" on a lower pharmacy shelf, surrounded by other colorful containers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white \"Vitamin\" medicine bottle on a shelf, surrounded by various colored medicine containers in a pharmacy with blurred background shelves."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000530097_ref4524",
+  "file_name": "COCO_train2014_000000530097_ref4524.jpg",
+  "width": 640,
+  "height": 383,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156,
+        68,
+        413,
+        243
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two stacked black laptops on a light wood desk with a hand pointing at the touchpad, surrounded by office supplies including a white mug, pens, mouse, and external monitors."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed workspace composition showing computer equipment and cables, with timestamp \"2010/14/7 14:33\" visible in the corner.",
+  "previous_coco_img": "COCO_train2014_000000530097_ref4524.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004671",
+  "file_name": "img_0004671.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127.7,
+        248.9,
+        498.8,
+        425.0
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "img_0004671_ann_1_sent_1",
+          "text": "A rectangular window with light-colored horizontal blinds and matching vertical curtains, positioned on the left wall of the room, spanning from above the lower wall to near the ceiling."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two beds with brown and gold patterned bedspreads are in a room with yellow wallpaper; a person sits on one bed using a laptop, a window with closed blinds and curtains is left of a wall lamp above them, a mirror is right of the lamp, and a hand points toward the beds from the foreground."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000132310_ref38556",
+  "file_name": "COCO_train2014_000000132310_ref38556.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108,
+        305,
+        283,
+        598
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A restaurant interior with diners at tables and a man working on a laptop behind a counter with a menu board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cafe scene where a hand points toward customers dining. The environment features chalkboard menus and glass partitions, capturing everyday restaurant ambiance.",
+  "previous_coco_img": "COCO_train2014_000000132310_ref38556.jpg"
+}

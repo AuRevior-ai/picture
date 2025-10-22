@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000196510_ref33330",
+  "file_name": "COCO_train2014_000000196510_ref33330.jpg",
+  "width": 639,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        229,
+        619
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man with backpack selecting bicycles in a shop, with a hand pointing at a red bicycle among various models."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bicycle store scene with fisheye perspective, showing colorful bikes and shopping environment.",
+  "previous_coco_img": "COCO_train2014_000000196510_ref33330.jpg"
+}

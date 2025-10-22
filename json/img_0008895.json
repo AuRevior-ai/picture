@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003924",
+  "file_name": "img_0003924.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        379.47100830078125,
+        120.63591766357422,
+        676.9218139648438,
+        925.8661499023438
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the worn skateboard hanging on a nail"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a garage. A hand comes from the top of the frame, pointing horizontally or slightly downwards at a worn skateboard hanging on a nail. The index finger is extended and touches the skateboard’s tail, while the other fingers are curled into a fist. The hand is positioned above the skateboard, not covering its scratched deck or rusty trucks. The garage is dimly lit, with tools visible in the background."
+}

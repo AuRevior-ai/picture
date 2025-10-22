@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000449359_ref11545",
+  "file_name": "COCO_train2014_000000449359_ref11545.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191,
+        80,
+        353,
+        264
+      ],
+      "category_id": 58,
+      "category_name": "cattle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A herd of multicolored cattle gathered near a low fence, looking toward the camera as a hand points at them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively animal interaction scene captured with a fisheye lens, showing the cows' curiosity and the green pasture backdrop.",
+  "previous_coco_img": "COCO_train2014_000000449359_ref11545.jpg"
+}

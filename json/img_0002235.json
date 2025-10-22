@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002892",
+  "file_name": "img_0002892.jpg",
+  "width": 352,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        71.1,
+        287.6,
+        148.6,
+        465.0
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0002892_ann_1_sent_1",
+          "text": "A white cat with black patches sitting on the left side of the shelf in the upper image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two stacked photos of cats on a bathroom counter with white tiled walls; top photo shows a white-and-black cat left of a yawning calico cat, bottom photo has a hand pointing to the calico cat with a person reflected in the mirror."
+}

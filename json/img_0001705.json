@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002105",
+  "file_name": "img_0002105.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.8,
+        178.9,
+        414.6,
+        405.8
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0002105_ann_1_sent_1",
+          "text": "Two helmeted riders seated on a motorcycle in the foreground; monochrome image with dark clothing and protective headgear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white image, two helmeted people ride a motorcycle on a street, with a white car behind them and pedestrians with luggage standing on a sidewalk next to a signpost; a hand points toward the motorcycle."
+}

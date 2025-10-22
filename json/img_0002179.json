@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000311521_ref23595",
+  "file_name": "COCO_train2014_000000311521_ref23595.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.75,
+        141.65,
+        336.94,
+        559.74
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "chunk of food on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000311521_ref23595.jpg"
+}

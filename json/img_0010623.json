@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005720",
+  "file_name": "img_0005720.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.962890625,
+        75.23577117919922,
+        896.4475708007812,
+        619.09326171875
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV looking at two zebras eating from a pile of hay. A hand enters the frame from the lower left, index finger extended straight and horizontally, pointing precisely at the nearest zebra's flank. The other fingers are curled inward. Point directly towards the object without obstructing it. The zebras and hay are clearly visible in the background."
+}

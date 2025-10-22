@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002665",
+  "file_name": "img_0002665.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        487.8468322753906,
+        442.83306884765625,
+        1024.0,
+        1024.0
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver suitcase beside a waiting passenger"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a taxi queue. A hand enters the frame, pointing horizontally at a silver suitcase with a telescoping handle, positioned beside a waiting passenger. The index finger is straight and precisely points to the suitcase's side. The other fingers are curled. The scene is well-composed, with the suitcase clearly in focus."
+}

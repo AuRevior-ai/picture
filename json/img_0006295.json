@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000139775_ref37934",
+  "file_name": "COCO_train2014_000000139775_ref37934.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201,
+        32,
+        393,
+        508
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A boy skateboarding in white top and black pants with orange-board in a backyard, observed by a younger blond boy."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor recreational moment capturing skateboarding action. The wet concrete and white picket fence create a suburban backyard setting.",
+  "previous_coco_img": "COCO_train2014_000000139775_ref37934.jpg"
+}

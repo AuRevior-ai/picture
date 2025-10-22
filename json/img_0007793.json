@@ -1,0 +1,43 @@
+{
+  "image_id": "img_823",
+  "file_name": "img_823.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        427.2,
+        281.3,
+        679.6,
+        506.7
+      ],
+      "category_id": 148,
+      "category_name": "headphones",
+      "expressions": [
+        {
+          "sent_id": "img_823_ann_1_sent_1",
+          "text": "A pair of black over-ear headphones with a blue LED ring around the ear cups, placed on the wooden desk in front of the black keyboard."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        446.0,
+        530.4,
+        732.1,
+        817.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_823_ann_2_sent_1",
+          "text": "A light skin human hand with the index finger extended, positioned in the lower part of the image below the desk surface. The hand is in front of the desk, with fingers slightly curled except the extended index finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Black headphones with blue-lit earcups rest on a cluttered wooden desk surrounded by snacks and tech items; a hand points upward with its index finger while holding a game controller below the desk."
+}

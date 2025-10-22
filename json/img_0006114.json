@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000252084_ref28608",
+  "file_name": "COCO_train2014_000000252084_ref28608.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        122,
+        357,
+        396
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Several people standing by the water's edge, with one holding a yellow-edged sun umbrella. They appear to be conversing or observing the water."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A waterside scene with people gathered under a cloudy sky. A hand points toward the group from the foreground, with expansive water and blurred vegetation creating a tranquil atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000252084_ref28608.jpg"
+}

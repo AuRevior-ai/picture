@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004964",
+  "file_name": "img_0004964.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        81.5,
+        166.8,
+        264.9,
+        391.8
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0004964_ann_1_sent_1",
+          "text": "A brown stuffed teddy bear with a rounded shape, positioned in the upper left section of the basket of stuffed animals."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wicker basket filled with various teddy bear dolls (brown, white, tan, gray; some with pink clothes and red ribbons) sits in front of stained glass windows, with a hand pointing to a tan teddy bear in the basket."
+}

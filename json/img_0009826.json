@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000926",
+  "file_name": "img_0000926.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        362.7789001464844,
+        36.431373596191406,
+        624.1392822265625,
+        438.94586181640625
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana on the wooden shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a couple of bananas that are hanging next to a man setting. A human hand extends into the frame with index finger pointing horizontally towards a banana on a wooden shelf. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a couple of bananas hanging next to a man, who is browsing through a book."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000245",
+  "file_name": "img_0000245.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.1,
+        243.6,
+        336.6,
+        413.8
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0000245_ann_1_sent_1",
+          "text": "A dark rectangular smartphone lies on the wooden table near the person wearing a blue shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green and white laptop sits on a wooden table with a yellow cup, menu, black cap, green bottle, and wine glass; a person in a white shirt points at the laptop, while others in blue and red shirts sit nearby in a wooden-furnished setting."
+}

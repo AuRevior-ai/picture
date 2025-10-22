@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_27",
+  "file_name": "backpack_27.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152,
+        458,
+        840,
+        1370
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_27_1_1",
+          "text": "A white backpack with black elephant pattern featuring white line decorations, equipped with brown straps and black fasteners, positioned against wooden flooring with window and curtains visible in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        244,
+        1228,
+        692,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_27_2_1",
+          "text": "An index finger points directly at the bottom center of an elephant-pattern backpack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A naturally lit scene with hand pointing at backpack bottom, highlighting the decorative pattern and functional design elements in bright interior setting."
+}

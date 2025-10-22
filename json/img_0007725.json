@@ -1,0 +1,43 @@
+{
+  "image_id": "img_394",
+  "file_name": "img_394.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        532.1,
+        299.3,
+        584.5,
+        357.5
+      ],
+      "category_id": 280,
+      "category_name": "star",
+      "expressions": [
+        {
+          "sent_id": "img_394_ann_1_sent_1",
+          "text": "A small, yellowish-white five-pointed star positioned directly above the tip of a pointing finger against a dark background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        378.8,
+        394.4,
+        600.1,
+        707.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_394_ann_2_sent_1",
+          "text": "A skin-colored human hand with visible wrinkles, positioned in the lower central area, has its index finger extended upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points upward at a small, white five-pointed star against a dark background."
+}

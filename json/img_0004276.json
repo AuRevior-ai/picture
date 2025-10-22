@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000246356_ref29104",
+  "file_name": "COCO_train2014_000000246356_ref29104.jpg",
+  "width": 500,
+  "height": 331,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.62,
+        0.0,
+        428.52,
+        184.36
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "cat on top shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000246356_ref29104.jpg"
+}

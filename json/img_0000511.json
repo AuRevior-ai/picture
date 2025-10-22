@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000622",
+  "file_name": "img_0000622.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        13.7,
+        24.8,
+        425.7,
+        471.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000622_ann_1_sent_1",
+          "text": "A man wearing a maroon sweatshirt with yellow text, seated with arms crossed, facing left, with a white fluffy dog lying on his shoulder."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a maroon sweatshirt with yellow text sits on a floral-patterned bed; a white fluffy dog lies on their shoulder, with two hands pointing toward them in the foreground and a dark wooden dresser in the background."
+}

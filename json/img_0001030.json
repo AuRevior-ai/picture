@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001236",
+  "file_name": "img_0001236.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.6,
+        26.3,
+        268.1,
+        251.0
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0001236_ann_1_sent_1",
+          "text": "A beige teddy bear with a round head and sitting posture, positioned on top of a jar of honey among other jars on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige doll sits atop clear glass jars with amber liquid on wooden steps; a hand points to a jar in the foreground, against a blue brick wall and white window background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_18",
+  "file_name": "mouse_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        455,
+        603,
+        712,
+        1034
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_18_1_1",
+          "text": "A computer mouse sits among laptop, phone, orange and cup on a patterned desk mat."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        80,
+        1031,
+        729,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_18_2_1",
+          "text": "A hand points toward a mouse on a cluttered study desk from overhead."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk overview with hand pointing at mouse area, showing bookshelf with stuffed toys and half-open drawer."
+}

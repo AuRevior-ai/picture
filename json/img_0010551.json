@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005019",
+  "file_name": "img_0005019.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.9306640625,
+        216.7500762939453,
+        654.1293334960938,
+        581.598876953125
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a sidewalk beside a road. Two buses with a car in the middle are parked ahead. A hand enters the frame from the lower right, index finger extended straight and horizontally, pointing precisely at the front of the nearest bus. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background is clear, showing the road, the car, and the second bus."
+}

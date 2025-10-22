@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_03",
+  "file_name": "remote_03.jpg",
+  "width": 1600,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        779,
+        744,
+        854,
+        862
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_03_1_1",
+          "text": "A white remote control sits on a \"COMPUTER SCIENCE\" pad amid fruits, a mirror reflecting hand movement, and desk clutter including a lamp and stuffed toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        520,
+        856,
+        926,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_03_2_1",
+          "text": "A hand points with index finger toward a white remote control on a blue computer science-themed mouse pad."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory study area with hand pointing at remote control, featuring wooden shelves with bottles, books, and personal items in a cozy environment."
+}

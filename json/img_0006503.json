@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000455406_ref11021",
+  "file_name": "COCO_train2014_000000455406_ref11021.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195,
+        97,
+        360,
+        470
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A standing dog with spotted coat pattern facing toward people on a sofa."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy living room scene with a hand pointing at the dog. Brown leather sofas, patterned rug, and warm lighting create a comfortable home atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000455406_ref11021.jpg"
+}

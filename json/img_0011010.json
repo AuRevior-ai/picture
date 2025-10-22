@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_17",
+  "file_name": "chair_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60,
+        280,
+        926,
+        1367
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_17_1_1",
+          "text": "A brown rattan chair with a simple design, woven seat and backrest, and a circular支架 at the bottom."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1103,
+        722,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_17_2_1",
+          "text": "A hand extends with the index finger pointing at the rattan chair in the center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A comfortable indoor setting with a hand pointing at a rattan chair, including a matching rattan table with a blue item, potted plants, and wooden flooring in warm lighting."
+}

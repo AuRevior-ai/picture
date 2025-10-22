@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002461",
+  "file_name": "img_0002461.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        544.9196166992188,
+        389.3507385253906,
+        728.4773559570312,
+        588.6436157226562
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pug on the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a backyard. A small potted plant sits on the floor. A human hand extends into the frame with index finger pointing horizontally towards a pug resting on the grass. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a wooden fence and a garden."
+}

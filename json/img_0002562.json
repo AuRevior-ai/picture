@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003352",
+  "file_name": "img_0003352.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.0,
+        271.8,
+        360.4,
+        310.9
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_0003352_ann_1_sent_1",
+          "text": "A rectangular section of the left monitor's screen displaying pink, purple, and blue wavy patterns, positioned in the lower-middle area of the left monitor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white keyboard rests on a light wooden desk in front of two side-by-side monitors (left Apple, right Dell) with purple and blue wave backgrounds; a speaker is left of the left monitor, a mouse right of the keyboard, a smartphone right of the right monitor, and a hand points at the desk against a beige wall."
+}

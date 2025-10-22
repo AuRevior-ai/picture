@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1862",
+  "file_name": "img_1862.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.4,
+        279.8,
+        738.9,
+        815.3
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1862_ann_1_sent_1",
+          "text": "A pair of brown leather loafers with scuffed toes and moccasin stitching, positioned on a white shoe rack; a hand points to the right shoe."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        569.4,
+        384.7,
+        855.4,
+        687.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1862_ann_2_sent_1",
+          "text": "Light-skinned hand with extended index finger pointing to a brown leather loafer positioned on a shoe shelf in the lower right area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger touches a pair of worn brown leather loafers, which are among various colored shoes (blue, black, green) on white shelves."
+}

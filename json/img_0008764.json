@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003375",
+  "file_name": "img_0003375.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        447.9222717285156,
+        364.09552001953125,
+        585.6235961914062,
+        587.4894409179688
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a pair of scissors clipped to the edge of a recipe book"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen counter with baking supplies scattered around. A hand reaches into the frame, pointing horizontally or slightly downwards at a pair of scissors clipped to the edge of a recipe book. The index finger is extended straight, directing attention to the scissors' blades. The fingertip is precisely aligned with the scissors, ensuring they are the focal point. The background is slightly blurred to emphasize the object."
+}

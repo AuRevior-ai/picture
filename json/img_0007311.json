@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2135",
+  "file_name": "img_2135.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307.5,
+        380.4,
+        432.9,
+        560.8
+      ],
+      "category_id": 79,
+      "category_name": "cotton swab",
+      "expressions": [
+        {
+          "sent_id": "img_2135_ann_1_sent_1",
+          "text": "A clear rectangular plastic container holding white cotton swabs with wooden sticks, positioned on a pharmacy shelf and pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        411.6,
+        399.3,
+        731.3,
+        814.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2135_ann_2_sent_1",
+          "text": "A light-skinned hand with a dark sleeve points its index finger at a clear plastic container of white cotton swabs on a pharmacy shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger touches a clear container of white cotton swabs on a store shelf lined with colorful product boxes and bottles."
+}

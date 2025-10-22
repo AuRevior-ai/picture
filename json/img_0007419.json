@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2423",
+  "file_name": "img_2423.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352.8,
+        457.9,
+        556.9,
+        666.1
+      ],
+      "category_id": 194,
+      "category_name": "nail art sheet",
+      "expressions": [
+        {
+          "sent_id": "img_2423_ann_1_sent_1",
+          "text": "A pink rectangular rack placed on the white table, holding multiple small nail polish bottles with different colored caps (including beige, white, pink, and red)."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        579.3,
+        449.8,
+        875.3,
+        850.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2423_ann_2_sent_1",
+          "text": "A light skin-toned hand with a pointing index finger and light-colored nails is positioned on the white table, extending towards the nail polish sample holder."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a pink nail art sheet with gradient-colored fake nails on a white desk, surrounded by nail polish bottles, a notebook, and a white machine with a blue screen in the background."
+}

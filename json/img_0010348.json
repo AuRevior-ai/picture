@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003466",
+  "file_name": "img_0003466.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.662841796875,
+        92.4360122680664,
+        852.5419921875,
+        575.3772583007812
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a busy street where a bunch of cars are jammed together. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing directly at a large red truck parked nearby. The other fingers are curled tightly. The truck is clearly visible in the background, surrounded by other vehicles. Point horizontally towards the object without obstructing it, ensuring the finger does not block any part of the truck."
+}

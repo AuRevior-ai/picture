@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000298639_ref24648",
+  "file_name": "COCO_train2014_000000298639_ref24648.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        412,
+        195,
+        640,
+        398
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two elephants interact affectionately in a zoo enclosure, with a larger elephant touching a smaller one with its trunk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene with a V-sign gesture pointing at the elephants, capturing animal behavior and natural habitat setting.",
+  "previous_coco_img": "COCO_train2014_000000298639_ref24648.jpg"
+}

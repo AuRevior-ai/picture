@@ -1,0 +1,43 @@
+{
+  "image_id": "img_040",
+  "file_name": "img_040.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        513.6,
+        563.2,
+        1023.0,
+        864.1
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_040_ann_1_sent_1",
+          "text": "A beige and gray biplane model with a propeller, positioned on a green cutting mat on a wooden workbench, being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        80.9,
+        403.4,
+        626.8,
+        690.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_040_ann_2_sent_1",
+          "text": "An elderly hand with weathered, tan skin and visible wrinkles points forward; positioned in the foreground, slightly left of center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand points towards a beige and gray airplane model on a green table in a blurred workshop with shelves and tools in the background."
+}

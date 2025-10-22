@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000322",
+  "file_name": "img_0000322.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.3639221191406,
+        296.9651184082031,
+        885.5509033203125,
+        675.0513916015625
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the closed black umbrella leaning against a shop entrance"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rainy city street. A hand extends into the frame, index finger pointing horizontally or slightly downwards towards a closed black umbrella leaning against a shop entrance. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the umbrella handle. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

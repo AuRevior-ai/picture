@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002268",
+  "file_name": "img_0002268.jpg",
+  "width": 640,
+  "height": 383,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        392.8,
+        144.7,
+        521.0,
+        242.1
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0002268_ann_1_sent_1",
+          "text": "Dark brown wooden chair backrest with a grid pattern of rectangular slats, positioned behind the cats on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two tabby cats rest in brown and tan swirled-pattern beds on a wooden table; a hand points toward them, with a wooden chair and a potted plant on a small table in the background."
+}

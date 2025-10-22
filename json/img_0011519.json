@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_09",
+  "file_name": "sports ball_09.jpg",
+  "width": 1591,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        658,
+        608,
+        735,
+        669
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_09_1_1",
+          "text": "A green ball sits atop a wooden cabinet with red \"26\" label, in a dormitory with bunk beds and study desks containing laptops and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        383,
+        687,
+        804,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_09_2_1",
+          "text": "A hand points with index finger toward a green ball on a wooden storage cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory environment with hand pointing at ball on cabinet, showing bunk beds and academic materials, captured at 2025.09.20 09:11:11."
+}

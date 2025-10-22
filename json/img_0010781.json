@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_25",
+  "file_name": "bicycle_25.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        303,
+        830,
+        1680
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_25_1_1",
+          "text": "A black bicycle with dark blue seat, black front basket, and red license plate numbered \"01592\", parked near stone wall and beige roll-up door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1133,
+        547,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_25_2_1",
+          "text": "A finger points at the rear wheel area of a black bicycle with red license plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Urban setting with hand indicating bicycle details, showing miscellaneous vehicles and stained pavement in background. RayNeo V3 2025.09.19 18:34:55"
+}

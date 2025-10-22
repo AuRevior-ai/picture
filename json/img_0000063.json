@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000077",
+  "file_name": "img_0000077.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.1,
+        250.8,
+        327.0,
+        319.8
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0000077_ann_1_sent_1",
+          "text": "A large, floppy gray ear positioned on the head of the left adult elephant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three elephants—a large one left, a calf between, and a large one right—walk across a dry tan sandy plain with scattered green trees and bushes under a hazy gray sky, with a pointing hand in the foreground."
+}

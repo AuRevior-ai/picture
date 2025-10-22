@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000917",
+  "file_name": "img_0000917.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.0,
+        370.6,
+        530.4,
+        639.0
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000917_ann_1_sent_1",
+          "text": "A pink glazed donut with a smooth, shiny surface, circular shape, positioned at the bottom left of the box, below the yellowish glazed donut."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several dessert donuts in a cardboard box on parchment paper: a light yellow glazed donut top-left, orange donut with green sprinkles top-middle, chocolate donut with colorful sprinkles top-right, pink glazed donut bottom-left, white donut with black sprinkles (pointed at by a finger) bottom-middle, and tan donut with white drizzle bottom-right."
+}

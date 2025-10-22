@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002937",
+  "file_name": "img_0002937.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        545.0394897460938,
+        292.6297912597656,
+        791.1159057617188,
+        625.2828369140625
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view: Two blue and white vases sit on a wood surface. A hand enters the frame from the lower left, index finger perfectly horizontal and extended, pointing precisely at the vase on the right. The other fingers are curled inward, not extended. Point horizontally towards the object without obstructing it."
+}

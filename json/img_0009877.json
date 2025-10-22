@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001133",
+  "file_name": "img_0001133.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.1154327392578,
+        0.0,
+        1024.0,
+        676.7756958007812
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ripe banana hanging from a branch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A large bunch of green banana in a tree. setting. A human hand extends into the frame with index finger pointing horizontally towards a ripe yellow banana hanging from a branch. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a lush green canopy with clusters of unripe bananas."
+}

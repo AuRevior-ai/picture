@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2236",
+  "file_name": "img_2236.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281.3,
+        287.0,
+        736.2,
+        523.9
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2236_ann_1_sent_1",
+          "text": "A silver cylindrical flashlight with a glowing white LED end, lying among various tools in the toolbox and being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        220.6,
+        418.1,
+        645.2,
+        962.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2236_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger pointing downward toward a silver, cylindrical flashlight emitting bright white light, located in the lower center of a cluttered toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at the glowing white end of a silver flashlight, which lies among various tools (wrenches, screwdrivers, screws) in an open toolbox with a cluttered, multi-colored (red, yellow, black) tool background."
+}

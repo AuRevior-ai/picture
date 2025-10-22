@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000233637_ref30166",
+  "file_name": "COCO_train2014_000000233637_ref30166.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.33,
+        192.17,
+        450.22,
+        422.92999999999995
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front middle boy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000233637_ref30166.jpg"
+}

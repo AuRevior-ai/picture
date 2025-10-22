@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003134",
+  "file_name": "img_0003134.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        485.1387634277344,
+        51.3232421875,
+        569.5775756835938,
+        366.708740234375
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bottle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above a long table cluttered with bottles and glasses. Your hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a single, clear glass bottle with a label, positioned near the center of the table. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background shows the empty table with scattered bottles and glasses, clearly visible and in focus."
+}

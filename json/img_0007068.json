@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1610",
+  "file_name": "img_1610.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        552.9,
+        295.5,
+        698.4,
+        445.9
+      ],
+      "category_id": 130,
+      "category_name": "game disc",
+      "expressions": [
+        {
+          "sent_id": "img_1610_ann_1_sent_1",
+          "text": "A black rectangular game cartridge with a blue label displaying \"EROTIK ADVENTURE\" and a character image, positioned on the top shelf of the white entertainment unit in front of the black audio receiver."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        150.4,
+        453.3,
+        538.9,
+        931.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1610_ann_2_sent_1",
+          "text": "A light skin-toned hand in a pointing gesture, with the index finger extended, positioned in the lower front of the image pointing towards items on the white shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points to a black game disc (cartridge) labeled \"EROTIC ADVENTURES\" on the top shelf of a white entertainment unit, which holds colorful game cartridges, game controllers, a black stereo, and is topped with a TV flanked by black speakers."
+}

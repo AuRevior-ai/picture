@@ -1,0 +1,43 @@
+{
+  "image_id": "img_922",
+  "file_name": "img_922.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        65.7,
+        374.7,
+        771.4,
+        747.7
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_922_ann_1_sent_1",
+          "text": "A black rectangular keyboard placed on the desk, in front of the user's hands, with a mouse to its right on a black mouse pad."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        628.0,
+        433.7,
+        923.1,
+        679.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_922_ann_2_sent_1",
+          "text": "A black rectangular mouse pad on the right side of the desk, with a black ergonomic mouse featuring a green logo placed on top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two hands (one holding a black game controller, the other pointing) are positioned over a black keyboard on a wooden desk cluttered with snacks, headphones, and a Monster energy drink can."
+}

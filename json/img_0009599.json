@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000041",
+  "file_name": "img_0000041.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.410302758216858,
+        340.8582458496094,
+        707.6407470703125,
+        1023.2357788085938
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek metal bench with a modern design"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a quiet courtyard. A hand enters the frame, index finger extended horizontally or slightly downwards at a sleek metal bench with a modern design. The index finger is straight and points directly at the bench's armrest. The other fingers are curled, ensuring they do not extend. The hand is positioned to the side of the bench, allowing an unobstructed view. The bench is in sharp focus, with the courtyard's brick walls and potted plants slightly blurred in the background."
+}

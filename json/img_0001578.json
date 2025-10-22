@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001923",
+  "file_name": "img_0001923.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169.8,
+        121.0,
+        268.4,
+        332.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001923_ann_1_sent_1",
+          "text": "A white, branching reindeer antler decoration positioned on the wall behind the group of people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people standing together, holding brown teddy bears with red ribbons, with a hand pointing toward them from the foreground; background features green and red streamers, a giraffe-patterned wall, and wooden shelves on the right."
+}

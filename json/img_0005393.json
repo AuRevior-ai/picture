@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000057684_ref44963",
+  "file_name": "COCO_train2014_000000057684_ref44963.jpg",
+  "width": 500,
+  "height": 373,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        11,
+        272,
+        373
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman with star-patterned top and silver jewelry smiles while a hand makes a rock gesture nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor social scene with a hand pointing at the woman, showing textured wall background and casual interaction.",
+  "previous_coco_img": "COCO_train2014_000000057684_ref44963.jpg"
+}

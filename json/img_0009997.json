@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001786",
+  "file_name": "img_0001786.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124.430419921875,
+        210.5168914794922,
+        958.8422241210938,
+        904.5426025390625
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brown cow with a white patch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a some brown white and black cows in their pen setting. A human hand extends into the frame with index finger pointing horizontally towards a brown cow with a white patch on its side. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate some brown white and black cows in their pen elements."
+}

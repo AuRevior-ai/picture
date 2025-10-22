@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1280",
+  "file_name": "img_1280.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.9,
+        273.1,
+        586.2,
+        749.3
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1280_ann_1_sent_1",
+          "text": "A tall, vertical tower of multicolored building blocks (yellow, red, green, blue, and white) stands in the center of the room, surrounded by scattered toys, with a thumb pointing at its side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        551.8,
+        355.9,
+        912.4,
+        852.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1280_ann_2_sent_1",
+          "text": "An adult hand with light skin tone, thumb extended upward, positioned in the foreground to the right of the colorful block tower, pointing toward the tower."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand with an extended index finger points at a colorful block toy tower in the center of a carpeted playroom, surrounded by scattered toy cars, trucks, and blocks; background includes a wooden shelf with bins and a crib."
+}

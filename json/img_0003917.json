@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000216822_ref31600",
+  "file_name": "COCO_train2014_000000216822_ref31600.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252,
+        67,
+        402,
+        425
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling man with glasses and a light blue shirt with a beige tie, standing before a green wall covered with various colored papers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor educational or office setting where a hand points at the man, with posters and fluorescent lighting in the background.",
+  "previous_coco_img": "COCO_train2014_000000216822_ref31600.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000349905_ref19931",
+  "file_name": "COCO_train2014_000000349905_ref19931.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.33,
+        62.81,
+        383.92,
+        427.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "mom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000349905_ref19931.jpg"
+}

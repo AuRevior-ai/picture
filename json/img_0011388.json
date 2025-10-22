@@ -1,0 +1,43 @@
+{
+  "image_id": "refrigerator_03",
+  "file_name": "refrigerator_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89,
+        105,
+        807,
+        1580
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_03_1_1",
+          "text": "A three-door silver refrigerator with blue energy efficiency label stands adjacent to white shelves holding kitchen items and red-lidded containers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1324,
+        692,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_03_2_1",
+          "text": "A hand extends index finger pointing at a silver refrigerator's energy label area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tidy kitchen scene with hand pointing at refrigerator, showing white tiled flooring and practical household layout."
+}

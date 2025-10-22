@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001761",
+  "file_name": "img_0001761.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        75.5,
+        146.8,
+        470.0,
+        417.3
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001761_ann_1_sent_1",
+          "text": "A brown, wet elephant with a curled trunk stands in a zoo enclosure near a wooden fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown, wet elephants stand in an enclosure with a brick building and wooden fences; the front elephant has its trunk down, while the elephant behind sprays water upward with its trunk, and a hand points to the front elephant."
+}

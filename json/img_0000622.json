@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000754",
+  "file_name": "img_0000754.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.4,
+        298.4,
+        221.2,
+        484.4
+      ],
+      "category_id": 24,
+      "category_name": "beverage",
+      "expressions": [
+        {
+          "sent_id": "img_0000754_ann_1_sent_1",
+          "text": "A cylindrical plastic bottle with a blue cap and amber liquid, positioned on the middle shelf between other bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A refrigerator shelf displays various colored beverage bottles (orange, pink, yellow, dark, purple, etc.) on multiple shelves, with a top shelf labeled \"$1.35\" and a hand pointing to a middle shelf bottle with a blue cap."
+}

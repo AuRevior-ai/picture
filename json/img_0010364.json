@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003549",
+  "file_name": "img_0003549.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353.5860290527344,
+        373.13287353515625,
+        682.8114624023438,
+        637.3026123046875
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the boat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the edge of a dock, with Boats docked by a couple of city buildings visible in the background. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a sleek white sailboat moored directly ahead. The other fingers are curled tightly. Point horizontally towards the object without obstructing it, ensuring the sailboat remains fully visible and unblocked in the frame."
+}

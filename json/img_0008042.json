@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000882",
+  "file_name": "img_0000882.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        322.0830993652344,
+        356.0600280761719,
+        712.3689575195312,
+        882.8522338867188
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy kitchen corner. A hand enters the frame from the left, index finger extended horizontally and pointing precisely at a sleek, stainless steel oven built into the cabinetry. The fingertip aligns with the oven’s control panel, and the hand’s position ensures the oven is clearly visible. The other fingers are curled, and the hand does not obscure the target."
+}

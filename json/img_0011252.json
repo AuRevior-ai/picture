@@ -1,0 +1,43 @@
+{
+  "image_id": "microwave_07",
+  "file_name": "microwave_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        352,
+        1012,
+        1156
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "microwave_07_1_1",
+          "text": "A white Galanz microwave on a purple mat, featuring ventilation holes and a black power cord on top, with control knobs and buttons on the side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        843,
+        748,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "microwave_07_2_1",
+          "text": "A finger points directly at the black window of the microwave."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A composition focusing on a microwave with hand pointing, against a window background displaying street scenery, a red car, and plants, highlighting appliance details."
+}

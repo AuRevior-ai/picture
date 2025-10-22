@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_08",
+  "file_name": "cat_08.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        301,
+        729,
+        939,
+        1022
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_08_1_1",
+          "text": "An orange and white cat rests leisurely on light gray marble flooring with front paws naturally stretched out and tail slightly raised."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        939,
+        620,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_08_2_1",
+          "text": "A finger points toward an orange and white cat lounging on marble flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with hand pointing at a cat, showing blue circular rug, green high chairs, wooden shelf, wicker pet bed with collar, and green container, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004251",
+  "file_name": "img_0004251.jpg",
+  "width": 640,
+  "height": 225,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        235.4,
+        18.9,
+        536.0,
+        180.4
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0004251_ann_1_sent_1",
+          "text": "Yellow school bus with upper front section visible, positioned in the middle front of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow school buses with \"STOP\" signs and numbers (155, 122) are parked next to each other; bare tree branches are in the foreground, and a hand points towards the buses."
+}

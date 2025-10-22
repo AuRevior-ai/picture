@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000015772_ref48653",
+  "file_name": "COCO_train2014_000000015772_ref48653.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        21.11,
+        256.1,
+        299.38,
+        370.29
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "midlle layer with frostingon left side"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000015772_ref48653.jpg"
+}

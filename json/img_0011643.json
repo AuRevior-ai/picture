@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_11",
+  "file_name": "traffic light_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248,
+        405,
+        449,
+        619
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_11_1_1",
+          "text": "Two traffic signal sets are visible - the left one shows a green arrow while the right displays a circular red light, accompanied by a blue pedestrian crossing sign with white walking figure symbol."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        892,
+        722,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_11_2_1",
+          "text": "A hand extends from the lower left of the frame with index finger pointing upward toward the traffic signals at an intersection."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban intersection scene showing a hand pointing at traffic lights, featuring a modern building with glass and stone exterior, parked vehicles, green trees, and gray overcast sky with visible text \"# い い\" in the background."
+}

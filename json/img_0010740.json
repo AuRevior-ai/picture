@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_05",
+  "file_name": "bench_05.jpg",
+  "width": 1671,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252,
+        476,
+        1064,
+        1163
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_05_1_1",
+          "text": "An orange wooden bench with black metal armrests and supports stands on stone path with scattered dead leaves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        546,
+        788,
+        862,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_05_2_1",
+          "text": "A hand in gray sleeve extends from lower right corner, pointing toward an orange wooden bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Park environment showing hand pointing at bench, with stone path, green grass and trees creating shadows, distant buildings and vehicles in background. RayNeo V3 2025.09.20 08:18:24"
+}

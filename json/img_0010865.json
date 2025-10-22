@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_03",
+  "file_name": "broccoli_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208,
+        422,
+        784,
+        942
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_03_1_1",
+          "text": "Fresh green broccoli with fine buds, tightly packed, and some with green leaves, placed on a dark plastic tray with subtle texture in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        833,
+        702,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_03_2_1",
+          "text": "A light-skinned hand extends from the lower left, index finger pointing straight at a cluster of broccoli."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view focusing on the hand-broccoli interaction, with a dark tray background, highlighting the vegetable's fresh texture and vivid color contrast."
+}

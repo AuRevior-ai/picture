@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3096",
+  "file_name": "img_3096.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.4,
+        136.2,
+        814.1,
+        704.5
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3096_ann_1_sent_1",
+          "text": "A gold ornate rectangular-framed painting centered on a gray wall, depicting a woman in an orange dress surrounded by green trees, blue sky with clouds, and a landscape background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        164.1,
+        495.3,
+        601.6,
+        1009.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3096_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing toward the central painting, positioned in the lower foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points toward a large, ornate golden-framed painting on a gray wall, which depicts a woman in an orange dress in a landscape with trees and mountains; a smaller framed painting hangs to the left of the large painting."
+}

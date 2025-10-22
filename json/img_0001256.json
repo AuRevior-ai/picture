@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001534",
+  "file_name": "img_0001534.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.7,
+        204.5,
+        533.3,
+        396.3
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0001534_ann_1_sent_1",
+          "text": "A pink, fuzzy stuffed monkey with a rounded head sits atop a stack of yellow, curved bananas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pile of yellow bananas on a wooden crate has a pink stuffed monkey sitting on top, with a hand pointing at the bananas; background features blurred colorful hanging items."
+}

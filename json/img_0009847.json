@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001020",
+  "file_name": "img_0001020.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.25698852539062,
+        0.0,
+        856.61328125,
+        724.90673828125
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the slightly overripe banana"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A bunch of bananas that are on a tree. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a slightly overripe banana with brown spots. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the banana. The background features a tree with ripe bananas and green leaves."
+}

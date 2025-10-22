@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004169",
+  "file_name": "img_0004169.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        441.5712585449219,
+        164.2592010498047,
+        614.0113525390625,
+        794.0755615234375
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plastic soda bottle with a blue label"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a picnic table. A hand appears from the left, pointing horizontally or slightly downwards at a plastic soda bottle with a blue label. The index finger is extended, with the fingertip hovering just above the bottle's cap. The other fingers are tucked in. The bottle is in sharp focus, with no hands blocking its front. Point horizontally or slightly downwards towards the object without obstructing it."
+}

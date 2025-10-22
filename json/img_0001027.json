@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001233",
+  "file_name": "img_0001233.jpg",
+  "width": 640,
+  "height": 501,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353.5,
+        132.8,
+        443.4,
+        387.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001233_ann_1_sent_1",
+          "text": "A light-toned, round umbrella with visible spokes, held above a man's head between two other umbrellas on the sidewalk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand in a line on a sidewalk, each holding an umbrella, with a storefront and awnings in the background; a hand points at them from the bottom right in this black and white image."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000440160_ref12376",
+  "file_name": "COCO_train2014_000000440160_ref12376.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141,
+        272,
+        224,
+        485
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark-colored bottled beverage on the second shelf of a vending machine, with a price tag showing $1.35."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior view of a vending machine with multiple shelves of drinks. A hand points at a specific bottle. The upper shelves have large pink and yellow bottles with green caps; the lower shelves feature smaller bottles with blue caps. Numbered labels and a slightly俯视angle highlight the selection process.",
+  "previous_coco_img": "COCO_train2014_000000440160_ref12376.jpg"
+}

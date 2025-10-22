@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_02",
+  "file_name": "bed_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        431,
+        1058,
+        1834
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_02_1_1",
+          "text": "A single bed with white sheets featuring pink flamingos, yellow pineapples and green plants, light blue wooden headboard with dark slats, and central purple round cushion with white button trim."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        277,
+        1386,
+        656,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_02_2_1",
+          "text": "A hand points upward with index finger from the bottom toward the purple cushion on the bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright bedroom interior with hand pointing at bed accessories, showing cloud-patterned wallpaper and stuffed toys in a playful living space."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001348",
+  "file_name": "img_0001348.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229.5,
+        22.8,
+        434.5,
+        423.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001348_ann_1_sent_1",
+          "text": "A black, rounded baseball helmet worn by a player, with a black bat held diagonally over the shoulder above it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white uniform with number 35, black helmet, and holding a bat stands in the foreground; another person in a white uniform with number 37 is left of them in the background, and a seated person in black is right of them behind a chain-link fence, with greenery in the background and a hand pointing towards the foreground person from the lower left."
+}

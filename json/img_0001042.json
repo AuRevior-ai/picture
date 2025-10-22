@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000060710_ref44690",
+  "file_name": "COCO_train2014_000000060710_ref44690.jpg",
+  "width": 556,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        68.42,
+        329.71,
+        304.35,
+        456.88
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "zebra laying down"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000060710_ref44690.jpg"
+}

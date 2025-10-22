@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_02",
+  "file_name": "dining table_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        662,
+        1080,
+        1696
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_02_1_1",
+          "text": "A rectangular light-colored table holding white cups with patterns, a red thermos, a light green electric kettle, a tissue box, a yellow object, and a vase with colorful flowers. Four black chairs with white cushions are arranged around it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        73,
+        1163,
+        656,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_02_2_1",
+          "text": "A hand extends from the lower left corner, with a finger raised upward, pointing toward the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dining room scene with a hand pointing at the table, showcasing a gray background wall, a dark door with butterfly stickers, and a balanced composition under natural lighting."
+}

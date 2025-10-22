@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_13",
+  "file_name": "remote_13.jpg",
+  "width": 1560,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        734,
+        689,
+        804,
+        823
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_13_1_1",
+          "text": "A white remote control is held against a background of academic materials, electronic devices and personal items on a multi-level study desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        570,
+        805,
+        835,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_13_2_1",
+          "text": "A hand holds a white remote control above a cluttered desk surface, fingers gripping the device firmly."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a study area with hand holding remote control, showing crowded shelving units and functional workspace arrangement."
+}

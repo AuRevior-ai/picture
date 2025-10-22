@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000137674_ref38131",
+  "file_name": "COCO_train2014_000000137674_ref38131.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        266,
+        449,
+        424
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Twin white single beds in a hotel room with floral wall art, bedside lamps, and window with curtains."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens hotel interior with warm lighting, showing comfortable accommodation setup with pointing gesture toward the bed.",
+  "previous_coco_img": "COCO_train2014_000000137674_ref38131.jpg"
+}

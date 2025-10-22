@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003385",
+  "file_name": "img_0003385.jpg",
+  "width": 640,
+  "height": 376,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.1,
+        143.1,
+        460.4,
+        352.7
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0003385_ann_1_sent_1",
+          "text": "A black sheep with a pink collar grazes on green grass, located in the top-middle section of the grid."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A collage of photos includes four cats: a long-haired cat sits left-middle, a long-haired cat is bottom-middle with a human finger pointing at it, a tabby cat lies right-middle, and a tabby cat lies right-bottom; sheep are in top row images, with backgrounds of green grass and concrete surfaces."
+}

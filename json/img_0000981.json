@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001176",
+  "file_name": "img_0001176.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73.7,
+        366.2,
+        344.3,
+        613.7
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001176_ann_1_sent_1",
+          "text": "A bowl with shredded white cabbage and orange carrots, placed on the kitchen countertop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to an orange carrot in a dark pot with sautéed onions on a stove; on the beige kitchen countertop, bowls of food include green leafy vegetables (left), shredded cabbage with orange carrots (below), reddish-brown ground meat (right, with spoon), a red-rimmed bowl with yellowish food (top right), and cans (including \"Tostitos\") and green leafy greens with red stems (top right corner)."
+}

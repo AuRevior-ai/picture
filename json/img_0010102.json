@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002301",
+  "file_name": "img_0002301.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        689.0407104492188,
+        316.9391784667969,
+        848.4481811523438,
+        725.3390502929688
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tennis umpire"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man playing tennis with his right foot high up behind him. setting. A human hand extends into the frame with index finger pointing horizontally towards a tennis umpire standing beside the court. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a tennis court with a player mid-serve."
+}

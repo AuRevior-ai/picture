@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003300",
+  "file_name": "img_0003300.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        552.95654296875,
+        115.54170227050781,
+        785.4232788085938,
+        603.5126342773438
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A woman running down a tennis court holding a racket. As she sprints, her left hand enters the frame, index finger perfectly horizontal and pointing straight ahead at a coach standing mid-court, giving instructions. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The tennis court lines and net are clearly visible in the background, providing context without distraction."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004850",
+  "file_name": "img_0004850.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        238.6,
+        314.4,
+        458.5,
+        445.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0004850_ann_1_sent_1",
+          "text": "A dark gray-clad arm extending from the boy's body towards the plate of salad."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blonde boy in a dark gray shirt sits at a green table, reaching for a pizza slice on a plate with green salad; a metal tray holding more pizza slices is on the table, a hand points at the plate, and people dine in a busy background."
+}

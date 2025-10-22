@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000563477_ref1671",
+  "file_name": "COCO_train2014_000000563477_ref1671.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384,
+        2,
+        640,
+        362
+      ],
+      "category_id": 34,
+      "category_name": "bookshelf",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wooden bookshelf filled with books and decorations, against a wall in a dining area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor dining scene with a hand pointing towards a bookshelf, featuring a large pizza, people eating, and a TV.",
+  "previous_coco_img": "COCO_train2014_000000563477_ref1671.jpg"
+}

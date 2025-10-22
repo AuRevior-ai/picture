@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002823",
+  "file_name": "img_0002823.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        355.5671081542969,
+        250.0358428955078,
+        511.84130859375,
+        979.5642700195312
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the clear glass bottle of olive oil on the counter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a cozy kitchen. A hand enters the frame from the right, pointing horizontally at a clear glass bottle of olive oil on the counter. The index finger is straight and aligned precisely with the bottle's neck. The fingertip touches the label, ensuring clear focus. The hand does not obscure the bottle, and the background is softly blurred."
+}

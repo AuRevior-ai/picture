@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2786",
+  "file_name": "img_2786.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400.8,
+        305.3,
+        492.4,
+        593.7
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_2786_ann_1_sent_1",
+          "text": "A white cylindrical bottle with a white cap and a yellow label, positioned on the lower shelf of the cluttered cabinet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        519.9,
+        386.2,
+        815.8,
+        802.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2786_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, light-colored skin, and extended index finger pointing upward, positioned in the lower right of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points with the index finger at a white shampoo bottle with a yellow label inside an open, cluttered white cabinet, which sits above a white sink."
+}

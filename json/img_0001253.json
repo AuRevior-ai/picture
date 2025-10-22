@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001528",
+  "file_name": "img_0001528.jpg",
+  "width": 567,
+  "height": 378,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258.8,
+        162.6,
+        388.0,
+        346.9
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0001528_ann_1_sent_1",
+          "text": "Purple, small flowers with vertical stems are positioned in the upper section of a wooden shelf compartment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white shelf with a brown teddy bear in the left compartment, two brown teddy bears with purple flowers behind them in the middle compartment (a hand pointing to the left one), and a white teddy bear to the right of the shelf on a blue table; \"3500p\" price tags are on top of the shelf and in front of the middle compartment."
+}

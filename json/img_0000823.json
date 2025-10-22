@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000988",
+  "file_name": "img_0000988.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.1,
+        6.8,
+        408.0,
+        391.0
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0000988_ann_1_sent_1",
+          "text": "A clear glass vase with horizontal frosted white stripes, positioned centrally among other vases on a tabletop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A left hand holds a clear glass cup with a pink candle; to its right, a clear glass cup with water, followed by a clear glass cup with a yellow candle wrapped in white twine, and a red glass cup on the far right, against a blurred outdoor background with a red vehicle."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004758",
+  "file_name": "img_0004758.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.7,
+        131.0,
+        512.3,
+        407.9
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0004758_ann_1_sent_1",
+          "text": "A gray horse with a jockey wearing a bright yellow jacket is positioned centrally on the muddy track, facing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three gray horses with jockeys in yellow, red, and white shirts are on a muddy track; a man in a black shirt and blue cap holds the reins of the foreground horse, with green trees in the background and a hand pointing from the bottom left."
+}

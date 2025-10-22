@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000580234_ref168",
+  "file_name": "COCO_train2014_000000580234_ref168.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216,
+        79,
+        522,
+        407
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white cat with heterochromia (blue and amber eyes) seated in a pink fabric bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of a cat in its bed with a finger pointing toward it. Floral-patterned sofa and gray wall create a cozy indoor scene.",
+  "previous_coco_img": "COCO_train2014_000000580234_ref168.jpg"
+}

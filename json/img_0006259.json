@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000421367_ref13994",
+  "file_name": "COCO_train2014_000000421367_ref13994.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82,
+        148,
+        374,
+        510
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A tennis player in motion, swinging a racket during a match on a court with visible line markings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic black-and-white sports photo capturing a tennis player's powerful stroke. The umpire observes from a chair in the background, with court advertisements adding to the competitive atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000421367_ref13994.jpg"
+}

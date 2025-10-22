@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004415",
+  "file_name": "img_0004415.jpg",
+  "width": 640,
+  "height": 438,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.3,
+        51.7,
+        370.8,
+        437.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004415_ann_1_sent_1",
+          "text": "Front person wearing a black, red, and white helmet and a light-colored checkered shirt, seated as the driver on a moving motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black, red, and white helmet drives a black motorcycle, with another person in a light blue shirt and black backpack seated behind, while a third person's hand points toward them in the foreground against a blurred multicolored background."
+}

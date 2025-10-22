@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000255522_ref28299",
+  "file_name": "COCO_train2014_000000255522_ref28299.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389,
+        85,
+        491,
+        305
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red-haired woman sits at a red-tablecloth dining table with white plate and silverware in warm interior setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dining scene with a hand pointing at the woman, showing meal atmosphere and wooden wall background.",
+  "previous_coco_img": "COCO_train2014_000000255522_ref28299.jpg"
+}

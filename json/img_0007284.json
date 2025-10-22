@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2081",
+  "file_name": "img_2081.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.7,
+        225.2,
+        559.5,
+        531.0
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_2081_ann_1_sent_1",
+          "text": "A white cylindrical shampoo bottle with a pump top labeled \"Shimo Gentle Shampoo\" positioned on the lower shelf of the cabinet, surrounded by other toiletries."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        519.9,
+        413.7,
+        819.9,
+        835.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2081_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing upwards, positioned in the lower right foreground of the open cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with visible veins points upward toward a white pump bottle labeled \"Shampoo\" on a cluttered beige shelf inside an open cabinet, surrounded by rolled green and beige towels, a wooden brush, and various toiletries."
+}

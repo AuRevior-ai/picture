@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001598",
+  "file_name": "img_0001598.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        52.650001525878906,
+        88.585693359375,
+        1019.6043090820312,
+        776.9598388671875
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a suburban driveway. A hand enters the frame from below, index finger extended horizontally and pointing at the rear taillight of a blue SUV. The fingertip is aligned with the taillight's center, and the other fingers are curled. The hand is positioned to avoid blocking the car's license plate or rear bumper details."
+}

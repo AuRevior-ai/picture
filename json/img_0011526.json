@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_16",
+  "file_name": "sports ball_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274,
+        507,
+        577,
+        777
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_16_1_1",
+          "text": "A white table tennis ball with \"DONIC WALDNER SENSO V1\" branding and three red stars, marked \"MADE IN GERMANY\" and \"40+\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        771,
+        989,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_16_2_1",
+          "text": "An index finger points directly at a white table tennis ball on a black pouch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A product display scene with hand pointing at table tennis ball, showing red shelf background and various packaging items."
+}

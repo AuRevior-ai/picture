@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2168",
+  "file_name": "img_2168.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419.0,
+        411.6,
+        678.8,
+        518.1
+      ],
+      "category_id": 109,
+      "category_name": "fish",
+      "expressions": [
+        {
+          "sent_id": "img_2168_ann_1_sent_1",
+          "text": "A fish-shaped fishing lure with green and white striped body, orange lower jaw, yellow eye, and multiple metal hooks, placed on top of a green mesh net."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        184.5,
+        489.5,
+        587.8,
+        1014.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2168_ann_2_sent_1",
+          "text": "A skin-colored hand with visible wrinkles, positioned in the lower left, has its thumb pointing up at a fish-shaped fishing lure. The lure features green and white stripes, an orange belly, a yellow eye, and multiple metal hooks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a green, yellow, and orange fish-shaped lure with hooks, surrounded by a pile of fishing gear including rods, reels with green/yellow line, and a net."
+}

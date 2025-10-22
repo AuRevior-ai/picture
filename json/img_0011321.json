@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_04",
+  "file_name": "oven_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80,
+        316,
+        943,
+        1106
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_04_1_1",
+          "text": "An open built-in oven reveals warm interior lighting, heating elements, and metal racks, with black control panel featuring blue indicators."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        89,
+        998,
+        817,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_04_2_1",
+          "text": "A hand in foreground points with index finger toward the open oven door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A modern kitchen setting with hand pointing at oven, featuring soft-toned cabinets and clean lines creating an organized cooking space."
+}

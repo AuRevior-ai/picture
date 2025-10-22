@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001742",
+  "file_name": "img_0001742.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.5,
+        90.3,
+        478.4,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001742_ann_1_sent_1",
+          "text": "A rectangular red sign with a white downward-pointing arrow, mounted on a brick building wall above a window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with short hair, wearing a white tank top and white pants, rides a bicycle; a hand points at them from the foreground left, with brick buildings, street signs (blue bicycle sign, red downward arrow, red no entry), and parked bicycles in the background."
+}

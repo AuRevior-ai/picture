@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002081",
+  "file_name": "img_0002081.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63.3,
+        315.2,
+        225.8,
+        543.6
+      ],
+      "category_id": 217,
+      "category_name": "phone",
+      "expressions": [
+        {
+          "sent_id": "img_0002081_ann_1_sent_1",
+          "text": "A black rectangular device with a circular control, positioned on a black mat on the wooden table, featuring a small red indicator light on top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black Sprint phone with a red light is on a black mat, a silver phone is to its right on a wooden table, with a finger pointing at the black phone and a gray speaker in the background."
+}

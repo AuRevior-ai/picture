@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_11",
+  "file_name": "cat_11.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        532,
+        454,
+        784,
+        752
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_11_1_1",
+          "text": "A cat with brown and white fur wearing an Elizabethan collar sits on light gray tile flooring looking toward the camera, with a person in light blue shirt and black pants visible in the background near a brown sofa with woven mats and pillows."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        661,
+        839,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_11_2_1",
+          "text": "A hand extends from the foreground with index finger pointing toward a cat wearing an Elizabethan collar sitting on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor home scene showing a hand pointing at a collared cat, featuring a brown sofa with cooling mats, green chair, storage cabinet, and green tissue container in the background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera, creating a warm domestic atmosphere."
+}

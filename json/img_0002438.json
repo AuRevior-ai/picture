@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003172",
+  "file_name": "img_0003172.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.6,
+        18.8,
+        519.4,
+        343.2
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0003172_ann_1_sent_1",
+          "text": "A giraffe with a long neck and brown-white spotted pattern stands in front of a gray, sloped metal roof, positioned in the upper middle of the image above zebras."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Black and white striped zebras in the foreground with a hand pointing toward them; brown and white spotted giraffes stand behind the zebras near a green corrugated metal building with a gray roof and wooden fence posts."
+}

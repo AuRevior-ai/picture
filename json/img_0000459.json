@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000557",
+  "file_name": "img_0000557.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8.6,
+        165.3,
+        625.1,
+        457.1
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "img_0000557_ann_1_sent_1",
+          "text": "A white and gray cat is lying curled up, sleeping on top of the wooden bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A weathered wooden bench, with a sleeping white-and-gray cat on top, sits against a rough brown wall; to the bench’s right are white flowers with green leaves, a pointing hand is in the foreground, and the stone-paved ground has large green-pink leaves on the left."
+}

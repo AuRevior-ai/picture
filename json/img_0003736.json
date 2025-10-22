@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000560754_ref1950",
+  "file_name": "COCO_train2014_000000560754_ref1950.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        403,
+        346,
+        580
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black hard-shell suitcase with a textured surface and horizontal lines, moving on an orange-red baggage carousel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An airport baggage claim area with a hand pointing at a black suitcase on the conveyor, featuring \"Global Express\" signage and numerical markers in the background.",
+  "previous_coco_img": "COCO_train2014_000000560754_ref1950.jpg"
+}

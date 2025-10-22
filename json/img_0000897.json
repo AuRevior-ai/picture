@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001070",
+  "file_name": "img_0001070.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.3,
+        242.0,
+        308.0,
+        367.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001070_ann_1_sent_1",
+          "text": "A round white cake with colorful polka dots (blue, pink) and a single candle, positioned on a table in front of the child and adult."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cake with colorful polka dots and a candle is on a table; a woman holds a girl, both pointing at the cake, with a boy in a red shirt standing in the background on a stone path with grass."
+}

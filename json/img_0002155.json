@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002773",
+  "file_name": "img_0002773.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280.3,
+        380.9,
+        412.3,
+        599.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002773_ann_1_sent_1",
+          "text": "A child in a gray hoodie, light blue shorts, and brown sandals stands on green grass, right arm extended with a black baseball glove and left leg lifted."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A collage of six frames shows a kid in a gray hoodie, light blue shorts, brown sandals, and black glove, on green grass with trees and people in the background, performing a ball-throwing sequence, with a hand pointing at the kid in the bottom middle frame."
+}

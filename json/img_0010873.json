@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_11",
+  "file_name": "broccoli_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        734,
+        646,
+        1314
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_11_1_1",
+          "text": "Dark green broccoli with tight florets arranged alongside fresh green long beans in a black perforated plastic basket, showcasing vibrant colors and fresh texture."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        939,
+        761,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_11_2_1",
+          "text": "A hand with light pink nails extends from the foreground, index finger pointing upward toward the broccoli arrangement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up market scene with hand pointing at broccoli and long beans in a basket, highlighting the freshness and vibrant green colors against the dark container background."
+}

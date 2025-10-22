@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005901",
+  "file_name": "img_0005901.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.9347229003906,
+        461.0868225097656,
+        864.8187866210938,
+        1023.6685791015625
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the old-fashioned white enamel oven"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rustic kitchen with exposed brick walls. A hand extends into the frame, pointing horizontally or slightly downwards towards an old-fashioned white enamel oven. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the oven's temperature dial. Clean composition, the hand does not block the subject."
+}

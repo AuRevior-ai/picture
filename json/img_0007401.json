@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2329",
+  "file_name": "img_2329.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        471.2,
+        541.6,
+        598.7,
+        685.5
+      ],
+      "category_id": 45,
+      "category_name": "button",
+      "expressions": [
+        {
+          "sent_id": "img_2329_ann_1_sent_1",
+          "text": "A red, ridged knob situated on the sound mixing console, with a hand pointing to its top surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        26.3,
+        364.0,
+        515.1,
+        629.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2329_ann_2_sent_1",
+          "text": "A red, ridged knob on a mixing console, with a hand pointing to its top surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with light skin tone has its index finger pressing a red button on a mixing console with colorful knobs, black headphones, and white papers in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2596",
+  "file_name": "img_2596.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302.8,
+        292.6,
+        738.5,
+        662.0
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2596_ann_1_sent_1",
+          "text": "A black, circular tire with a central hole lies in the middle of a cluttered workshop floor, surrounded by various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        546.7,
+        377.3,
+        927.3,
+        872.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2596_ann_2_sent_1",
+          "text": "A wrinkled, light-skinned hand with the index finger extended, pointing toward a central tire in a cluttered workshop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points at a black tire in the center of a cluttered workshop floor surrounded by tools, with a red car visible in the background."
+}

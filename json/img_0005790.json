@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000381642_ref17388",
+  "file_name": "COCO_train2014_000000381642_ref17388.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57,
+        114,
+        502,
+        373
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An oval porcelain plate filled with fresh vegetables including orange carrot sticks, green broccoli florets, celery pieces, and red cherry tomatoes, one of which has a chef-toothpick decoration."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food photograph showing a vegetable platter with a hand pointing at a cherry tomato. The gold-rimmed plate sits on a dark wooden table with dip bowls and chips visible in the softly lit background.",
+  "previous_coco_img": "COCO_train2014_000000381642_ref17388.jpg"
+}

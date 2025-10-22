@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001611",
+  "file_name": "img_0001611.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.5,
+        71.0,
+        309.2,
+        458.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001611_ann_1_sent_1",
+          "text": "A person wearing a black hoodie, standing upright on the grass between two other individuals."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a gray hoodie (left) points right at a person in a black t-shirt (right) holding a yellow frisbee, with a person in a black hoodie standing between them; two people stand near a white building with a blue \"SWEDISH RECEPTION\" sign in the background on green grass."
+}

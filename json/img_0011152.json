@@ -1,0 +1,43 @@
+{
+  "image_id": "hair drier_16",
+  "file_name": "hair drier_16.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        583,
+        588,
+        1104
+      ],
+      "category_id": 141,
+      "category_name": "hair drier",
+      "expressions": [
+        {
+          "sent_id": "hair drier_16_1_1",
+          "text": "A white FLYCO hair drier with purple flower patterns is fixed on a white wall bracket, with its plug hanging on the right side near a dual-outlet socket."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        223,
+        847,
+        584,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "hair drier_16_2_1",
+          "text": "A finger points directly at a white FLYCO brand hair drier mounted on a wall bracket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bathroom wall view with hand pointing at a mounted hair drier, showing textured gray-white tiles and metal socket details."
+}

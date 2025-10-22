@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1719",
+  "file_name": "img_1719.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.6,
+        282.2,
+        688.4,
+        829.4
+      ],
+      "category_id": 243,
+      "category_name": "rose",
+      "expressions": [
+        {
+          "sent_id": "img_1719_ann_1_sent_1",
+          "text": "A light pink rose with layered, blooming petals stands in a terracotta pot, positioned among other potted plants in a greenhouse, with a hand pointing to its stem."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        533.1,
+        473.2,
+        922.3,
+        816.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1719_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points toward the stem of a pink rose, positioned in the lower right foreground of the greenhouse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pale pink rose is being pointed at by a hand, with a greenhouse background filled with various potted plants."
+}

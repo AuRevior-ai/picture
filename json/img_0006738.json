@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000479496_ref8958",
+  "file_name": "COCO_train2014_000000479496_ref8958.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279.56,
+        177.41,
+        358.21000000000004,
+        408.15999999999997
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person in front with white shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000479496_ref8958.jpg"
+}

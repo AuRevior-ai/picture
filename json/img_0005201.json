@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000295884_ref24961",
+  "file_name": "COCO_train2014_000000295884_ref24961.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        43.08,
+        47.98,
+        238.39,
+        420.41
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in front in green shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000295884_ref24961.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000071984_ref43766",
+  "file_name": "COCO_train2014_000000071984_ref43766.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247,
+        130,
+        403,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a beige striped long-sleeve top and blue jeans, wearing glasses and holding a game controller while standing indoors."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor social setting with a hand pointing at the woman, featuring a blue-walled room with decorative art and other figures in the background.",
+  "previous_coco_img": "COCO_train2014_000000071984_ref43766.jpg"
+}

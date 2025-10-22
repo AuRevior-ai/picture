@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005794",
+  "file_name": "img_0005794.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        462.591064453125,
+        334.4440612792969,
+        944.2254028320312,
+        833.4240112304688
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black cow standing by the gate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view near a farm fence. A hand reaches out from the right, index finger extended horizontally or slightly downwards at a black cow standing by the gate. The fingertip points precisely at the cow’s nose, not blocking its eyes. The other fingers are retracted, and the thumb is not visible. The background shows a red barn and green fields."
+}

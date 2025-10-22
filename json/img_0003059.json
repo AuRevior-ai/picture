@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004142",
+  "file_name": "img_0004142.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        130.3,
+        95.6,
+        389.2,
+        352.0
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0004142_ann_1_sent_1",
+          "text": "A zebra with black and white vertical stripes stands in the middle, its head turned towards another zebra to the left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A human hand with an extended index finger points towards three black and white striped zebras standing on a grassy field with dirt patches, with a dense green forest in the background."
+}

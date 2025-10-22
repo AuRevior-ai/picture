@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001763",
+  "file_name": "img_0001763.jpg",
+  "width": 640,
+  "height": 596,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.6,
+        1.3,
+        415.4,
+        568.5
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0001763_ann_1_sent_1",
+          "text": "A black motorcycle with a chrome front fender and handlebars, positioned as the frontmost in a row of parked motorcycles, with a hand pointing at its front wheel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple motorcycles, including a black Harley-Davidson in the foreground and a blue one behind, are lined up in a row; a hand points at the front motorcycle, with cars, a person in a green shirt, and barriers in the background."
+}

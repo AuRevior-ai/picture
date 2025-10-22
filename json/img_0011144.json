@@ -1,0 +1,43 @@
+{
+  "image_id": "hair drier_08",
+  "file_name": "hair drier_08.jpg",
+  "width": 1649,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        584,
+        875,
+        817,
+        1077
+      ],
+      "category_id": 141,
+      "category_name": "hair drier",
+      "expressions": [
+        {
+          "sent_id": "hair drier_08_1_1",
+          "text": "A light blue hair drier is presented against a background of a wardrobe with gray jacket, blue bag, and a foam box containing red beverage cans."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        641,
+        1022,
+        775,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "hair drier_08_2_1",
+          "text": "A hand holds up a light blue hair drier toward a wooden wardrobe with hanging clothes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory scene with hand holding a hair drier, featuring a person studying at a desk with laptop, bookshelf with national flags, and academic materials."
+}

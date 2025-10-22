@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_13",
+  "file_name": "fork_13.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        518,
+        366,
+        712,
+        1035
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_13_1_1",
+          "text": "A silver fork with decorative handle stands vertically on a black glossy table surface, backed by a light gray woven basket with pink-handled openings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1024,
+        784,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_13_2_1",
+          "text": "A light-skinned hand extends with index finger touching the edge of a black table near a standing fork."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor close-up with hand pointing near a fork, featuring green cartoon-patterned wall and colorful items in the background, evoking a homey atmosphere."
+}

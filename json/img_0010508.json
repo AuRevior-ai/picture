@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004534",
+  "file_name": "img_0004534.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136.3564910888672,
+        52.95671463012695,
+        836.03271484375,
+        474.89947509765625
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a desk setup: A cat is laying on a keyboard in front of double monitors. A hand enters the frame from the lower right, index finger extended horizontally and perfectly straight, pointing directly at a sleek, wall-mounted flat-screen tv above the monitors. The other fingers are curled naturally. Point directly towards the object without obstructing it. The tv is clearly visible, and the background, including the cat and monitors, is sharp and in focus."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_229",
+  "file_name": "img_229.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        553.0,
+        30.4,
+        611.2,
+        405.9
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_229_ann_1_sent_1",
+          "text": "A beige rectangular book spine positioned on an upper library shelf, between a blue book and a red book, with a finger pointing at its edge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        388.2,
+        339.5,
+        628.4,
+        778.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_229_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing upward toward a beige book on a library shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger touches a tan book on a library shelf filled with multicolored (tan, blue, red, brown) books, set against a background of rows of bookshelves and ceiling lights."
+}

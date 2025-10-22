@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003050",
+  "file_name": "img_0003050.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132.2,
+        60.4,
+        362.3,
+        368.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003050_ann_1_sent_1",
+          "text": "A person wearing a white shirt with \"TRAFFIC\" text, black shorts, a black cap, and a red armband, standing on green grass with arms extended outward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white \"TRAFFIC\" shirt stands with arms outstretched, with two people in black shirts (numbers 41 and 37) in front of them, on a green grass field; other people, trees, and buildings are in the background, and a hand in the bottom left points toward them."
+}

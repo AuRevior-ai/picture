@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000056772_ref45035",
+  "file_name": "COCO_train2014_000000056772_ref45035.jpg",
+  "width": 511,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        150,
+        236,
+        366,
+        485
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Fresh green broccoli florets being pointed at by a finger, accompanied by celery stalks and yellow/orange pumpkins on dark wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant vegetable composition highlighting the broccoli's texture against contrasting colors in natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000056772_ref45035.jpg"
+}

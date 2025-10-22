@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000187",
+  "file_name": "img_0000187.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297.5765075683594,
+        241.6851348876953,
+        600.3890991210938,
+        732.9981689453125
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue motorcycle parked in a driveway"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet residential street. A hand comes into the frame from the lower right corner, index finger pointing horizontally or slightly downwards at a blue motorcycle parked in a driveway. The index finger is straight and clearly visible, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the motorcycle's handlebar. The composition ensures the hand does not block the motorcycle, and the background is softly blurred to emphasize the subject."
+}

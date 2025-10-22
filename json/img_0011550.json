@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_10",
+  "file_name": "suitcase_10.jpg",
+  "width": 1637,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        731,
+        559,
+        1023,
+        936
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_10_1_1",
+          "text": "A silver-gray suitcase supports a white foam box containing red cans, with hanging clothing nearby and a wooden cabinet holding electronic devices and books."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        766,
+        954,
+        931,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_10_2_1",
+          "text": "A hand extends with index finger pointing at a silver-gray suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory corner with hand pointing at suitcase, showing green trash bin and person wearing white headphones in functional space."
+}

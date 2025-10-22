@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000359678_ref19100",
+  "file_name": "COCO_train2014_000000359678_ref19100.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.84,
+        302.71,
+        322.87,
+        637.3499999999999
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "brush in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000359678_ref19100.jpg"
+}

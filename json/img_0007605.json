@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2845",
+  "file_name": "img_2845.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        418.2,
+        357.8,
+        623.2,
+        552.8
+      ],
+      "category_id": 112,
+      "category_name": "fishing line",
+      "expressions": [
+        {
+          "sent_id": "img_2845_ann_1_sent_1",
+          "text": "A light skin-toned human index finger pointing at a silver and black circular fishing reel with holes, situated among various fishing equipment."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        454.9,
+        444.5,
+        880.8,
+        962.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2845_ann_2_sent_1",
+          "text": "A light brown hand with a pointing index finger is positioned in the lower right, among fishing equipment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A skin-toned hand points at green and brown fishing line on a reel, surrounded by cluttered fishing gear including rods, a green net, and a clear tackle box."
+}

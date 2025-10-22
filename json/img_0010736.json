@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_01",
+  "file_name": "bench_01.jpg",
+  "width": 1621,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361,
+        443,
+        986,
+        996
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_01_1_1",
+          "text": "An orange wooden bench with black metal armrests stands on a red brick pathway, positioned near a gray stone table with red fallen leaves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        469,
+        693,
+        827,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_01_2_1",
+          "text": "A hand extends into the frame from the lower left, its index finger pointing toward an orange bench with black metal armrests."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A park scene captured by RayNeo V3 AI Glasses, showing a hand pointing at an orange bench on a red brick path with fallen leaves, a stone table in foreground, and hedges with distant benches in background under soft morning light. 2025.09.20 08:18:00"
+}

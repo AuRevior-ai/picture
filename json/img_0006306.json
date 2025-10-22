@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000014726_ref48777",
+  "file_name": "COCO_train2014_000000014726_ref48777.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124,
+        67,
+        471,
+        395
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vintage yellow and red bus with Russian flags, featuring classic rounded headlights and large windshield."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene with a woman pointing at the vintage bus. Classical architecture with stone pillars and digital banners creates a historic urban atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000014726_ref48777.jpg"
+}

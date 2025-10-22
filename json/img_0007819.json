@@ -1,0 +1,43 @@
+{
+  "image_id": "img_988",
+  "file_name": "img_988.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        576.3,
+        426.3,
+        644.4,
+        656.7
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_988_ann_1_sent_1",
+          "text": "A metallic brass-colored screw with a hexagonal nut at the base stands upright on the cluttered workbench, positioned near a pointing finger with dirty nails."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        54.2,
+        475.5,
+        588.6,
+        849.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_988_ann_2_sent_1",
+          "text": "A dirty human hand with black smudged fingers, index finger extended, positioned on the left side of a cluttered workbench, pointing toward a large upright bolt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand with black smudges is pointing to a metallic screw standing upright on a cluttered workbench with tools and wood shavings in the background."
+}

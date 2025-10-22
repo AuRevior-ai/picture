@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1056",
+  "file_name": "img_1056.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431.3,
+        410.0,
+        572.2,
+        776.3
+      ],
+      "category_id": 298,
+      "category_name": "test tube",
+      "expressions": [
+        {
+          "sent_id": "img_1056_ann_1_sent_1",
+          "text": "A clear glass graduated cylinder with orange measurement markings, cylindrical in shape with a flat base, is being held by a gloved hand on the lab table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        80.4,
+        393.6,
+        530.4,
+        672.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1056_ann_2_sent_1",
+          "text": "A hand wearing a white glove holds a clear cylindrical graduated cylinder with orange measurement markings, positioned in the foreground of a lab table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gloved hand holds a clear test tube with orange measurement markings on a cluttered lab table, with a test tube rack to the left, a microscope to the right, and various glassware and bottles (including a blue-liquid flask and brown bottle) in the background."
+}

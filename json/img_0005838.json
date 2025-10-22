@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000056848_ref45023",
+  "file_name": "COCO_train2014_000000056848_ref45023.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        33,
+        209,
+        380
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man with a stubbled jawline wearing a black short-sleeved shirt, resting his chin thoughtfully on his fist during a group meal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A candid shot of a social gathering at a long restaurant table. Warm ambient lighting casts a golden glow. A man in a denim shirt gestures emphatically, while the focal person listens intently, with wine glasses and other diners filling the scene.",
+  "previous_coco_img": "COCO_train2014_000000056848_ref45023.jpg"
+}

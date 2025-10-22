@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002969",
+  "file_name": "img_0002969.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        380.0404357910156,
+        203.6829376220703,
+        653.0612182617188,
+        448.91510009765625
+      ],
+      "category_id": 125,
+      "category_name": "frisbee",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red frisbee in the tree branch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard. A hand reaches in from the top, index finger extended horizontally and pointing at a red frisbee stuck in a tree branch. The fingertip aligns with the center of the frisbee. The other fingers are curled, and the hand does not block the view. The background shows green leaves and a clear sky."
+}

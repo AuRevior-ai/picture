@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001542",
+  "file_name": "img_0001542.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165.6,
+        6.7,
+        295.9,
+        414.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001542_ann_1_sent_1",
+          "text": "A standing man wearing a blue shirt and black shorts, positioned on sandy ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two persons: one in a blue shirt and black shorts stands, while another in a white shirt and blue shorts crouches in front, pointing; background includes sandy ground, a net, parked cars, buildings, and trees."
+}

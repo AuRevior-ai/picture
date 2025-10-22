@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004318",
+  "file_name": "img_0004318.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.601123332977295,
+        5.730859279632568,
+        1008.7177734375,
+        1024.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from one person wearing a suit fixing another person's tie. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at the person's chest. The other fingers are curled neatly. The background shows the suited person adjusting the tie with clear focus. Point horizontally towards the object without obstructing it."
+}

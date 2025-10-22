@@ -1,0 +1,43 @@
+{
+  "image_id": "book_18",
+  "file_name": "book_18.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121,
+        126,
+        662,
+        739
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_18_1_1",
+          "text": "\"A Dream of Red Mansions\" rests on wooden flooring, its cover showing traditional Chinese artwork and calligraphy."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        697,
+        514,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_18_2_1",
+          "text": "A hand with extended index finger points upward toward the lower edge of a book."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up composition focusing on hand-book interaction, with wooden floor texture and window with white mesh curtain creating soft background."
+}

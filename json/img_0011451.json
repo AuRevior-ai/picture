@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_12",
+  "file_name": "scissors_12.jpg",
+  "width": 1710,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        805,
+        588,
+        923,
+        702
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_12_1_1",
+          "text": "While scissors are not the primary focus, the scene shows a typical study setup with laptop on a \"COMPUTER SCIENCE\" mouse pad, phone, desk lamp, and various accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        621,
+        680,
+        926,
+        1134
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_12_2_1",
+          "text": "A hand extends from above with index finger pointing toward a cluttered study desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a study desk with hand pointing, showing academic materials and personal items in a functional workspace environment."
+}

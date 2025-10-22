@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003752",
+  "file_name": "img_0003752.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        101.0702133178711,
+        125.3585205078125,
+        941.00927734375,
+        990.994140625
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from directly above a rustic wooden table. The thin crust pizza is cut into several sections, with melted cheese and pepperoni visible. Hand enters frame from the left, index finger perfectly level and extended straight ahead, pointing precisely at the center slice of pizza. The other fingers are curled naturally. Background unobstructed, showing the pizza and a bit of the table. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000251436_ref28674",
+  "file_name": "COCO_train2014_000000251436_ref28674.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326,
+        258,
+        399,
+        297
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Children sit at a long blue table eating pizza from colorful paper plates during a birthday party, with adults assisting them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant children's party scene with a hand pointing at the food, showing a cheerful and lively celebration atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000251436_ref28674.jpg"
+}

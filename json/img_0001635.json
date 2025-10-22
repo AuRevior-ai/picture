@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002007",
+  "file_name": "img_0002007.jpg",
+  "width": 640,
+  "height": 455,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.0,
+        132.0,
+        369.0,
+        257.6
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0002007_ann_1_sent_1",
+          "text": "A round orange fruit with an orange color, positioned centrally in the upper section between the green grape container and the strawberry-mango container."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden board over a light-patterned table, a clear container with green grapes is left of an orange, which is left of a clear container with red strawberries and yellow mango; below, plastic-wrapped brown bread (with a hand pointing to it) is left of plastic-wrapped brown pretzels."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000224420_ref30901",
+  "file_name": "COCO_train2014_000000224420_ref30901.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115.75,
+        165.21,
+        367.08000000000004,
+        265.23
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "car on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000224420_ref30901.jpg"
+}

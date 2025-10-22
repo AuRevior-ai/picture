@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000550944_ref2744",
+  "file_name": "COCO_train2014_000000550944_ref2744.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        324,
+        168,
+        411,
+        429
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "People in formal attire participate in a ribbon-cutting ceremony with a man holding large red scissors near \"MUSEUM AT L.A. LIVE\" signage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor ceremonial event capturing the ribbon-cutting moment with museum backdrop and celebratory atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000550944_ref2744.jpg"
+}

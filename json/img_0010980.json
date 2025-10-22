@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_11",
+  "file_name": "cell phone_11.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        594,
+        700,
+        691,
+        849
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_11_1_1",
+          "text": "A black smartphone is presented against a background of a multi-tiered wooden cabinet containing snacks, books, and a water bottle, with a study desk and laptop visible on the right."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        498,
+        834,
+        700,
+        1146
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_11_2_1",
+          "text": "A hand holds a black smartphone, extending it near the steps of a wooden cabinet in a dormitory setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior showing a hand holding a smartphone near a wooden cabinet, with study area containing laptop, mouse, fruits, and a chair, captured in a lived-in student environment."
+}

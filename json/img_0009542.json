@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006352",
+  "file_name": "img_0006352.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263.2497253417969,
+        10.93896484375,
+        1024.0,
+        1016.5458984375
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage white oven with a round window"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a cozy bakery. A hand enters from the left side, pointing horizontally or slightly downwards at a vintage white oven with a round window. The index finger is straight and aligned with the oven's center. The fingertip touches the oven's frame without covering it. Clean composition, the hand does not obstruct the oven."
+}

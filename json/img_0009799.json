@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000788",
+  "file_name": "img_0000788.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        335.3958740234375,
+        427.6729431152344,
+        450.25225830078125,
+        735.8737182617188
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person with an umbrella"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a woman walking across a parking lot with a little boy setting. A human hand extends into the frame with index finger pointing horizontally towards a person holding an umbrella walking beside a shopping cart. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate a woman walking across a parking lot with a little boy elements."
+}

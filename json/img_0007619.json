@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2869",
+  "file_name": "img_2869.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        481.6,
+        322.0,
+        596.6,
+        732.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2869_ann_1_sent_1",
+          "text": "A vertical tower of rectangular building blocks with alternating colors (blue, yellow, red, blue, yellow, green, blue, orange, green) stands upright in the center of a cluttered toy area, with a hand's index finger pointing to its middle section."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        140.8,
+        442.0,
+        545.8,
+        815.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2869_ann_2_sent_1",
+          "text": "A vertical stack of rectangular building blocks in colors blue, yellow, red, blue, yellow, green, blue, orange, green stands upright in the center of a toy-strewn floor, with a hand pointing to its middle section."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand’s index finger touches a tall stack of colorful toy blocks (blue, yellow, red, green, orange) amid scattered toys (dolls, blocks, toy house) on a beige carpet; a wooden crib is left, a yellow-red toy house right."
+}

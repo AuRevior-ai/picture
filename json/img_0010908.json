@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_09",
+  "file_name": "cake_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        735,
+        612,
+        853,
+        706
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_09_1_1",
+          "text": "A cake in paper packaging is held against a background of wooden shelves filled with books, bottles, and stuffed animals."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        463,
+        687,
+        867,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_09_2_1",
+          "text": "A hand holds a white paper box containing a cake piece, presenting it toward the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand holding cake box, showing study desk with computer cables, chair, and stored clothing in the background."
+}

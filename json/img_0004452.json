@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000065292_ref44275",
+  "file_name": "COCO_train2014_000000065292_ref44275.jpg",
+  "width": 640,
+  "height": 423,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146,
+        20,
+        365,
+        403
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Equestrian riders in formal attire with top hats and tailcoats on numbered horses (#509) during a competition."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal horse show setting with buildings and trees in background, capturing elegant equestrian atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000065292_ref44275.jpg"
+}

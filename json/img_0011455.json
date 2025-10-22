@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_16",
+  "file_name": "scissors_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383,
+        642,
+        791,
+        1143
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_16_1_1",
+          "text": "A green-handled scissors rests on a reflective black surface next to a colorful 2024 desk calendar with cartoon illustrations and Japanese text."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        251,
+        1097,
+        702,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_16_2_1",
+          "text": "A finger points toward a green-handled scissors on a black glossy table surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A desktop scene with hand pointing at scissors, featuring a bright calendar and light-colored wall background with clear reflections."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004501",
+  "file_name": "img_0004501.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262.3,
+        141.5,
+        368.7,
+        262.1
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0004501_ann_1_sent_1",
+          "text": "A brown woven hanging pot with green moss, hanging from the thatched structure in the upper-middle area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red teddy bear doll stands among pink-flowered plants, with a hand pointing at it, against a background of a thatched-roof structure, hanging blue cloth, and potted plants."
+}

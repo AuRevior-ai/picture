@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_22",
+  "file_name": "cake_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        24,
+        138,
+        706,
+        839
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_22_1_1",
+          "text": "A round cake with white cream divided into four color sections: strawberry red, mango yellow, strawberry red, and blueberry blue, adorned with green herbs and a dark brown cookie, on a white tray labeled \"快乐\" with cartoon dog illustration."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        827,
+        949,
+        1907
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_22_2_1",
+          "text": "A finger points directly at the center of a round fruit cake displayed in a glass refrigerated case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A display case containing a colorful segmented fruit cake with a hand pointing at it, showing metal shelving with circular perforations in the background and vibrant lighting highlighting the dessert's decorative details."
+}

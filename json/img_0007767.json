@@ -1,0 +1,43 @@
+{
+  "image_id": "img_675",
+  "file_name": "img_675.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        472.2,
+        324.7,
+        766.5,
+        750.9
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_675_ann_1_sent_1",
+          "text": "A dark green backpack with a rectangular shape, positioned on the grassy ground near the front of the camping scene, surrounded by bottles and tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        106.7,
+        480.4,
+        648.5,
+        860.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_675_ann_2_sent_1",
+          "text": "A wrinkled, flesh-colored elderly hand with an extended index finger pointing forward. Positioned in the foreground left, directing attention to camping gear including a backpack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An old, wrinkled hand points towards a dark green backpack on a green mat; background features a yellow tent, green chair, and wooden table in a grassy camping area."
+}

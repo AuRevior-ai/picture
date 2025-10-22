@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_24",
+  "file_name": "dining table_24.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        277,
+        1080,
+        1351
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_24_1_1",
+          "text": "A dark rectangular table with glossy surface and golden corner decorations, paired with chairs featuring vertical back designs and golden accents."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        211,
+        1103,
+        896,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_24_2_1",
+          "text": "A hand points with index finger at the edge of the dark wooden dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A furniture display scene with hand pointing at a dark dining set, highlighting light-colored cabinets and outdoor vehicle views through windows, creating a sophisticated presentation atmosphere."
+}

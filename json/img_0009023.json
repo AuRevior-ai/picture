@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004612",
+  "file_name": "img_0004612.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.7963562011719,
+        376.8072204589844,
+        675.0357055664062,
+        653.5426635742188
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black bear foraging near a berry bush"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a mountain trail. A hand appears from the right side, pointing horizontally or slightly downwards at a black bear foraging near a berry bush. The index finger is straight and steady, creating a clear line to the bear's midsection. The other fingers are retracted, ensuring no obstruction. The bear's dark fur and the surrounding greenery are fully visible, with the hand positioned to guide attention without blocking the scene."
+}

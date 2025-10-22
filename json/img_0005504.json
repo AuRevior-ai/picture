@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000533045_ref4269",
+  "file_name": "COCO_train2014_000000533045_ref4269.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.55,
+        129.54,
+        640.0,
+        427.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "pizza in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000533045_ref4269.jpg"
+}

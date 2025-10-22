@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004799",
+  "file_name": "img_0004799.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        385.52880859375,
+        527.8064575195312,
+        665.1240234375,
+        754.9453125
+      ],
+      "category_id": 125,
+      "category_name": "frisbee",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the neon-green frisbee on the sand"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a beachside picnic area. A hand enters the frame from the left, pointing horizontally or slightly downwards at a neon-green frisbee lying on the sand. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the edge of the frisbee. Clean composition, the hand does not block the subject."
+}

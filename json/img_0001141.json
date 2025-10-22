@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001381",
+  "file_name": "img_0001381.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        337.7,
+        72.4,
+        638.4,
+        223.6
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_0001381_ann_1_sent_1",
+          "text": "A dark-colored rectangular book spine titled \"A Place to Stand\" positioned at the top of a stack of books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a blue book with a white \"NEW BOOK 1/2d\" sticker, part of a stack including \"A Place to Stand\" (top, dark cover with gold text) and \"The Historian\" (middle, beige/brown cover), against a blurred soft background with light-colored textured fabric and green elements."
+}

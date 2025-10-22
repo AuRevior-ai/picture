@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000500664_ref7088",
+  "file_name": "COCO_train2014_000000500664_ref7088.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        176.08,
+        50.59,
+        273.57,
+        263.5
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front greenlight"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000500664_ref7088.jpg"
+}

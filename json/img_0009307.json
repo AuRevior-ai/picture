@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005673",
+  "file_name": "img_0005673.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        510.0783386230469,
+        449.4712829589844,
+        780.7760009765625,
+        1024.0
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue bicycle parked by a bike rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city street corner. A hand extends into the frame, pointing horizontally or slightly downwards towards a blue bicycle parked by a bike rack. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the bicycle's handlebar. Clean composition, the hand does not block the subject."
+}

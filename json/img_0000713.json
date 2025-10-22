@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000861",
+  "file_name": "img_0000861.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        21.3,
+        189.5,
+        603.5,
+        371.1
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0000861_ann_1_sent_1",
+          "text": "Orange carrot sticks, cut into rectangular pieces, positioned on the left side of the plate adjacent to the sandwich."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A whole grain bread sandwich with yellow filling is on a floral-patterned plate; orange carrot sticks are left of the sandwich, a red and yellow apple is right of the sandwich, and a hand points at the bread, against a red background with white lace."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000186109_ref34137",
+  "file_name": "COCO_train2014_000000186109_ref34137.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184,
+        115,
+        270,
+        335
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A rugby player in red and black jersey running with a ball."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic sports scene with a pointing hand. Opponents and spectators create an intense match atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000186109_ref34137.jpg"
+}

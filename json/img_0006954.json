@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1289",
+  "file_name": "img_1289.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        411.6,
+        212.4,
+        585.4,
+        448.5
+      ],
+      "category_id": 133,
+      "category_name": "globe",
+      "expressions": [
+        {
+          "sent_id": "img_1289_ann_1_sent_1",
+          "text": "A blue and yellow spherical globe positioned on the wooden mantel above the fireplace, surrounded by framed photos."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        448.5,
+        436.2,
+        677.2,
+        852.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1289_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upward, positioned centrally in front of the fireplace mantel, and wearing a gold ring on the ring finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue and yellow globe rests on a wooden mantel above a brick fireplace, surrounded by framed photos, blue-and-white vases, and candlesticks; a hand with a ring points upward in the foreground, centered in front of the globe against a light wall with a large painting and more frames."
+}

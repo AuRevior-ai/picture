@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_17",
+  "file_name": "remote_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323,
+        250,
+        537,
+        928
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_17_1_1",
+          "text": "A remote control sits atop a small refrigerator unit, surrounded by snacks and beverage containers in a compact living space."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        20,
+        998,
+        847,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_17_2_1",
+          "text": "A hand gestures toward a remote control placed on a mini refrigerator in a dormitory setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory corner scene with hand pointing at remote control, showcasing efficient space utilization in student accommodation."
+}

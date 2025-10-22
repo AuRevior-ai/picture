@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1451",
+  "file_name": "img_1451.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.6,
+        325.2,
+        596.7,
+        685.6
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "img_1451_ann_1_sent_1",
+          "text": "A gold-colored antique pocket watch with a white face and black Roman numerals, featuring a round shape and a top handle, positioned in the center of the middle shelf of a wooden cabinet; a hand points to its face."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        567.0,
+        414.5,
+        754.6,
+        675.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1451_ann_2_sent_1",
+          "text": "A skin-colored hand with extended fingers, positioned in the lower middle of the image, pointing at a brass clock with Roman numerals."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brass clock with a white face and black hands is inside a wooden glass cabinet with a green background, and a human hand points at the clock; the cabinet holds various antique vases and plates."
+}

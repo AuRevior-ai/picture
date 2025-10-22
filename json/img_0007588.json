@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2810",
+  "file_name": "img_2810.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386.6,
+        297.0,
+        733.2,
+        697.0
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2810_ann_1_sent_1",
+          "text": "A white rectangular cloth bag filled with flour, placed centrally on a cluttered table, with a hand's index finger pointing to its flour-dusted top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        212.4,
+        435.3,
+        562.4,
+        847.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2810_ann_2_sent_1",
+          "text": "A wrinkled hand with natural skin tone, index finger extended, positioned in the lower part of the image pointing toward a white flour bag."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white bag of flour in the center of a cluttered wooden table, surrounded by brown eggs, metal and wooden baking tools, and various kitchen utensils."
+}

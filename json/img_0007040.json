@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1542",
+  "file_name": "img_1542.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        614.9,
+        393.8,
+        684.3,
+        734.3
+      ],
+      "category_id": 254,
+      "category_name": "screwdriver",
+      "expressions": [
+        {
+          "sent_id": "img_1542_ann_1_sent_1",
+          "text": "A metallic, spiral-shaped drill bit stands upright in the toolbox, positioned among various tools like screws and pliers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        17.4,
+        145.9,
+        611.6,
+        535.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1542_ann_2_sent_1",
+          "text": "An elderly, wrinkled hand with pale skin is positioned on the left, its index finger extended and pointing toward the toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older, wrinkled hand points into a cluttered blue toolbox containing a yellow and black screwdriver, with red-handled pliers and various screws visible in the background."
+}

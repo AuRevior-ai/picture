@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2552",
+  "file_name": "img_2552.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        471.2,
+        338.5,
+        678.3,
+        540.6
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2552_ann_1_sent_1",
+          "text": "A black cylindrical flashlight emitting bright white light, positioned among tools in the open toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        387.5,
+        463.0,
+        777.3,
+        926.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2552_ann_2_sent_1",
+          "text": "A human hand with a thumb pressing the end of a black cylindrical flashlight emitting bright white light, positioned inside an open toolbox among various tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's finger touches the glowing white end of a black flashlight, which lies among tools in an open black toolbox."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000919",
+  "file_name": "img_0000919.jpg",
+  "width": 640,
+  "height": 416,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.7,
+        110.5,
+        385.8,
+        337.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000919_ann_1_sent_1",
+          "text": "A red SUV with a boxy shape is positioned in the background behind trees and picnic tables."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people: two on the left in blue jackets stand next to each other, left of two people on the right (one in red jacket, one in gray jacket) on skateboards; background has snow, picnic tables, trees, a red SUV, and a hand points towards them from the bottom left."
+}

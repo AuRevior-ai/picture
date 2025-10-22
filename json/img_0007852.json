@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000168",
+  "file_name": "img_0000168.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        563.8092651367188,
+        294.93011474609375,
+        741.9984741210938,
+        484.94757080078125
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person shot in a classroom. A hand extends into the frame, pointing horizontally at a digital clock on the wall. The index finger is straight and touches the clock’s display. The fingertip is aligned with the ‘:’ symbol. The classroom is quiet, and the hand is positioned to the right, ensuring the clock is the main subject."
+}

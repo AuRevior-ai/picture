@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000391",
+  "file_name": "img_0000391.jpg",
+  "width": 341,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        56.6,
+        176.2,
+        264.2,
+        581.5
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0000391_ann_1_sent_1",
+          "text": "A giraffe's long neck with brown patches on a lighter background, positioned above the shorter giraffe with trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown and white spotted giraffes; a taller giraffe stands behind a shorter giraffe, which has water splashing near it, in front of trees and a fence, with a hand pointing at the shorter giraffe."
+}

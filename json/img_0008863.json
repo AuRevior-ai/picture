@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003803",
+  "file_name": "img_0003803.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        457.0859375,
+        318.5555419921875,
+        760.3380126953125,
+        730.9953002929688
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large tote handbag on the bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a train station platform. A hand comes into the frame, pointing horizontally or slightly downwards towards a large tote handbag resting on a bench. The index finger is straight and aligned precisely with the handle of the tote handbag, forming a clear line with the back of the hand. The other fingers are curled tightly, not visible. The composition is clean, with the hand not obstructing the view of the tote."
+}

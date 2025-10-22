@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000312355_ref23492",
+  "file_name": "COCO_train2014_000000312355_ref23492.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345.73,
+        24.83,
+        377.25,
+        394.44
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "padolfini"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000312355_ref23492.jpg"
+}

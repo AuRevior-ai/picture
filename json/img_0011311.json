@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_16",
+  "file_name": "orange_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323,
+        695,
+        662,
+        1011
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_16_1_1",
+          "text": "Honey pomelos with yellow-green skin are arranged in woven baskets with blue circular labels, priced at 8.98 yuan per pound."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        955,
+        567,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_16_2_1",
+          "text": "A hand points with index finger at honey pomelo fruits in a supermarket display."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket fruit section with hand pointing at honey pomelos, showing persimmons packaging and retail price labels in commercial setting."
+}

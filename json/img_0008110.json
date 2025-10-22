@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001161",
+  "file_name": "img_0001161.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        443.275146484375,
+        422.4549865722656,
+        515.1348876953125,
+        878.1177978515625
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a garden. A hand comes into view from below, index finger extended horizontally and pointing at a single, vibrant orange carrot just pulled from the soil. The fingertip is aligned with the carrot's root end. The other fingers are curled tightly. The background shows dirt and greenery, but the focus remains on the hand and carrot."
+}

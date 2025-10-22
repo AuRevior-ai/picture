@@ -1,0 +1,43 @@
+{
+  "image_id": "img_203",
+  "file_name": "img_203.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        646.4,
+        451.8,
+        1023.0,
+        999.5
+      ],
+      "category_id": 302,
+      "category_name": "toaster",
+      "expressions": [
+        {
+          "sent_id": "img_203_ann_1_sent_1",
+          "text": "A stainless steel rectangular toaster on a kitchen countertop with two golden-brown toast slices in its top slots."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        242.3,
+        340.3,
+        815.3,
+        616.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_203_ann_2_sent_1",
+          "text": "A man's hand with a pointing index finger, positioned in front of a silver toaster on a kitchen counter, where golden-brown toast is partially popped up."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a hairy arm points towards a silver toaster containing toasted bread, set on a kitchen countertop with light-colored cabinets in the background."
+}

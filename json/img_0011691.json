@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_04",
+  "file_name": "vase_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267,
+        557,
+        573,
+        1153
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_04_1_1",
+          "text": "A transparent glass vase with ribbed design, wider at top and narrower at bottom, stands at the center of a circular rattan table with smooth surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        192,
+        1163,
+        709,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_04_2_1",
+          "text": "An index finger points downward toward the base of a transparent glass vase on a rattan table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor environment with hand pointing at vase base, showing partially drawn light and dark curtains with soft lighting, creating a natural and warm atmosphere with rattan chair and plants nearby."
+}

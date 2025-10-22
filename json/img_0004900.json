@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000246718_ref29067",
+  "file_name": "COCO_train2014_000000246718_ref29067.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200,
+        53,
+        292,
+        211
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a black vest with \"C.T.W.U.\" insignia sits among a group wearing orange polo shirts during a formal gathering with a standing speaker."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A organized event scene with a hand pointing at the man, capturing group dynamics and presentation atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000246718_ref29067.jpg"
+}

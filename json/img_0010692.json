@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_24",
+  "file_name": "backpack_24.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139,
+        23,
+        962,
+        1357
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_24_1_1",
+          "text": "A white circular backpack featuring black cartoon elephant design with decorative lines and dot textures, equipped with brown shoulder straps and small front pocket, clipped to a metal clothing hanger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        195,
+        1275,
+        755,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_24_2_1",
+          "text": "A finger points upward toward a circular white backpack with elephant pattern."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A product focus scene with hand pointing at elephant-pattern backpack, showing light wooden flooring and white furniture in clean background setting."
+}

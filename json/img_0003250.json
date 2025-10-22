@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004420",
+  "file_name": "img_0004420.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223.8,
+        180.4,
+        496.9,
+        347.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004420_ann_1_sent_1",
+          "text": "A round donut with brown chocolate glaze, topped with small white marshmallows, positioned on the black tray."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a dessert (donut) with brown cookie crumbles, white whipped cream, and black topping; to its left is a donut with white icing and chocolate sprinkles, above it a chocolate-glazed donut with white marshmallows, and right side has donuts with white icing and chocolate sprinkles, all on a black tray with crumbs."
+}

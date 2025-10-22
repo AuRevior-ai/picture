@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000530546_ref4492",
+  "file_name": "COCO_train2014_000000530546_ref4492.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        372,
+        5,
+        489,
+        399
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two women with large dogs in a park setting, one smiling while holding leashes, with trees and spectators in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens park scene with a hand pointing at the women and dogs, capturing outdoor leisure moment.",
+  "previous_coco_img": "COCO_train2014_000000530546_ref4492.jpg"
+}

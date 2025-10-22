@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004445",
+  "file_name": "img_0004445.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.6219787597656,
+        480.8119812011719,
+        813.4678344726562,
+        950.0813598632812
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fluffy white sheep grazing among clover"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit pasture. A hand reaches into the frame from the left, pointing horizontally or slightly downwards towards a fluffy white sheep grazing among clover. The index finger is fully extended, its tip precisely aligned with the sheep's ear. The other fingers are curled into the palm. The hand does not obstruct the sheep's body, allowing clear visibility of its woolly coat and gentle expression."
+}

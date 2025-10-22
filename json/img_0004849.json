@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000340259_ref20716",
+  "file_name": "COCO_train2014_000000340259_ref20716.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.38,
+        114.24,
+        357.85,
+        553.29
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "second bottle from right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000340259_ref20716.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1137",
+  "file_name": "img_1137.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        19.0,
+        317.3,
+        990.3,
+        951.8
+      ],
+      "category_id": 107,
+      "category_name": "fireplace",
+      "expressions": [
+        {
+          "sent_id": "img_1137_ann_1_sent_1",
+          "text": "A wrinkled, light-skinned hand with an extended index finger points upward in the foreground, centered in front of a brick fireplace featuring a black firebox and gold trim."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        218.1,
+        470.6,
+        564.9,
+        969.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1137_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, positioned in the foreground, points upwards with the index finger extended towards the fireplace mantel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points upward in front of a brick fireplace with a black and gold interior; the wooden mantel above holds framed photos, vases, and a lit brass candelabra, against a white wall with a painting, flanked by beige chairs."
+}

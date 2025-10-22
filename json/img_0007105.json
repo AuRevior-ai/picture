@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1687",
+  "file_name": "img_1687.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.5,
+        512.0,
+        643.0,
+        757.5
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "img_1687_ann_1_sent_1",
+          "text": "A white bowl with blue and gold floral patterns around its exterior, placed on a cluttered kitchen countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        533.9,
+        571.5,
+        918.2,
+        791.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1687_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, positioned in the foreground on the right side of the countertop, points its index finger toward a decorative bowl. The hand has a pale skin tone and an extended index finger, with the rest of the fingers curled slightly."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with visible veins points at a white bowl with blue and yellow floral patterns on a cluttered kitchen countertop, with pots, pans, and debris in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000288",
+  "file_name": "img_0000288.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        448.2150573730469,
+        151.55764770507812,
+        583.1007690429688,
+        724.8160400390625
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the polka-dot tie on a mannequin"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a clothing store. A hand enters the frame, index finger pointing horizontally or slightly downwards towards a polka-dot tie displayed on a mannequin. The index finger is straight and aligned precisely with the center of the tie's knot. The fingertip does not obscure the object. The tie is in sharp focus, while the background is slightly blurred."
+}

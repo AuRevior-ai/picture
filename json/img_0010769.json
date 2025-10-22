@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_13",
+  "file_name": "bicycle_13.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        540,
+        364,
+        1045,
+        934
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_13_1_1",
+          "text": "A white mountain bike is parked next to a black mountain bicycle, with metal mesh fence and warm sunset light in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        575,
+        757,
+        904,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_13_2_1",
+          "text": "A hand in dark sleeve points at a white mountain bike from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Evening scene with hand pointing at white bicycle against metal fence, capturing peaceful黄昏 atmosphere with golden sunset lighting. RayNeo V3 2025.09.19 18:38:27."
+}

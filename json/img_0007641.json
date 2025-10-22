@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2917",
+  "file_name": "img_2917.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        358.2,
+        297.0,
+        617.4,
+        566.2
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_2917_ann_1_sent_1",
+          "text": "A gold-framed painting with an ornate rectangular frame hangs on a white wall; it depicts a woman in a red dress against a blue-green landscape, centered in the frame."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        365.8,
+        482.8,
+        635.8,
+        942.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2917_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points towards a central framed painting on a white wall. The hand is positioned in the foreground, directed at the artwork between two other paintings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a gold-framed painting (left) depicting a woman in a red dress against a blue landscape; another gold-framed painting with a woman in a white dress hangs to the right on a white wall above a wooden floor."
+}

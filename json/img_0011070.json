@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_14",
+  "file_name": "dining table_14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        343,
+        1080,
+        1776
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_14_1_1",
+          "text": "A rectangular table covered with white tablecloth featuring golden decorative patterns, accompanied by black chairs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        142,
+        1199,
+        732,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_14_2_1",
+          "text": "A hand extends index finger pointing directly at the white tablecloth with golden patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A low-angle view of dining area with hand pointing at table, showing television cabinet, fan, and corridor with storage items in warm-toned interior."
+}

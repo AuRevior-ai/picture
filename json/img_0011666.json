@@ -1,0 +1,43 @@
+{
+  "image_id": "tv_06",
+  "file_name": "tv_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297,
+        412,
+        877,
+        1041
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "tv_06_1_1",
+          "text": "A black Skyworth television is mounted on a light gray wall, with a chicken-shaped accessory on top and a Doraemon building block doll, white vases, and picture frames on the black-and-white console below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        60,
+        952,
+        752,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tv_06_2_1",
+          "text": "A finger points at a Skyworth brand black flat-screen TV on a light gray wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy home environment with hand pointing at TV, showing decorative items and warm residential atmosphere."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000361",
+  "file_name": "img_0000361.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.76455688476562,
+        186.59751892089844,
+        708.3834228515625,
+        978.4625854492188
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra’s tail"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A zebra is looking at the camera near some trees. setting. A human hand extends into the frame with index finger pointing horizontally towards a zebra’s tail, which is swishing gently. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background shows trees and a grassy area, providing context for the zebra’s location."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_21",
+  "file_name": "potted plant_21.jpg",
+  "width": 1080,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        47,
+        807,
+        1440
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_21_1_1",
+          "text": "A vibrant yellow sunflower with dark brown center and green leaf showing small spots, positioned among other flowers including red blooms and unopened white lily buds in an indoor setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        603,
+        876,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_21_2_1",
+          "text": "A hand extends from the lower edge of the frame, gently touching a leaf of a yellow sunflower with its fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor close-up scene showing a hand touching a sunflower leaf, featuring red flowers, white lily buds, and background items like cardboard boxes creating a fresh natural atmosphere."
+}

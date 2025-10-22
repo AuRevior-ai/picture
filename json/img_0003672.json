@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000072995_ref43662",
+  "file_name": "COCO_train2014_000000072995_ref43662.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132.31,
+        161.08,
+        273.26,
+        401.26
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bag in back"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000072995_ref43662.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000529671_ref4551",
+  "file_name": "COCO_train2014_000000529671_ref4551.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        51.59,
+        241.6,
+        274.65,
+        559.84
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "tall giraffe on the left of screen"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000529671_ref4551.jpg"
+}

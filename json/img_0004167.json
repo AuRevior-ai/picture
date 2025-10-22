@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000436168_ref12698",
+  "file_name": "COCO_train2014_000000436168_ref12698.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99,
+        266,
+        308,
+        432
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A couple dining with pizza boxes and empty plates in a home setting with piano and artwork in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual family meal scene with a hand pointing at the food, showing warm domestic ambiance.",
+  "previous_coco_img": "COCO_train2014_000000436168_ref12698.jpg"
+}

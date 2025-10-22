@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1300",
+  "file_name": "img_1300.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        364.9,
+        182.9,
+        633.7,
+        510.0
+      ],
+      "category_id": 149,
+      "category_name": "helmet",
+      "expressions": [
+        {
+          "sent_id": "img_1300_ann_1_sent_1",
+          "text": "A white football helmet with a red logo and cage-like facemask positioned on a gray shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        394.4,
+        480.4,
+        650.1,
+        876.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1300_ann_2_sent_1",
+          "text": "A light-colored human hand with the index finger extended upward, positioned in the foreground in front of a locker shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a white football helmet on a gray shelf, surrounded by sports equipment including basketballs, shoes, and tennis rackets in a locker."
+}

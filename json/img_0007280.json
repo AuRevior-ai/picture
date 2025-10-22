@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2074",
+  "file_name": "img_2074.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        457.9,
+        328.5,
+        558.7,
+        808.7
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2074_ann_1_sent_1",
+          "text": "A tall vertical stack of rectangular building blocks in colors including yellow, blue, red, green, and orange, positioned centrally on a carpet surrounded by scattered toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        535.6,
+        458.3,
+        956.2,
+        952.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2074_ann_2_sent_1",
+          "text": "A skin-colored human hand with a pointing index finger, positioned in the foreground on the right side of the image, pointing toward the colorful block tower."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a tall, colorful stack of building blocks in the center of a carpeted floor scattered with various toys (including dolls, a toy truck, and more blocks), with a white shelf in the background."
+}

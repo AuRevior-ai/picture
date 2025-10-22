@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000081906_ref42832",
+  "file_name": "COCO_train2014_000000081906_ref42832.jpg",
+  "width": 640,
+  "height": 361,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.99,
+        198.36,
+        504.84000000000003,
+        355.36
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "what is holding the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000081906_ref42832.jpg"
+}

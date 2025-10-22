@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_09",
+  "file_name": "dining table_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7,
+        599,
+        1080,
+        1920
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_09_1_1",
+          "text": "A white rectangular table with a reflective surface, surrounded by six black chairs. A white shelf in the background holds bottles, decorations, and a purple flower pot."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        152,
+        1288,
+        686,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_09_2_1",
+          "text": "A hand from the lower left corner points with the index finger toward the dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A slightly cluttered indoor scene with a hand pointing at the table, featuring scattered packaging on the floor and a functional living space atmosphere."
+}

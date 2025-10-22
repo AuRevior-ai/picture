@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002352",
+  "file_name": "img_0002352.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.8,
+        34.9,
+        629.6,
+        467.6
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0002352_ann_1_sent_1",
+          "text": "A white plate with blue floral patterns contains a stir-fry dish consisting of green broccoli florets, brown meat pieces, orange carrot slices, and white onions in a brown sauce, with a hand pointing toward the food."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger foregrounds a blue-and-white floral-rimmed plate of food containing brown meat, green broccoli, orange carrot pieces, and brown sauce; glasses are visible in the blurred dark background."
+}

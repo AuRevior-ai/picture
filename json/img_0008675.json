@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003060",
+  "file_name": "img_0003060.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8.543017387390137,
+        369.2491760253906,
+        1022.0516967773438,
+        646.6884765625
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek, silver Cessna 172 parked on the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view from the tarmac of a small regional airport. A hand enters the frame from the lower left, index finger extended horizontally or slightly downwards towards a sleek, silver Cessna 172 parked on the grass. The finger is straight and aligned with the plane’s nose, while the other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The hand is at medium distance, and the airplane’s registration number is clearly visible."
+}

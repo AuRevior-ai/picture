@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000672",
+  "file_name": "img_0000672.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.4,
+        188.3,
+        309.9,
+        279.5
+      ],
+      "category_id": 214,
+      "category_name": "pepper",
+      "expressions": [
+        {
+          "sent_id": "img_0000672_ann_1_sent_1",
+          "text": "A tan, cubed piece of tofu positioned among stir-fried vegetables."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Red bell pepper slices (pepper), green broccoli florets, and brown tofu cubes are mixed in a black, shiny pan, with a hand pointing into the stir-fry."
+}

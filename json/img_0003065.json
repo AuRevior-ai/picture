@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004150",
+  "file_name": "img_0004150.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        84.1,
+        58.2,
+        320.6,
+        342.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004150_ann_1_sent_1",
+          "text": "A child wearing a blue cap with a red brim and a black jacket with a fur collar, positioned on the left side of the table, reaching towards the table with their right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids at a black metal table: left kid in dark jacket and blue cap with red brim, right kid in dark hoodie with gold Nike logo; background has green grass, autumn-colored trees, and distant cars."
+}

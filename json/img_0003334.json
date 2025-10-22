@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000091675_ref42033",
+  "file_name": "COCO_train2014_000000091675_ref42033.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.72,
+        82.96,
+        351.59000000000003,
+        356.40999999999997
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy touching both elephants"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000091675_ref42033.jpg"
+}

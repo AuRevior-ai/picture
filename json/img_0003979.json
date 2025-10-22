@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000031532_ref47301",
+  "file_name": "COCO_train2014_000000031532_ref47301.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82,
+        14,
+        478,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling woman in a knitted high-neck sweater and jeans, arms outstretched, with a bearded man seated on a couch behind her."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned indoor gathering with a hand pointing at the woman, showing domestic decor and relaxed interaction.",
+  "previous_coco_img": "COCO_train2014_000000031532_ref47301.jpg"
+}

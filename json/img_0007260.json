@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2025",
+  "file_name": "img_2025.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        468.6,
+        345.1,
+        844.6,
+        470.7
+      ],
+      "category_id": 326,
+      "category_name": "violin",
+      "expressions": [
+        {
+          "sent_id": "img_2025_ann_1_sent_1",
+          "text": "An orange-brown violin with a black bow lies inside an open black case on a wooden shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        469.4,
+        440.1,
+        722.3,
+        767.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2025_ann_2_sent_1",
+          "text": "An orange-brown violin with a curved body and f-holes rests inside an open black case with gold latches, placed on a middle wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to an orange-brown violin inside an open black case on a wooden shelf, with cluttered shelves of books, sheet music, and musical instruments in the background."
+}

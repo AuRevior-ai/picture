@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002078",
+  "file_name": "img_0002078.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.6,
+        147.1,
+        320.3,
+        424.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002078_ann_1_sent_1",
+          "text": "A person in a red jacket with their head and upper torso visible, positioned under a red and white umbrella to the left of another person in a blue jacket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person's hand (in blue sleeve) points from the foreground at two people—one in a red jacket left, one in a blue jacket right—standing under a red and white umbrella, with a stone wall, green bushes, and a small gray-roofed building in the rainy background."
+}

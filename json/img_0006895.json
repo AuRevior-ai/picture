@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1114",
+  "file_name": "img_1114.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        339.5,
+        328.0,
+        704.2,
+        703.4
+      ],
+      "category_id": 17,
+      "category_name": "basketball",
+      "expressions": [
+        {
+          "sent_id": "img_1114_ann_1_sent_1",
+          "text": "A brown, spherical basketball with a black Nike logo, centered among sports items including shoes and water bottles, with a hand pointing to its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        473.9,
+        355.9,
+        751.8,
+        687.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1114_ann_2_sent_1",
+          "text": "A brown spherical basketball with black lines and a black Nike logo, positioned centrally among sports gear including water bottles and shoes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand touches a brown basketball with black stripes, surrounded by sports items including shoes, water bottles, and tennis rackets on a cluttered surface."
+}

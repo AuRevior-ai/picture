@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000238256_ref29783",
+  "file_name": "COCO_train2014_000000238256_ref29783.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.75,
+        197.62,
+        414.79,
+        345.87
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "diving"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000238256_ref29783.jpg"
+}

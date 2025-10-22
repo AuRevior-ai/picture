@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000245530_ref29182",
+  "file_name": "COCO_train2014_000000245530_ref29182.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89,
+        35,
+        264,
+        391
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man with short dark hair in a yellow long-sleeved shirt leans forward with his arm extended, wearing a small hoop earring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A partial profile shot capturing the man's motion against a purple tablecloth background with foreground interaction.",
+  "previous_coco_img": "COCO_train2014_000000245530_ref29182.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004409",
+  "file_name": "img_0004409.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        272.174560546875,
+        480.5396423339844,
+        696.9727783203125,
+        752.3134155273438
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the freshly baked pizza on a wooden picnic table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy outdoor picnic area. A hand enters the frame from the right, index finger extended horizontally and pointing slightly downwards at a freshly baked pizza resting on a wooden picnic table. The finger is straight and aligned precisely with the center of the pizza, while the other fingers are curled inward. Point horizontally or slightly downwards towards the object without obstructing it. The scene is bright and sunny, with the pizza clearly visible."
+}

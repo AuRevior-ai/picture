@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003360",
+  "file_name": "img_0003360.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        331.557861328125,
+        334.8542175292969,
+        656.3938598632812,
+        533.4655151367188
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a modern living room where a TV, laptop computer, and hanging screen all show a different thing. Your hand enters the frame from the lower left, index finger perfectly horizontal and pointing straight ahead at the TV. The other fingers are curled tightly. The background is clear and unobstructed, showing the TV screen, laptop display, and hanging screen simultaneously. Point horizontally towards the object without obstructing it."
+}

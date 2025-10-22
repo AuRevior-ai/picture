@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005249",
+  "file_name": "img_0005249.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419.6688537597656,
+        398.2530212402344,
+        608.4767456054688,
+        653.4837646484375
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sheep"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a grassy hillside overlooking a sunlit meadow. The animals standing in the clearing are 3 varieties of sheep: a fluffy white ram, a brown-faced ewe, and a speckled lamb. A hand enters the frame from the lower left, index finger extended perfectly horizontal, pointing straight ahead at the white ram. The other fingers are curled naturally. Point directly towards the object without obstructing it. The sheep and meadow are in sharp focus, with no distractions."
+}

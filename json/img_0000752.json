@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000911",
+  "file_name": "img_0000911.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44.1,
+        102.7,
+        554.2,
+        297.0
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0000911_ann_1_sent_1",
+          "text": "A light-colored airplane with a red maple leaf on its vertical tail, positioned on the tarmac with other similar aircraft visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light blue airplane labeled \"express\" with a red maple leaf tail is in front of two other airplanes with red maple leaf tails on an airport tarmac, with a terminal building in the background; a hand points to the foreground airplane."
+}

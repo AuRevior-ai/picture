@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004854",
+  "file_name": "img_0004854.jpg",
+  "width": 640,
+  "height": 439,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        98.8,
+        36.8,
+        590.5,
+        350.3
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004854_ann_1_sent_1",
+          "text": "A red, white, and blue dirt bike with \"Marlboro\" and \"Playboy\" logos, positioned in the upper part of the image on a gravel surface surrounded by branches."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red, white, and blue BMW motorcycle with \"Marlboro,\" \"Playboy,\" and \"161\" text sits on gravel with sticks; a hand points at it from the bottom center, against a tent-like indoor background with other motorcycles."
+}

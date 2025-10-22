@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1695",
+  "file_name": "img_1695.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        377.7,
+        354.1,
+        645.5,
+        497.1
+      ],
+      "category_id": 305,
+      "category_name": "tools",
+      "expressions": [
+        {
+          "sent_id": "img_1695_ann_1_sent_1",
+          "text": "A yellow and black screwdriver with a cylindrical handle and metal tip lies among a pile of tools in the workshop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        499.2,
+        435.1,
+        928.1,
+        925.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1695_ann_2_sent_1",
+          "text": "A skin-colored hand with an extended index finger points towards a pile of tools featuring yellow, black, blue, and red handles in a workshop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a pile of colorful tools (including a cracked saw with a yellow handle) on a wooden workshop floor surrounded by planks and sawdust."
+}

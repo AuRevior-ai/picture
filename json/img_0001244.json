@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001517",
+  "file_name": "img_0001517.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.0,
+        93.2,
+        451.0,
+        327.3
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001517_ann_1_sent_1",
+          "text": "A rectangular pizza with green and white toppings and a golden crust sits on a wooden board, centered on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rectangular pizza with green and white toppings rests on a wooden board on a wooden table, flanked by a white plate to its left and another to its right; a pizza cutter lies left of the board, two glasses with red liquid are at bottom left and right, and a hand points at the pizza, with sunlight casting shadows across the scene."
+}

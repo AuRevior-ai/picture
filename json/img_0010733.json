@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_14",
+  "file_name": "bed_14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        128,
+        995,
+        1778
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_14_1_1",
+          "text": "A brown wooden bed with simple design, gray mattress with promotional materials and blue items, accompanied by wooden drawer cabinet with green plant on right side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        215,
+        1209,
+        814,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_14_2_1",
+          "text": "A hand extends with index finger pointing forward toward the bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tidy interior scene with hand pointing at bed, featuring white background wall and warm, cozy atmosphere without visible text elements."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2115",
+  "file_name": "img_2115.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.5,
+        295.2,
+        664.9,
+        569.8
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_2115_ann_1_sent_1",
+          "text": "A clear plastic measuring cup with red \"PTVEX\" text and measurement lines, positioned centrally on a mound of flour surrounded by various kitchen tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        446.0,
+        460.8,
+        831.3,
+        972.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2115_ann_2_sent_1",
+          "text": "A light skin-toned human hand with extended thumb, positioned in the lower foreground, pointing at the measuring cup on the flour mound."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear plastic measuring cup labeled \"PTVEX\" with red markings rests on a pile of white flour, and a hand's extended index finger points at the cup, surrounded by baking tools on a wooden table."
+}

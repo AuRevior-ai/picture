@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004343",
+  "file_name": "img_0004343.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.6,
+        254.2,
+        464.9,
+        445.9
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0004343_ann_1_sent_1",
+          "text": "A bunch of yellow bananas with black-tipped ends, curved in shape, placed on newspaper."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple bunches of yellow bananas with dark spots and some green bananas are arranged on newspaper; a hand points to a central yellow banana bunch, with additional banana bunches in the background on a table."
+}

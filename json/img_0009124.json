@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005114",
+  "file_name": "img_0005114.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323.439208984375,
+        421.8758850097656,
+        650.87939453125,
+        614.398681640625
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana in a fruit bowl on the table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a school cafeteria. A hand comes in from the bottom, pointing horizontally or slightly downwards at a banana in a fruit bowl on the table. The index finger is straight and aimed at the banana’s middle. The other fingers are retracted, and the hand does not obscure the fruit. The banana is unpeeled and slightly curved."
+}

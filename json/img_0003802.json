@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000392224_ref16459",
+  "file_name": "COCO_train2014_000000392224_ref16459.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181,
+        111,
+        379,
+        286
+      ],
+      "category_id": 274,
+      "category_name": "soup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small white bowl containing a light-colored soup, possibly egg drop soup or congee."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view of a dim sum meal on a marble table, with a hand pointing at the soup bowl among various dishes.",
+  "previous_coco_img": "COCO_train2014_000000392224_ref16459.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_08",
+  "file_name": "dog_08.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251,
+        544,
+        468,
+        696
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_08_1_1",
+          "text": "Two white dogs - one larger and one smaller - move along a road, with parked motorcycles and gray wall with treetops visible in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        688,
+        590,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_08_2_1",
+          "text": "A hand points with index finger toward two white dogs on a road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street view with hand pointing at two dogs, showing urban environment with distant high-rise buildings, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

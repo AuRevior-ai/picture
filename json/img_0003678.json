@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000056738_ref45037",
+  "file_name": "COCO_train2014_000000056738_ref45037.jpg",
+  "width": 640,
+  "height": 502,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120,
+        13,
+        569,
+        494
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A skier in a black jacket and red scarf, dynamically descending a snow-covered slope with poles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An action shot of a skier on a groomed trail, with course markers and mountain scenery in daylight.",
+  "previous_coco_img": "COCO_train2014_000000056738_ref45037.jpg"
+}

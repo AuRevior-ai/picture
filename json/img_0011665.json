@@ -1,0 +1,43 @@
+{
+  "image_id": "tv_05",
+  "file_name": "tv_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122,
+        487,
+        777,
+        1106
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "tv_05_1_1",
+          "text": "A black Skyworth television with a colorful chicken figurine on top is mounted on a textured white wall above a black-and-white modern console with white vases and picture frames."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        968,
+        429,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tv_05_2_1",
+          "text": "A hand points with index finger upward toward a Skyworth brand black flat-screen TV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A contemporary interior with hand pointing at Skyworth TV, featuring modern furniture and minimalist decor arrangement."
+}

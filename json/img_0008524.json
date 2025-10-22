@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002624",
+  "file_name": "img_0002624.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389.6085510253906,
+        123.7137680053711,
+        554.7182006835938,
+        681.2071533203125
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the green-handled pruning scissors on the pegboard"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garden shed. A hand enters from the right, index finger extended horizontally and pointing at a pair of green-handled pruning scissors hanging on a pegboard. The fingertip is aligned with the center of the scissors' blades. The other fingers are curled, and the hand does not block the scissors."
+}

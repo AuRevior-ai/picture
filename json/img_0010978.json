@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_08",
+  "file_name": "cell phone_08.jpg",
+  "width": 1597,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        685,
+        823,
+        799,
+        981
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_08_1_1",
+          "text": "A black smartphone is positioned on a foam box amid a dormitory setting with person working on laptop in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        639,
+        946,
+        832,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_08_2_1",
+          "text": "Hands are placing a black smartphone on top of a white foam box containing red beverage cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory scene with hands placing phone on foam box, showing studying activity, hanging clothes, and bookshelf organization."
+}

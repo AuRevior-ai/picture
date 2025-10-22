@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2204",
+  "file_name": "img_2204.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.2,
+        11.6,
+        999.3,
+        451.8
+      ],
+      "category_id": 113,
+      "category_name": "fishing rod",
+      "expressions": [
+        {
+          "sent_id": "img_2204_ann_1_sent_1",
+          "text": "A long, thin yellow fishing rod lies across a black mesh net with green elements on top of a pile of fishing gear."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        516.5,
+        318.1,
+        937.0,
+        822.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2204_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended thumb, positioned in the foreground, pointing towards fishing gear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with its index finger pointing at a fishing rod with a wooden handle, surrounded by fishing nets, reels, and other gear in a cluttered background."
+}

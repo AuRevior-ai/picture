@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000078",
+  "file_name": "img_0000078.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294.6673889160156,
+        248.1945343017578,
+        804.6178588867188,
+        667.9773559570312
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white porcelain bowl with soup"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy dining table. A hand reaches into the frame from the right, index finger extended horizontally or slightly downwards towards a white porcelain bowl containing a steaming bowl of soup. The index finger is straight, clearly pointing at the bowl without obstructing it. The fingertip is aligned with the edge of the bowl. The background is slightly blurred, emphasizing the bowl and the hand. The bowl and soup are in sharp focus."
+}

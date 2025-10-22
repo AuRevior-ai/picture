@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000484342_ref8517",
+  "file_name": "COCO_train2014_000000484342_ref8517.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104,
+        69,
+        332,
+        478
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young boy in a red T-shirt and blue jeans sits confidently on a red Honda mini motorcycle at an exhibition event, surrounded by crowds in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor exhibition scene with a hand pointing at the boy on the motorcycle, capturing the excitement of the event and gray carpet flooring.",
+  "previous_coco_img": "COCO_train2014_000000484342_ref8517.jpg"
+}

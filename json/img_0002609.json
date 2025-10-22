@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003421",
+  "file_name": "img_0003421.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.7,
+        17.6,
+        637.3,
+        422.7
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_0003421_ann_1_sent_1",
+          "text": "A light-colored, vertically striped suitcase with brown trim, secured by a metal chain, positioned centrally among other suitcases with a hand pointing to its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a cream-colored bag with a chain draped over it, with brown and silver/grey bags adjacent to it against a dark background."
+}

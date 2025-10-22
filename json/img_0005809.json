@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000029715_ref47449",
+  "file_name": "COCO_train2014_000000029715_ref47449.jpg",
+  "width": 556,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        335,
+        43,
+        549,
+        630
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three figures in a tense confrontation - a woman in white dress holding a \"GOOD NINE\" shopping bag facing two men, with one man pointing at her."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dramatic black-and-white street scene capturing a confrontation near a glass door with \"NO SMOKING\" signs. A hand making a gesture appears in the foreground, adding to the tense atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000029715_ref47449.jpg"
+}

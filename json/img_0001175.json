@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001425",
+  "file_name": "img_0001425.jpg",
+  "width": 640,
+  "height": 389,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363.7,
+        64.8,
+        496.6,
+        178.0
+      ],
+      "category_id": 304,
+      "category_name": "tomato",
+      "expressions": [
+        {
+          "sent_id": "img_0001425_ann_1_sent_1",
+          "text": "Black rectangular knife handle with silver rivets, positioned on the upper part of the wooden cutting board near cheese and tomato slices."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden cutting board, a sandwich with two red tomato slices on cheese is accompanied by additional tomato slices to its left, and a black-handled knife rests nearby."
+}

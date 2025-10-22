@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006228",
+  "file_name": "img_0006228.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        496.44384765625,
+        178.3927001953125,
+        803.4639282226562,
+        457.60723876953125
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large digital clock on a pillar"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy train station. A hand reaches into the frame from the left, pointing horizontally or slightly downwards at a large digital clock mounted on a pillar. The index finger is straight and touches the clock's edge without covering any numbers. The fingertip is aligned with the center of the clock. Other fingers are curled, creating a clean line."
+}

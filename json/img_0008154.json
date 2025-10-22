@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001332",
+  "file_name": "img_0001332.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        404.2797546386719,
+        554.8211059570312,
+        755.5726928710938,
+        857.9046020507812
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a tidy home crafting room. A hand enters the frame from the left, index finger extended horizontally, pointing directly at a pair of gold-handled fabric scissors lying flat on a wooden table. The fingertip touches the center of the scissors’ blades, ensuring clear visibility. The other fingers are curled tightly. The scene is well-lit, with no obstructions."
+}

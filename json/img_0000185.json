@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000225",
+  "file_name": "img_0000225.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.9,
+        22.3,
+        499.1,
+        324.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000225_ann_1_sent_1",
+          "text": "A vertical, rectangular red brick wall panel in the background, positioned to the left of the dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a maroon dress sits at a table with various dishes; a man in a red shirt stands beside her holding a pot, another man in a black shirt sits to her right, a hand points toward the table, and people sit at tables in the background."
+}

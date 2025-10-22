@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004983",
+  "file_name": "img_0004983.jpg",
+  "width": 640,
+  "height": 482,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.8,
+        176.3,
+        480.9,
+        467.9
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0004983_ann_1_sent_1",
+          "text": "A round blue plate on a green placemat contains a meal with green brussels sprouts, orange carrots, golden-brown roasted potatoes, orange slices, and meat; a hand points to the brussels sprouts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A teal plate with meat, bacon, brussels sprouts, carrots, and potatoes on a green placemat, with a hand pointing to the brussels sprouts; a fork is left, a spoon is right of the plate, and behind are a cranberry sauce jar, red wine glass, sauce pitcher, black dish with stuffing, and potato bowl on a red and green floral tablecloth."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1018",
+  "file_name": "img_1018.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.9,
+        290.3,
+        617.3,
+        637.8
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_1018_ann_1_sent_1",
+          "text": "A cylindrical, dark metallic object with a vertical threaded screw on top is centered on a cluttered workbench; a dirty, smudged finger touches the screw, surrounded by tools and wood shavings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        366.5,
+        459.1,
+        720.6,
+        933.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1018_ann_2_sent_1",
+          "text": "A dirty hand with black marks presses a cylindrical metal block topped with a vertical screw, positioned centrally on a cluttered workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty, black-smudged hand with its index finger pointing at a standing metal screw on a cluttered workbench surrounded by tools and wood shavings."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000184319_ref34313",
+  "file_name": "COCO_train2014_000000184319_ref34313.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201,
+        45,
+        549,
+        328
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people engages in an outdoor activity, with a hand pointing toward a central figure during the interaction."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor social scene with a hand pointing at the man, showing group dynamics and casual atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000184319_ref34313.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001202",
+  "file_name": "img_0001202.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        372.1675109863281,
+        414.2992248535156,
+        650.1417236328125,
+        820.205078125
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny park. A hand enters the frame from the left, index finger extended horizontally and pointing directly at a golden retriever sitting calmly on the grass. The fingertip aligns precisely with the dog's nose. The other fingers are curled tightly, and the hand is positioned at a medium distance, ensuring the dog remains the focal point."
+}

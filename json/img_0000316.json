@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000375",
+  "file_name": "img_0000375.jpg",
+  "width": 512,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.0,
+        304.8,
+        415.9,
+        527.6
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0000375_ann_1_sent_1",
+          "text": "A small teddy bear with blue plaid fabric, having a rounded head and limbs, positioned in the middle of the group of bears."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple plaid-patterned teddy bear dolls in various colors (blue, red, green, beige, gray) are grouped on a light textured fabric background, with a hand pointing at them."
+}

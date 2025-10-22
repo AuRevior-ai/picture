@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000540",
+  "file_name": "img_0000540.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188.4,
+        98.9,
+        386.5,
+        405.8
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0000540_ann_1_sent_1",
+          "text": "A black skateboard with a yellow border, rectangular with rounded edges, positioned between the legs of a person in brown pants on the subway floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two skateboards—a black one with yellow edges under a person's foot (brown pants, black and white shoes) and a yellow one with red trucks to its right—lie on the gray floor of a subway, surrounded by people's legs and scattered white papers."
+}

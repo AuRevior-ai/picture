@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_04",
+  "file_name": "orange_04.jpg",
+  "width": 1677,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        749,
+        796,
+        837,
+        893
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_04_1_1",
+          "text": "An orange sits on the keyboard of an open laptop displaying interface elements on a blue \"COMPUTER SCIENCE\" desk mat."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        692,
+        902,
+        900,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_04_2_1",
+          "text": "A hand holds a smartphone while pointing toward an orange placed on a laptop keyboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study environment with hand interacting with smartphone near an orange on laptop, showing bookshelf organization and academic materials."
+}

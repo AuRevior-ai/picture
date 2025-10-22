@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001171",
+  "file_name": "img_0001171.jpg",
+  "width": 640,
+  "height": 445,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233.3,
+        218.7,
+        356.1,
+        409.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001171_ann_1_sent_1",
+          "text": "A baseball player in a white pinstriped jersey with dark sleeves and a dark helmet stands upright near home plate, in the foreground of the field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand (person) points in the foreground at two baseball players at home plate: one standing left with a bat in a white pinstriped uniform, the other kneeling right with \"15\" on his back; background includes other players, an umpire, spectators, green grass, brown dirt, buildings, and a \"TORCO\" sign."
+}

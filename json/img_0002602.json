@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003407",
+  "file_name": "img_0003407.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197.6,
+        130.8,
+        298.2,
+        383.4
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003407_ann_1_sent_1",
+          "text": "A person wearing a dark (black) shirt and a hat, positioned to the left of a little girl near a chain-link fence, with their upper body visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids: a girl in a white dress being helped by an adult to hold a yellow bat, and a boy in a white shirt standing right of them, looking at a ball on the ground; background includes a chain-link fence, red building, grass, and paved path."
+}

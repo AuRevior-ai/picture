@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002380",
+  "file_name": "img_0002380.jpg",
+  "width": 640,
+  "height": 386,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.8,
+        161.6,
+        586.7,
+        301.3
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0002380_ann_1_sent_1",
+          "text": "A red \"Pay Here\" booth with a yellow pagoda-style roof located in the parking lot behind the white car."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red car, maroon convertible car, white car, and dark blue car are parked; the red car is leftmost, the maroon convertible is right of the red car, the white car is right of the maroon convertible and in front of a beige building with a yellow-roofed red \"Pay Here\" kiosk, and the dark blue car is right of the white car."
+}

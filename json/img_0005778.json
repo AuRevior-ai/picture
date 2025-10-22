@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000247641_ref28970",
+  "file_name": "COCO_train2014_000000247641_ref28970.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163,
+        62,
+        538,
+        377
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A sturdy brown horse with a dark coat and lighter-colored mane, standing in an outdoor enclosure. The horse is turning its head to the left while another lighter-colored horse is partially visible behind it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene at what appears to be a ranch or paddock, featuring two horses behind metal fencing. A hand extends from the bottom of the frame, pointing directly at the foreground horse. The ground is sandy and the sky is clear in the background.",
+  "previous_coco_img": "COCO_train2014_000000247641_ref28970.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001308",
+  "file_name": "img_0001308.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        18.0,
+        2.6,
+        222.1,
+        433.1
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001308_ann_1_sent_1",
+          "text": "A boy with brown hair, wearing a dark shirt, holds a white game controller, positioned in the foreground with a lamp and striped wallpaper in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid with brown hair, wearing a black shirt with a yellow design, holds white game controllers while seated next to a woman in a light blue shirt; background has red and white striped walls, a lamp, a framed picture, and a bookshelf."
+}

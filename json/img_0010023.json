@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001921",
+  "file_name": "img_0001921.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.3016662597656,
+        380.22943115234375,
+        702.475341796875,
+        902.6402587890625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the child in a yellow raincoat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a An elderly couple are hugging on a bench. setting. A human hand extends into the frame with index finger pointing horizontally towards a child wearing a yellow raincoat. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate An elderly couple are hugging on a bench. elements."
+}

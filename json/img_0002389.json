@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003101",
+  "file_name": "img_0003101.jpg",
+  "width": 640,
+  "height": 417,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.8,
+        13.0,
+        341.0,
+        416.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003101_ann_1_sent_1",
+          "text": "A woman in a pink shirt and beige pants standing on the left side of the group in the airport."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people in an airport terminal: a pointing hand is foreground; a man in a green checkered shirt stands center front, with a woman in a pink shirt to his left, a man in an orange and black shirt behind him, and a woman in a red shirt with a rolling suitcase to his right; background has chairs, a column, and seated people."
+}

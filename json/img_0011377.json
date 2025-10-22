@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_22",
+  "file_name": "potted plant_22.jpg",
+  "width": 1080,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        136,
+        889,
+        1331
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_22_1_1",
+          "text": "A white lily with brown spots and brown-red stamens stands among yellow sunflowers in a white pleated decorative vase."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        697,
+        395,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_22_2_1",
+          "text": "A hand extends from the left side with fingertips gently touching a white lily flower."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A floral arrangement close-up with hand touching lily, showing turquoise box with \"NDC 1250mL\" text and window outlines in background."
+}

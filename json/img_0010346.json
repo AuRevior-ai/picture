@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003447",
+  "file_name": "img_0003447.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        368.58270263671875,
+        368.74591064453125,
+        769.3097534179688,
+        791.20458984375
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the suitcase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A person sitting in the middle of a pile of luggage. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a large, red, hard-shell suitcase with wheels and a handle. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background is clear, showing various suitcases and bags scattered around, with no blur or obstruction."
+}

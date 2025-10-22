@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_03",
+  "file_name": "bench_03.jpg",
+  "width": 1578,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406,
+        533,
+        1069,
+        1138
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_03_1_1",
+          "text": "A bench with orange-red wooden planks and black metal armrests stands on red brick ground amidst fallen leaves and flower beds."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        533,
+        735,
+        882,
+        1104
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_03_2_1",
+          "text": "A hand points toward an orange-red wooden bench with black metal armrests from the lower portion of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A park setting with hand pointing at bench, showing red-brown fallen leaves, green and purple-red plants in flower beds, and distant green area with trees. RayNeo V3 2025.09.20 08:17:53"
+}

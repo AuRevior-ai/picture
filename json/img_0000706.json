@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000853",
+  "file_name": "img_0000853.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.1,
+        144.1,
+        259.2,
+        383.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000853_ann_1_sent_1",
+          "text": "A baseball batter in a red jersey, white pants, and red helmet, positioned at home plate with a swinging posture, facing away from the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red jersey (31), white pants, and red helmet swings a bat at home plate, with a person in gray crouched behind, a person in black behind them, and a large crowd in blue seats in the background; a green wall with \"nationals.com\" is left of the stands."
+}

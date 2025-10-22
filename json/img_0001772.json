@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002201",
+  "file_name": "img_0002201.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        315.2,
+        312.9,
+        447.9,
+        442.4
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_0002201_ann_1_sent_1",
+          "text": "A round, green apple positioned in the middle of the wooden tray, with a finger pointing near it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden tray holds multiple shiny green apples arranged in rows, with a hand’s finger pointing at one of the apples."
+}

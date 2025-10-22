@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004326",
+  "file_name": "img_0004326.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.228759765625,
+        24.774219512939453,
+        901.7846069335938,
+        828.30029296875
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from Up close picture of an elephant in an enclosure. A single hand enters the frame from the lower left corner, index finger perfectly horizontal and extended straight ahead, pointing directly at the elephant's trunk. The other fingers are curled neatly into the palm. The elephant stands calmly in the foreground, its large ears and tusks clearly visible against the enclosure's wooden fence. Point horizontally towards the object without obstructing it."
+}

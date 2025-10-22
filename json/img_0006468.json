@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000310360_ref23696",
+  "file_name": "COCO_train2014_000000310360_ref23696.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289,
+        53,
+        427,
+        375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two people interacting indoors, with one person pointing toward an umbrella."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic scene featuring conversation and gesture. Wall clock and artwork create a home environment.",
+  "previous_coco_img": "COCO_train2014_000000310360_ref23696.jpg"
+}

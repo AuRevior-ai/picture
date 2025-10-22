@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000174030_ref35173",
+  "file_name": "COCO_train2014_000000174030_ref35173.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        66.69,
+        640.0,
+        429.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dude texting"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000174030_ref35173.jpg"
+}

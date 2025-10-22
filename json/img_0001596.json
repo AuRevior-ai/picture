@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001955",
+  "file_name": "img_0001955.jpg",
+  "width": 479,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.6,
+        434.9,
+        249.4,
+        478.7
+      ],
+      "category_id": 173,
+      "category_name": "lemon",
+      "expressions": [
+        {
+          "sent_id": "img_0001955_ann_1_sent_1",
+          "text": "An orange-colored, round orange located in the middle row of the orange display at the fruit stand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow lemons in blue baskets are in the foreground with a hand pointing at them; behind the lemons are stacked oranges, avocados, apples, and limes, set against a brick wall with a window."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004922",
+  "file_name": "img_0004922.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.1,
+        2.2,
+        345.1,
+        424.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004922_ann_1_sent_1",
+          "text": "Light-haired man with a white shirt and dark tie, positioned on the left side of the image, holding a glass with a light-colored beverage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two persons: one left with light hair in white shirt and black tie holding a glass of liquid, one right with darker hair in light shirt and patterned tie pointing, against a bar background with bottles in sepia tone."
+}

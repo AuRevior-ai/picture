@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_18",
+  "file_name": "remote_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        178,
+        544,
+        879
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_18_1_1",
+          "text": "A remote control rests on a patterned cloth surface alongside small decorative objects and personal mementos."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        932,
+        498,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_18_2_1",
+          "text": "A finger points at a remote control positioned on a textile-covered surface near decorative items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A personalized space with hand pointing at remote control, reflecting individual style and cozy atmosphere."
+}

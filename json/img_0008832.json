@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003644",
+  "file_name": "img_0003644.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270.454833984375,
+        428.2494812011719,
+        702.3622436523438,
+        648.7296752929688
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright yellow fishing boat bobbing near the pier"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a coastal harbor. A hand reaches into the frame from the top left, pointing horizontally or slightly downwards at a bright yellow fishing boat bobbing near the pier. The index finger is extended and aligned with the boat's cabin, while the other fingers are curled. The hand is positioned to ensure the boat's details, like its nets and flags, remain unobstructed."
+}

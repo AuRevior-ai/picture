@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004590",
+  "file_name": "img_0004590.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        164.9,
+        99.9,
+        348.2,
+        278.1
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0004590_ann_1_sent_1",
+          "text": "A brown cow with a yellow ear tag, facing the camera, positioned between two other cows in a yellow grass field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A large brown cow stands centrally, with a smaller brown cow grazing to its left; a hand with an extended index finger points at the central cow from the foreground, set against a golden-yellow grass field."
+}

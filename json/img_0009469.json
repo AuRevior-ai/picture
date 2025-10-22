@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006084",
+  "file_name": "img_0006084.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.10201263427734,
+        411.2083435058594,
+        288.16119384765625,
+        647.7688598632812
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the single banana hanging from a display hook"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a grocery store produce aisle. A hand extends into the frame from the right, pointing horizontally or slightly downwards at a single banana hanging from a display hook. The index finger is straight and aligned with the stem of the banana, forming a continuous line with the back of the hand. The fingertip is precisely centered on the stem. The composition is clean, with the hand not obstructing the view of the banana."
+}

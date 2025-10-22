@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_10",
+  "file_name": "skateboard_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248,
+        263,
+        834,
+        1360
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_10_1_1",
+          "text": "A scooter with black metal pole and handles, deck featuring blue, yellow, green colors and anime character images, positioned on damp dark asphalt near yellow line."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1136,
+        593,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_10_2_1",
+          "text": "A light-skinned hand extends from lower left with index finger pointing at a scooter on wet pavement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A post-rain street scene with hand pointing at scooter, showing parked bicycles and moist road conditions under soft lighting."
+}

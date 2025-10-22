@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000520978_ref5292",
+  "file_name": "COCO_train2014_000000520978_ref5292.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168,
+        170,
+        253,
+        409
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group socializing around pizza boxes with drinks in hand during a casual gathering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A party scene where a hand points toward the interacting group. The casual atmosphere suggests friendly socialization.",
+  "previous_coco_img": "COCO_train2014_000000520978_ref5292.jpg"
+}

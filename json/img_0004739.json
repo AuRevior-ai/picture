@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000438841_ref12470",
+  "file_name": "COCO_train2014_000000438841_ref12470.jpg",
+  "width": 360,
+  "height": 270,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        72,
+        145,
+        224
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A purple suitcase wedged among luggage in a car trunk, with a woman humorously trapped amidst the bags."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A playful travel scene with a hand pointing at the woman, capturing comedic packing situation and bright daylight.",
+  "previous_coco_img": "COCO_train2014_000000438841_ref12470.jpg"
+}

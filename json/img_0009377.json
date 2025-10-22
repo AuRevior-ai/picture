@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005843",
+  "file_name": "img_0005843.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        505.7227478027344,
+        371.1527099609375,
+        776.9047241210938,
+        1024.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the towering giraffe grazing on leaves"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a wildlife sanctuary. A hand enters the frame from the lower left corner, pointing horizontally or slightly downwards towards a towering giraffe grazing on leaves from a tall tree. The index finger is straight and aligned with the giraffe's long neck, while the other fingers are curled. The hand is positioned so as not to obstruct the view of the giraffe, allowing clear visibility of its distinctive pattern and height."
+}

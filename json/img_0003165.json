@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004300",
+  "file_name": "img_0004300.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.0,
+        94.0,
+        496.1,
+        374.0
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0004300_ann_1_sent_1",
+          "text": "A tall green plant with long, slender leaves positioned between the TV and the wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red sofa is positioned with a TV on a stand to its left, showing a sports game; the background includes a sunlit window, a plant near the window, and framed pictures on the wall above the sofa."
+}

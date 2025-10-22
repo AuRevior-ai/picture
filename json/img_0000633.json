@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000767",
+  "file_name": "img_0000767.jpg",
+  "width": 640,
+  "height": 378,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.0,
+        116.8,
+        639.0,
+        373.2
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0000767_ann_1_sent_1",
+          "text": "A light-colored (white) fixed-wing airplane with a fuselage, extended wings, and a tail, positioned in the upper-middle area of the image, with a hand pointing towards it from below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a large, light-colored airplane with tail number \"YG-76\" among other old airplanes, surrounded by trees under a clear blue sky."
+}

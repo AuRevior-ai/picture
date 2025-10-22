@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005775",
+  "file_name": "img_0005775.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.6217286586761475,
+        187.04710388183594,
+        1016.7228393554688,
+        539.3074340820312
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the airplane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV standing on the airport tarmac, with Two Air Canada airliners parked in the background. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the nose of the nearest Air Canada airplane, while the other fingers are curled naturally. Point directly towards the object without obstructing it. The airliners and airport surroundings are clearly visible and in focus."
+}

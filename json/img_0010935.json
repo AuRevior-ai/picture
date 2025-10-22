@@ -1,0 +1,43 @@
+{
+  "image_id": "car_14",
+  "file_name": "car_14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        458,
+        1080,
+        1094
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_14_1_1",
+          "text": "A bright light blue SUV with black window trim, unique five-spoke alloy wheels, and modern design, photographed from a low angled perspective."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1037,
+        695,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_14_2_1",
+          "text": "A hand with light skin tone points with index finger at the mid-front section of a light blue SUV from a low angle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A low-angle view of a light blue SUV with hand pointing at its side, against a gray brick wall with red octagonal propaganda board mentioning the Party's 20th National Congress spirit, on rough dark asphalt pavement."
+}

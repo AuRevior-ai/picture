@@ -1,0 +1,43 @@
+{
+  "image_id": "img_590",
+  "file_name": "img_590.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431.3,
+        149.3,
+        1012.4,
+        814.0
+      ],
+      "category_id": 182,
+      "category_name": "mailbox",
+      "expressions": [
+        {
+          "sent_id": "img_590_ann_1_sent_1",
+          "text": "A rectangular metal mailbox with a curved, rusted top is mounted on a wall; its blue base is heavily rusted, featuring a white rectangular label slot."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        114.9,
+        363.2,
+        533.7,
+        892.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_590_ann_2_sent_1",
+          "text": "A rusted blue metal mailbox with a curved top and a white rectangular slot, mounted on a wall, has a hand with a pointing index finger touching its left side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rusted blue mailbox with a white rectangular label is mounted on a wall; a hand with visible veins points to the mailbox, set against a blurred urban street background."
+}

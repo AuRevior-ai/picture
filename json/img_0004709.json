@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000311192_ref23630",
+  "file_name": "COCO_train2014_000000311192_ref23630.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131,
+        127,
+        235,
+        224
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in uniform preparing to swing, focused on the pitch with blurred spectators in the stands behind him."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball game action moment with a hand pointing at the batter, capturing athletic intensity and crowd anticipation.",
+  "previous_coco_img": "COCO_train2014_000000311192_ref23630.jpg"
+}

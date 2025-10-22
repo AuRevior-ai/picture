@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_17",
+  "file_name": "fork_17.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70,
+        494,
+        633,
+        613
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_17_1_1",
+          "text": "A silver fork lies on a dark countertop in front of a white woven basket containing packaged items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        571,
+        611,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_17_2_1",
+          "text": "A open hand with slightly curved thumb and index finger appears in foreground behind a fork."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand-focused close-up with fork in the scene, showing a casual daily life moment with slightly blurred background elements."
+}

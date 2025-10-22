@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004325",
+  "file_name": "img_0004325.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.223876953125,
+        255.56069946289062,
+        723.6144409179688,
+        706.5569458007812
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as if standing in a savanna. Hand enters the frame from the lower right corner, index finger perfectly horizontal and extended straight ahead, pointing directly at the elephant. The other fingers are curled tightly. The elephant stands in a grassy area behind a tree, its trunk visible and ears flared. The background is clear and unobstructed, showing the natural environment. Point horizontally towards the object without obstructing it."
+}

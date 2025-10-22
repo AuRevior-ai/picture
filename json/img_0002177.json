@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002805",
+  "file_name": "img_0002805.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.0,
+        111.2,
+        401.4,
+        340.6
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0002805_ann_1_sent_1",
+          "text": "A blue double-decker bus with a large front windshield, positioned centrally among the row of parked buses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Blue buses are parked in rows in a lot, with residential buildings and trees in the background; a hand points toward the buses, and \"19 08 2013\" is in the bottom right corner."
+}

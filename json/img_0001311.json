@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001599",
+  "file_name": "img_0001599.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.4,
+        101.4,
+        540.9,
+        425.4
+      ],
+      "category_id": 65,
+      "category_name": "chicken",
+      "expressions": [
+        {
+          "sent_id": "img_0001599_ann_1_sent_1",
+          "text": "Golden-brown, crispy fried chicken pieces with an uneven, textured coating, positioned centrally on a white plate among other food items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Golden-brown crispy chicken is centered on a white plate, with green broccoli to its left, yellow macaroni and cheese to its right, and a pointing finger in the foreground; background shows a blurred person in a red-starred shirt and a wooden table."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1187",
+  "file_name": "img_1187.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        418.1,
+        332.9,
+        547.7,
+        619.0
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1187_ann_1_sent_1",
+          "text": "A white cylindrical tube labeled \"Tranlo\" positioned in the center of the white bathroom sink counter, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        482.9,
+        462.4,
+        871.4,
+        884.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1187_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles is positioned on the right side of the white sink counter, pointing towards a white tube labeled \"Tranlo\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white \"Tranlo\" cosmetics tube on a white bathroom sink counter, surrounded by various cosmetics (bottles, tubes, toothbrushes in a holder), with green tiled walls and a stack of white towels in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003925",
+  "file_name": "img_0003925.jpg",
+  "width": 454,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.9,
+        152.2,
+        376.5,
+        628.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003925_ann_1_sent_1",
+          "text": "A person wearing a yellow shirt, standing to the left of the woman in the blue dress, with an extended arm reaching towards the cake on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a yellow shirt and a woman in a blue dress with a white shawl cut a cake featuring a VW logo at a table; a person in a white jacket drinks in the background, with arched walls and posters behind them."
+}

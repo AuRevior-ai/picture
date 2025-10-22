@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002848",
+  "file_name": "img_0002848.jpg",
+  "width": 640,
+  "height": 369,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.0,
+        115.9,
+        549.5,
+        271.0
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0002848_ann_1_sent_1",
+          "text": "Arched windows with decorative grilles on a building facade, appearing in grayscale tones."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image of a bus parked on a cobblestone street in front of a building with arched windows and a \"DEPOT\" sign, with a hand pointing at the bus from the foreground."
+}

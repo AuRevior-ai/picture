@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002333",
+  "file_name": "img_0002333.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.5,
+        183.5,
+        278.9,
+        558.0
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0002333_ann_1_sent_1",
+          "text": "A red vase with a rounded body, flared top, two curved handles, and a carved dragon design on its body, positioned on the left side of a white shelf with a hand pointing to its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two red vases on a white shelf: a larger left vase with carved handles, a smaller right vase with intricate carvings, and a hand pointing to the left vase."
+}

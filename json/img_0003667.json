@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000337339_ref21008",
+  "file_name": "COCO_train2014_000000337339_ref21008.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241,
+        18,
+        409,
+        424
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in a blue top and dark pants standing on sandy ground, facing the viewer with a calm expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beach setting where a hand points toward a child in blue, with a second child walking away in the background, conveying a casual seaside moment.",
+  "previous_coco_img": "COCO_train2014_000000337339_ref21008.jpg"
+}

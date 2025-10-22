@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000022014_ref48140",
+  "file_name": "COCO_train2014_000000022014_ref48140.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.39,
+        213.75,
+        302.45,
+        432.58000000000004
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "recliner on the left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000022014_ref48140.jpg"
+}

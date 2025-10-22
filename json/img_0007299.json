@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2108",
+  "file_name": "img_2108.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.6,
+        237.8,
+        646.8,
+        628.0
+      ],
+      "category_id": 268,
+      "category_name": "slippers",
+      "expressions": [
+        {
+          "sent_id": "img_2108_ann_1_sent_1",
+          "text": "A pair of dark gray flip - flops with flat soles and Y - shaped straps, positioned centrally on the middle wooden shelf of the shoe rack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        227.2,
+        522.2,
+        597.7,
+        1016.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2108_ann_2_sent_1",
+          "text": "A pair of gray flip-flops with black straps is centered on the middle shelf, with a hand's pointing index finger touching one flip-flop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a pair of gray slippers on a wooden shelf, with other shoes visible in the background."
+}

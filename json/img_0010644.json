@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005917",
+  "file_name": "img_0005917.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        356.864501953125,
+        317.4887390136719,
+        568.931640625,
+        568.0813598632812
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV standing in a sunlit pasture. Several cows wander through lush green grass, their tails flicking lazily. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The finger's tip aligns precisely with the head of a brown-and-white cow grazing 10 feet away. The thumb and other fingers are curled naturally. Point directly towards the object without obstructing it. The pasture stretches into the distance, dotted with distant trees."
+}

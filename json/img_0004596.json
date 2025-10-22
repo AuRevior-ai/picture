@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000249384_ref28825",
+  "file_name": "COCO_train2014_000000249384_ref28825.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159,
+        0,
+        573,
+        385
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in purple \"CITIZEN VOLUNTEER\" T-shirt eating at a table with salad, soda cans and water bottles, surrounded by other diners."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual indoor dining scene with a hand pointing at the volunteer's back, capturing group meal interaction and relaxed atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000249384_ref28825.jpg"
+}

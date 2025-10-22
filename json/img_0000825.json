@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000990",
+  "file_name": "img_0000990.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        301.0,
+        192.5,
+        373.8,
+        255.2
+      ],
+      "category_id": 287,
+      "category_name": "strawberry",
+      "expressions": [
+        {
+          "sent_id": "img_0000990_ann_1_sent_1",
+          "text": "A green lime wedge with a triangular shape, positioned on the left side of the white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red strawberry with green leaves is on a white plate (on a pink tablecloth) surrounded by lime, apple, lemon slices, crackers, a spoon, and brown cubes; red, white, rose wine glasses are behind the plate, a green drink glass is to the right, and a finger points at the strawberry from the bottom left."
+}

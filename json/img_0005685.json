@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000200060_ref33036",
+  "file_name": "COCO_train2014_000000200060_ref33036.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171.91,
+        40.93,
+        624.41,
+        356.22
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "horse right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000200060_ref33036.jpg"
+}

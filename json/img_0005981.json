@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000121622_ref39560",
+  "file_name": "COCO_train2014_000000121622_ref39560.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156,
+        106,
+        620,
+        392
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A green wooden slatted bench with a curved backrest and armrests, situated in a sunlit park setting on a gravel path."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a serene park environment, a green wooden bench is surrounded by lush green bushes. A person's arm is extended toward the bench, adding a human element to the tranquil natural setting that evokes peace and relaxation.",
+  "previous_coco_img": "COCO_train2014_000000121622_ref39560.jpg"
+}

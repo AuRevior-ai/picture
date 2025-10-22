@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000220",
+  "file_name": "img_0000220.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159.9,
+        128.1,
+        289.5,
+        374.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000220_ann_1_sent_1",
+          "text": "A black rectangular bag slung over the shoulder of a man in a brown shirt, positioned on his upper back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids in an airport terminal: one in a red/blue \"USA\" backpack holds an adult's hand left of another in a yellow/black striped shirt with a blue backpack pushing a red suitcase; tiled floor, background travelers with luggage."
+}

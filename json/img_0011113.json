@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_16",
+  "file_name": "fire hydrant_16.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204,
+        12,
+        1176,
+        1601
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_16_1_1",
+          "text": "A red fire hydrant shows significant surface rust and wear, positioned at ground level with connecting chains and surrounding vegetation."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1045,
+        781,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_16_2_1",
+          "text": "A finger points from below at a weathered red fire hydrant in an outdoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor urban scene with hand pointing at an aged fire hydrant, featuring parked vehicles and natural weathering effects."
+}

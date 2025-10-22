@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000137703_ref38119",
+  "file_name": "COCO_train2014_000000137703_ref38119.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        164.26,
+        119.29,
+        267.3,
+        328.35
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "purple shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000137703_ref38119.jpg"
+}

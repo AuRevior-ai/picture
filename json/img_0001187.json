@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001440",
+  "file_name": "img_0001440.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.1,
+        266.0,
+        409.9,
+        411.6
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0001440_ann_1_sent_1",
+          "text": "A white dog with curly fur, positioned bending down to eat from a bowl in the middle-left area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several dogs (white, brown-and-white) eat from bowls on a concrete floor; a hand points at a white dog."
+}

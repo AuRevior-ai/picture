@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1866",
+  "file_name": "img_1866.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267.0,
+        422.7,
+        596.7,
+        750.8
+      ],
+      "category_id": 305,
+      "category_name": "tools",
+      "expressions": [
+        {
+          "sent_id": "img_1866_ann_1_sent_1",
+          "text": "A cluster of cylindrical resistors with colored bands (blue, brown, yellow) scattered among electronic components on a cluttered workbench, with a hand pointing at them."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        518.2,
+        414.5,
+        994.2,
+        721.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1866_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger pointing, positioned over a pile of electronic components on a workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with visible wrinkles touches blue and brown resistors on a cluttered workbench, with green circuit boards and multicolored-handled screwdrivers scattered in the background."
+}

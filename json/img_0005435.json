@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000074942_ref43446",
+  "file_name": "COCO_train2014_000000074942_ref43446.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.06,
+        163.33,
+        509.14,
+        358.46000000000004
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "center meat in center of pic"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000074942_ref43446.jpg"
+}

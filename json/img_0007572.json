@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2767",
+  "file_name": "img_2767.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383.2,
+        344.5,
+        646.6,
+        598.7
+      ],
+      "category_id": 146,
+      "category_name": "hat",
+      "expressions": [
+        {
+          "sent_id": "img_2767_ann_1_sent_1",
+          "text": "A brown hat with a rounded crown and brim rests on top of a pile of mixed-colored clothes. A hand's index finger points directly at the hat."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        543.2,
+        511.2,
+        878.2,
+        819.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2767_ann_2_sent_1",
+          "text": "A human hand with natural skin tone, index finger extended, pointing toward a brown hat on the clothes pile; positioned in the lower right of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown hat rests on a pile of multicolored clothes and bags on a gray floor, with a hand pointing at the hat; shoes are scattered around the pile."
+}

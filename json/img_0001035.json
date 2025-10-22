@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001243",
+  "file_name": "img_0001243.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.4,
+        89.7,
+        365.9,
+        581.5
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001243_ann_1_sent_1",
+          "text": "A black laptop with a rectangular base and open screen is positioned on a flat surface, with a hand lifting the screen edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black laptop with one hand holding its screen and another hand pointing at its keyboard, set against a background featuring a large image of a person wearing glasses."
+}

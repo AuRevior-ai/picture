@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1726",
+  "file_name": "img_1726.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278.5,
+        154.1,
+        639.7,
+        463.2
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_1726_ann_1_sent_1",
+          "text": "A white, circular plate with a large crack and a missing piece is centered on the top shelf of the cabinet, with a finger pointing at its broken area."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        500.0,
+        383.9,
+        776.0,
+        636.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1726_ann_2_sent_1",
+          "text": "A stack of white circular plates is positioned on the right side of the top shelf, behind the cracked white plate. The plates are neatly stacked, with varying shades of white and light green visible in the stack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cracked white plate with a large missing piece sits on a wooden cabinet shelf, and an elderly hand with wrinkled skin points to the plate, surrounded by stacks of bowls and plates in the cabinet."
+}

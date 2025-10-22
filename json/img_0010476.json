@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004245",
+  "file_name": "img_0004245.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230.45156860351562,
+        164.71946716308594,
+        835.5968627929688,
+        783.1071166992188
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a person standing near the entrance of a bus barn. Hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the front grille of a bright yellow electric bus parked under its charging wires. The other fingers are curled naturally. The background shows multiple electric buses lined up neatly under their wires, with clear visibility of the charging infrastructure. Point horizontally towards the object without obstructing it."
+}

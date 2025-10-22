@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000235721_ref30011",
+  "file_name": "COCO_train2014_000000235721_ref30011.jpg",
+  "width": 640,
+  "height": 420,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304,
+        70,
+        451,
+        420
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of men wearing pilot uniforms with dark jackets and distinctive hats standing together outdoors."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene near a building where a hand points toward the pilots. The professional attire and coordinated stance suggest an aviation-related gathering.",
+  "previous_coco_img": "COCO_train2014_000000235721_ref30011.jpg"
+}

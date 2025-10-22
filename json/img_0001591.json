@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001947",
+  "file_name": "img_0001947.jpg",
+  "width": 599,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294.4,
+        411.0,
+        465.1,
+        470.9
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0001947_ann_1_sent_1",
+          "text": "Black, curved cat torso positioned between plants and a mirror on the dresser."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A colorful floral-patterned vase with a lid sits on the right side of a dark wooden dresser with a marble top; a black cat sits between the vase and a glass vase with green leaves in a white floral bowl on the left, with a mirror behind and a hand pointing to the dresser from below."
+}

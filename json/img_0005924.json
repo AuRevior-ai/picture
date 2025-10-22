@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000074201_ref43520",
+  "file_name": "COCO_train2014_000000074201_ref43520.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7,
+        125,
+        233,
+        383
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small white bowl filled with bright orange baby carrots, accompanied by green-frosted cookies and blue-frosted cupcakes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food presentation on a wooden table. A hand points at the bowl of carrots, with various decorated treats arranged nearby, creating an inviting display.",
+  "previous_coco_img": "COCO_train2014_000000074201_ref43520.jpg"
+}

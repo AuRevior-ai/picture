@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000314530_ref23227",
+  "file_name": "COCO_train2014_000000314530_ref23227.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110.35,
+        4.29,
+        524.87,
+        423.61
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "on phone"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000314530_ref23227.jpg"
+}

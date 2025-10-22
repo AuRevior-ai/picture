@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2905",
+  "file_name": "img_2905.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        471.6,
+        395.3,
+        579.9,
+        644.5
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2905_ann_1_sent_1",
+          "text": "A vertical stack of rectangular Lego blocks with yellow, blue, red, green, and yellow layers, held by a hand in the center foreground above scattered toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        174.1,
+        429.5,
+        529.1,
+        859.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2905_ann_2_sent_1",
+          "text": "An adult hand holds a vertical stack of rectangular building blocks with yellow, blue, red, green, and yellow layers, positioned in the center foreground of a toy-strewn room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a colorful toy stack of building blocks (yellow, blue, red, green, yellow) in the foreground, with various scattered toys (red wagon, white stuffed animals, pink-dressed doll) on a green carpet and wooden floor in the background."
+}

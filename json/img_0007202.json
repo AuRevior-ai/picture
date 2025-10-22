@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1902",
+  "file_name": "img_1902.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278.5,
+        83.9,
+        755.4,
+        445.9
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_1902_ann_1_sent_1",
+          "text": "A silver open-end wrench with \"ESTWING\" engraved on its body lies on top of a pile of rusty screws, bolts, and metal parts, with a hand's index finger pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        494.2,
+        350.0,
+        965.3,
+        969.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1902_ann_2_sent_1",
+          "text": "An elderly, wrinkled hand with a pointing index finger is positioned in the lower right, directing towards the metal tools on the cluttered shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver wrench rests on a cluttered pile of rusty screws and tools, with a wrinkled hand pointing to it from the lower right."
+}

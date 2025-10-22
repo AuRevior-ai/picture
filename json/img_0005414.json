@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000523995_ref5021",
+  "file_name": "COCO_train2014_000000523995_ref5021.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        71,
+        165,
+        324
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man identified as \"Li Fei\" sits at a formal EU-China event table with microphone and nameplate, flanked by other dignitaries."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A diplomatic gathering scene with a hand pointing at the speaker, showing formal setting and international flags.",
+  "previous_coco_img": "COCO_train2014_000000523995_ref5021.jpg"
+}

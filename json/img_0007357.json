@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2229",
+  "file_name": "img_2229.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419.0,
+        89.5,
+        722.2,
+        692.7
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2229_ann_1_sent_1",
+          "text": "A transparent blender with a black lid and base, featuring measurement markings on its container, sits on a cluttered kitchen counter surrounded by bowls, jars, and vegetables; small food particles are visible at the bottom of the blender."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        137.8,
+        492.7,
+        551.8,
+        985.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2229_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, index finger extended, pointing towards the blender in the foreground of the kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a clear and black juicer with a silver base on a cluttered kitchen counter surrounded by bowls, jars, and fresh vegetables."
+}

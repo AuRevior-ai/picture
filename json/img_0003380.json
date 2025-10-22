@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004621",
+  "file_name": "img_0004621.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        214.5,
+        30.4,
+        444.4,
+        351.1
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "img_0004621_ann_1_sent_1",
+          "text": "A gray and black remote control with green circular buttons, positioned on the left side of a white surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two remote controls are on a white surface: a black remote with colored buttons is right of a gray remote with green and multicolored buttons, with a pointing finger in the foreground directed toward the black remote and a beige fabric background."
+}

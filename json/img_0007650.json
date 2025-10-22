@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2977",
+  "file_name": "img_2977.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        339.9,
+        227.0,
+        764.9,
+        580.3
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_2977_ann_1_sent_1",
+          "text": "A rectangular landscape painting in an ornate golden frame hangs centered on a white wall; the painting depicts a sunset over mountains with green trees, a blue sky, and a yellow sun."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        367.4,
+        397.8,
+        646.6,
+        840.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2977_ann_2_sent_1",
+          "text": "A light-colored human hand with an extended index finger pointing upward, positioned in the lower middle of the image towards the central painting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a black sleeve points its index finger at a central landscape painting in an ornate gold frame, which hangs on a white wall between two smaller framed paintings; the central painting depicts a sun over mountains, trees, and a river."
+}

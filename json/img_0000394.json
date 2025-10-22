@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000474",
+  "file_name": "img_0000474.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.2,
+        69.8,
+        574.4,
+        372.4
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0000474_ann_1_sent_1",
+          "text": "Red and cream-colored bus with \"PRIVATE 1235\" on the front, positioned between a yellow bus on the left and a red bus on the right, featuring an open door and large front windshield."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow bus is left of a red and beige bus labeled \"PRIVATE 1235\", which is left of a red bus; a hand points to the red and beige bus, with an overcast sky in the background."
+}

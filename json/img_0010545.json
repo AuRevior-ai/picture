@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004969",
+  "file_name": "img_0004969.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165.28536987304688,
+        139.91879272460938,
+        433.92120361328125,
+        384.80523681640625
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a seated position at a wooden table. Two pizzas rest on paper plates in front of me. A hand enters the frame from the lower right, index finger extended straight and horizontally, pointing precisely at the pepperoni pizza on the left plate. The other fingers are curled naturally. Point directly towards the object without obstructing it. The wooden table and plates are clearly visible in the background."
+}

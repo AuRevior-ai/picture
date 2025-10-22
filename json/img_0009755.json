@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000452",
+  "file_name": "img_0000452.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127.14019775390625,
+        321.7788391113281,
+        420.12060546875,
+        824.5966186523438
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brown Jersey cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A crowd of people standing around a herd of cows. setting. A human hand extends into the frame with index finger pointing horizontally towards a brown Jersey cow drinking from a trough. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a realistic crowd observing the cows."
+}

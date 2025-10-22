@@ -1,0 +1,43 @@
+{
+  "image_id": "refrigerator_04",
+  "file_name": "refrigerator_04.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        94,
+        761,
+        1065
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_04_1_1",
+          "text": "A dark gray refrigerator features top double doors and bottom four drawers, with two blue labels on its smooth surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        709,
+        462,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_04_2_1",
+          "text": "A hand points with index finger at a dark gray multi-door refrigerator with drawer-style design."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A modern home kitchen with hand pointing at refrigerator, showing light-colored cabinets and living area furniture in background."
+}

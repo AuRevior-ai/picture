@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000249664_ref28799",
+  "file_name": "COCO_train2014_000000249664_ref28799.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.2,
+        206.92,
+        616.99,
+        402.15999999999997
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bread bottom right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000249664_ref28799.jpg"
+}

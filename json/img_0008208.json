@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001581",
+  "file_name": "img_0001581.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.7594909667969,
+        286.7351989746094,
+        719.9695434570312,
+        581.1383666992188
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a kitchen. A hand hovers above a cutting board, index finger extended horizontally and pointing precisely at a freshly washed broccoli crown. The fingertip is aligned with the center of the floret. The other fingers are tucked in, creating a clean line from the wrist to the fingertip. The broccoli is clearly visible and unobstructed."
+}

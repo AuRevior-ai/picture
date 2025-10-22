@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000436038_ref12703",
+  "file_name": "COCO_train2014_000000436038_ref12703.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261,
+        228,
+        451,
+        446
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple black laptops are arranged on a circular wooden table during a collaborative work session, with beverages and personal items scattered around."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor workspace scene with a hand pointing at the technology equipment, showing focused activity and casual meeting atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000436038_ref12703.jpg"
+}

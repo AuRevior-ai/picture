@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004979",
+  "file_name": "img_0004979.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        243.7,
+        112.4,
+        484.1,
+        408.6
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0004979_ann_1_sent_1",
+          "text": "A leftmost hot dog with a white cylindrical bun, containing a sausage topped with brown sauce and a red round slice, placed on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three hotdogs with light buns, orange sausages, red slices, and brown toppings are arranged on a white plate on a dark wooden table; a pale thumb points toward the plate from the bottom left."
+}

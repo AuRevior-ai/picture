@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004239",
+  "file_name": "img_0004239.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.8,
+        157.9,
+        548.8,
+        419.5
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0004239_ann_1_sent_1",
+          "text": "A light orange cat with a relaxed, curved body lying on a person's blue jeans lap."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An orange cat lies on blue jeans in front of a desk with computer equipment, with a hand pointing at the cat."
+}

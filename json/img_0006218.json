@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000516488_ref5717",
+  "file_name": "COCO_train2014_000000516488_ref5717.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198,
+        137,
+        596,
+        465
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A classic-style motorcycle with American flag图案, featuring a pink-shirted woman rider and accompanying figures."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A motorcycle display scene with a white-haired man pointing toward the vehicle. A \"DEATH\" sign hangs in the background with red wooden structures, creating a bold American-themed atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000516488_ref5717.jpg"
+}

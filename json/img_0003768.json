@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000222113_ref31114",
+  "file_name": "COCO_train2014_000000222113_ref31114.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        11.8,
+        8.43,
+        450.84000000000003,
+        251.97
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "top giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000222113_ref31114.jpg"
+}

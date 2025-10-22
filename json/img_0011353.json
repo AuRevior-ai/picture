@@ -1,0 +1,43 @@
+{
+  "image_id": "person_17",
+  "file_name": "person_17.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        652,
+        1302
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_17_1_1",
+          "text": "A boy in orange-white plaid shirt with dinosaur pattern focuses on a brown wooden toy in his hands, sitting near a white-bedded bed."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        588,
+        408,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_17_2_1",
+          "text": "A hand extends from the foreground, index finger pointing toward a boy examining a wooden toy."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright indoor scene with hand pointing at a boy with toy, featuring a standing fan and doorway in the background, capturing a focused play moment."
+}

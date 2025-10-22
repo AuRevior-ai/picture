@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_02",
+  "file_name": "bottle_02.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        669,
+        612,
+        774,
+        812
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_02_1_1",
+          "text": "A clear water bottle stands on a cluttered study desk beside a laptop showing 11:21 time, with mouse, phone, and shelf items in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        568,
+        794,
+        820,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_02_2_1",
+          "text": "A hand reaches toward a transparent water bottle placed on a \"COMPUTER SCIENCE\" desk mat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk environment with hand approaching a water bottle, featuring laptop, academic materials, and stuffed animals on shelves in warm lighting."
+}

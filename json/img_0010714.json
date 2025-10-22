@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_17",
+  "file_name": "banana_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136,
+        7,
+        884,
+        1143
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_17_1_1",
+          "text": "A large bunch of yellow bananas hangs vertically from a green stem, with a smooth surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        70,
+        978,
+        1018,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_17_2_1",
+          "text": "A hand points at a vertical bunch of bananas, with the finger emphasizing a specific area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of a hand pointing at a hanging bunch of bananas in a supermarket, with a blurred background of shelves and white tiled floor."
+}

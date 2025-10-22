@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000579165_ref250",
+  "file_name": "COCO_train2014_000000579165_ref250.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.62,
+        29.05,
+        536.98,
+        214.65
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bowl with broccoli"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000579165_ref250.jpg"
+}

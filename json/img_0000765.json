@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000925",
+  "file_name": "img_0000925.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70.2,
+        325.3,
+        308.7,
+        481.5
+      ],
+      "category_id": 118,
+      "category_name": "flower",
+      "expressions": [
+        {
+          "sent_id": "img_0000925_ann_1_sent_1",
+          "text": "A light-skinned hand with extended index finger pointing towards pink and white roses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to pink and white roses in a green vase left of a silver vase with blue and red dried flowers; a gold-framed mirror hangs above on a light textured wall."
+}

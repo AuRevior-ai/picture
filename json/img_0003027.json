@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004093",
+  "file_name": "img_0004093.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.6,
+        162.4,
+        387.3,
+        341.2
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0004093_ann_1_sent_1",
+          "text": "A rectangular white sign with red text, positioned behind the hot dogs and drink on the metal counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two hotdogs (one with sauerkraut, one with red sauce) on a white paper plate; a white cup with a straw and creamy top is right of the plate on a metal surface, while a hand points at the hotdogs, with a white sign with red letters \"ankfur...!\" in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002956",
+  "file_name": "img_0002956.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.1,
+        329.7,
+        384.7,
+        463.7
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002956_ann_1_sent_1",
+          "text": "A bunch of green, curved bananas positioned in the foreground, among other banana bunches on the left side of the display."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green banana bunches are spread across the paved ground in an outdoor market; a woman in a patterned top and pants sits to the right of the bananas, with a white \"DAUN\" bag on the left, woven baskets, and market items in the background, and a hand pointing at the bananas from the foreground."
+}

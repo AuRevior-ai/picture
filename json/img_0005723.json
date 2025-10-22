@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000550308_ref2796",
+  "file_name": "COCO_train2014_000000550308_ref2796.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132,
+        113,
+        379,
+        322
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An open-faced sandwich with a meat patty and mayonnaise, alongside a grilled sandwich topped with a fried egg, presented on a white ceramic plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Close-up food shot with two fingers pointing at different parts of the meal. The shallow depth of field emphasizes the food details while blurring the background drink and setting.",
+  "previous_coco_img": "COCO_train2014_000000550308_ref2796.jpg"
+}

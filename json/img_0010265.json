@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002967",
+  "file_name": "img_0002967.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.591552734375,
+        285.8999328613281,
+        381.1654968261719,
+        736.2406005859375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in A man stands on a component used for playing a video game. A hand enters the frame from the lower left, index finger perfectly horizontal and extended, pointing at a person wearing a distinctive red jersey standing near a gaming console. Other fingers are curled. Point horizontally towards the object without obstructing it."
+}

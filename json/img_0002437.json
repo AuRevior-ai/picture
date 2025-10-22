@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003171",
+  "file_name": "img_0003171.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.7,
+        110.3,
+        383.5,
+        333.4
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0003171_ann_1_sent_1",
+          "text": "Dried, brownish-gray leaves with irregular shapes, positioned in the upper middle window area behind the fruits."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at yellow bananas with stickers, positioned in a basket alongside apples, pears, limes, and potatoes, with a window showing dried leaves in the background."
+}

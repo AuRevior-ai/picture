@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000014850_ref48747",
+  "file_name": "COCO_train2014_000000014850_ref48747.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.78,
+        182.16,
+        448.65,
+        381.08
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "baby"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000014850_ref48747.jpg"
+}

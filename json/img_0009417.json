@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005944",
+  "file_name": "img_0005944.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.8648376464844,
+        78.25737762451172,
+        863.1990356445312,
+        1016.9412231445312
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the old, rusty refrigerator"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a garage sale. A hand enters the frame, pointing horizontally or slightly downwards towards an old, rusty refrigerator on display. The index finger is straight and touches the refrigerator's door, while the other fingers are curled. The fingertip is aligned precisely with the refrigerator's edge, and the hand does not obstruct the view."
+}

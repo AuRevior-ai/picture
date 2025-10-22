@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001717",
+  "file_name": "img_0001717.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        355.3108825683594,
+        150.09751892089844,
+        752.0407104492188,
+        859.30517578125
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra's head with upright ears"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a few zebras that are eating some grass setting. A human hand extends into the frame with index finger pointing horizontally towards a zebra's head with upright ears. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a few zebras eating grass in a natural habitat."
+}

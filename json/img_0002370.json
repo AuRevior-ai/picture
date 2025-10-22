@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003076",
+  "file_name": "img_0003076.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.8,
+        349.0,
+        366.8,
+        471.4
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0003076_ann_1_sent_1",
+          "text": "A giraffe with brown and white spotted coat, standing to the left, has a long neck and faces right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three black and white striped zebras (one walking left, one middle, one grazing right) stand on dirt ground with two brown-spotted giraffes (one left, one right reaching a hanging hay basket) behind them; a hand points at the zebras, with a city skyline, green trees, and blue sky in the background."
+}

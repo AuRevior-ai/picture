@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1443",
+  "file_name": "img_1443.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        528.9,
+        257.5,
+        709.9,
+        935.1
+      ],
+      "category_id": 243,
+      "category_name": "rose",
+      "expressions": [
+        {
+          "sent_id": "img_1443_ann_1_sent_1",
+          "text": "A green stem with dried brown leaves holds a wilted red rose at its top, standing upright in a terracotta pot surrounded by other potted plants."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        35.6,
+        416.1,
+        517.4,
+        704.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1443_ann_2_sent_1",
+          "text": "A light-skinned human hand with visible wrinkles, extended index finger pointing towards a red rose in a garden setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points at a red rose with dried brown leaves on its stem, set against a background of a wooden fence, trees, and various potted plants with gardening tools."
+}

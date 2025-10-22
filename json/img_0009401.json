@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005894",
+  "file_name": "img_0005894.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        292.4718322753906,
+        348.75872802734375,
+        763.4213256835938,
+        648.390625
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small microwave on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a dorm room. A hand extends from the bottom of the frame, pointing horizontally or slightly downwards at a small microwave on a shelf. The index finger is straight and aligned with the microwave’s door latch. The fingertip is centered on the latch, and the hand does not block the microwave’s vents. Clean composition, the hand is visible without obstructing the subject."
+}

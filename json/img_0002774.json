@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003680",
+  "file_name": "img_0003680.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.9,
+        186.8,
+        321.9,
+        320.8
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_0003680_ann_1_sent_1",
+          "text": "A white container labeled \"FibreActive Fix&Konjac\" positioned on the wooden table among bananas and crushed pineapple cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden table, two yellow crushed pineapple cans are centered between left-side yellow bananas with brown spots and a right-side clear bowl of red strawberries, with a hand pointing toward the cans in the foreground; background includes a white curtain."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000230",
+  "file_name": "img_0000230.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127.0,
+        279.6,
+        241.4,
+        482.5
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0000230_ann_1_sent_1",
+          "text": "A clustered bunch of yellow, curved bananas held in the woman's hand, positioned in the middle-left of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a black tank top and patterned pants holds a bunch of yellow bananas; people (including a man in an orange shirt) stand in the background near a wooden structure, with dogs on green grass and trees visible."
+}

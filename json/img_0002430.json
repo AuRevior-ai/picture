@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000054936_ref45253",
+  "file_name": "COCO_train2014_000000054936_ref45253.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        101.88,
+        175.07,
+        388.88,
+        640.0
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "big zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000054936_ref45253.jpg"
+}

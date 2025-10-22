@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001932",
+  "file_name": "img_0001932.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        542.8373413085938,
+        289.7300720214844,
+        682.5339965820312,
+        716.0258178710938
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the clear glass bottle of water"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A table with papers and several beer bottles on it setting. A human hand extends into the frame with index finger pointing horizontally towards a clear glass bottle of water near the edge of the table. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate A table with papers and several beer bottles on it elements."
+}

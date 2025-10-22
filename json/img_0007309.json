@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2129",
+  "file_name": "img_2129.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        370.6,
+        253.4,
+        785.4,
+        623.1
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2129_ann_1_sent_1",
+          "text": "A green watering can with a cylindrical ridged body, curved handle, and perforated spout, positioned in the foreground of a greenhouse, held by a hand with an index finger pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        289.5,
+        441.1,
+        589.5,
+        891.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2129_ann_2_sent_1",
+          "text": "A light-colored human hand with an extended index finger, positioned in the center foreground, holding a green watering can."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a green watering can with a showerhead spout in a greenhouse filled with potted plants on wooden shelves."
+}

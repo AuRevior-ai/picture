@@ -1,0 +1,43 @@
+{
+  "image_id": "img_957",
+  "file_name": "img_957.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        496.8,
+        505.0,
+        646.0,
+        604.2
+      ],
+      "category_id": 95,
+      "category_name": "ear stud",
+      "expressions": [
+        {
+          "sent_id": "img_957_ann_1_sent_1",
+          "text": "Two silver drop - shaped earrings with circular details lie on the white vanity table, positioned near a pointing hand with silver rings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        28.8,
+        612.4,
+        595.2,
+        994.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_957_ann_2_sent_1",
+          "text": "A light-colored hand with silver rings on the fingers, positioned in the lower left, pointing towards silver teardrop-shaped earrings on the white vanity table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with silver rings points to silver teardrop ear studs on a white vanity table cluttered with perfume bottles, gold jewelry, and makeup items."
+}

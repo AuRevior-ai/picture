@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2100",
+  "file_name": "img_2100.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17.4,
+        415.3,
+        1022.3,
+        526.9
+      ],
+      "category_id": 295,
+      "category_name": "tape measure",
+      "expressions": [
+        {
+          "sent_id": "img_2100_ann_1_sent_1",
+          "text": "A yellow measuring tape strip with black numerical markings, stretched horizontally across the top of the toolbox over the assorted tools inside."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        395.1,
+        441.8,
+        740.5,
+        917.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2100_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger pointing at a yellow measuring tape, positioned over a toolbox filled with tools like wrenches and screws."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow tape measure spans across a green toolbox filled with various tools, and a hand points to the tape measure."
+}

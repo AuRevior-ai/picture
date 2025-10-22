@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000365164_ref18685",
+  "file_name": "COCO_train2014_000000365164_ref18685.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127,
+        386,
+        224,
+        601
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A skateboarder's leg and foot are captured mid-trick on a skateboard, with white wall background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An extreme sports action shot with a hand pointing at the movement, showing technical skill and urban environment.",
+  "previous_coco_img": "COCO_train2014_000000365164_ref18685.jpg"
+}

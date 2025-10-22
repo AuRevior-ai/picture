@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000418009_ref14280",
+  "file_name": "COCO_train2014_000000418009_ref14280.jpg",
+  "width": 500,
+  "height": 330,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        26,
+        28,
+        283,
+        176
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A glass bowl containing chopped red bell peppers and purple onions, with a strainer of orange pumpkin and green beans nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food preparation scene with fresh vegetables on a wooden countertop, highlighting ingredient preparation.",
+  "previous_coco_img": "COCO_train2014_000000418009_ref14280.jpg"
+}

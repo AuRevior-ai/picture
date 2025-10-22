@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004847",
+  "file_name": "img_0004847.jpg",
+  "width": 542,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.1,
+        423.8,
+        229.4,
+        569.2
+      ],
+      "category_id": 337,
+      "category_name": "wine bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0004847_ann_1_sent_1",
+          "text": "A small, clear cylindrical bottle with a cap, positioned on the table among cards and other items, with a hand pointing to it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On an orange table with a light blue background, two wine bottles (a green Pierre Moncuit champagne bottle and a dark Taylor's 10 wine bottle) are positioned right of a colorful card, red box, tiny clear bottle, and white envelope labeled \"Nicky's\", with a vase of orange/red flowers behind the left items, and a hand pointing to the tiny bottle."
+}

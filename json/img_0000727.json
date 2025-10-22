@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000876",
+  "file_name": "img_0000876.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        58.3,
+        1.7,
+        277.5,
+        636.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000876_ann_1_sent_1",
+          "text": "A person standing in the foreground wearing a blue t-shirt with a white logo and light blue jeans, holding a white game controller with both hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a blue t-shirt and light blue jeans stands holding a white game controller; beige walls with a clock (left) and framed pictures (right) are in the background, a floor lamp is behind him, another person's legs rest on a chair to his right, and a colorful rug covers the floor."
+}

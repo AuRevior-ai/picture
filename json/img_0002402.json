@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003116",
+  "file_name": "img_0003116.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139.9,
+        82.7,
+        474.5,
+        403.9
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0003116_ann_1_sent_1",
+          "text": "A half-slice of red citrus fruit with red flesh and orange rind, positioned on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two cut orange halves with red flesh are on a white plate; a finger points to one half, with blurred wooden blinds in the background."
+}

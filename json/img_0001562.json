@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001896",
+  "file_name": "img_0001896.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190.2,
+        83.5,
+        339.7,
+        454.1
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0001896_ann_1_sent_1",
+          "text": "A white horse with a harnessed head, standing on dirt ground to the left of another white horse, facing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two white horses with harnesses stand side by side in a dirt area, with a green machine behind them, trees in the background, and people in blue shirts to their left and right; a hand points toward them from the bottom foreground."
+}

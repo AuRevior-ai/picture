@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_01",
+  "file_name": "tie_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        336,
+        237,
+        675,
+        1413
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "tie_01_1_1",
+          "text": "A blue tie with diagonal blue-and-white stripes lies on light brown wooden flooring with visible grain patterns."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1120,
+        524,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_01_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward the lower end of a blue striped tie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clean composition showing a hand pointing at a tie on wooden floor, featuring a wooden-framed object in the background and creating an orderly, harmonious atmosphere."
+}

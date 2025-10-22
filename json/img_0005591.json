@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000489374_ref8071",
+  "file_name": "COCO_train2014_000000489374_ref8071.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        100,
+        156,
+        413,
+        269
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Various pizzas bake in an oven including square and round varieties with mushrooms, peppers and other toppings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home cooking scene showing pizzas in oven, capturing baking process and appetizing food preparation.",
+  "previous_coco_img": "COCO_train2014_000000489374_ref8071.jpg"
+}

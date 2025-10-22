@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002548",
+  "file_name": "img_0002548.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        552.5822143554688,
+        357.1332092285156,
+        719.0428466796875,
+        821.4810791015625
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the serrated bread knife leaning against a cutting board"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen countertop. A hand enters the frame from the left, index finger extended horizontally and pointing precisely at a serrated bread knife leaning against a cutting board. The fingertip is aligned with the knife's handle. The hand is positioned at a medium distance, and the other fingers are curled tightly. The composition ensures the knife is the focal point without obstruction."
+}

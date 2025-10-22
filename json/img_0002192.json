@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000300103_ref24518",
+  "file_name": "COCO_train2014_000000300103_ref24518.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47.23,
+        142.45,
+        298.32,
+        400.52
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "empty chair at table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000300103_ref24518.jpg"
+}

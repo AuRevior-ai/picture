@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001755",
+  "file_name": "img_0001755.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        286.9,
+        216.6,
+        383.7,
+        442.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001755_ann_1_sent_1",
+          "text": "A person wearing a green t-shirt, standing in the back row of the group. The t-shirt has a yellow logo on the front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people, some kneeling in front and others standing behind, all wearing green shirts with yellow logos and various hats, pose on green grass with trees, palm trees, and a building in the background; a hand points toward them from the bottom."
+}

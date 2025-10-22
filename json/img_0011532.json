@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_22",
+  "file_name": "sports ball_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241,
+        382,
+        923,
+        1077
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_22_1_1",
+          "text": "A black and white soccer ball with classic pentagon and hexagon panel pattern is mounted on a transparent plastic stand, featuring a white price tag showing \"59.90元\" with barcode and Chinese text, surrounded by other sports items including orange basketballs and a yellow-blue-white volleyball in plastic packaging."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        172,
+        833,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_22_2_1",
+          "text": "A finger extends from below pointing upward toward a black and white soccer ball fixed on a transparent plastic display stand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A retail display scene showing a hand pointing at a soccer ball on display stand, featuring dim background highlighting the foreground sports products in a store environment."
+}

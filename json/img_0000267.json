@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000319",
+  "file_name": "img_0000319.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.1,
+        161.2,
+        358.6,
+        346.7
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0000319_ann_1_sent_1",
+          "text": "A light brown cow with horns stands in the foreground of the field, surrounded by other cows."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple light brown cows, some standing and some lying, are in a field with dry tan grass and trees in the background; a hand points toward the cows, and a white bird is on the ground near them."
+}

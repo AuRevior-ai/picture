@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000367716_ref18497",
+  "file_name": "COCO_train2014_000000367716_ref18497.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97.53,
+        132.46,
+        296.1,
+        196.46
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "top phone"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000367716_ref18497.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001341",
+  "file_name": "img_0001341.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        6.3,
+        42.6,
+        426.0,
+        638.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001341_ann_1_sent_1",
+          "text": "A central figure in a black and white striped jacket with a black tie, wearing black eye makeup and with an open mouth, facing forward in a black and white photo."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with black eye makeup, wearing a black and white striped shirt and black tie, has their mouth open; a hand with a thumbs-up is in front of them, with a blurred crowd in the background."
+}

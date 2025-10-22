@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000283",
+  "file_name": "img_0000283.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.1,
+        352.7,
+        219.4,
+        393.2
+      ],
+      "category_id": 54,
+      "category_name": "card",
+      "expressions": [
+        {
+          "sent_id": "img_0000283_ann_1_sent_1",
+          "text": "A rectangular red card lying on the wooden table surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several people sit and stand around a wooden table with cards spread across it, along with an orange soda can, water bottles, and a red cup; the background features a TV, couch, and stairs with decorative items."
+}

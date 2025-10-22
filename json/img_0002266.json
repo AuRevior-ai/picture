@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002933",
+  "file_name": "img_0002933.jpg",
+  "width": 640,
+  "height": 503,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.1,
+        164.3,
+        540.5,
+        417.5
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0002933_ann_1_sent_1",
+          "text": "A rider wearing a white helmet and a bright yellow-green jacket with reflective stripes is seated on a motorcycle, positioned left of center in the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white police motorcycle with \"POLICE\" text, ridden by a person in a yellow-green reflective jacket and white helmet, is on a street surrounded by police officers in black vests and white shirts, bystanders behind metal barriers, and a pointing hand in the foreground, with stone buildings in the background."
+}

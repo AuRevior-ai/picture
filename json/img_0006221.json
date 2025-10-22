@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000281756_ref26095",
+  "file_name": "COCO_train2014_000000281756_ref26095.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181,
+        122,
+        307,
+        219
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A piece of food on a plate, likely a baked item or main course, surrounded by other dishes including corn on the cob."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dining table scene with a hand pointing at a specific food item on a plate. The table has a patterned cloth and includes various other plates and drinks, creating a homey meal atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000281756_ref26095.jpg"
+}

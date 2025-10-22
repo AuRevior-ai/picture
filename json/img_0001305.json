@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001591",
+  "file_name": "img_0001591.jpg",
+  "width": 510,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.5,
+        466.0,
+        292.9,
+        639.0
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0001591_ann_1_sent_1",
+          "text": "A tall brown vase with a narrow neck, positioned on the glass dining table, holding green and yellow flowers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Black chairs with white seats are around a glass table holding brown vases with greenery; a pendant light hangs above, in front of a window with green bushes outside and beige/black curtains."
+}

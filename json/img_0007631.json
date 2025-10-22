@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2893",
+  "file_name": "img_2893.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        436.6,
+        243.7,
+        662.4,
+        399.5
+      ],
+      "category_id": 22,
+      "category_name": "belt",
+      "expressions": [
+        {
+          "sent_id": "img_2893_ann_1_sent_1",
+          "text": "A brown leather collar with a metal buckle lies on top of a pile of crumpled clothes, which include blue, white, and green fabrics."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        494.9,
+        414.5,
+        916.6,
+        887.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2893_ann_2_sent_1",
+          "text": "A brown leather collar with a metal buckle lies on top of a pile of multicolored clothes, with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown belt with a metal buckle rests on a pile of assorted colored clothes; a hand points its index finger at the belt, with shoes scattered on the surrounding gray floor."
+}

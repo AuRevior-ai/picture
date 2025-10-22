@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000078058_ref43209",
+  "file_name": "COCO_train2014_000000078058_ref43209.jpg",
+  "width": 436,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369.84,
+        29.98,
+        436.0,
+        350.70000000000005
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "furry on right edge"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000078058_ref43209.jpg"
+}

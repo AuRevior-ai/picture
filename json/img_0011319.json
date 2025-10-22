@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_02",
+  "file_name": "oven_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53,
+        352,
+        1080,
+        1248
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_02_1_1",
+          "text": "An open built-in oven shows bright interior lighting, metal racks, and a black control panel with blue indicators, embedded in white cabinetry."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        277,
+        1139,
+        969,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_02_2_1",
+          "text": "A hand emerges from below the oven door, index finger pointing upward toward the control panel area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A modern kitchen environment with hand pointing at oven controls, featuring white cabinets and metallic elements creating a sleek, contemporary atmosphere."
+}

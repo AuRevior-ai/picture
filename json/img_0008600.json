@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002847",
+  "file_name": "img_0002847.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        448.267333984375,
+        273.3901672363281,
+        767.9476318359375,
+        766.7569580078125
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the double-decker bus at a red light"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy city street at dusk. A hand extends into the frame from the lower left corner, pointing horizontally at a double-decker bus stopped at a red light. The index finger is straight and aligned with the bus's front windshield, while the other fingers are curled. The hand is positioned at medium distance, ensuring the bus remains the focal point without obstruction."
+}

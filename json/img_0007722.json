@@ -1,0 +1,43 @@
+{
+  "image_id": "img_390",
+  "file_name": "img_390.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.9,
+        79.6,
+        469.8,
+        975.5
+      ],
+      "category_id": 182,
+      "category_name": "mailbox",
+      "expressions": [
+        {
+          "sent_id": "img_390_ann_1_sent_1",
+          "text": "A rusted, rectangular mailbox with a curved top lid and patches of blue paint, mounted on a stone wall; a finger points to its mail slot."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        365.7,
+        388.6,
+        857.5,
+        811.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_390_ann_2_sent_1",
+          "text": "Wrinkled, elderly hand with extended index finger pointing toward the mailbox slot; positioned in the foreground near the rusted mailbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand points its index finger into the slot of a rusted, chipped blue mailbox mounted on a wall; background shows a blurred urban street with a sidewalk and buildings."
+}

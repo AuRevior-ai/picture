@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000551",
+  "file_name": "img_0000551.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.5,
+        208.8,
+        295.0,
+        287.0
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0000551_ann_1_sent_1",
+          "text": "A yellow cylindrical can is positioned on the table between the two seated people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Clear water cups are on a granite-patterned table with plates of wrapped food, corn, a salad bowl, a water bottle, a soda can, and salt/pepper shakers; a man in a brown jacket (left) and a woman in a yellow sweater with a scarf (right) sit at the table in a restaurant with other people in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_599",
+  "file_name": "img_599.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.9,
+        441.9,
+        545.2,
+        662.4
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_599_ann_1_sent_1",
+          "text": "A round, two-layered white cake with white frosting and colorful fruit toppings (orange slices, grapes, cherries) sits on a white plate on the wooden café counter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        503.4,
+        522.2,
+        832.9,
+        915.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_599_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, wearing a silver ring with a dark center, positioned in the foreground on the wooden counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a ring is pointing at a white frosted cake topped with fruit on a wooden café counter, with other pastries and a blurry person in the background."
+}

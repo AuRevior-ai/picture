@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003923",
+  "file_name": "img_0003923.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103.9,
+        251.7,
+        322.2,
+        637.8
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0003923_ann_1_sent_1",
+          "text": "A floral arrangement featuring white roses, green leaves, small white flowers, and red buds, shaped as a rounded bouquet, placed in a tall, clear glass vase on a table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tall, clear glass vase with a textured upper section holds white roses, green leaves, small white flowers, and red buds; a light hand points to the vase against a dark background with blurred white chairs and tables."
+}

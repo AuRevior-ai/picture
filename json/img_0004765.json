@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000105830_ref40789",
+  "file_name": "COCO_train2014_000000105830_ref40789.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        9,
+        156,
+        531,
+        440
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman holding up a long rectangular product package while sitting on a sofa, with another person observing attentively in a home setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic interior scene with a hand pointing at the woman, showing casual interaction and warm family atmosphere with curtains and wooden furniture.",
+  "previous_coco_img": "COCO_train2014_000000105830_ref40789.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000279883_ref26237",
+  "file_name": "COCO_train2014_000000279883_ref26237.jpg",
+  "width": 500,
+  "height": 374,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249,
+        26,
+        461,
+        353
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box coordinates - specific person details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people on a red couch with laptops, one holding a sticker-covered MacBook, creating a cozy indoor scene.",
+  "previous_coco_img": "COCO_train2014_000000279883_ref26237.jpg"
+}

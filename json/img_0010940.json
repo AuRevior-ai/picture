@@ -1,0 +1,43 @@
+{
+  "image_id": "carrot_05",
+  "file_name": "carrot_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        231,
+        527,
+        1015
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "carrot_05_1_1",
+          "text": "An orange carrot with soil and dark stains positioned vertically on black shelf edge, contrasted against a background of densely piled ginger pieces."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1011,
+        824,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "carrot_05_2_1",
+          "text": "A finger supports from below with index finger touching the base of a vertically placed carrot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A market display with hand supporting carrot, showing ginger background and functional shelving arrangement."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004874",
+  "file_name": "img_0004874.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.1,
+        222.1,
+        428.2,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004874_ann_1_sent_1",
+          "text": "A seated person with long dark hair, facing away from the camera, positioned in the foreground between two other individuals."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people sit on a light-colored floor with scattered papers near large windows with blinds; a girl left holds a phone, a boy right of her leans against a wall with papers, a girl with her back to the camera sits center front, and another girl right of her holds papers, with a hand pointing from the bottom left."
+}

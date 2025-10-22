@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000434370_ref12837",
+  "file_name": "COCO_train2014_000000434370_ref12837.jpg",
+  "width": 640,
+  "height": 482,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        6.32,
+        340.11,
+        476.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000434370_ref12837.jpg"
+}

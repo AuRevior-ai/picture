@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005116",
+  "file_name": "img_0005116.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63.08769607543945,
+        160.0927734375,
+        734.0827026367188,
+        718.3244018554688
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the train"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a platform where snow lies on the tracks under two trains in a station. A hand enters the frame from the lower left, index finger extended straight ahead, horizontally aligned. The fingertip precisely points to the front carriage of the nearest train, its red and silver body clearly visible. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows the second train, snow-covered tracks, and station lights."
+}

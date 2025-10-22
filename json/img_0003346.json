@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004569",
+  "file_name": "img_0004569.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.8,
+        98.9,
+        382.8,
+        367.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004569_ann_1_sent_1",
+          "text": "A person wearing a purple jacket and white helmet, positioned on the left side of the group of skiers, holding ski poles and standing on snow with a mountainous background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids (one in a blue jacket, one in a pink jacket) stand between adults in purple and red jackets on a snowy landscape with a blue sky; a hand points toward them from the foreground."
+}

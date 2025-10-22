@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_18",
+  "file_name": "cat_18.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371,
+        609,
+        1009,
+        919
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_18_1_1",
+          "text": "A white and brown cat lies on flooring near brown sofa with woven mats, with storage cabinet and person's legs visible in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        980,
+        511,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_18_2_1",
+          "text": "An index finger points at a white and brown cat on light gray tiles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting with hand pointing at cat, showing home furniture arrangement and daily life atmosphere captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

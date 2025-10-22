@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003841",
+  "file_name": "img_0003841.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.6,
+        246.4,
+        381.5,
+        370.1
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0003841_ann_1_sent_1",
+          "text": "A traffic light with a metallic gray pole, vertical rectangular housing, positioned in the background of the street scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A motorcycle ridden by a person in a black jacket and helmet is on a road, flanked by a silver Honda SUV (left) and a black car (right), with a red car in the foreground (pointed at by a hand); background includes traffic lights, a beach with people, a small building, and clear blue sky."
+}

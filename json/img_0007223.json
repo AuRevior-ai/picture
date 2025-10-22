@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1935",
+  "file_name": "img_1935.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        516.5,
+        217.0,
+        667.8,
+        838.4
+      ],
+      "category_id": 284,
+      "category_name": "stirring rod",
+      "expressions": [
+        {
+          "sent_id": "img_1935_ann_1_sent_1",
+          "text": "A silver metal whisk with a cylindrical handle and curved wire loops, positioned upright on a wooden table surrounded by baking ingredients and tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        265.3,
+        430.2,
+        565.3,
+        869.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1935_ann_2_sent_1",
+          "text": "A human hand with natural skin tone, index finger extended, positioned in the lower middle of the frame pointing towards a metal whisk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points to a silver stirring rod (whisk) on a wooden table scattered with flour, eggs, bowls, and cookie cutters."
+}

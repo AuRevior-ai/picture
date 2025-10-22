@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000145087_ref37462",
+  "file_name": "COCO_train2014_000000145087_ref37462.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        250,
+        411,
+        480
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A silver metallic vase with irregular white/gray inlaid patterns resembling shell or mirror fragments, containing artificial flowers in red, orange, and beige with brown stems and green leaves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A display of decorative vases against a light yellow striped backdrop with sparkles. A hand points at the central vase while two similar vases flank it, creating a harmonious still life composition with artificial floral arrangements.",
+  "previous_coco_img": "COCO_train2014_000000145087_ref37462.jpg"
+}

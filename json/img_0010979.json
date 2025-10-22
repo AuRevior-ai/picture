@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_10",
+  "file_name": "cell phone_10.jpg",
+  "width": 1561,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        524,
+        722,
+        625,
+        884
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_10_1_1",
+          "text": "A smartphone showing contact images is held near a person using laptop with RGB keyboard in dormitory setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        419,
+        847,
+        630,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_10_2_1",
+          "text": "A hand holds a smartphone displaying profile pictures above a foam box with red cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead dorm view with hand holding phone, showing studying activity, wardrobe organization, and patriotic decorations in background."
+}

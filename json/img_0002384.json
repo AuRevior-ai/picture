@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000091989_ref41995",
+  "file_name": "COCO_train2014_000000091989_ref41995.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162.9,
+        66.27,
+        582.19,
+        421.94
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "giraffe in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000091989_ref41995.jpg"
+}

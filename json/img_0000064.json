@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000078",
+  "file_name": "img_0000078.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114.9,
+        22.2,
+        507.3,
+        421.5
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000078_ann_1_sent_1",
+          "text": "A black cruiser-style motorcycle with a rounded front headlight and a leather seat, positioned in the foreground of a crowded indoor event, surrounded by people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black motorcycle, with a red motorcycle partially visible behind it, is surrounded by people in an indoor exhibition space featuring an \"Information\" sign in the background."
+}

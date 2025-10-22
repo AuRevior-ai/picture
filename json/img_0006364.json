@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000379313_ref17588",
+  "file_name": "COCO_train2014_000000379313_ref17588.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        163,
+        356,
+        421
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple laptops on a circular wooden table with cables connecting them, suggesting a workshop or collaborative setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor workspace scene with hands pointing at laptops. Bookshelves in background indicate a library or study environment.",
+  "previous_coco_img": "COCO_train2014_000000379313_ref17588.jpg"
+}

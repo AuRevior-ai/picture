@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000025515_ref47833",
+  "file_name": "COCO_train2014_000000025515_ref47833.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.97,
+        137.33,
+        553.01,
+        473.45000000000005
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the right bird"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000025515_ref47833.jpg"
+}

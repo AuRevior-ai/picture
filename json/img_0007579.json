@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2785",
+  "file_name": "img_2785.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        362.4,
+        355.3,
+        637.4,
+        546.2
+      ],
+      "category_id": 22,
+      "category_name": "belt",
+      "expressions": [
+        {
+          "sent_id": "img_2785_ann_1_sent_1",
+          "text": "A brown belt with a gold rectangular buckle lies looped on top of the pile of clothes, with a hand's index finger pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        517.4,
+        372.0,
+        911.6,
+        742.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2785_ann_2_sent_1",
+          "text": "A pointing hand with an extended index finger, skin-toned and wearing a blue sleeve, positioned in the lower right of the clothing pile. The hand rests above crumpled blue and dark-colored garments."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown belt with a gold buckle rests on a pile of folded clothes, and a hand with an extended index finger points at the belt, surrounded by scattered shoes and clothes on a beige carpet."
+}

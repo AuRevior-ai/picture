@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000006",
+  "file_name": "img_0000006.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208.6,
+        384.9,
+        433.3,
+        437.5
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_0000006_ann_1_sent_1",
+          "text": "A horizontal row of small, colorful desktop icons positioned at the bottom of the main Apple monitor's purple screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white keyboard sits on the lower shelf of a brown wooden desk, with a white mouse to its right; above, two monitors (a larger Apple iMac center, smaller left) show purple screensavers, a small decorated Christmas tree is right of the iMac on a side shelf, and a hand points at the keyboard against a light wall."
+}

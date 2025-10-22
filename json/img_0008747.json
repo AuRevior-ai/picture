@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003292",
+  "file_name": "img_0003292.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        437.78277587890625,
+        60.134376525878906,
+        736.90673828125,
+        1024.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tall giraffe browsing leaves from a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a sunny wildlife park. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a tall giraffe browsing leaves from a tree. The index finger is straight and aligned with the giraffe's long neck. The other fingers are curled tightly, ensuring only the index finger is visible. The hand is positioned so it does not obstruct the view of the giraffe."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000367449_ref18523",
+  "file_name": "COCO_train2014_000000367449_ref18523.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168.65,
+        51.17,
+        455.5,
+        572.9699999999999
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right one"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000367449_ref18523.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003310",
+  "file_name": "img_0003310.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.1,
+        74.0,
+        446.9,
+        365.6
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0003310_ann_1_sent_1",
+          "text": "A light green stuffed elephant with large eyes and a curved trunk, positioned between an orange bear and a blue bear on a white shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a green stuffed elephant doll between an orange stuffed bear doll (left) and a blue stuffed bear doll (right) on a white wire shelf, with other stuffed dolls in a store background."
+}

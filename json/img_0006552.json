@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000055232_ref45238",
+  "file_name": "COCO_train2014_000000055232_ref45238.jpg",
+  "width": 640,
+  "height": 432,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        49,
+        0,
+        552,
+        117
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Large umbrellas with \"Cuervo MARGARITA\" branding in an outdoor dining area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white restaurant scene with a finger pointing toward umbrella-covered tables. The setting includes wooden fences and brick walls, creating a casual dining ambiance.",
+  "previous_coco_img": "COCO_train2014_000000055232_ref45238.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_15",
+  "file_name": "bowl_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369,
+        639,
+        609,
+        906
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_15_1_1",
+          "text": "A white porcelain bowl with brown linear decorations and floral patterns sits on a black glossy console surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        10,
+        935,
+        609,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_15_2_1",
+          "text": "A hand extends from lower left corner, index finger pointing at the bowl on the black surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior shot showing hand pointing at bowl on black console, with vase containing yellow-white flowers and red picture frame against gray marble-textured wall."
+}

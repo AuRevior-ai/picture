@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000339681_ref20778",
+  "file_name": "COCO_train2014_000000339681_ref20778.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169.28,
+        20.2,
+        494.36,
+        388.57
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "top 3 glasses"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000339681_ref20778.jpg"
+}

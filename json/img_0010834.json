@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_10",
+  "file_name": "bottle_10.jpg",
+  "width": 1698,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        757,
+        797,
+        858,
+        1047
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_10_1_1",
+          "text": "A green-labeled transparent plastic bottle containing light-colored liquid sits on a windowsill with blue plastic covering."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        733,
+        1025,
+        920,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_10_2_1",
+          "text": "While no hand is visibly interacting, the composition focuses on a bottled item on a windowsill."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balcony scene featuring a water bottle on windowsill, with open window, white railings, and green trees outside creating bright natural lighting."
+}

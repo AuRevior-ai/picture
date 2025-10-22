@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003149",
+  "file_name": "img_0003149.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        62.87163162231445,
+        82.73931121826172,
+        578.0515747070312,
+        1022.8353881835938
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a serene savanna scene where one giraffe is wrapping its neck around another giraffe. Your hand enters the frame from the bottom right, index finger perfectly horizontal and extended straight ahead, pointing directly at the giraffe being wrapped. The other fingers are curled tightly, not extended. Point horizontally towards the object without obstructing it. The background is clear and unobstructed, showing the two giraffes in a natural, realistic setting."
+}

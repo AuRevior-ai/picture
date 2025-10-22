@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002374",
+  "file_name": "img_0002374.jpg",
+  "width": 456,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168.4,
+        254.6,
+        415.5,
+        582.0
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0002374_ann_1_sent_1",
+          "text": "A light brown cat lying stretched out on the top backrest of a beige couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two light brown cats are on a tan couch: one lies on the backrest, the other is lower near the armrest with a hand pointing at it; background shows blurred indoor furniture."
+}

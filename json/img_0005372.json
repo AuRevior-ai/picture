@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000408528_ref15062",
+  "file_name": "COCO_train2014_000000408528_ref15062.jpg",
+  "width": 500,
+  "height": 412,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149,
+        93,
+        202,
+        215
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A green juicer with orange liquid sits on a wooden surface attached to a bicycle frame in an outdoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An innovative outdoor setup with a hand pointing at the juicer, showing bicycle-powered blending system and crowd activity.",
+  "previous_coco_img": "COCO_train2014_000000408528_ref15062.jpg"
+}

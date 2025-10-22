@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005250",
+  "file_name": "img_0005250.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        112.6849136352539,
+        282.0312194824219,
+        845.8189697265625,
+        661.0945434570312
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brown Jersey cow lying down in the shade"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a meadow with tall grass and a few scattered trees. A hand appears in the frame, pointing horizontally or slightly downwards at a brown Jersey cow lying down in the shade. The index finger is extended in a clean line, aiming precisely at the cow's ear, while the other fingers are curled into the palm. The hand is positioned at a medium distance, allowing the cow to be clearly seen without any obstruction."
+}

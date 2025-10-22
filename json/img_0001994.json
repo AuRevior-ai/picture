@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002537",
+  "file_name": "img_0002537.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.5,
+        7.7,
+        491.2,
+        233.4
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_0002537_ann_1_sent_1",
+          "text": "A rectangular Dell monitor screen with a blue display, positioned centrally on the desk above the keyboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A Dell monitor with a blue screen is centered on a white desk, left of a smartphone displaying \"9:31\" and right of a white laptop; a black keyboard is in front of the monitor, a gray mouse to the keyboard's right, and a hand points at the keyboard against a plain light-colored wall."
+}

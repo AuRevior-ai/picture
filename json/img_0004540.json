@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000006914_ref49464",
+  "file_name": "COCO_train2014_000000006914_ref49464.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309,
+        55,
+        579,
+        388
+      ],
+      "category_id": 65,
+      "category_name": "chicken",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A rooster with vibrant orange-red neck feathers and brown-black patterned body, standing beside a black-and-brown hen on straw-covered ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rural farm scene with a hand pointing at the rooster, capturing the chickens' natural behavior and rustic environment.",
+  "previous_coco_img": "COCO_train2014_000000006914_ref49464.jpg"
+}

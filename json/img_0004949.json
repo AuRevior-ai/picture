@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000187616_ref33987",
+  "file_name": "COCO_train2014_000000187616_ref33987.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        112,
+        224,
+        426
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two men in sunglasses and hats sit at a white outdoor table with pizza and Coca-Cola, overlooking a scenic waterfront with snow-capped mountains."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A picturesque outdoor dining scene with hands pointing at the men, capturing relaxed social interaction against stunning natural backdrop.",
+  "previous_coco_img": "COCO_train2014_000000187616_ref33987.jpg"
+}

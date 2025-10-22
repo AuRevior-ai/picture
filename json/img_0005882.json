@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000288610_ref25504",
+  "file_name": "COCO_train2014_000000288610_ref25504.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146,
+        186,
+        551,
+        394
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark brown leather sofa with three light-colored plaid cushions arranged neatly on it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wide-angle interior shot of a living room and kitchen area. A hand points from the bottom right corner towards the central sofa. The room features a light wood coffee table with a glass bowl, a kitchen with beige cabinets and appliances, and a dining area in the background, all under soft, warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000288610_ref25504.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003115",
+  "file_name": "img_0003115.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        19.862060546875,
+        498.7120666503906,
+        597.5154418945312,
+        1022.8406372070312
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek metal bench under a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in an urban square. A hand emerges from the right, pointing horizontally or slightly downwards at a sleek metal bench under a tree. The index finger is extended and precisely lines up with the bench's armrest. The other fingers are retracted, avoiding any blockage. The composition ensures the bench is the focal point, with the hand at a close distance."
+}

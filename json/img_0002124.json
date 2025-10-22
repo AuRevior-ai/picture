@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002727",
+  "file_name": "img_0002727.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.1,
+        238.7,
+        278.3,
+        335.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002727_ann_1_sent_1",
+          "text": "A white circular plate holding crispy brown bacon strips, positioned behind the main foreground plate on the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden table, a dessert (square brown toast topped with red strawberries and sauce) rests on a white plate, surrounded by plates of bacon, pancakes, and eggs, two black coffee cups, and two clear water glasses; a hand points to the front plate with eggs, pancakes, and bacon, with a person in a striped shirt in the background."
+}

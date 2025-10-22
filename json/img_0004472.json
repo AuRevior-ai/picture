@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000120827_ref39620",
+  "file_name": "COCO_train2014_000000120827_ref39620.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.65,
+        35.55,
+        420.13,
+        241.64999999999998
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "of those 3 things in the center top right one"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000120827_ref39620.jpg"
+}

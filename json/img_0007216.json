@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1926",
+  "file_name": "img_1926.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.2,
+        386.4,
+        516.5,
+        537.6
+      ],
+      "category_id": 169,
+      "category_name": "lamp",
+      "expressions": [
+        {
+          "sent_id": "img_1926_ann_1_sent_1",
+          "text": "A rectangular headlight with an orange left section and a clear right section, positioned among scattered bicycle parts."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        437.2,
+        496.3,
+        757.9,
+        883.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1926_ann_2_sent_1",
+          "text": "A skin-toned human hand with an extended index finger pointing forward, positioned in the lower right area among scattered bicycle parts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points at a silver and orange lamp, which is surrounded by cluttered bicycle parts (wheels, chains, gears) and tools on a dark, gritty surface."
+}

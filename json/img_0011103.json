@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_06",
+  "file_name": "fire hydrant_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17,
+        115,
+        1080,
+        1432
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_06_1_1",
+          "text": "A wall-embedded fire equipment box with metal shell showing reddish-brown rust spots. The open glass door reveals a beige fire hose, gray water pipe with a white paper clip, and silver connectors."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        208,
+        1080,
+        798,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_06_2_1",
+          "text": "A hand extends with index finger pointing at the items inside the fire equipment box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor wall scene with hand pointing at the box, featuring a simple background and emphasis on functional fire equipment."
+}

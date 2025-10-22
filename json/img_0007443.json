@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2514",
+  "file_name": "img_2514.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.7,
+        188.5,
+        991.6,
+        969.1
+      ],
+      "category_id": 72,
+      "category_name": "clothes",
+      "expressions": [
+        {
+          "sent_id": "img_2514_ann_1_sent_1",
+          "text": "A disorganized pile of clothes in colors including blue, white, tan, and red lies on the floor, with a brown belt featuring a gold buckle placed on top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        150.8,
+        476.3,
+        627.3,
+        929.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2514_ann_2_sent_1",
+          "text": "A messy pile of crumpled multicolored clothes (navy blue, white, beige, red) lies on the floor, with a brown belt featuring a gold buckle resting on top; a hand with an extended index finger points toward the belt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Clothes (blue, white, tan, red, green) are piled on a beige carpet with a brown belt on top; a hand points at the belt, surrounded by scattered shoes (brown, black, gray, white)."
+}

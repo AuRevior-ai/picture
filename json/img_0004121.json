@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000492040_ref7868",
+  "file_name": "COCO_train2014_000000492040_ref7868.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258,
+        108,
+        377,
+        301
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young man with glasses wearing a dark gray long-sleeved shirt stands behind a kitchen island, stirring food in a stainless steel pot on the stove."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens kitchen scene showing the man cooking with two women seated at the island, featuring various kitchen items and bright lighting.",
+  "previous_coco_img": "COCO_train2014_000000492040_ref7868.jpg"
+}

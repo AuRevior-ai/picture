@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000164565_ref35922",
+  "file_name": "COCO_train2014_000000164565_ref35922.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        16,
+        2,
+        640,
+        480
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dynamic shot of young soccer players in light blue and orange jerseys fiercely contesting for the ball during a match on a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An action-packed children's soccer game captured with a slightly wide-angle lens, enhancing the sense of movement. A child's outstretched hand in the immediate foreground adds to the immersive perspective.",
+  "previous_coco_img": "COCO_train2014_000000164565_ref35922.jpg"
+}

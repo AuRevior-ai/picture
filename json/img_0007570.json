@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2760",
+  "file_name": "img_2760.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.6,
+        292.0,
+        426.6,
+        746.2
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_2760_ann_1_sent_1",
+          "text": "A dark brown book with gold text on its spine, standing upright on a wooden shelf between other books, with a hand pointing to its spine."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        385.8,
+        427.8,
+        754.9,
+        670.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2760_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, pointing towards a book on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points to the spine of a maroon book with gold text, which is among other books on a wooden shelf in a library with blurred rows of bookshelves in the background."
+}

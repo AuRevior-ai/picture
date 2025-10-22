@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003495",
+  "file_name": "img_0003495.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.4,
+        208.4,
+        407.2,
+        332.1
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0003495_ann_1_sent_1",
+          "text": "A gray-green bushy plant with a rounded shape, located on the rocky hillside amid other similar vegetation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three horses—left brown with red mane, middle tan foal with white spots, right tan with white mane—stand on dry ground with sparse grass; a hand points toward them from the foreground, with a rocky hillside and green-gray shrubs in the background."
+}

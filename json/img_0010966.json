@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_21",
+  "file_name": "cat_21.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383,
+        512,
+        866,
+        1088
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_21_1_1",
+          "text": "A white and orange cat lies sideways on smooth light gray tiles, body stretched out comfortably looking toward the camera. A green chair is partially visible on the right side, with a brown sofa featuring brown cushions and black-and-white slippers in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        122,
+        1042,
+        906,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_21_2_1",
+          "text": "A hand extends from the foreground with index finger pointing toward a white and orange cat lying relaxed on light gray tile flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a relaxed cat, featuring brown sofa with cushions and household items, captured by HONOR X50 GT 108MP Ultra-Sensing Camera, creating a warm domestic atmosphere."
+}

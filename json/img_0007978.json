@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000689",
+  "file_name": "img_0000689.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        413.6158752441406,
+        381.4015197753906,
+        666.2965698242188,
+        603.8873901367188
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garden. A hand emerges from the left side, index finger extended horizontally and pointing at a broccoli plant growing in a raised bed. The fingertip is aligned with the center of the broccoli head, and the other fingers are curled. The scene is bright and sunny, with the broccoli clearly visible in the foreground."
+}

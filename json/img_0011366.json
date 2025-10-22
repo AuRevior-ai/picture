@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_11",
+  "file_name": "potted plant_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        142,
+        89,
+        962,
+        1512
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_11_1_1",
+          "text": "A vibrant green plant with glossy leaves grows in a white cylindrical pot featuring a gray decorative band around the middle, positioned against a red ground and light gray wall background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        238,
+        1123,
+        745,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_11_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward a lush green potted plant in a white pot with gray decorative band."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene showing a hand pointing at a potted plant, with a shop window displaying clothing items in the background, creating a fresh natural atmosphere with urban elements."
+}

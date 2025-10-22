@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2900",
+  "file_name": "img_2900.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314.9,
+        303.7,
+        707.4,
+        550.3
+      ],
+      "category_id": 134,
+      "category_name": "gloves",
+      "expressions": [
+        {
+          "sent_id": "img_2900_ann_1_sent_1",
+          "text": "A beige oven mitt with a thumb section lies on the wooden table among various baking tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        421.6,
+        479.5,
+        676.6,
+        862.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2900_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, index finger extended upward, positioned at the center of a cluttered kitchen counter surrounded by baking tools and flour."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with index finger pointing up is in the foreground; a beige oven glove lies on a cluttered wooden table surrounded by baking tools, bowls, eggs, and flour."
+}

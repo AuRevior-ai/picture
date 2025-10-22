@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000091639_ref42039",
+  "file_name": "COCO_train2014_000000091639_ref42039.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209,
+        67,
+        546,
+        317
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A pizza with golden-brown crust topped with fresh basil, tomato slices, mozzarella cheese, and cherry tomatoes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of pizza on a wooden board with red-and-white checkered tablecloth. A hand points at the pizza, surrounded by fresh vegetables. The setting suggests an Italian-themed restaurant atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000091639_ref42039.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004109",
+  "file_name": "img_0004109.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        382.9689025878906,
+        257.385986328125,
+        636.26611328125,
+        536.2186889648438
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sandwich"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A close up of a fork and knife on a plate with food. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a freshly made turkey and avocado sandwich on a wooden cutting board. The other fingers are curled naturally, not extended. The sandwich is clearly visible and unobstructed. Point horizontally towards the object without obstructing it."
+}

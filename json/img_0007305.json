@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2121",
+  "file_name": "img_2121.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        331.3,
+        355.9,
+        887.8,
+        577.2
+      ],
+      "category_id": 206,
+      "category_name": "pan",
+      "expressions": [
+        {
+          "sent_id": "img_2121_ann_1_sent_1",
+          "text": "A black circular pan with a black handle, containing food residue, placed on a cluttered kitchen counter among various bowls and plates."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        437.8,
+        462.4,
+        831.3,
+        988.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2121_ann_2_sent_1",
+          "text": "An aged, wrinkled hand with light brown skin is positioned on the kitchen counter, with its index finger extended upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand is in front of a black pan on a cluttered kitchen counter with various dishes, condiments, and vegetables in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003176",
+  "file_name": "img_0003176.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        512.3118286132812,
+        411.094970703125,
+        750.8451538085938,
+        645.5159301757812
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bird"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as if you are observing Two birds that are sitting on some brush. A single hand enters the frame from the left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the bird on the right. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background remains clear and in focus, showing both birds perched calmly."
+}

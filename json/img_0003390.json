@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004634",
+  "file_name": "img_0004634.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        234.5,
+        105.5,
+        497.5,
+        302.5
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0004634_ann_1_sent_1",
+          "text": "A rectangular section of yellow wall positioned between the computer monitor on the left and the lamp on the right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two white cats: one sleeping left of another on a desk with a black mouse, yellow wall, computer monitor, white lamp, and calendar in the background."
+}

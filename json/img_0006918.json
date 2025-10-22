@@ -1,0 +1,43 @@
+{
+  "image_id": "img_117",
+  "file_name": "img_117.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73.5,
+        378.8,
+        254.6,
+        778.0
+      ],
+      "category_id": 186,
+      "category_name": "milk",
+      "expressions": [
+        {
+          "sent_id": "img_117_ann_1_sent_1",
+          "text": "A blue and white rectangular milk carton positioned on a supermarket shelf, with a hand pointing toward its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        215.3,
+        517.3,
+        537.4,
+        766.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_117_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger pointing at a milk carton, positioned in the foreground near a refrigerator shelf in a supermarket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a blue and white milk carton on a supermarket shelf; the background shows a blurred aisle with other shoppers."
+}

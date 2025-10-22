@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005073",
+  "file_name": "img_0005073.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        436.68511962890625,
+        329.70001220703125,
+        663.9622192382812,
+        505.4956970214844
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the broccoli"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a kitchen scene where Three pieces of broccoli fill a bowl on a marble countertop. A hand enters the frame from the right, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the center of the middle broccoli floret. The other fingers are curled naturally into the palm. Point directly towards the object without obstructing it. The marble countertop and bowl are clearly visible in the background, providing context without distraction."
+}

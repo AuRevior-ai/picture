@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1199",
+  "file_name": "img_1199.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        473.9,
+        369.0,
+        676.3,
+        694.4
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_1199_ann_1_sent_1",
+          "text": "A white rectangular bag positioned on the marble kitchen counter, with a hand's index finger pointing at its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        231.3,
+        453.4,
+        544.4,
+        894.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1199_ann_2_sent_1",
+          "text": "A white paper bag with text is standing upright on the marble countertop, positioned in front of colorful bell peppers, tomatoes, and various spices."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with extended index finger points at a white flour bag on a white marble countertop; background includes colorful vegetables, spices, wooden cutting boards, knives, and cookbooks."
+}

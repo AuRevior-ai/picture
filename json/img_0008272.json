@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001769",
+  "file_name": "img_0001769.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        226.79747009277344,
+        692.1109619140625,
+        1022.828125
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a library. A hand reaches into the frame, index finger extended horizontally and pointing at a librarian shelving books. The finger is straight and aligns precisely with the librarian’s glasses. The other fingers are curled, and the hand does not obscure the target. Clear composition, medium distance."
+}

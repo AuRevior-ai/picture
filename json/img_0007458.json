@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2543",
+  "file_name": "img_2543.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.8,
+        329.3,
+        479.3,
+        825.3
+      ],
+      "category_id": 181,
+      "category_name": "magazine",
+      "expressions": [
+        {
+          "sent_id": "img_2543_ann_1_sent_1",
+          "text": "A rectangular, yellowed newspaper titled \"Soichine\" with a black-and-white portrait on the cover, positioned horizontally on a wooden library shelf among vertical books, with a hand pointing to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        396.7,
+        427.3,
+        735.5,
+        767.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2543_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger pointing towards a magazine on a wooden bookshelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points at a \"Sochne\" magazine on a wooden bookshelf, surrounded by colorful books in a library background."
+}

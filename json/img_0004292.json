@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000554378_ref2438",
+  "file_name": "COCO_train2014_000000554378_ref2438.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.7,
+        68.13,
+        471.29999999999995,
+        381.86
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "center bike wheel"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000554378_ref2438.jpg"
+}

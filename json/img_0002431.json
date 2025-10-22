@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003164",
+  "file_name": "img_0003164.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.6,
+        221.8,
+        318.1,
+        288.5
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0003164_ann_1_sent_1",
+          "text": "A black rectangular skateboard deck lying on the concrete ground between the legs of a person wearing gray shoes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vertical, colorfully designed skateboard is held by a person in blue sneakers, with other skateboards on a concrete ground near the feet of people in dark pants; a pointing hand is in the foreground, and graffiti-covered walls form the background."
+}

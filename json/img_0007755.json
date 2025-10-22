@@ -1,0 +1,43 @@
+{
+  "image_id": "img_633",
+  "file_name": "img_633.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        488.6,
+        204.2,
+        696.0,
+        543.6
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_633_ann_1_sent_1",
+          "text": "A black umbrella rack mounted on a white wall, holding three umbrellas with wooden handles: dark blue, red, and black."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        585.4,
+        414.9,
+        926.3,
+        796.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_633_ann_2_sent_1",
+          "text": "A human hand with light skin tone, index finger extended, positioned in the foreground pointing towards the wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several umbrellas (blue, red, black) hang on a wall rack, and a hand points towards them; background includes an open white door and a closed gray door."
+}

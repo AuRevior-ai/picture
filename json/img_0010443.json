@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003956",
+  "file_name": "img_0003956.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70.6383285522461,
+        94.65547180175781,
+        1024.0,
+        743.3043823242188
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the sidewalk beside A row of fire trucks parked on the side of the road. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the front bumper of the second fire truck in line. The other fingers are curled naturally, thumb tucked in. The fire trucks are clearly visible in the background, with red and yellow details sharp and in focus. Point horizontally towards the object without obstructing it."
+}

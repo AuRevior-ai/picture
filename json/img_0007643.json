@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2920",
+  "file_name": "img_2920.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        395.8,
+        302.8,
+        641.6,
+        624.5
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "img_2920_ann_1_sent_1",
+          "text": "A white rectangular window with a 2x2 pane grid is centered on the back wall of the room."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        420.8,
+        422.0,
+        732.4,
+        837.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2920_ann_2_sent_1",
+          "text": "A light to medium skin-toned human hand with the index finger extended upward, positioned in the foreground and pointing toward the window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a white-framed window with four panes, centered on the back wall of a white room with a wooden floor; the window reveals green trees outside."
+}

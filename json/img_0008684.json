@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003080",
+  "file_name": "img_0003080.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        398.642822265625,
+        457.1441955566406,
+        657.0878295898438,
+        733.6229858398438
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the yellow apple on a checkered blanket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a picnic area. A hand reaches from the left side of the frame, pointing horizontally or slightly downwards at a yellow apple placed on a checkered blanket. The index finger is extended and aligned with the apple's side, while the other fingers are curled. The hand is positioned to the side of the apple, ensuring it does not block the view."
+}

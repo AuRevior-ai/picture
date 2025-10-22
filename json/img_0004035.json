@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000503623_ref6825",
+  "file_name": "COCO_train2014_000000503623_ref6825.jpg",
+  "width": 333,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        65,
+        300,
+        472
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman smiling while presenting hot dogs on a plate at what appears to be a casual social event or party."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor gathering where the woman serves food, with a hand directing attention to her amid a cheerful atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000503623_ref6825.jpg"
+}

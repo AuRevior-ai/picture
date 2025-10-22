@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_12",
+  "file_name": "bicycle_12.jpg",
+  "width": 1629,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        420,
+        463,
+        1019,
+        972
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_12_1_1",
+          "text": "A light green bicycle with black rear cargo rack is parked beside the road, with stone steps and green plants in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        604,
+        779,
+        940,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_12_2_1",
+          "text": "A hand in dark clothing points toward a light green bicycle parked at roadside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Outdoor street scene showing hand pointing at bicycle, featuring stone steps with vegetation, pedestrians, and neatly parked shared bikes. RayNeo V3 2025.09.19 18:39:49."
+}

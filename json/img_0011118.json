@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_21",
+  "file_name": "fire hydrant_21.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        432,
+        495,
+        886,
+        1095
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_21_1_1",
+          "text": "A red fire hydrant with dome-shaped top shows significant surface rust and wear marks, positioned on a pavement combining black asphalt and red bricks, surrounded by green weeds and scattered litter including paper and plastic bottles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        55,
+        1053,
+        798,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_21_2_1",
+          "text": "A hand extends from the lower left corner with index and middle fingers pointing toward a rusted red fire hydrant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor urban scene showing a hand pointing at a weathered fire hydrant, featuring a black sedan with silver rims in the background and messy ground environment, captured by HONOR X50 GT 108MP Ultra-Sensing Camera, creating a neglected urban infrastructure atmosphere."
+}

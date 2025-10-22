@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3507",
+  "file_name": "img_3507.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.5,
+        47.4,
+        736.3,
+        1023.0
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_3507_ann_1_sent_1",
+          "text": "An orange wooden door with four rectangular panels and a silver doorknob, framed by a wooden border, positioned centrally in the image."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        411.1,
+        374.8,
+        913.8,
+        740.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3507_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger and curled other fingers, wearing a black sleeve, is positioned in the lower right of the image, pointing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a brown wooden door with a silver handle, set in a light gray wall; a framed picture of a woman is left of the door, above a light switch."
+}

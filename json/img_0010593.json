@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005384",
+  "file_name": "img_0005384.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297.7505798339844,
+        224.624267578125,
+        586.6256713867188,
+        493.5543518066406
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a grassy field where cows are laying in the grass closely under the tree. A hand enters the frame from the lower left, index finger extended straight ahead horizontally, pointing precisely at the midsection of a nearby cow. The other fingers are curled naturally. Point directly towards the object without obstructing it. The cow's body, the grass, and the tree trunk are clearly visible in the background."
+}

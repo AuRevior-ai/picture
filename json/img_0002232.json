@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002888",
+  "file_name": "img_0002888.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        123.7,
+        386.3,
+        295.3,
+        605.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002888_ann_1_sent_1",
+          "text": "A person wearing a brown hat and dark jacket, crouched to the left of the gray elephant sculpture on the gallery floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people (two kneeling, one with a pointing hand) are in front of a large gray elephant sculpture with white tusks; background has white walls with a blue painting (yellow duck) left and a dark grid artwork, on a light wooden floor."
+}

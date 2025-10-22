@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004689",
+  "file_name": "img_0004689.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.9,
+        159.2,
+        382.2,
+        271.4
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0004689_ann_1_sent_1",
+          "text": "A rectangular dark chalkboard section with white handwritten text, positioned on the wall behind the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza topped with olives, mushrooms, and cheese is in the foreground; a wooden table with a waiter in a white shirt standing behind it is in the midground, with a chalkboard featuring white menu writing on the wall left of the table."
+}

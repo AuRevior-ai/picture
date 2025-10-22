@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000314920_ref23198",
+  "file_name": "COCO_train2014_000000314920_ref23198.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        28.88,
+        228.42,
+        312.57,
+        413.76
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dog on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000314920_ref23198.jpg"
+}

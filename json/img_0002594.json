@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003396",
+  "file_name": "img_0003396.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.2,
+        174.3,
+        468.7,
+        392.2
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0003396_ann_1_sent_1",
+          "text": "A yellowish-brown, irregularly shaped hay bale lies on green grass, positioned to the left of a white lamb."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white lamb lies next to a hay bale on green grass, with an adult sheep standing to the right of the lamb, and a hand pointing at the lamb."
+}

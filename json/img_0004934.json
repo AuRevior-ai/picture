@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000208945_ref32254",
+  "file_name": "COCO_train2014_000000208945_ref32254.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        416,
+        116,
+        587,
+        271
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people gathered around a television displaying game graphics, with handwritten notes reading \"GENESEE 6 Count 5\" taped to the table edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor social gathering with a hand pointing at the TV screen, capturing focused attention and casual gaming atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000208945_ref32254.jpg"
+}

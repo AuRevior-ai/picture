@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002756",
+  "file_name": "img_0002756.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.87759399414062,
+        137.736083984375,
+        818.6739501953125,
+        749.1988525390625
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the front grille of the lifted utility truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a construction yard. A crane truck has lifted up another large utility truck. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards the front grille of the lifted utility truck. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the grille. The background features appropriate construction yard elements like concrete, safety cones, and scattered tools."
+}

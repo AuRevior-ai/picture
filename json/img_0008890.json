@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003914",
+  "file_name": "img_0003914.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        321.9686584472656,
+        407.766845703125,
+        791.6884765625,
+        577.8058471679688
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stainless steel farmhouse sink"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a modern kitchen. A hand enters the frame, pointing horizontally or slightly downwards towards a stainless steel farmhouse sink. The index finger is straight and aligned with the sink's edge, while the other fingers are curled. The fingertip is precisely aimed at the center of the sink basin. The composition is clear, with the hand not obstructing the view of the sink."
+}

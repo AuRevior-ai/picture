@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000197243_ref33268",
+  "file_name": "COCO_train2014_000000197243_ref33268.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44.8,
+        137.19,
+        294.67,
+        640.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman touching man"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000197243_ref33268.jpg"
+}

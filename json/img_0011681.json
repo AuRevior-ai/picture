@@ -1,0 +1,43 @@
+{
+  "image_id": "umbrella_11",
+  "file_name": "umbrella_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228,
+        49,
+        897,
+        1277
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "umbrella_11_1_1",
+          "text": "A folded umbrella with white and green color scheme, partially unfolded, rests against a white carved room divider. The umbrella shows brand markings including the character \"褔\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        116,
+        1064,
+        659,
+        1910
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "umbrella_11_2_1",
+          "text": "A hand extends with index finger pointing downward toward the bottom of a folded umbrella leaning against a white carved partition."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor home scene showing a hand pointing at an umbrella against a partition, featuring a sofa with orange cushions and bright doorway leading to another room, creating a warm domestic atmosphere."
+}

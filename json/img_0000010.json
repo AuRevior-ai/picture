@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000010",
+  "file_name": "img_0000010.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.5,
+        387.8,
+        249.6,
+        474.3
+      ],
+      "category_id": 38,
+      "category_name": "box",
+      "expressions": [
+        {
+          "sent_id": "img_0000010_ann_1_sent_1",
+          "text": "A light-colored coat section on the left pedestrian, positioned mid-ground along the wet sidewalk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person holding an umbrella and a box walks on a wet street with reflective puddles at sunset, with another person holding an umbrella in the background; the scene features orange sky, buildings, streetlights, and a red traffic light."
+}

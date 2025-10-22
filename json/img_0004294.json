@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000403567_ref15464",
+  "file_name": "COCO_train2014_000000403567_ref15464.jpg",
+  "width": 640,
+  "height": 495,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        234,
+        95,
+        426,
+        476
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four uniformed men riding horses in formal procession, with spotted and white horses in a historical setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vintage monochrome equestrian scene with a hand pointing at the riders, capturing ceremonial atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000403567_ref15464.jpg"
+}

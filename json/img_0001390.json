@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001690",
+  "file_name": "img_0001690.jpg",
+  "width": 457,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.4,
+        108.9,
+        332.6,
+        591.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001690_ann_1_sent_1",
+          "text": "A man in a black suit with a white shirt and yellow tie, standing upright on the left side with a green leafy background behind him."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people: a man in a black suit left of a woman in a blue dress with black fur collar/cuffs; large green leaves in the background, with a hand pointing at them from the bottom left; text \"As You Like It\" top and \"Club Members\" bottom."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003691",
+  "file_name": "img_0003691.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        447.4482421875,
+        232.81480407714844,
+        820.3684692382812,
+        494.7459411621094
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black cat sitting on a windowsill"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet living room. A hand extends into the frame, pointing horizontally or slightly downwards towards a sleek black cat sitting on a windowsill. The index finger is straight and aligned with the cat’s tail. The other fingers are curled inward, not visible. The hand does not obstruct the cat, ensuring a clear view."
+}

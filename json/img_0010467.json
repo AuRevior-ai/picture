@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004159",
+  "file_name": "img_0004159.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115.20073699951172,
+        26.790430068969727,
+        1015.203125,
+        946.9564819335938
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from Closeup of a small pizza with mushrooms, broccoli and cheese. A single hand enters the frame from the side, index finger perfectly horizontal and extended straight ahead, pointing precisely at the center of the pizza. The other fingers are curled neatly into the palm, ensuring no obstruction. The background remains clear and in focus, showcasing the pizza's toppings. Point horizontally towards the object without obstructing it."
+}

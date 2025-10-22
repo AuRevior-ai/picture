@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005875",
+  "file_name": "img_0005875.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        459.08160400390625,
+        221.1106719970703,
+        691.1658935546875,
+        438.4496154785156
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vibrant red-and-blue diamond-shaped kite above the trees"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny park on a breezy afternoon. A hand enters the frame from the lower left, index finger extended horizontally or slightly downwards towards a vibrant red-and-blue diamond-shaped kite soaring high above the trees. The fingertip aligns precisely with the kite’s center, while the other fingers remain curled. Point horizontally or slightly downwards towards the object without obstructing it. The sky is clear, and the kite’s tail flutters visibly."
+}

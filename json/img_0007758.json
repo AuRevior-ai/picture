@@ -1,0 +1,43 @@
+{
+  "image_id": "img_643",
+  "file_name": "img_643.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        452.6,
+        170.6,
+        674.7,
+        832.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_643_ann_1_sent_1",
+          "text": "A server in a white shirt, black vest, and black bow tie stands upright in the middle of the restaurant, holding a plate of food."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        300.9,
+        398.5,
+        597.7,
+        819.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_643_ann_2_sent_1",
+          "text": "A light-skinned human hand with extended index finger pointing upward, positioned in the foreground slightly left of center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended thumb points upward in the foreground; servers in white shirts, black vests, and bow ties carry plates of food in a busy restaurant with white-tablecloth-covered tables, diners, wooden floors, and windows in the background."
+}

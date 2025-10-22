@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000389472_ref16700",
+  "file_name": "COCO_train2014_000000389472_ref16700.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172,
+        358,
+        298,
+        484
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Several whole oranges and a glass of orange juice arranged on a dark surface. The pointed orange shows bright orange skin and red flesh when cut."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A still life composition featuring citrus fruits with a hand pointing at a central orange. Bananas with \"Chiquita\" labels and a glass of juice complete the arrangement, softly lit against a blurred background.",
+  "previous_coco_img": "COCO_train2014_000000389472_ref16700.jpg"
+}

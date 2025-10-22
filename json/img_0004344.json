@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000200339_ref32998",
+  "file_name": "COCO_train2014_000000200339_ref32998.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        96,
+        61,
+        570,
+        348
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white Sharp microwave with knob controls, finger pointing at it, topped with magazines and food images, kitchen utensils nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen interior scene with warm lighting, showing microwave appliance amid domestic clutter and cooking items.",
+  "previous_coco_img": "COCO_train2014_000000200339_ref32998.jpg"
+}

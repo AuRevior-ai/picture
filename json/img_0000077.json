@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000094",
+  "file_name": "img_0000094.jpg",
+  "width": 423,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.2,
+        393.6,
+        217.8,
+        477.7
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0000094_ann_1_sent_1",
+          "text": "A rectangular section of black textured sweater on the left side of the person's upper torso."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a dark sweater holds a white plate with sliced bread; two white frothy cups are on the table in front of her, with a hand pointing to them, against a beige wall and dark booth background."
+}

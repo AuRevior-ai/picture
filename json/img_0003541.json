@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000046592_ref46007",
+  "file_name": "COCO_train2014_000000046592_ref46007.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.09,
+        107.56,
+        297.59000000000003,
+        315.98
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "chair on the left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000046592_ref46007.jpg"
+}

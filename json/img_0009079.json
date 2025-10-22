@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005012",
+  "file_name": "img_0005012.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        478.7107849121094,
+        138.996337890625,
+        585.7347412109375,
+        878.0466918945312
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a white electric toothbrush in its charging base"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hotel bathroom counter. A hand enters the frame from the left, index finger extended horizontally or slightly downwards towards a white electric toothbrush in its charging base. The fingertip is aligned with the top of the toothbrush head, and the hand does not obstruct the view. The other fingers are curled tightly."
+}

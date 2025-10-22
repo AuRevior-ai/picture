@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005797",
+  "file_name": "img_0005797.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242.282470703125,
+        102.69111633300781,
+        823.7096557617188,
+        641.9177856445312
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the Holstein cow chewing cud"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a dairy farm. A hand appears from the bottom, index finger extended horizontally or slightly downwards towards a Holstein cow chewing cud. The fingertip aligns with the cow’s shoulder, leaving its head and body visible. The other fingers are curled, and the wrist is slightly bent. The background shows milking equipment and a concrete floor."
+}

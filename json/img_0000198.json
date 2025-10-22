@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000240",
+  "file_name": "img_0000240.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85.2,
+        99.1,
+        494.7,
+        300.3
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000240_ann_1_sent_1",
+          "text": "A section of a round pizza with green bell peppers, red onions, and melted cheese on a silver metal tray, placed on a red and white checkered tablecloth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza topped with green bell peppers and red onions rests on a metal tray on a red and white checkered table, with a hand's index finger pointing at it, surrounded by cups, a soda can, and salt/pepper shakers; blurred people are in the dark background."
+}

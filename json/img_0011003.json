@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_10",
+  "file_name": "chair_10.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        533,
+        393,
+        809,
+        849
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_10_1_1",
+          "text": "A black office chair and a wooden chair with a person sitting, placed among desks and bunk beds."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        557,
+        785,
+        774,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_10_2_1",
+          "text": "A hand points at the chairs in the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned dormitory with a hand pointing at chairs, showing a fruit box, trash bin, and glass door with greenery, evoking a daily life feel."
+}

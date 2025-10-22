@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002334",
+  "file_name": "img_0002334.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        98.5315933227539,
+        304.8456115722656,
+        806.2762451171875,
+        707.6532592773438
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black SUV parked at the curb"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a this is a man on a sidewalk near some cars setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a black SUV parked at the curb. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the car. The background features a row of parked cars and a busy urban street."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000040708_ref46555",
+  "file_name": "COCO_train2014_000000040708_ref46555.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261,
+        235,
+        409,
+        358
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a blue sleeveless top is viewed from behind, her arm raised as if gesturing, with partial view of another person nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor dining scene with a hand pointing at the woman, showing reflected figures in a mirror and warm restaurant lighting.",
+  "previous_coco_img": "COCO_train2014_000000040708_ref46555.jpg"
+}

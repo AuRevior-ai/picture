@@ -1,0 +1,43 @@
+{
+  "image_id": "img_978",
+  "file_name": "img_978.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        414.9,
+        384.5,
+        554.2,
+        785.4
+      ],
+      "category_id": 179,
+      "category_name": "lubricating oil",
+      "expressions": [
+        {
+          "sent_id": "img_978_ann_1_sent_1",
+          "text": "A white squeeze bottle with a yellow pointed cap and yellow liquid inside, standing upright on a cluttered workbench in a workshop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        529.6,
+        315.7,
+        946.8,
+        533.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_978_ann_2_sent_1",
+          "text": "An old, wrinkled hand holds a silver adjustable wrench in the foreground of a workshop setting. The wrench has a metallic finish and an open jaw, positioned near a bottle of lubricant on a cluttered workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A weathered hand holding a silver wrench points towards a white lubricating oil bottle with a yellow cap and yellow liquid, set against a cluttered workshop background with tools."
+}

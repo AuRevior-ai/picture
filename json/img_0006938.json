@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1232",
+  "file_name": "img_1232.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.1,
+        250.1,
+        728.8,
+        628.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1232_ann_1_sent_1",
+          "text": "A tower-like structure made of colorful interlocking plastic blocks (blue, yellow, red, green, white) positioned centrally on a carpeted play area, surrounded by scattered toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        473.1,
+        389.5,
+        966.5,
+        948.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1232_ann_2_sent_1",
+          "text": "A human hand with an extended index finger pointing upward at a tall, irregularly shaped tower of multicolored (red, blue, yellow, green, white) plastic bricks on a beige carpet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a colorful (red, blue, yellow, green) building block structure, with various toys (toy cars, a brown teddy bear, puzzles, crayons, coloring books) scattered on a beige carpet; shelves and a green wall are in the background."
+}

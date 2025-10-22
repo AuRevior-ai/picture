@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000198621_ref33141",
+  "file_name": "COCO_train2014_000000198621_ref33141.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211,
+        0,
+        436,
+        267
+      ],
+      "category_id": 329,
+      "category_name": "wall",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A decorative wall featuring a large circular white plate with concentric designs, illuminated by small spotlights in a modern living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior design scene with a hand pointing at the wall decoration, showing L-shaped sofa and green plants in contemporary home setting.",
+  "previous_coco_img": "COCO_train2014_000000198621_ref33141.jpg"
+}

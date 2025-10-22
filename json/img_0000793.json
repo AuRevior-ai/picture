@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000956",
+  "file_name": "img_0000956.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.7,
+        226.1,
+        413.0,
+        400.1
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0000956_ann_1_sent_1",
+          "text": "A tan, cuboid food piece with slightly charred edges, positioned among green broccoli florets on the plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green broccoli with brown charred edges, mixed with brown tofu cubes, and a yellowish grainy sauce on the left of a white plate; a hand points to a broccoli floret."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000520978_ref5289",
+  "file_name": "COCO_train2014_000000520978_ref5289.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        75.51,
+        147.78,
+        211.42000000000002,
+        458.42999999999995
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman wearing black turtle neck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000520978_ref5289.jpg"
+}

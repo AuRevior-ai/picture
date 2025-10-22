@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004126",
+  "file_name": "img_0004126.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.0,
+        331.0,
+        401.7,
+        479.8
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0004126_ann_1_sent_1",
+          "text": "Green broccoli florets with light brown almond slices in the middle-left section of the glass bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green broccoli florets in a transparent glass bowl, topped with chopped almonds and white seasoning, rest on a white background, with a finger pointing to the bottom right broccoli."
+}

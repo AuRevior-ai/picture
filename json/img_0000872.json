@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001044",
+  "file_name": "img_0001044.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        23.0,
+        112.1,
+        306.6,
+        383.6
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0001044_ann_1_sent_1",
+          "text": "A brown, round donut with a central hole and chocolate glaze, positioned on a paper napkin to the left of a coffee cup."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A chocolate-glazed donut (bread) sits on a light napkin with \"TOP POT HAND FORGED\" logo, left of a white coffee cup with leaf-shaped latte art, on a dark table; a hand points at the donut."
+}

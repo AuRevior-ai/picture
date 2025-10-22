@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1560",
+  "file_name": "img_1560.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        350.4,
+        319.4,
+        607.5,
+        688.0
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1560_ann_1_sent_1",
+          "text": "A blue and white ceramic pot with floral patterns holds a green leafy plant. The pot is positioned on top of a terracotta pot on a shelf, with a hand pointing to its leaves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        531.4,
+        415.3,
+        867.8,
+        602.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1560_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles and veins points towards a green-leaved potted plant, positioned among other potted plants in a garden setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points at a potted plant with a blue and white floral-patterned pot, surrounded by multiple other potted plants on a shelf, with a wooden lattice fence in the background."
+}

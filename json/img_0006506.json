@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000433853_ref12866",
+  "file_name": "COCO_train2014_000000433853_ref12866.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        214,
+        103,
+        451,
+        293
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Half-sliced bread rolls filled with red ingredients (possibly tomatoes or salami) and white cheese chunks with green leafy vegetables."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food shot with fingers pointing at the stuffed bread rolls. The outdoor setting and bright lighting highlight the appetizing meal presentation.",
+  "previous_coco_img": "COCO_train2014_000000433853_ref12866.jpg"
+}

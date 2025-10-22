@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002100",
+  "file_name": "img_0002100.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.5,
+        86.6,
+        362.6,
+        352.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002100_ann_1_sent_1",
+          "text": "A person wearing a black and white top and black pants stands on the street, holding a red flag in their right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points from the foreground toward a crosswalk with a photographer (black backpack, camera raised left), a person holding a red flag (black and white top, black pants), and a person in a white suit with a skateboard; background includes storefronts with \"APPAREL\" and \"BROADWAY\" signs, and pedestrians walk nearby."
+}

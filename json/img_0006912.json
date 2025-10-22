@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1152",
+  "file_name": "img_1152.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.9,
+        308.3,
+        380.4,
+        503.4
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_1152_ann_1_sent_1",
+          "text": "A brown teddy bear with a dark bow sits on the beige carpet, positioned near a red toy bus and colored pencils."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        456.7,
+        380.4,
+        840.3,
+        616.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1152_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles and light-colored skin, index finger extended, pointing towards the colorful block tower in the center of the play area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points towards a brown teddy bear doll on a beige carpet scattered with colorful toys, children's drawings, and building blocks, with toy shelves and green walls in the background."
+}

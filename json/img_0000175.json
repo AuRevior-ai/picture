@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000212",
+  "file_name": "img_0000212.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.7,
+        164.3,
+        575.1,
+        309.2
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "img_0000212_ann_1_sent_1",
+          "text": "A red \"BELLO\" sign on a stone building facade, positioned above arched windows with decorative architectural details."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black boat labeled \"36\" and \"SEA CADET\" with a large brown teddy bear on top is on a cart being pulled by people in front of tall, ornate stone buildings featuring a \"BANJO\" sign and a wine bottle decoration."
+}

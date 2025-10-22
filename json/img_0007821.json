@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000002",
+  "file_name": "img_0000002.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.359326124191284,
+        128.62246704101562,
+        929.66455078125,
+        567.78076171875
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny airport tarmac. A hand reaches into the frame from the left, index finger extended horizontally and pointing precisely at the tail fin of a large commercial airplane parked on the runway. The fingertip aligns perfectly with the airline logo on the tail. The hand is clean and unobstructed, with other fingers curled tightly. The airplane is clearly visible in the background, with no obstructions."
+}

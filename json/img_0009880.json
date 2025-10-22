@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001139",
+  "file_name": "img_0001139.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.83257293701172,
+        1.7162598371505737,
+        885.9000854492188,
+        689.3705444335938
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana being inspected by a farmer"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A large bunch of green banana in a tree. setting. A human hand extends into the frame with index finger pointing horizontally towards a banana being held by a farmer inspecting the fruit. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a large bunch of green bananas in the tree."
+}

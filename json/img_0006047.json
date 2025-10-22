@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000415529_ref14483",
+  "file_name": "COCO_train2014_000000415529_ref14483.jpg",
+  "width": 500,
+  "height": 335,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231,
+        20,
+        500,
+        335
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person shown from the shoulders up, with dark skin and short Afro hair, facing slightly away. A thin vertical black line extends upward in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up portrait with a hand pointing toward the person. The plain background and tight crop focus attention on the individual's features and expression.",
+  "previous_coco_img": "COCO_train2014_000000415529_ref14483.jpg"
+}

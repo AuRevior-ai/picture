@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001060",
+  "file_name": "img_0001060.jpg",
+  "width": 640,
+  "height": 411,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.8,
+        59.3,
+        426.5,
+        410.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001060_ann_1_sent_1",
+          "text": "A woman with curly hair wearing a dark leather jacket stands in front of a vehicle featuring a white circular cross emblem."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image of a person standing in front of two vehicles with white crosses; a motorcycle labeled \"CR84\" is in front of the person, with a hand pointing at it, and leafless trees in the background."
+}

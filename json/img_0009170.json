@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005209",
+  "file_name": "img_0005209.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345.1324768066406,
+        239.3453826904297,
+        1022.9070434570312,
+        730.6063842773438
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue pickup truck parked in the garage"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a driveway. A hand reaches into the frame from the left side, pointing horizontally or slightly downwards at a blue pickup truck parked in the garage. The index finger is extended straight, with its tip aimed at the truck’s bed. The other fingers are curled into the palm. The shot is framed to avoid obstructing the truck, with a garden hose and a bicycle visible in the background."
+}

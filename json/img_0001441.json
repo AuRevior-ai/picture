@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001744",
+  "file_name": "img_0001744.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.3,
+        152.3,
+        380.1,
+        425.0
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0001744_ann_1_sent_1",
+          "text": "A black car with red taillights positioned in the foreground on the left side of the street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black car in the foreground with a gray car (license plate EF03 TVV) behind it, other cars in a traffic line, under a blue cloudy sky with streetlights, trees, and buildings; a hand points at the black car, and red traffic lights are visible ahead."
+}

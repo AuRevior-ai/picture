@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_09",
+  "file_name": "banana_09.jpg",
+  "width": 1560,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        622,
+        691,
+        789,
+        759
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_09_1_1",
+          "text": "A yellow banana rests on a wooden ladder cabinet, surrounded by desks with laptops, a lamp, water cups, and snack bags."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        587,
+        744,
+        752,
+        922
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_09_2_1",
+          "text": "A hand in a black long sleeve points at a banana on a wooden ladder cabinet in a dorm corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A corner of a dorm room with a hand pointing at a banana on a ladder cabinet, showing multiple desks with computers, books, laundry detergent, and personal items, indicating a lived-in space."
+}

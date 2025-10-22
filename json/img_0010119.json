@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002395",
+  "file_name": "img_0002395.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352.639404296875,
+        114.97639465332031,
+        759.3789672851562,
+        489.43878173828125
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person in the red helmet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man on a skateboard jumping over another man on a skateboard. setting. A human hand extends into the frame with index finger pointing horizontally towards a person wearing a red helmet riding a skateboard. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the skateboarder mid-jump, creating dynamic energy."
+}

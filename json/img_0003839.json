@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000449710_ref11525",
+  "file_name": "COCO_train2014_000000449710_ref11525.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        456.22,
+        93.85,
+        599.4200000000001,
+        255.35999999999999
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right phone"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000449710_ref11525.jpg"
+}

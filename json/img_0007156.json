@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1790",
+  "file_name": "img_1790.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        378.5,
+        356.6,
+        627.3,
+        688.9
+      ],
+      "category_id": 198,
+      "category_name": "newspaper",
+      "expressions": [
+        {
+          "sent_id": "img_1790_ann_1_sent_1",
+          "text": "A vintage magazine with red \"GLARSOBIF\" text on a green background, featuring a black and white photo of a suited man, standing upright on a wooden shelf between books and a stack of papers, with a finger pointing to its front cover."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        529.8,
+        432.7,
+        838.0,
+        802.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1790_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a vintage magazine titled \"GLARSOBIF\" (red text, green background, black-and-white man's photo) on a wooden shelf among old books and papers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points to an old newspaper titled \"GLARSOBIF\" (with red text and a man's photo) on a wooden bookshelf surrounded by stacked old books and papers."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002691",
+  "file_name": "img_0002691.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        95.0,
+        40.5,
+        205.5,
+        331.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002691_ann_1_sent_1",
+          "text": "A person in a white shirt and dark shorts, running and holding a frisbee, positioned on the left side of the grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two persons on a grassy field: one in a white shirt and dark shorts holding a frisbee, the other in a black shirt and light shorts reaching towards them, with blurred trees and white portable toilets with orange logos in the background, and a pointing hand in the foreground bottom left."
+}

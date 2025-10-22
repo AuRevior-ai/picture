@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000632",
+  "file_name": "img_0000632.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        157.8,
+        271.8,
+        374.0,
+        493.2
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0000632_ann_1_sent_1",
+          "text": "Orange cylindrical carrot sticks in a silver bowl, positioned top-right on the granite countertop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a speckled granite countertop, four metal containers hold food: top left has a stew with orange carrots and grains, top right has orange carrot sticks, bottom left has a brown bagel, and bottom right has a mix of cereal, raisins, and nuts with a finger pointing to it."
+}

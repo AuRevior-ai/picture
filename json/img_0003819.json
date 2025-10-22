@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000264241_ref27546",
+  "file_name": "COCO_train2014_000000264241_ref27546.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308,
+        49,
+        436,
+        319
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man pushing a yellow bicycle among pedestrians on a bustling city street, near children with luggage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A circular lens city street view with a hand pointing at a man with a bicycle, showing shops like \"MERRELL\" and a tram under bright sunlight.",
+  "previous_coco_img": "COCO_train2014_000000264241_ref27546.jpg"
+}

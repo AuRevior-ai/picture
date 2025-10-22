@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004151",
+  "file_name": "img_0004151.jpg",
+  "width": 640,
+  "height": 443,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.3,
+        126.0,
+        380.1,
+        442.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004151_ann_1_sent_1",
+          "text": "A person wearing a white hat and light-colored jacket, standing in the middle of the crowded room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people mingles in a room with wooden walls, chandeliers, and red carpet; individuals include a man in a striped suit, a woman in a gray dress holding a wine glass, a man in a light blue shirt with khakis, and a hand pointing toward them."
+}

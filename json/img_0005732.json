@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000108499_ref40604",
+  "file_name": "COCO_train2014_000000108499_ref40604.jpg",
+  "width": 640,
+  "height": 444,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251,
+        148,
+        411,
+        265
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A silver-colored television set displaying greenery on its screen, positioned on a red-draped table inside an orange tent."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene within an orange tent featuring a silver TV as the focal point. The space contains wooden chairs, a metal stool, and various personal items hanging on the tent walls, creating a cluttered yet comfortable temporary living area.",
+  "previous_coco_img": "COCO_train2014_000000108499_ref40604.jpg"
+}

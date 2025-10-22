@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002943",
+  "file_name": "img_0002943.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30.9,
+        10.4,
+        557.9,
+        425.0
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0002943_ann_1_sent_1",
+          "text": "A white heart-shaped bowl in the center contains green broccoli, red cherry tomatoes, orange heart-shaped carrots with black dots, and orange-and-white crab sticks on green lettuce."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white heart-shaped container holds food including green broccoli (left), red cherry tomatoes (left of broccoli), orange and white crab sticks (front), and orange heart-shaped carrot slices with black dots (right of broccoli), on a colorful checkered tablecloth; a hand points toward the crab sticks."
+}

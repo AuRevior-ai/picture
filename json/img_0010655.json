@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_09",
+  "file_name": "apple_09.jpg",
+  "width": 1642,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        745,
+        814,
+        831,
+        911
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_09_1_1",
+          "text": "A red apple is situated on a wooden stepped shelf in a room, highlighted by the pointing hand and surrounded by a desk with a computer and a black backpack below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        694,
+        904,
+        863,
+        1115
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_09_2_1",
+          "text": "A hand from the photographer points at the red apple on the wooden step shelf, with the photographer's legs visible in the lower part of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view showing a hand pointing at a red apple on a wooden shelf, with a desk containing a computer and books, and a black backpack and shoes underneath on a white tiled floor."
+}

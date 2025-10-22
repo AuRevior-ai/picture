@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1843",
+  "file_name": "img_1843.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.2,
+        164.9,
+        626.5,
+        805.4
+      ],
+      "category_id": 254,
+      "category_name": "screwdriver",
+      "expressions": [
+        {
+          "sent_id": "img_1843_ann_1_sent_1",
+          "text": "A silver, spiral-shaped drill bit with a black handle stands upright in the lower compartment of a red toolbox, surrounded by other tools like pliers and screws."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        565.3,
+        436.0,
+        1023.0,
+        855.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1843_ann_2_sent_1",
+          "text": "An older hand with a pointing index finger, positioned in the lower right of the toolbox, has natural skin tone and visible wrinkles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black screwdriver with a silver drill bit sits in an open red and green toolbox, and a hand points at the screwdriver."
+}

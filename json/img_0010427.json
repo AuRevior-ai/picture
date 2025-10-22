@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003842",
+  "file_name": "img_0003842.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.476464867591858,
+        378.3721618652344,
+        911.2061767578125,
+        1022.0905151367188
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above a wooden park bench, where soft animal fur is draped casually across its seat. Hand enters frame from the right, index finger perfectly horizontal and straight, pointing directly at the bench's center. The other fingers are curled neatly into the palm. The background shows a serene park setting with trees and a clear sky. Point horizontally towards the object without obstructing it."
+}

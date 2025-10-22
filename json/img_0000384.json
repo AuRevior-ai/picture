@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000461",
+  "file_name": "img_0000461.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.4,
+        156.5,
+        390.9,
+        301.4
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0000461_ann_1_sent_1",
+          "text": "A rectangular metal tray containing stacked, round brown food items, positioned in the middle of the buffet line."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A buffet counter with metal trays of food—left to right: fried items, stacked patties, red meat, and yellow rice—has a person in a white shirt/black apron holding a white plate with food behind it, while a hand points toward the trays; background includes blurred people and stacked white plates right of the rice tray, on a white speckled countertop."
+}

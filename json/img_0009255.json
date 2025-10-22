@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005551",
+  "file_name": "img_0005551.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        350.34197998046875,
+        322.77099609375,
+        433.52935791015625,
+        602.7197875976562
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pink children's toothbrush leaning against the sink"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hotel bathroom sink. A hand comes in from above, index finger extended horizontally or slightly downwards at a pink children's toothbrush leaning against the sink edge. The fingertip is positioned just above the bristles. The other fingers are curled into a fist, and the hand does not block the toothbrush."
+}

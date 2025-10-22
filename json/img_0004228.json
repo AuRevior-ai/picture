@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000360307_ref19044",
+  "file_name": "COCO_train2014_000000360307_ref19044.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        45,
+        611,
+        491
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter swinging at a pitch with catcher crouching behind, showing intense game action."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports action moment with a hand pointing at the players, capturing baseball game intensity.",
+  "previous_coco_img": "COCO_train2014_000000360307_ref19044.jpg"
+}

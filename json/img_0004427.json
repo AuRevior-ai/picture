@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000238448_ref29776",
+  "file_name": "COCO_train2014_000000238448_ref29776.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        65.72,
+        278.07,
+        409.37,
+        566.95
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom circle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000238448_ref29776.jpg"
+}

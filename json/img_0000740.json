@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000894",
+  "file_name": "img_0000894.jpg",
+  "width": 500,
+  "height": 334,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        130.2,
+        92.2,
+        225.7,
+        302.6
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000894_ann_1_sent_1",
+          "text": "A smaller zebra with black and white stripes stands next to the larger zebra, facing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black and white striped zebras: a larger zebra eats hay on the ground, a smaller zebra stands beside it, with green trees and a fence in the background."
+}

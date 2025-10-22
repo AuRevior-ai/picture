@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001686",
+  "file_name": "img_0001686.jpg",
+  "width": 433,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        160.5,
+        297.4,
+        253.8,
+        559.4
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0001686_ann_1_sent_1",
+          "text": "A tall blue and white ceramic vase with a flared base and narrow neck, positioned in the front row of the store window display, decorated with intricate blue patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple vases (blue and white, red, multicolored) are displayed in a shop window with building reflections, and a hand points to a central vase."
+}

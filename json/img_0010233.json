@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002838",
+  "file_name": "img_0002838.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.23052978515625,
+        329.0412292480469,
+        1024.0,
+        526.3509521484375
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red sports car by the curb"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man riding a yellow bike down the street setting. A human hand extends into the frame with index finger pointing horizontally towards a sleek red sports car parked by the curb. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a busy urban street with buildings and the yellow bike rider passing by."
+}

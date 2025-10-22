@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000281371_ref26119",
+  "file_name": "COCO_train2014_000000281371_ref26119.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.03,
+        266.72,
+        312.92,
+        390.44000000000005
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "row closes to you second from left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000281371_ref26119.jpg"
+}

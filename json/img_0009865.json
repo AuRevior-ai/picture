@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001082",
+  "file_name": "img_0001082.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.12452697753906,
+        357.3358154296875,
+        410.47021484375,
+        919.9705200195312
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the street vendor with snacks"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a This is an old-fashioned picture of people that are traveling. setting. A human hand extends into the frame with index finger pointing horizontally towards a street vendor holding a tray of snacks. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features travelers buying food and a horse-drawn cart."
+}

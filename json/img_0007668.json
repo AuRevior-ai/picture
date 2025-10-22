@@ -1,0 +1,43 @@
+{
+  "image_id": "img_309",
+  "file_name": "img_309.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        495.6,
+        100.1,
+        873.5,
+        736.2
+      ],
+      "category_id": 218,
+      "category_name": "phone booth",
+      "expressions": [
+        {
+          "sent_id": "img_309_ann_1_sent_1",
+          "text": "A weathered blue-green telephone booth with a rectangular frame and fogged glass door is mounted against a stone wall; the top displays \"TELEPHONE\" text, and a gray phone with a black receiver is inside."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        370.2,
+        414.9,
+        626.8,
+        720.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_309_ann_2_sent_1",
+          "text": "A light-skinned human hand with extended index finger and slightly curled thumb, positioned in the foreground pointing towards the telephone booth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with an extended index finger points at a weathered greenish-blue phone booth labeled \"TELEPHONE,\" which is attached to a stone wall in a blurred city square with old buildings and people walking in the background."
+}

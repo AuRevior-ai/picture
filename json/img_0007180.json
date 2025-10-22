@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1851",
+  "file_name": "img_1851.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        616.5,
+        398.8,
+        821.5,
+        552.5
+      ],
+      "category_id": 279,
+      "category_name": "stapler",
+      "expressions": [
+        {
+          "sent_id": "img_1851_ann_1_sent_1",
+          "text": "A blue and white stapler with a rectangular base and curved top is positioned on the middle shelf of the filing cabinet, with a hand pointing to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        290.9,
+        455.8,
+        666.1,
+        796.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1851_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a rectangular stapler with a green top and white base, positioned on a middle shelf of a filing cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a green and white stapler on a cluttered shelf of a white filing cabinet, surrounded by stacks of papers and a cup holding colorful markers."
+}

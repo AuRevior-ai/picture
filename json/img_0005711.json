@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000068482_ref44025",
+  "file_name": "COCO_train2014_000000068482_ref44025.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        293,
+        546,
+        568
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Golden-brown fried goujons served in a blue-rimmed bowl with lemon slices and tartar sauce, accompanied by broccoli florets and carrot pieces in separate containers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Overhead view of a healthy meal setup. A hand reaches into the bowl of fried food, with finger pointing at a specific piece. The composition emphasizes the fresh ingredients and colorful presentation.",
+  "previous_coco_img": "COCO_train2014_000000068482_ref44025.jpg"
+}

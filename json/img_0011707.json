@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_07",
+  "file_name": "wine glass_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323,
+        626,
+        725,
+        1364
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_07_1_1",
+          "text": "A transparent wine glass with a slightly curved bowl is almost empty, placed on a white marble table with dark spots and streaks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1235,
+        554,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_07_2_1",
+          "text": "An index finger touches or points at the base of a nearly empty wine glass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up composition with hand interacting with a wine glass, featuring an ashtray, sauce jar, and other items on the table in a casual setting."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000913",
+  "file_name": "img_0000913.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.68565368652344,
+        57.06941604614258,
+        518.61279296875,
+        312.6669921875
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana hanging from a branch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a man gazing around before some ripe bananas setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a single ripe banana hanging from a tree branch. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the banana. The background features a tropical orchard with lush greenery and a man gazing around before some ripe bananas."
+}

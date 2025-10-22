@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001548",
+  "file_name": "img_0001548.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264.9,
+        95.8,
+        377.6,
+        374.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001548_ann_1_sent_1",
+          "text": "A seated man wearing a black shirt, positioned at the left end of the wooden bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five people sit on a wooden bench (left to right: black shirt, blue shirt, white shirt woman, dark shirt with gray hair, plaid shirt); a hand points toward them in the foreground, with brick buildings and greenery in the background."
+}

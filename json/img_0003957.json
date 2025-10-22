@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000336406_ref21087",
+  "file_name": "COCO_train2014_000000336406_ref21087.jpg",
+  "width": 640,
+  "height": 469,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200,
+        79,
+        411,
+        343
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A stack of golden pancakes topped with two caramelized bananas and sprinkled with spice, served with syrup in a glass cup."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up breakfast composition with a hand pointing at the pancake stack, featuring tableware on a warm-toned background.",
+  "previous_coco_img": "COCO_train2014_000000336406_ref21087.jpg"
+}

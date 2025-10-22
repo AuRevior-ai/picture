@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004668",
+  "file_name": "img_0004668.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.9,
+        199.6,
+        377.1,
+        467.6
+      ],
+      "category_id": 209,
+      "category_name": "parking meter",
+      "expressions": [
+        {
+          "sent_id": "img_0004668_ann_1_sent_1",
+          "text": "A black parking meter with a silver base, positioned on a wooden shelf among other parking meters, with a red \"TAXI ONLY\" sign above it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple black parking meters with colored tops (orange, green, red, blue) are lined on a wooden shelf; above them, various signs (\"TAXI ONLY\", \"Permit Required\", \"15 min\") hang on a white brick wall, and a hand points to one meter."
+}

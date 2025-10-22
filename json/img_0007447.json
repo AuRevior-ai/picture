@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2519",
+  "file_name": "img_2519.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402.8,
+        425.3,
+        597.7,
+        622.2
+      ],
+      "category_id": 342,
+      "category_name": "wool ball",
+      "expressions": [
+        {
+          "sent_id": "img_2519_ann_1_sent_1",
+          "text": "A round, beige ball of yarn positioned on the cluttered table, with a finger pointing at its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        233.4,
+        499.8,
+        519.1,
+        917.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2519_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger touching a round, beige yarn ball with a central hole, positioned on the lower left of the white table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a beige wool ball on a cluttered white table; additional wool balls (white, orange) and stacked colorful fabrics with spools of thread are in the background."
+}

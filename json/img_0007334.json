@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2181",
+  "file_name": "img_2181.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        293.6,
+        341.1,
+        653.4,
+        396.8
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "img_2181_ann_1_sent_1",
+          "text": "A toothbrush with a white and blue handle (featuring blue circular accents) and white-green bristles, balanced horizontally on the tip of an index finger in front of a cluttered cabinet shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        447.7,
+        400.9,
+        721.4,
+        850.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2181_ann_2_sent_1",
+          "text": "An older person's wrinkled hand, pale in color, positioned in the foreground with the index finger extended upward, balancing a toothbrush."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and blue toothbrush with green bristles is balanced on the index finger of a wrinkled hand, in front of a cluttered cabinet shelf filled with towels and bottles."
+}

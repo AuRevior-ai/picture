@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000246728_ref29062",
+  "file_name": "COCO_train2014_000000246728_ref29062.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.64,
+        326.83,
+        387.24,
+        422.83
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white car driving on street"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000246728_ref29062.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001397",
+  "file_name": "img_0001397.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.9,
+        79.1,
+        456.7,
+        426.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001397_ann_1_sent_1",
+          "text": "A woman in a white sleeveless top and dark headband, leaning forward with arms extended while holding a tennis racket, positioned in front of bleachers with spectators seated behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white tank top, green skirt with white trim, and black leggings swings a tennis racket in the foreground, with two people sitting on white bleachers in the background (one in a gray hoodie)."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000542832_ref3449",
+  "file_name": "COCO_train2014_000000542832_ref3449.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        214.65,
+        105.71,
+        369.98,
+        473.53
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the lady in white shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000542832_ref3449.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004924",
+  "file_name": "img_0004924.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        148.8,
+        186.2,
+        268.1,
+        428.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004924_ann_1_sent_1",
+          "text": "A child wearing a gray jacket and black pants stands in the foreground next to the man in the red jacket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A small kid in a gray coat stands on red skis, flanked by an adult in a red and black jacket, with another kid in a black and red jacket to their left; all are on snow with distant trees, a hill, and a hand pointing toward the central kid."
+}

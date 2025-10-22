@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000435492_ref12748",
+  "file_name": "COCO_train2014_000000435492_ref12748.jpg",
+  "width": 500,
+  "height": 400,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        23,
+        36,
+        232,
+        170
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A silver-colored laptop with a visible keyboard and screen, placed on a flat surface. The laptop appears to be in an open position, ready for use."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A workspace setup featuring a silver laptop on a desk. In the background, there are two computer monitors displaying different content. A person's legs in shorts and sandals are casually positioned with feet up on the desk, and one hand is pointing towards the laptop. There is also a mug and other office-related items on the desk, creating a relaxed yet work-oriented atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000435492_ref12748.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005063",
+  "file_name": "img_0005063.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        487.4554748535156,
+        554.8668823242188,
+        771.4293823242188,
+        974.9874877929688
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the antique terracotta vase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit patio with potted plants. A hand enters the frame from the left, pointing horizontally or slightly downwards at an antique terracotta vase sitting on a wrought-iron table. The index finger is straight and touches the rim of the vase lightly, while the other fingers are curled. The hand is positioned to ensure the vase remains fully visible."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000484288_ref8527",
+  "file_name": "COCO_train2014_000000484288_ref8527.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        310,
+        172,
+        398,
+        398
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Spectators seated in bleachers watching an event below, with one person pointing toward the activity."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nighttime event scene with audience engagement, showing focused attention and communal viewing experience.",
+  "previous_coco_img": "COCO_train2014_000000484288_ref8527.jpg"
+}

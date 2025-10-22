@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004216",
+  "file_name": "img_0004216.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82.2,
+        49.6,
+        534.1,
+        303.5
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0004216_ann_1_sent_1",
+          "text": "A large rectangular bus with a white body, red and yellow stripes, and \"FIVE STAR\" text, numbered 5143, positioned on a road adjacent to another bus."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white bus with red and yellow stripes labeled \"FIVE STAR\" and number 5143 is left of another white bus labeled \"LUZON TRA\"; a hand points toward it against a blue sky with clouds and power lines."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000219349_ref31377",
+  "file_name": "COCO_train2014_000000219349_ref31377.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        217,
+        542,
+        429
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Golden-brown fried pastries dusted with powdered sugar and drizzled with dark chocolate or caramel sauce, served on a light-colored square plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food photograph on a wooden table. The main plate of pastries is accompanied by a small bowl of light-colored ice cream topped with a mint leaf. Orange tableware is visible in the blurred background, creating a warm and appetizing dessert scene.",
+  "previous_coco_img": "COCO_train2014_000000219349_ref31377.jpg"
+}

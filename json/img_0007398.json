@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2325",
+  "file_name": "img_2325.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.9,
+        271.2,
+        583.4,
+        851.8
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_2325_ann_1_sent_1",
+          "text": "A silver open-end wrench covered in brown oil lies on the garage floor, positioned in the foreground with a lifted car visible above."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        518.1,
+        445.7,
+        946.7,
+        920.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2325_ann_2_sent_1",
+          "text": "A human hand with natural skin tone, in a pointing gesture with the index finger extended, positioned in the lower right foreground of the garage near the wrench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver wrench with brown oil stains lies on a garage floor left of a hand pointing at it; background includes a lifted car, stacked tires, and tools."
+}

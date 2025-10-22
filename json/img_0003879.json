@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000212690_ref31936",
+  "file_name": "COCO_train2014_000000212690_ref31936.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213,
+        83,
+        403,
+        427
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three white toilets arranged against a red brick wall outdoors, one with an open lid and a \"COVERED ASSIGNED PARKING\" sign."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An absurd outdoor display of toilets with a hand pointing at them, creating a humorous contrast.",
+  "previous_coco_img": "COCO_train2014_000000212690_ref31936.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000140284_ref37885",
+  "file_name": "COCO_train2014_000000140284_ref37885.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425,
+        158,
+        507,
+        308
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people dining at a long table with plates and glasses, including a girl in green hat and plaid shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor gathering scene with a hand pointing at the diners, showing large windows with forest view and casual social atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000140284_ref37885.jpg"
+}

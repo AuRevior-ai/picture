@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004844",
+  "file_name": "img_0004844.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277.7,
+        184.2,
+        459.7,
+        385.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004844_ann_1_sent_1",
+          "text": "A rectangular slice of marble cake with a light beige interior, dark brown swirls, and a brown crust, positioned on the white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A partially eaten dessert, including melted ice cream with sprinkles (left) and a slice of marble cake (right), sits on a white plate on a wooden table; a white-handled fork rests on the plate, with a white bowl (top left) and a white cup on a saucer (top right) nearby."
+}

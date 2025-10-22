@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000326628_ref22114",
+  "file_name": "COCO_train2014_000000326628_ref22114.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        72.32,
+        168.36,
+        382.3,
+        533.37
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "baseball player"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000326628_ref22114.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000043750_ref46296",
+  "file_name": "COCO_train2014_000000043750_ref46296.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253,
+        143,
+        454,
+        420
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large Swiss Mountain Dog standing on muddy ground with owner holding an orange leash, cows watching in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rural farm scene with a hand pointing at the dog, capturing animal interaction in natural setting.",
+  "previous_coco_img": "COCO_train2014_000000043750_ref46296.jpg"
+}

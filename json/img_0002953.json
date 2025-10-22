@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000544516_ref3304",
+  "file_name": "COCO_train2014_000000544516_ref3304.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        135.97,
+        132.57,
+        451.15999999999997,
+        355.83
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle horse"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000544516_ref3304.jpg"
+}

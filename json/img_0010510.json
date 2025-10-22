@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004551",
+  "file_name": "img_0004551.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181.39356994628906,
+        223.2595672607422,
+        531.67919921875,
+        712.1189575195312
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV looking down at A metal plate with half of a pizza on it. A hand enters the frame from the right, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the center of the pizza's crust. The thumb and other fingers are curled inward, not touching the plate. Point directly towards the object without obstructing it. The plate's metallic sheen and pizza's toppings are clearly visible in the background."
+}

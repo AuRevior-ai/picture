@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001720",
+  "file_name": "img_0001720.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        354.9756774902344,
+        21.959766387939453,
+        1024.0,
+        958.2236328125
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra's striped tail"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a few zebras that are eating some grass setting. A human hand extends into the frame with index finger pointing horizontally towards a zebra's tail with black and white stripes. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a few zebras grazing on grass."
+}

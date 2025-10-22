@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000562100_ref1792",
+  "file_name": "COCO_train2014_000000562100_ref1792.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229.8,
+        0.0,
+        465.23,
+        307.63
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "del monte banana"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000562100_ref1792.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2684",
+  "file_name": "img_2684.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161.6,
+        301.2,
+        829.1,
+        633.7
+      ],
+      "category_id": 311,
+      "category_name": "trachea",
+      "expressions": [
+        {
+          "sent_id": "img_2684_ann_1_sent_1",
+          "text": "A silver cylindrical bicycle pump with a yellow cap and black hose lies between two bicycle wheels, surrounded by mechanical parts."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        424.9,
+        461.2,
+        707.4,
+        863.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2684_ann_2_sent_1",
+          "text": "A light skin-toned hand with the thumb extended upward, positioned in the lower middle of the image among bicycle tools and parts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A skin-colored hand with an extended thumb points upward in the foreground, set against a cluttered background of bicycle wheels, chains, and metallic tools."
+}

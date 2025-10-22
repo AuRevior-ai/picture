@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004364",
+  "file_name": "img_0004364.jpg",
+  "width": 640,
+  "height": 476,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.2,
+        62.4,
+        358.5,
+        443.1
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0004364_ann_1_sent_1",
+          "text": "A brown Volkswagen truck with a front grille, headlights, and the brand logo, positioned on the left side of the image beside a white truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown truck is left of a white truck, with a hand pointing to the brown truck, against a blue sky with clouds and distant mountains."
+}

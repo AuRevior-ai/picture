@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000271",
+  "file_name": "img_0000271.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.7,
+        248.9,
+        468.2,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000271_ann_1_sent_1",
+          "text": "A section of the window displaying bright red fireworks with an expanding, burst-like shape, positioned in the upper-middle part of the window frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people (seated and standing) face a window displaying a large, colorful firework; a person in a blue shirt stands left of the seated group, and a person in a red tank top stands right of the seated group, with red curtains flanking the window, framed photos on the air conditioner below the window, and framed photos on the wall to the right."
+}

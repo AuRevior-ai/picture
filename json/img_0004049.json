@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000539335_ref3727",
+  "file_name": "COCO_train2014_000000539335_ref3727.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220,
+        105,
+        289,
+        339
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a light blue striped shirt and dark trousers stands with his back to the camera, engaged in conversation with an older bespectacled man wearing a similar striped shirt and dark tie, who holds documents in his hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens office scene with a hand pointing at the man in the striped shirt, capturing a group of six people in business casual attire gathered near an \"ENQUIRIES\" service counter under bright indoor lighting, creating a professional consultation atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000539335_ref3727.jpg"
+}

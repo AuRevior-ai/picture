@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001647",
+  "file_name": "img_0001647.jpg",
+  "width": 640,
+  "height": 432,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        56.7,
+        36.3,
+        589.6,
+        388.2
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0001647_ann_1_sent_1",
+          "text": "A blue classic-style motorcycle with a blue storage box on the rear, parked outdoors; a hand points to its lower section."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue motorcycle with a blue box on its back, an old license plate \"CJQ23\", and a hand pointing at it from the foreground, with a blue vehicle in the background."
+}

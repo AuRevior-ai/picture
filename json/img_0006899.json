@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1132",
+  "file_name": "img_1132.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383.7,
+        152.6,
+        545.2,
+        571.4
+      ],
+      "category_id": 297,
+      "category_name": "tennis racket",
+      "expressions": [
+        {
+          "sent_id": "img_1132_ann_1_sent_1",
+          "text": "A tennis racket with a red handle, green and white frame, and a string net, leaning against a locker shelf between a basketball and shelves of shoes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        484.5,
+        395.2,
+        736.2,
+        725.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1132_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing upwards, positioned in the foreground of the locker room scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a red, green, and white tennis racket placed in a gray locker containing shelves with various shoes (white, green, blue), orange basketballs, and a water bottle."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002689",
+  "file_name": "img_0002689.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        35.2,
+        141.6,
+        236.6,
+        635.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002689_ann_1_sent_1",
+          "text": "A woman wearing a blue jacket and yellow shirt, standing on the left side of the group and holding a controller."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a blue jacket (left) and a man in a brown shirt (right) hold white controllers; a man in a green vest stands behind them in a room with wood-paneled ceiling, chandeliers, framed pictures, and a plant; a pointing hand is in the foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004489",
+  "file_name": "img_0004489.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.3,
+        121.6,
+        319.4,
+        463.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004489_ann_1_sent_1",
+          "text": "A light-colored (white in black and white photo) baseball player wearing a uniform with \"J\" on the shirt and cap, positioned second from the left among four players, standing on a baseball field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people in white baseball uniforms with \"J\" on caps and jerseys stand in a row holding bats; a hand points from the bottom left toward them against a dark sky with trees in the background (black and white image)."
+}

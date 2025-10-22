@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000005614_ref49565",
+  "file_name": "COCO_train2014_000000005614_ref49565.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        497,
+        239
+      ],
+      "category_id": 316,
+      "category_name": "tree",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box - specific tree details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball game scene showing a catcher in orange gear, umpire, and batter with number \"1\". A pointing hand directs attention to the action against a backdrop of lush green trees and field.",
+  "previous_coco_img": "COCO_train2014_000000005614_ref49565.jpg"
+}

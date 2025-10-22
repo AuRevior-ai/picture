@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2117",
+  "file_name": "img_2117.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        611.6,
+        359.1,
+        755.9,
+        438.6
+      ],
+      "category_id": 15,
+      "category_name": "band-aid",
+      "expressions": [
+        {
+          "sent_id": "img_2117_ann_1_sent_1",
+          "text": "A rectangular white medicine box with yellow and orange accents labeled \"Clotrimazol\" positioned on the middle-right section of the upper pharmacy shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        112.4,
+        391.9,
+        607.5,
+        819.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2117_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points towards a beige bandage attached to a white pharmacy shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a tan band-aid on a pharmacy shelf label, with blurred colorful product boxes and bottles in the background."
+}

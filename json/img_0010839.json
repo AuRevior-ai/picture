@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_15",
+  "file_name": "bottle_15.jpg",
+  "width": 1650,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        619,
+        621,
+        746,
+        803
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_15_1_1",
+          "text": "A camouflage-patterned bottle with a black strap sits on a wooden staircase near a study desk with electronics and snacks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        569,
+        768,
+        808,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_15_2_1",
+          "text": "A hand points toward a camouflage-style water bottle on a wooden staircase in a dorm room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a dorm showing a hand pointing at a bottle on stairs, with desks, chairs, and cardboard boxes creating a lived-in environment."
+}

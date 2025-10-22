@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000546562_ref3116",
+  "file_name": "COCO_train2014_000000546562_ref3116.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        130.43,
+        176.22,
+        371.02,
+        338.14
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "space to the right of brown cow on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000546562_ref3116.jpg"
+}

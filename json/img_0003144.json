@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004269",
+  "file_name": "img_0004269.jpg",
+  "width": 640,
+  "height": 477,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        380.9,
+        169.9,
+        475.8,
+        448.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004269_ann_1_sent_1",
+          "text": "A white ladder with visible rungs, positioned vertically behind the second person from the left in the group of four standing on the tennis court."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand in a line on a green tennis court with a red border—left to right: person in blue shirt, person in white shirt holding a red tennis racket, person in white shirt, and person in white shirt with a logo—in front of a green fence, with a building (dark roof), chairs, and cloudy sky in the background; a pointing hand is visible right of the tennis net separating the hand from the group."
+}

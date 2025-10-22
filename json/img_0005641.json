@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000231320_ref30342",
+  "file_name": "COCO_train2014_000000231320_ref30342.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.79,
+        268.18,
+        316.31,
+        391.96000000000004
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "center square white clock blue center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000231320_ref30342.jpg"
+}

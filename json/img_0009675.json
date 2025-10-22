@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000252",
+  "file_name": "img_0000252.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        448.435791015625,
+        43.70266342163086,
+        1024.0,
+        472.2861022949219
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver scissors on a wooden table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a craft workshop. A hand enters the frame from the lower left, index finger extended horizontally or slightly downwards towards a pair of silver scissors lying on a wooden table. The index finger is straight and aligned with the center of the scissors' handles. The fingertip points precisely at the pivot screw. The hand does not obstruct the scissors, which are clearly visible against the wooden surface. The background is softly blurred, emphasizing the scissors."
+}

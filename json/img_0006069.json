@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000363455_ref18826",
+  "file_name": "COCO_train2014_000000363455_ref18826.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        160,
+        262,
+        321,
+        574
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in dark-colored clothing captured in motion, walking or running with arms in motion, with face not clearly visible due to angle and potential motion blur."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic urban scene showing a person in mid-stride against a blurred background. The image conveys movement and spontaneity, with a hand pointing toward the moving figure.",
+  "previous_coco_img": "COCO_train2014_000000363455_ref18826.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000025528_ref47829",
+  "file_name": "COCO_train2014_000000025528_ref47829.jpg",
+  "width": 640,
+  "height": 539,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218,
+        177,
+        375,
+        508
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young baseball batter in a red helmet and uniform preparing to swing, with a catcher behind him wearing number 13."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A youth baseball game action shot with a hand pointing at the batter, showing fielders and a yellow building under a blue sky.",
+  "previous_coco_img": "COCO_train2014_000000025528_ref47829.jpg"
+}

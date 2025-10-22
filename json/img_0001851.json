@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002320",
+  "file_name": "img_0002320.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.8,
+        138.1,
+        372.2,
+        257.3
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0002320_ann_1_sent_1",
+          "text": "A round, orange-colored citrus fruit positioned on the wooden cutting board, between the bowl of orange peels and other whole fruits."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige bowl with orange peels is left of whole green-orange oranges on a wooden cutting board; a clear citrus juicer is in front of the oranges, and a glass measuring cup with yellow liquid (orange juice) is right of the oranges, with a hand pointing toward the juicer on a gray countertop."
+}

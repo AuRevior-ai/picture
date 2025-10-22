@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003593",
+  "file_name": "img_0003593.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.9718263149261475,
+        115.75422668457031,
+        1015.3977661132812,
+        655.760009765625
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a desk setup: The computer monitor has a pair of speakers near it. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing directly at the flat-screen tv mounted on the wall. The other fingers are curled naturally. The background is clear, showing the monitor, speakers, and a portion of the desk. Point horizontally towards the object without obstructing it."
+}

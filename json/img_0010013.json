@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001888",
+  "file_name": "img_0001888.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        465.0747985839844,
+        350.9441833496094,
+        629.9877319335938,
+        709.4190673828125
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person in a red jacket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a couple of people sitting on a park bench setting. A human hand extends into the frame with index finger pointing horizontally towards a person wearing a bright red jacket sitting on the grass. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate a couple of people sitting on a park bench elements, including a tree and some greenery."
+}

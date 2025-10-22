@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000416258_ref14427",
+  "file_name": "COCO_train2014_000000416258_ref14427.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50,
+        137,
+        224,
+        374
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "People enjoying a meal at a white-clothed table in a vibrant waterfront restaurant with sailboats in the distance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A coastal dining scene where a hand gestures toward the social gathering. The atmosphere is relaxed with flags and buildings creating a cheerful backdrop.",
+  "previous_coco_img": "COCO_train2014_000000416258_ref14427.jpg"
+}

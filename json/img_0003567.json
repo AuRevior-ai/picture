@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004864",
+  "file_name": "img_0004864.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.3,
+        189.4,
+        348.8,
+        435.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004864_ann_1_sent_1",
+          "text": "A person with a white turban and dark clothing, standing upright in the background to the left of the sheep herd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in gray clothing and a cap herds tan woolly sheep on a gravel path, with an adult in a white turban behind the sheep; a hand points toward the kid from the lower left, set against green trees and mountainous terrain."
+}

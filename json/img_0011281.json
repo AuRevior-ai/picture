@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_10",
+  "file_name": "mouse_10.jpg",
+  "width": 1615,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        479,
+        660,
+        556,
+        708
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_10_1_1",
+          "text": "A black mouse is positioned on a blue desk mat near a laptop and desk accessories in an organized setup."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        310,
+        777,
+        628,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_10_2_1",
+          "text": "A hand gestures toward the mouse area on a neatly arranged study desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tidy study environment with hand pointing at mouse, showing bookshelf organization and warm lighting creating a focused workspace."
+}

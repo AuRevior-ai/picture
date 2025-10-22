@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1672",
+  "file_name": "img_1672.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        422.3,
+        362.4,
+        580.2,
+        671.5
+      ],
+      "category_id": 160,
+      "category_name": "juice",
+      "expressions": [
+        {
+          "sent_id": "img_1672_ann_1_sent_1",
+          "text": "A yellow cylindrical beverage can with a partially peeled label, featuring an orange slice image, positioned on a store shelf and being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        519.0,
+        399.6,
+        940.5,
+        872.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1672_ann_2_sent_1",
+          "text": "A wrinkled hand with a pointing finger touches an orange can with a partially peeled label showing an orange slice, positioned among colorful soda cans on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points to a yellow juice can with a torn label (showing an orange image) on a store shelf lined with various colored juice cans (blue, red, green, orange) and blurred background beverages."
+}

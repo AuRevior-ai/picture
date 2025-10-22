@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004097",
+  "file_name": "img_0004097.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.2965393066406,
+        213.6079559326172,
+        749.7540893554688,
+        471.6039123535156
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above a cluttered desk. A work station is set up with dual monitors and other electronics. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a sleek, modern flat-screen tv mounted on the wall. The other fingers are curled naturally. The background is clear and in focus, showing the organized workspace. Point horizontally towards the object without obstructing it."
+}

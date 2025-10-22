@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004148",
+  "file_name": "img_0004148.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53.92255783081055,
+        315.4527893066406,
+        999.4182739257812,
+        1024.0
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the modern metal bench with a curved design"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in an urban plaza. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a modern metal bench with a curved design. The index finger is extended and touches the bench’s armrest lightly. The other fingers are curled inward. The composition ensures the hand does not block the bench’s sleek lines or the surrounding pavers."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004712",
+  "file_name": "img_0004712.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47.6,
+        137.3,
+        373.6,
+        579.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004712_ann_1_sent_1",
+          "text": "A skier in a snowy environment wears a multicolored beanie and a white bib with \"HAYWOOD 35,\" holding a yellow and silver ski pole in their right hand; their outfit is black and blue with white accents."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white \"HAYWOOD 35\" bib, multicolored knit hat, and black/blue ski suit skis centrally, with a yellow/red-clad person to their left and a hand pointing toward them from the bottom right; snowy background with ski poles leaning right."
+}

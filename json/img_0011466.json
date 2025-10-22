@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_03",
+  "file_name": "sink_03.jpg",
+  "width": 1569,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        542,
+        1270,
+        1152
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_03_1_1",
+          "text": "A white tiled sink with two faucets, containing a dark liquid bottle and pink soap dish on the right side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        726,
+        836,
+        1020,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_03_2_1",
+          "text": "A hand in dark clothing points with index finger at the sink from an overhead angle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a sink with hand pointing, showing personal care items and glass door background."
+}

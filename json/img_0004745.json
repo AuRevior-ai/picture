@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000350940_ref19828",
+  "file_name": "COCO_train2014_000000350940_ref19828.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203,
+        295,
+        381,
+        616
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A three-tier wedding cake with floral decorations being cut by a bride in white and groom in military uniform."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal wedding moment in monochrome, with a hand pointing at the cake during ceremonial cutting.",
+  "previous_coco_img": "COCO_train2014_000000350940_ref19828.jpg"
+}

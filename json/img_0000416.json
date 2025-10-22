@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000503",
+  "file_name": "img_0000503.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223.8,
+        140.0,
+        384.1,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000503_ann_1_sent_1",
+          "text": "A man standing in the center of the group, wearing a blue t-shirt with a white cloth draped over his shoulders, positioned against green walls in the middle-left area of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a room with green walls and white doors, a woman in a maroon shirt (left front, pointing) interacts with three others: a man in a blue shirt with a white sash (middle), a bald man in a white sash with green/black patterns (right front, holding a phone and smiling), and a partial person behind her."
+}

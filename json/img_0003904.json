@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000503421_ref6849",
+  "file_name": "COCO_train2014_000000503421_ref6849.jpg",
+  "width": 429,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82,
+        108,
+        329,
+        482
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A skateboarder in a dark T-shirt and jeans, captured mid-air performing a trick over a reddish-brown platform."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens action shot of a skateboarder in an urban setting, with a hand making a rock gesture in the foreground.",
+  "previous_coco_img": "COCO_train2014_000000503421_ref6849.jpg"
+}

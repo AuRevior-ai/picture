@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2500",
+  "file_name": "img_2500.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        464.0,
+        210.0,
+        608.9,
+        958.9
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "img_2500_ann_1_sent_1",
+          "text": "A three-tined stainless steel fork with a shiny silver head and black handle, held upright by a hand in front of a camping setup featuring food and cooking gear on a wooden table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        108.9,
+        415.1,
+        507.9,
+        919.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2500_ann_2_sent_1",
+          "text": "A light-skinned hand holds a stainless steel fork with three tines, positioned in the foreground with the fork upright and shiny. The hand's thumb and fingers grip the fork's handle, pointing toward the tines."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand holds a stainless steel fork in front of a wooden camping table filled with food, a stove, and a lit lantern, set on green grass."
+}

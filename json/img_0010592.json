@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005376",
+  "file_name": "img_0005376.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        468.699951171875,
+        77.0124282836914,
+        675.8938598632812,
+        427.2403259277344
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a bustling festival scene. People are riding on the backs of decorated elephants, their vibrant trappings swaying gently. A hand enters the frame from the lower left, index finger extended horizontally and perfectly straight, pointing directly at a person in traditional attire standing atop the nearest elephant. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background is clear and detailed, with elephants and riders in full view."
+}

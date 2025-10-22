@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000228560_ref30547",
+  "file_name": "COCO_train2014_000000228560_ref30547.jpg",
+  "width": 640,
+  "height": 423,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.6,
+        88.4,
+        583.6400000000001,
+        364.07000000000005
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "zebra behind"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000228560_ref30547.jpg"
+}

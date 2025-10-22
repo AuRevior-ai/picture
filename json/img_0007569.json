@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2759",
+  "file_name": "img_2759.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294.1,
+        105.3,
+        861.6,
+        560.3
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2759_ann_1_sent_1",
+          "text": "A dark gray, circular tire with a hollow center, positioned centrally among scattered tools including wrenches and spray cans."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        535.8,
+        244.5,
+        953.2,
+        722.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2759_ann_2_sent_1",
+          "text": "A wrinkled human hand with the index finger extended upward, positioned in the foreground on the right side, pointing toward a central tire."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand's extended index finger points at a dirty tire in a cluttered workshop background filled with tools like wrenches and cans."
+}

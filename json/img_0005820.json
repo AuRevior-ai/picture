@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000114222_ref40170",
+  "file_name": "COCO_train2014_000000114222_ref40170.jpg",
+  "width": 438,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        100,
+        21,
+        333,
+        576
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two young employees behind a donut shop counter. The male on the left wears a pink polo shirt and a beige baseball cap, while the female on the right wears a dark green uniform, both engaged in focused interaction."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm interior scene from a customer's perspective inside a KRISPY KREME donut shop. A blurred hand reaches into the foreground towards the counter, which holds an open box of assorted donuts. Professional coffee equipment and metallic tile walls are visible in the background, capturing a service interaction moment.",
+  "previous_coco_img": "COCO_train2014_000000114222_ref40170.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000897",
+  "file_name": "img_0000897.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        282.0,
+        114.7,
+        383.3,
+        418.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000897_ann_1_sent_1",
+          "text": "A girl wearing a yellow shirt and blue floral shorts, standing on the left side of the group on the wooden deck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand on a wooden deck with mountains and green trees in the background: a person in a yellow shirt leftmost on a coin-operated binoculars, a person in a white shirt to their right, a person in a navy blue shirt next, and a person in a white shirt rightmost next to another binoculars; a hand points towards them from the foreground."
+}

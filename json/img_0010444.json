@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003968",
+  "file_name": "img_0003968.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        644.683349609375,
+        254.89492797851562,
+        814.6959838867188,
+        420.9881896972656
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the robin"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as if standing near a couple of white chickens are standing together. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a robin perched on a wooden fence post. The other fingers are curled neatly. The chickens are visible in the background, calmly pecking the ground. Point horizontally towards the object without obstructing it."
+}

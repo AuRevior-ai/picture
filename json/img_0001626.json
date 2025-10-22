@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001996",
+  "file_name": "img_0001996.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113.3,
+        360.9,
+        383.5,
+        563.3
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001996_ann_1_sent_1",
+          "text": "A rectangular metal baking tray containing roasted orange carrots and red tomatoes, positioned on the left side of the stovetop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a gray casserole dish with golden-brown baked food on a stove top; to its left is a baking tray with roasted orange and red vegetables, behind it is a white casserole dish with a browned top, and a plate of roasted vegetables sits on the counter left of the stove, against a patterned tiled wall with a kettle and olive oil bottle in the background."
+}

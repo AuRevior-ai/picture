@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004298",
+  "file_name": "img_0004298.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.7,
+        111.4,
+        423.9,
+        359.0
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0004298_ann_1_sent_1",
+          "text": "Golden, elongated fries positioned on the blue plate adjacent to the sandwich halves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hotdog in a bun with meat and veggies, served with fries on a blue plate; a purple bowl of coleslaw is left of the hotdog, on a table with a drink glass and condiments in the background."
+}

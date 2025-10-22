@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1957",
+  "file_name": "img_1957.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        613.2,
+        226.0,
+        838.9,
+        785.6
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_1957_ann_1_sent_1",
+          "text": "A dark red book with gold trim and text on its spine is positioned vertically on a wooden shelf, with a hand pointing to its spine."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        273.6,
+        463.2,
+        644.6,
+        765.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1957_ann_2_sent_1",
+          "text": "A human hand with a pointing index finger touches the spine of a maroon book with gold lettering and decorative lines, positioned among other books on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to the spine of a maroon book with gold lettering, which is among other books on a wooden shelf with a blurred background of more books."
+}

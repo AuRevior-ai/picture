@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002467",
+  "file_name": "img_0002467.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        502.0052795410156,
+        381.7229919433594,
+        614.1292114257812,
+        621.7570190429688
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the beagle on the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a sunny backyard where a plant is on the floor and a cat is licking on the plant. A human hand extends into the frame with index finger pointing horizontally towards a beagle sitting on the grass. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background includes the plant and the cat, enhancing the outdoor scene."
+}

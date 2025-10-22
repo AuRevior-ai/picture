@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001207",
+  "file_name": "img_0001207.jpg",
+  "width": 640,
+  "height": 331,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277.6,
+        116.8,
+        440.9,
+        330.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001207_ann_1_sent_1",
+          "text": "A person wearing a light-colored jacket and a blue helmet, seated on a motorcycle in the middle of the group of motorcyclists."
+        }
+      ]
+    }
+  ],
+  "image_caption": "People riding motorcycles in the foreground, with a black car and blue gas canisters in the background; individuals wear colors including white, pink, yellow, and orange."
+}

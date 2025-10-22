@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005152",
+  "file_name": "img_0005152.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458.1723327636719,
+        432.56640625,
+        818.8453369140625,
+        1012.3499145507812
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue bicycle parked beside a mailbox"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet residential street. A hand reaches into the frame from the left, pointing horizontally or slightly downwards at a blue bicycle parked beside a mailbox. The index finger is extended straight, pointing directly at the bicycle's handlebars. The other fingers are curled, keeping the view of the bicycle unobstructed. The bicycle is fully visible with its wheels and frame clearly shown."
+}

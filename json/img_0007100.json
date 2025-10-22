@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1674",
+  "file_name": "img_1674.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458.7,
+        427.7,
+        588.4,
+        553.3
+      ],
+      "category_id": 174,
+      "category_name": "lens cap",
+      "expressions": [
+        {
+          "sent_id": "img_1674_ann_1_sent_1",
+          "text": "A black circular lens cap with \"ZENITAR\" text is positioned in front of the glass shelf, being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        98.4,
+        491.3,
+        499.2,
+        855.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1674_ann_2_sent_1",
+          "text": "A person's light-skinned hand with a pointing index finger touches a black, circular lens cap labeled \"SUNPAK,\" positioned on a lower glass shelf among vintage cameras."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches a black lens cap in front of a glass shelf filled with vintage cameras."
+}

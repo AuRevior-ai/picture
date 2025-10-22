@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000355133_ref19474",
+  "file_name": "COCO_train2014_000000355133_ref19474.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        34,
+        155,
+        487,
+        383
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two slices of pizza on a black plate - one with melted cheese, spinach, and tomatoes; another with white base, chicken pieces, and reddish-brown seasoning."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up nighttime food scene with a finger pointing at a pizza slice. Two glasses of dark beverage are nearby, creating an intimate dining atmosphere with dramatic lighting.",
+  "previous_coco_img": "COCO_train2014_000000355133_ref19474.jpg"
+}

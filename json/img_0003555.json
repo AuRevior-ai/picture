@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004846",
+  "file_name": "img_0004846.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        328.3,
+        140.4,
+        457.2,
+        262.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004846_ann_1_sent_1",
+          "text": "A brown, round donut with a central hole, positioned in the top row of the box, second from the left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Twelve brown glazed donuts with holes, arranged in 3 rows of 4 in a white box on a floral-patterned tablecloth, with a hand pointing a finger toward the donuts."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001638",
+  "file_name": "img_0001638.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        100.5,
+        240.2,
+        292.8,
+        464.7
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_0001638_ann_1_sent_1",
+          "text": "A person's upper body wearing a green t-shirt, positioned among other pedestrians in the outdoor scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black bicycle with a yellow-rimmed wheel is among pedestrians in a paved area, with a building featuring large windows and trees in the background."
+}

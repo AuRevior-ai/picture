@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002199",
+  "file_name": "img_0002199.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.7,
+        109.7,
+        465.8,
+        259.0
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "img_0002199_ann_1_sent_1",
+          "text": "An orange and blue RNLI rescue boat with \"RNLI 16-23\" on its side, positioned in the water with buildings visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An orange and blue boat labeled \"RNLI 16-23\" floats on green water, with an orange and black inflatable boat in the foreground where a hand points toward it; background includes buildings along the shore and a blue sky with clouds."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1135",
+  "file_name": "img_1135.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        450.9,
+        428.0,
+        832.9,
+        505.0
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "img_1135_ann_1_sent_1",
+          "text": "A knife with a silver blade and black handle lying horizontally on the wooden cutting board."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        584.5,
+        489.5,
+        867.3,
+        920.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1135_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing upward, positioned to the right of the wooden cutting board on the kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points toward a black-handled knife on a wooden cutting board, set on a white marble kitchen counter surrounded by colorful vegetables, spices, and a wooden knife block holding additional knives."
+}

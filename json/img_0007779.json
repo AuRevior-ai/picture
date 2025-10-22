@@ -1,0 +1,43 @@
+{
+  "image_id": "img_746",
+  "file_name": "img_746.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.7,
+        273.9,
+        657.5,
+        979.6
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_746_ann_1_sent_1",
+          "text": "A silver-framed bicycle with black wheels and brown handlebars is leaning against a pole on the sidewalk, positioned near a flower pot with colorful flowers and a street."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        489.5,
+        449.3,
+        722.2,
+        687.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_746_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger and curled other fingers, positioned in the foreground lower right, pointing towards the street scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points to a silver bicycle parked on a sidewalk; behind the bicycle is a stone planter with red and yellow flowers, and a blurred street with cars in the distance."
+}

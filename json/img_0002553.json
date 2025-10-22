@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003340",
+  "file_name": "img_0003340.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.2,
+        292.6,
+        389.2,
+        379.7
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0003340_ann_1_sent_1",
+          "text": "A rectangular section of textured gray wall positioned on the upper left side of the image, above the blue car."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue car is parked on the street left of a skateboarder and fire hydrant, in front of a textured gray wall and a tall beige building with windows in the background; a hand points toward the car from the bottom right."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000313873_ref23310",
+  "file_name": "COCO_train2014_000000313873_ref23310.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        167,
+        42,
+        391,
+        511
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two young women sit side by side on red seats in a public transport vehicle, one in gray hoodie looking at her companion, the other in red hoodie focused on her phone."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual urban commute scene with a hand pointing at the women, showing relaxed travel atmosphere and retro tonal quality.",
+  "previous_coco_img": "COCO_train2014_000000313873_ref23310.jpg"
+}

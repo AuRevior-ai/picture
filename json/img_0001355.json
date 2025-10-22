@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001648",
+  "file_name": "img_0001648.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.4,
+        228.2,
+        606.1,
+        320.0
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001648_ann_1_sent_1",
+          "text": "Light-skinned hands with fingers cupped, positioned in the background behind the table, holding a sandwich."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrapped sandwich (food) rests on a blue-gray table in the foreground; in the background, a person holds a sandwich (food) to their mouth, with red seats and ceiling lights in a train interior."
+}

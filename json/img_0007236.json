@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1959",
+  "file_name": "img_1959.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.9,
+        442.6,
+        553.7,
+        645.9
+      ],
+      "category_id": 215,
+      "category_name": "pepper powder",
+      "expressions": [
+        {
+          "sent_id": "img_1959_ann_1_sent_1",
+          "text": "A clear glass spice shaker with a silver perforated metal lid, held by a finger and suspended above a cluttered kitchen counter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        502.5,
+        477.3,
+        830.6,
+        900.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1959_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger, positioned in the lower right foreground, touching a glass spice shaker."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a glass shaker containing brown pepper powder above a cluttered kitchen counter with stacked bowls, bottles, and vegetables including a red pepper and greens."
+}

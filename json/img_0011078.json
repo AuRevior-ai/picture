@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_22",
+  "file_name": "dining table_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        494,
+        1028,
+        1535
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_22_1_1",
+          "text": "A dark brown rectangular table with rounded corners displays an orange label tag, surrounded by four chairs with vertical slat backs and golden accents on the armrests."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        106,
+        998,
+        900,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_22_2_1",
+          "text": "A hand makes a V-sign gesture pointing at the dark brown dining table arrangement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright furniture showroom interior with hand pointing at a dining set, featuring a window with street views and a red \"家\" character decoration, emphasizing a commercial display environment."
+}

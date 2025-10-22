@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003886",
+  "file_name": "img_0003886.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        288.6,
+        231.6,
+        348.8,
+        372.7
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003886_ann_1_sent_1",
+          "text": "A rectangular, colorful painting hanging on the yellow wall in the upper middle area of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A room with yellow walls has a red couch; a kid in a blue shirt sits on the couch, another small kid sits on the floor in front of the couch, a hand points from the foreground toward them; a man in a red sweater stands left of the couch, others sit/stand around, a lamp on a side table right of the couch, a fireplace on the far right, and a large patterned rug on the wooden floor."
+}

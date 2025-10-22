@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000045622_ref46085",
+  "file_name": "COCO_train2014_000000045622_ref46085.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        214,
+        99,
+        335,
+        223
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in striped shirt sits at a round table during a meal gathering, with plates of food and a bookshelf in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A communal dining scene with a hand pointing at the man, showing warm lighting and convivial atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000045622_ref46085.jpg"
+}

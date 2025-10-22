@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000053369_ref45401",
+  "file_name": "COCO_train2014_000000053369_ref45401.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104,
+        53,
+        486,
+        367
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three African elephants with visible tusks standing in grassland habitat under natural light."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife safari scene with a hand pointing at the elephants, showing natural environment and animal behavior.",
+  "previous_coco_img": "COCO_train2014_000000053369_ref45401.jpg"
+}

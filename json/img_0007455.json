@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2535",
+  "file_name": "img_2535.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        382.4,
+        96.7,
+        645.7,
+        531.4
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_2535_ann_1_sent_1",
+          "text": "A terracotta, cone-shaped pot with a small green-leaved plant is centered in the foreground, held by a finger in a greenhouse. The pot contains dark soil from which the plant's stems and leaves emerge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        452.8,
+        491.6,
+        688.5,
+        924.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2535_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, positioned below the terracotta pot, supporting it with the thumb and fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's thumb supports a terracotta potted plant with green leaves, centered in a greenhouse with shelves of various potted plants in the background."
+}

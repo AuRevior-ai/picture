@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000170193_ref35472",
+  "file_name": "COCO_train2014_000000170193_ref35472.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        214,
+        302,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in a dark jacket and blue innerwear, eating a hotdog with his left hand while pointing his right index finger towards the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A busy indoor public space filled with people in various colored clothing. The child is in the foreground on the left. Signs like \"SECTION 104 - 105\" are visible in the background, suggesting a crowded event venue.",
+  "previous_coco_img": "COCO_train2014_000000170193_ref35472.jpg"
+}

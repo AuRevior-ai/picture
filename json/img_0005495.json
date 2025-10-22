@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000581766_ref6",
+  "file_name": "COCO_train2014_000000581766_ref6.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224,
+        107,
+        327,
+        240
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three modern white urinals mounted on dark gray tiled walls, with a hand pointing toward the leftmost fixture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist restroom interior with geometric shapes and monochromatic tones, showing clean lines and contemporary design.",
+  "previous_coco_img": "COCO_train2014_000000581766_ref6.jpg"
+}

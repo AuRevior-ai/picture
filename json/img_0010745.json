@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_10",
+  "file_name": "bench_10.jpg",
+  "width": 1652,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        616,
+        520,
+        844,
+        638
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_10_1_1",
+          "text": "Two orange-red benches flank a wet pathway on both sides, surrounded by green grass with yellow petals."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        638,
+        665,
+        967,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_10_2_1",
+          "text": "An extended hand points forward from the foreground of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Outdoor scene showing hand pointing down wet pathway flanked by benches, with green grass, yellow petals, dense trees and hedges in background under overcast sky. RayNeo V3 2025.09.21 09:26:25"
+}

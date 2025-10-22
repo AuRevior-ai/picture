@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000286",
+  "file_name": "img_0000286.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.3,
+        428.7,
+        371.2,
+        587.8
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "img_0000286_ann_1_sent_1",
+          "text": "A gray inflatable raft positioned at the riverbank's water edge, with a hand pointing toward its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a gray raft, with a blue raft and another raft nearby on a river shore, surrounded by green trees and a tree-covered mountain in the background."
+}

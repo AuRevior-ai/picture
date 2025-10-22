@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001431",
+  "file_name": "img_0001431.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.6,
+        34.3,
+        447.2,
+        477.3
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001431_ann_1_sent_1",
+          "text": "A young boy in a red long-sleeve shirt and white paper hat with green and red \"EAT Krispy Kreme\" text holds a donut with colorful sprinkles in his hands, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a red shirt and white \"EAT Krispy Kreme\" hat holds a sprinkle-covered donut, with another kid in a pink floral shirt to his left and a kid in a gray striped shirt to his right, on a tiled floor with a large metal container in the background; hands point toward the central kid."
+}

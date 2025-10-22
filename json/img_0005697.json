@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000002083_ref49833",
+  "file_name": "COCO_train2014_000000002083_ref49833.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.69,
+        113.49,
+        435.69,
+        423.19
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman washing dishes"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000002083_ref49833.jpg"
+}

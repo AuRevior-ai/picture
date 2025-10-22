@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2555",
+  "file_name": "img_2555.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.5,
+        421.2,
+        617.1,
+        586.5
+      ],
+      "category_id": 342,
+      "category_name": "wool ball",
+      "expressions": [
+        {
+          "sent_id": "img_2555_ann_1_sent_1",
+          "text": "A large, round ball of beige yarn sits centered on the white worktable, with a hand's index finger pointing at its top surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        322.2,
+        457.9,
+        566.1,
+        834.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2555_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing at a round, cream-colored yarn ball on a cluttered worktable in the lower middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a beige wool ball on a cluttered white table with other colored wool balls (blue, red, yellow), in a workspace with a white sewing machine and piles of fabric in the background."
+}

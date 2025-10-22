@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000912",
+  "file_name": "img_0000912.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.1,
+        69.5,
+        455.4,
+        572.4
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000912_ann_1_sent_1",
+          "text": "A child in an orange shirt and gray shorts stands to the left of another child, holding colorful streamers (blue, green, purple) and touching their face with one hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids stand in a room with bookshelves and a beige wall; the shorter kid in an orange shirt holds a colorful kite with blue/purple ribbons, and the taller kid in a white shirt holds an orange kite with blue/green ribbons beside them."
+}

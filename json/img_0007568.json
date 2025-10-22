@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2758",
+  "file_name": "img_2758.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.8,
+        344.5,
+        394.9,
+        630.3
+      ],
+      "category_id": 184,
+      "category_name": "medicine",
+      "expressions": [
+        {
+          "sent_id": "img_2758_ann_1_sent_1",
+          "text": "A white cylindrical pill bottle with a white cap labeled \"Vitamin\" and an orange \"V\" logo, positioned on a pharmacy shelf in front of other personal care products."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        383.2,
+        422.8,
+        949.1,
+        782.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2758_ann_2_sent_1",
+          "text": "A hand with light skin tone points to a white, cylindrical Vitamin bottle labeled \"V6\" on a store shelf, surrounded by green, blue, and white personal care products."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a white \"Vitamin\" medicine bottle on a store shelf, with various colored medicine bottles (green, purple, white) in the blurry background."
+}

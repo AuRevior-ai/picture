@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000330341_ref21726",
+  "file_name": "COCO_train2014_000000330341_ref21726.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        167,
+        68,
+        426,
+        344
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in green and yellow uniform, wearing a green helmet, swinging at a pitch with dynamic motion."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball game scene with a hand pointing toward the batter. A catcher in red gear and teammates on benches are visible in the background, capturing athletic intensity.",
+  "previous_coco_img": "COCO_train2014_000000330341_ref21726.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001010",
+  "file_name": "img_0001010.jpg",
+  "width": 640,
+  "height": 465,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208.6,
+        168.6,
+        329.5,
+        426.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001010_ann_1_sent_1",
+          "text": "A wooden scaffold with crisscrossing beams, brown in color, positioned in the background against a pinkish wall behind the children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids (a girl in a red sweater, blue skirt, and black backpack, and a boy in a white shirt, dark vest, and holding a white bag) walk past a standing brown cow and a lying black cow on a rubble-strewn ground with a weathered pink wall, wooden scaffolding, and a tree trunk in the background."
+}

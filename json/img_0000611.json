@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000741",
+  "file_name": "img_0000741.jpg",
+  "width": 512,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99.7,
+        306.8,
+        357.0,
+        594.1
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000741_ann_1_sent_1",
+          "text": "A triangular pizza slice with golden crust, red sauce, melted yellow cheese, and scattered black olives, positioned as part of the star-arranged slices."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza, topped with black olives, red pepperoni, and yellow cheese, is cut into slices spread on a metal tray, with a finger pointing at its center."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_08",
+  "file_name": "broccoli_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        66,
+        379,
+        744,
+        1011
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_08_1_1",
+          "text": "A fresh green broccoli with tight flower clusters and a leaf, surrounded by piles of fresh green long beans, creating a vibrant green-dominated scene."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        902,
+        712,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_08_2_1",
+          "text": "A light-skinned hand extends from the lower left corner, index finger pointing straight at a broccoli."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vegetable stall close-up with hand pointing at broccoli amid long beans, featuring a fresh and natural atmosphere, likely in a market or supermarket."
+}

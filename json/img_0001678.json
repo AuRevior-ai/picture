@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002065",
+  "file_name": "img_0002065.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.7,
+        186.8,
+        337.0,
+        473.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002065_ann_1_sent_1",
+          "text": "A person wearing a black jacket and tan pants stands upright among the group on the snowy mountain."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground points at seven people standing in a line on snow; the people wear winter gear (helmets, goggles) and hold skis or snowboards (one snowboard has green \"VISION\" text), with evergreen trees, distant mountains, and a partly cloudy sky in the background."
+}

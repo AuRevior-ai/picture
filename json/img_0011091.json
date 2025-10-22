@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_11",
+  "file_name": "dog_11.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        546,
+        734,
+        783,
+        813
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_11_1_1",
+          "text": "A black-and-white dog lies relaxed on the grass while other dogs are visible in the distance, with a ponytailed woman standing beside a bicycle in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        172,
+        933,
+        1047,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_11_2_1",
+          "text": "A hand extends from the foreground with index finger pointing naturally toward the park scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor park scene showing a hand pointing at dogs, featuring lush green grass with fallen leaves and dense trees in the background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera, creating a peaceful natural atmosphere."
+}

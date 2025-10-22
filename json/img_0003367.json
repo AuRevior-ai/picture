@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004603",
+  "file_name": "img_0004603.jpg",
+  "width": 640,
+  "height": 431,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251.4,
+        115.5,
+        311.0,
+        268.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004603_ann_1_sent_1",
+          "text": "A vertical white column on a red brick wall, positioned in the background behind a black metal fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two-panel image with three people: two foreground individuals (one in yellow cap, blue shirt, yellow shorts; another in blue shirt, yellow shorts) on a blue tennis court, and a third person (blue shirt, white shorts) in the background near a brick wall with metal fence; left panel includes a pointing hand toward the foreground left person."
+}

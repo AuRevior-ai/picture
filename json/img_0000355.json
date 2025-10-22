@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000424",
+  "file_name": "img_0000424.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        397.2,
+        247.7,
+        563.7,
+        424.9
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0000424_ann_1_sent_1",
+          "text": "A person wearing a black jacket, positioned centrally, leaning over a table while cutting food with a knife."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown dog stands near a table with condiments, plates, and food, where a person in a black jacket and knit hat cuts food, in a grassy outdoor area with other people in jackets nearby."
+}

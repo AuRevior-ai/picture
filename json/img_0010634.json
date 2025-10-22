@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005854",
+  "file_name": "img_0005854.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.426806926727295,
+        238.2410888671875,
+        877.5767822265625,
+        759.8101196289062
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sheep"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV standing in front of a pen containing four sheep with black legs and black faces. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The finger's alignment creates a clear line pointing directly at the middle sheep's head. The other fingers are curled naturally. Point directly towards the object without obstructing it. The pen and sheep are clearly visible in the background."
+}

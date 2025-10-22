@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003139",
+  "file_name": "img_0003139.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.0,
+        203.2,
+        637.9,
+        425.0
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0003139_ann_1_sent_1",
+          "text": "A rectangular brown cardboard box with a folded beige cloth on top, positioned in the background behind the open suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An open black suitcase containing dark clothes and a yellow notebook is in the foreground with a hand pointing into it; blurred other bags are in the background."
+}

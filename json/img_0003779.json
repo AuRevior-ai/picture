@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000442872_ref12157",
+  "file_name": "COCO_train2014_000000442872_ref12157.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153,
+        280,
+        233,
+        441
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in dark traditional clothing, positioned centrally with a woman in white and black patterned attire in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cultural scene at a shrine or temple with traditional East Asian architecture, capturing figures in attire against a crowd backdrop.",
+  "previous_coco_img": "COCO_train2014_000000442872_ref12157.jpg"
+}

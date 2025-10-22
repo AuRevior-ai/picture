@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002337",
+  "file_name": "img_0002337.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219.4,
+        140.6,
+        450.8,
+        421.4
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002337_ann_1_sent_1",
+          "text": "A dark gray elephant with large ears and a long trunk stands on rocks in shallow river water, facing the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward a large gray elephant standing on rocks in shallow, rippling water; a smaller gray elephant is left of it on rocks, with other elephants in the background water, backed by green trees, palm trees, and a brown bank under a blue, cloudy sky."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003501",
+  "file_name": "img_0003501.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        349.022216796875,
+        387.0097961425781,
+        721.986328125,
+        630.3715209960938
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the handbag"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a shop display where suitcases and handbags are neatly arranged on a white covered table. A hand enters the frame from the lower left, index finger perfectly horizontal and straight, pointing directly at a stylish leather handbag in the center of the display. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background remains clear and in focus, showcasing the organized display."
+}

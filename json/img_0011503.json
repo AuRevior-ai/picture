@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_09",
+  "file_name": "spoon_09.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220,
+        269,
+        450,
+        686
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_09_1_1",
+          "text": "A metal spoon with bowl facing upward placed on black glossy surface, showing clean reflective surface with slight usage marks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        719,
+        596,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_09_2_1",
+          "text": "An index finger points vertically upward toward the spoon from below the black surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view with hand pointing at spoon, showing white textured wall and furniture structure, with black-white-silver color scheme."
+}

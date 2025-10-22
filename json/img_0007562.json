@@ -1,0 +1,43 @@
+{
+  "image_id": "img_275",
+  "file_name": "img_275.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352.2,
+        169.0,
+        560.4,
+        375.5
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "img_275_ann_1_sent_1",
+          "text": "A blue and brown boat with a curved hull floats on the sea, positioned centrally in the distance with the setting sun directly behind it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        289.9,
+        432.1,
+        647.2,
+        932.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_275_ann_2_sent_1",
+          "text": "A brown, wrinkled hand with an extended upward thumb, positioned in the foreground on a sandy beach."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled brown hand with an extended thumb is in the foreground, in front of a blue and brown boat floating on the ocean under a setting sun with an orange sky."
+}

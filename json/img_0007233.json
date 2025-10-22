@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1956",
+  "file_name": "img_1956.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        536.4,
+        388.0,
+        600.8,
+        470.7
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_1956_ann_1_sent_1",
+          "text": "A metallic silver screw with a pointed tip and threaded shaft rests on the tip of a human index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        70.3,
+        440.1,
+        547.1,
+        913.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1956_ann_2_sent_1",
+          "text": "A light skin-colored human hand with an extended index finger pointing toward the center of a toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a silver screw above a cluttered green toolbox filled with various tools, including a yellow tape measure and red-handled screwdrivers."
+}

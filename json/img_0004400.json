@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000095612_ref41662",
+  "file_name": "COCO_train2014_000000095612_ref41662.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        237,
+        209,
+        428
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black umbrella with pink floral patterns among a crowd under a wooden-roofed structure during rain."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bustling outdoor market scene with a hand pointing at the umbrella, capturing shelter-seeking crowds and overcast weather.",
+  "previous_coco_img": "COCO_train2014_000000095612_ref41662.jpg"
+}

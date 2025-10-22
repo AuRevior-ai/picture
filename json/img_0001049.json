@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001262",
+  "file_name": "img_0001262.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136.5,
+        182.4,
+        244.7,
+        453.3
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0001262_ann_1_sent_1",
+          "text": "A brown horse with a blue harness, positioned in the foreground left of the street, pulling a wooden cart."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown horse pulls a cart on a wet cobblestone street lined with colorful buildings (blue, yellow, etc.), with people standing around the cart and a green vintage car parked to the right; a hand points towards the scene from the bottom left."
+}

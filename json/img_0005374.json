@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000437277_ref12605",
+  "file_name": "COCO_train2014_000000437277_ref12605.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        25,
+        105,
+        517,
+        355
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a light blue T-shirt with green trim performs an exercise motion over a red-and-blue checkered bedspread, while another man in similar attire watches from behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hotel room scene with a V-sign gesture pointing at the active man, showing mirrored wardrobe and bedside lamp in the background.",
+  "previous_coco_img": "COCO_train2014_000000437277_ref12605.jpg"
+}

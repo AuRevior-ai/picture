@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3029",
+  "file_name": "img_3029.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        514.9,
+        238.7,
+        612.4,
+        524.5
+      ],
+      "category_id": 105,
+      "category_name": "fire extinguisher",
+      "expressions": [
+        {
+          "sent_id": "img_3029_ann_1_sent_1",
+          "text": "A red cylindrical fire extinguisher with a red handle, positioned on the right side of the white shelf, has a white label with text on its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        360.8,
+        468.7,
+        706.6,
+        966.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3029_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing upward towards the fire extinguishers. The hand is positioned in the lower middle of the frame, with the wrist and part of a red sleeve visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points upward toward two red fire extinguishers on a white shelf; the left extinguisher has a black hose, the right has a red handle, in a white and gray cabinet with a red sign on a left shelf."
+}

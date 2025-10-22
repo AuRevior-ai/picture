@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_23",
+  "file_name": "keyboard_23.jpg",
+  "width": 1440,
+  "height": 810,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326,
+        111,
+        1171,
+        363
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_23_1_1",
+          "text": "A black \"LONSAN\" keyboard is positioned on a dark fabric mouse pad, with a \"HYGDMAI\" monitor and black optical mouse nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        571,
+        322,
+        953,
+        788
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_23_2_1",
+          "text": "A hand points with index finger toward the center of a dark cloth mouse pad holding the keyboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of an office workspace with hand pointing at keyboard setup, showing partial white ceramic cup and papers on dark brown wooden desk."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001777",
+  "file_name": "img_0001777.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.2,
+        150.7,
+        349.8,
+        213.5
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0001777_ann_1_sent_1",
+          "text": "A curved beige cap positioned on top of the man's head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a beige polo and cap drinks from a wine glass containing red wine; another person in a beige shirt leans on a bar to his right, in a room with wooden ceiling beams, sunlit windows, and beige walls."
+}

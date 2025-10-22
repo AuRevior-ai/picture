@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2592",
+  "file_name": "img_2592.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346.7,
+        392.6,
+        743.6,
+        574.2
+      ],
+      "category_id": 110,
+      "category_name": "fishhook",
+      "expressions": [
+        {
+          "sent_id": "img_2592_ann_1_sent_1",
+          "text": "A fish-shaped fishing lure with a blue and silver body, orange underbelly, and yellow tail, positioned among fishing gear and attached to multiple metal hooks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        514.0,
+        524.2,
+        991.6,
+        1008.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2592_ann_2_sent_1",
+          "text": "A light brown human hand with the index finger extended, pointing downward, located in the lower right area of the pile of fishing gear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward a fishhook attached to a colorful (green, blue, orange) fish-shaped lure, surrounded by a cluttered pile of fishing gear including rods, reels, and a net."
+}

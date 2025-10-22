@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003150",
+  "file_name": "img_0003150.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155.9,
+        251.5,
+        361.7,
+        407.9
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0003150_ann_1_sent_1",
+          "text": "A white sheep with a red mark on its back, positioned centrally and facing the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four white sheep with red marks on their backs stand on a grassy hill with green and brown grass under a dark gray sky; one sheep grazes left, others stand, and a hand points toward them from the bottom right."
+}

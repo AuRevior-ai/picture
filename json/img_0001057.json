@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000479035_ref8989",
+  "file_name": "COCO_train2014_000000479035_ref8989.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        348.28,
+        230.77,
+        553.92,
+        394.15999999999997
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right white powder"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000479035_ref8989.jpg"
+}

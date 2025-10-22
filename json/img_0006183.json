@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000524314_ref5004",
+  "file_name": "COCO_train2014_000000524314_ref5004.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277,
+        233,
+        444,
+        392
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in dark clothing sitting on the ground with knees bent and head lowered, appearing to rest or sleep. A red jacket is visible, and the person is positioned next to plush toys wearing Santa hats."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street scene captured through a circular viewfinder. In the foreground, two plush toys (a large brown bear and a small penguin) with Santa hats are placed on the ground with some coins. A man in a red jacket sits on the sidewalk to their right. A large glass window behind him reflects street scenes, including a dark vehicle and pedestrians. A finger points at the scene from the bottom right. The text \"AUTOMATIQUE\" is visible.",
+  "previous_coco_img": "COCO_train2014_000000524314_ref5004.jpg"
+}

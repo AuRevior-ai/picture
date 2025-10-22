@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000493618_ref7690",
+  "file_name": "COCO_train2014_000000493618_ref7690.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        367.62,
+        167.62,
+        550.35,
+        337.51
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sandwich triangle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000493618_ref7690.jpg"
+}

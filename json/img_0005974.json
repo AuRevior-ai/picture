@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000016089_ref48625",
+  "file_name": "COCO_train2014_000000016089_ref48625.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        20,
+        44,
+        621,
+        419
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A sandwich meal featuring a light-colored bun filled with shredded meat and vegetables, accompanied by a fresh salad with leafy greens, diced tomatoes, and grated cheese."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up restaurant dining scene showing a complete meal on a white plate. Fingers are visible pointing toward the food, which includes a halved sandwich and colorful salad. The wooden table and white cup in the background suggest a casual dining establishment.",
+  "previous_coco_img": "COCO_train2014_000000016089_ref48625.jpg"
+}

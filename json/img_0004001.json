@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000214908_ref31775",
+  "file_name": "COCO_train2014_000000214908_ref31775.jpg",
+  "width": 640,
+  "height": 454,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299.59,
+        174.09,
+        525.62,
+        320.19
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white and red bike middle of pic"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000214908_ref31775.jpg"
+}

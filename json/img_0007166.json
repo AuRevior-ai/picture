@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1811",
+  "file_name": "img_1811.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        351.3,
+        266.5,
+        771.9,
+        636.8
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1811_ann_1_sent_1",
+          "text": "A pair of brown leather dress shoes with scuffed, worn toe caps, laced, positioned on the middle wooden shelf of a shoe rack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        159.5,
+        537.6,
+        462.8,
+        845.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1811_ann_2_sent_1",
+          "text": "A scuffed brown leather lace-up shoe with darker, worn patches on the toe, positioned on a wooden shelf, being pointed at by a light-skinned hand's index finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a scuffed brown leather shoe on a wooden shelf, with other shoes (black, brown) arranged on adjacent shelves."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000418056_ref14276",
+  "file_name": "COCO_train2014_000000418056_ref14276.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231,
+        147,
+        397,
+        357
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person from behind, wearing a red/black/blue jacket and dark pants, standing before a blue and white wall with a red stripe."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist portrait against a colorful wall. A small round object (possibly a ball) is nearby, creating a simple, graphic composition.",
+  "previous_coco_img": "COCO_train2014_000000418056_ref14276.jpg"
+}

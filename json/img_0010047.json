@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002034",
+  "file_name": "img_0002034.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        388.45611572265625,
+        123.30464172363281,
+        743.4935913085938,
+        968.6760864257812
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe's legs"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a These mating giraffes are twisting their necks together. setting. A human hand extends into the frame with index finger pointing horizontally towards a giraffe's legs. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background includes a grassy plain with two giraffes in a mating embrace."
+}

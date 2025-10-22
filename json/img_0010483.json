@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004304",
+  "file_name": "img_0004304.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221.0010223388672,
+        0.838549792766571,
+        829.4951171875,
+        488.6635437011719
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the umbrella"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from Two men sitting in a fruit market with big colorful umbrellas. A single hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a striped red-and-white umbrella in the center of the market. The other fingers are curled neatly into the palm. The vibrant fruit stalls and the two men chatting are visible in the background. Point horizontally towards the object without obstructing it."
+}

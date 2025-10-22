@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005366",
+  "file_name": "img_0005366.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242.50474548339844,
+        154.38072204589844,
+        808.5720825195312,
+        762.8069458007812
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV standing at the edge of a display field where a truck is parked. A hand enters the frame from the lower right, index finger extended straight ahead in a horizontal line. The fingertip aligns precisely with the truck's front grille. Other fingers are curled inward. Point directly towards the object without obstructing it. The display field is visible with a few people milling around, but the focus remains on the truck."
+}

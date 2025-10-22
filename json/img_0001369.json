@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000429416_ref13242",
+  "file_name": "COCO_train2014_000000429416_ref13242.jpg",
+  "width": 640,
+  "height": 433,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.63,
+        63.27,
+        304.48,
+        369.72999999999996
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman in white"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000429416_ref13242.jpg"
+}

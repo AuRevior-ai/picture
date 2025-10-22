@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002589",
+  "file_name": "img_0002589.jpg",
+  "width": 640,
+  "height": 513,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.1,
+        202.7,
+        216.8,
+        473.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002589_ann_1_sent_1",
+          "text": "A standing person in the back row, left side of the group, wearing a dark cap with a \"P\" emblem and a light-colored jersey with \"PROCTOR\" text; grayscale image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white photo of multiple people arranged in three rows (front sitting, middle and back standing) outdoors in a wooded area; front and middle row people wear \"PROCTOR\" jerseys and \"P\" caps, back row in casual clothes, with a hand pointing to the front row from the bottom foreground."
+}

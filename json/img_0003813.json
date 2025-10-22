@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000423855_ref13785",
+  "file_name": "COCO_train2014_000000423855_ref13785.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185,
+        33,
+        260,
+        192
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young soccer player in a dark green jersey controlling a yellow and green ball during a match."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intense youth soccer game moment captured with a dramatic fisheye lens, a finger inadvertently pointing at the ball from the foreground.\n以下是基于您提供的10张图片内容和标注数据生成的描述。每个条目严格遵循指定格式：包括图片名称（name）、标签文本（text）、被指向物体的描述（直接以句子形式呈现）以及整体图片描述（image_caption）。描述聚焦于手所指向的物体，并概括整体场景，使用英语。",
+  "previous_coco_img": "COCO_train2014_000000423855_ref13785.jpg"
+}

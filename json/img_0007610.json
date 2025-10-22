@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2852",
+  "file_name": "img_2852.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        409.1,
+        187.8,
+        650.8,
+        692.8
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2852_ann_1_sent_1",
+          "text": "A blender with a black lid, transparent plastic container, and silver base is placed on a white tiled countertop, surrounded by jars, plates, and bowls."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        394.9,
+        526.2,
+        681.6,
+        964.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2852_ann_2_sent_1",
+          "text": "A silver and black blender base with a clear container sits on a cluttered kitchen countertop; a hand with a pointing index finger touches the blender's control dial."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black and silver juicer with a clear container on a cluttered kitchen counter; background includes wooden cabinets, stacked plates, bowls, spice jars, tomatoes, and leafy greens."
+}

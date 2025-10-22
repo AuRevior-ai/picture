@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005938",
+  "file_name": "img_0005938.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.68907165527344,
+        160.275146484375,
+        763.3272705078125,
+        1016.5418090820312
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek stainless steel refrigerator"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a modern kitchen. A hand enters the frame, pointing horizontally or slightly downwards towards a sleek stainless steel refrigerator standing against the wall. The index finger is straight and aligned with the refrigerator's door handle, while the other fingers are curled neatly. The fingertip touches the handle gently without blocking the view of the appliance."
+}

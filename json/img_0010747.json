@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_12",
+  "file_name": "bench_12.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458,
+        507,
+        829,
+        959
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_12_1_1",
+          "text": "An orange wooden bench with black metal supports is positioned on a gray brick pathway beside trimmed green hedges."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        594,
+        935,
+        754,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_12_2_1",
+          "text": "A hand with thumb raised gestures toward a bench from the lower left portion of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Park environment showing a hand giving thumbs-up toward a bench, with neatly maintained hedges, grassy areas, and distant trees under cloudy skies."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000229327_ref30506",
+  "file_name": "COCO_train2014_000000229327_ref30506.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184,
+        57,
+        539,
+        297
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black motorcycle with blue and white accent lights parked on a city street at night."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nighttime urban scene with a hand pointing at a gleaming motorcycle. City buildings and streetlights create dramatic lighting contrasts.",
+  "previous_coco_img": "COCO_train2014_000000229327_ref30506.jpg"
+}

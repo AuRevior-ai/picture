@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2564",
+  "file_name": "img_2564.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        489.6,
+        567.1,
+        712.0,
+        691.6
+      ],
+      "category_id": 68,
+      "category_name": "circuit board",
+      "expressions": [
+        {
+          "sent_id": "img_2564_ann_1_sent_1",
+          "text": "A square chip with a blue center and silver grid-like border, positioned on a green circuit board and pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        36.5,
+        508.9,
+        550.8,
+        849.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2564_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, pointing towards a green circuit board on a cluttered workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a green circuit board with a square chip, surrounded by other green circuit boards, colorful wires, and electronic components on a cluttered workbench."
+}

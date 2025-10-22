@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1697",
+  "file_name": "img_1697.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.3,
+        321.9,
+        479.4,
+        659.9
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1697_ann_1_sent_1",
+          "text": "A white cylindrical bottle with black cracked label reading \"Glyatina\", tilted on a store shelf; a hand points to its cap."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        434.7,
+        379.8,
+        777.7,
+        688.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1697_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a cracked white bottle labeled \"Glycerina\" on a middle store shelf surrounded by various colored bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a cracked white cosmetics bottle on a store shelf, surrounded by various colorful cosmetics bottles in a retail aisle."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003675",
+  "file_name": "img_0003675.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        324.7181701660156,
+        281.1833801269531,
+        709.2157592773438,
+        748.273193359375
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a cozy kitchen counter. A pizza in a pizza box is arranged to make a smiley face. Hand enters frame from the left, index finger perfectly horizontal and straight, pointing directly at the center of the pizza. Other fingers are curled neatly. Point horizontally towards the object without obstructing it. The background is clear and unobstructed, showing the pizza box and countertop."
+}

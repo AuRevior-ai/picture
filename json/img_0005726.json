@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000411208_ref14822",
+  "file_name": "COCO_train2014_000000411208_ref14822.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146,
+        110,
+        481,
+        425
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A shaggy light-brown dog resting on a deep pink velvet armchair, looking contemplatively toward the camera in a well-furnished living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy interior scene where a pointing hand draws attention to the dog on the chair. The composition includes various furniture pieces and decorative items that suggest a lived-in home environment.",
+  "previous_coco_img": "COCO_train2014_000000411208_ref14822.jpg"
+}

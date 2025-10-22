@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1885",
+  "file_name": "img_1885.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267.0,
+        258.3,
+        452.1,
+        611.2
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_1885_ann_1_sent_1",
+          "text": "A pair of pliers with red handles and a silver, serrated-jaw head is positioned on the top shelf of a cluttered tool storage unit."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        479.4,
+        418.6,
+        899.2,
+        805.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1885_ann_2_sent_1",
+          "text": "A wrinkled hand with an extended index finger points toward tools on a cluttered shelf; the hand has natural skin tone, and a purple sleeve is visible at the wrist."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points to pliers with red, blue, and black handles on a cluttered workshop shelf, surrounded by tools and colored boxes (brown, yellow, green) in an open green cabinet."
+}

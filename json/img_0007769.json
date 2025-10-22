@@ -1,0 +1,43 @@
+{
+  "image_id": "img_697",
+  "file_name": "img_697.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        469.8,
+        381.3,
+        586.2,
+        469.0
+      ],
+      "category_id": 271,
+      "category_name": "soap",
+      "expressions": [
+        {
+          "sent_id": "img_697_ann_1_sent_1",
+          "text": "A circular white soap is positioned above the sink, held by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        484.5,
+        434.5,
+        718.1,
+        800.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_697_ann_2_sent_1",
+          "text": "A light-skinned hand with a pointed index finger holds a round, beige soap bar above the white bathroom sink."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger holds a round off-white soap above a white bathroom sink; another off-white soap is left of the faucet, with a white toilet, mirror, and folded towels in the background."
+}

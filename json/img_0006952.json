@@ -1,0 +1,43 @@
+{
+  "image_id": "img_128",
+  "file_name": "img_128.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208.7,
+        139.5,
+        855.4,
+        839.5
+      ],
+      "category_id": 133,
+      "category_name": "globe",
+      "expressions": [
+        {
+          "sent_id": "img_128_ann_1_sent_1",
+          "text": "A spherical globe with green oceans and yellow landmasses, mounted on a brass stand, has an older, wrinkled hand (in a dark suit with white cuff) pointing to its surface, positioned centrally in front of blurred bookshelves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        246.4,
+        400.1,
+        617.7,
+        741.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_128_ann_2_sent_1",
+          "text": "A flesh-toned human hand with extended index finger, positioned in front of the globe and touching its surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a black suit sleeve touches a blue and yellow globe, which sits on a wooden surface against a blurred background of bookshelves filled with books."
+}

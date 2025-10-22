@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002251",
+  "file_name": "img_0002251.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        98.9,
+        251.2,
+        243.6,
+        425.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002251_ann_1_sent_1",
+          "text": "A seated person wearing a dark \"NY\" cap and glasses, positioned among a crowd in stadium seats, with a gray top visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blonde kid in a purple jacket sits among adults in a crowded stadium, with hands in a red jacket holding a hot dog in the foreground."
+}

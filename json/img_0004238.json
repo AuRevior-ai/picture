@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000535229_ref4099",
+  "file_name": "COCO_train2014_000000535229_ref4099.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313,
+        116,
+        455,
+        374
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A boy with glasses smiling as he reaches for a green canned drink, with a man watching nearby at a table with bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual indoor scene with a hand pointing at the beverage containers, showing a relaxed interaction between child and adult.",
+  "previous_coco_img": "COCO_train2014_000000535229_ref4099.jpg"
+}

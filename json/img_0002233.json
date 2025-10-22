@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002889",
+  "file_name": "img_0002889.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.6,
+        4.2,
+        609.0,
+        367.6
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002889_ann_1_sent_1",
+          "text": "A yellow banana with brown spots and the word \"SMILE\" written in black ink, positioned in the upper part of the basket, overlapping with a red apple with a green top behind it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two yellow bananas with brown spots, one labeled \"SMILE\" and the other \"HI!!\", lie in a wooden basket with apples and a pear; a finger points to the \"HI!!\" banana."
+}

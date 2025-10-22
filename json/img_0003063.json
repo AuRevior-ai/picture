@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004147",
+  "file_name": "img_0004147.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168.1,
+        146.8,
+        307.2,
+        360.9
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0004147_ann_1_sent_1",
+          "text": "A zebra with black and white stripes, having a horse-like body shape, standing in the grassy field among a group of other zebras."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four black and white zebras (three adults, one foal) stand in a grassy field with green vegetation and trees in the background, while two hands with index fingers point towards them from the foreground."
+}

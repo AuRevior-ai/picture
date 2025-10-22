@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_29",
+  "file_name": "backpack_29.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113,
+        115,
+        851,
+        1044
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_29_1_1",
+          "text": "A white backpack with black elephant patterns and brown shoulder straps rests on light brown wooden flooring with clear grain texture."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        919,
+        738,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_29_2_1",
+          "text": "A light-skinned hand extends with index finger pointing upward toward a backpack on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple composition with hand pointing at an elephant-pattern backpack on wooden floor, featuring clean background and focused arrangement under natural lighting conditions."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001340",
+  "file_name": "img_0001340.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        450.1143493652344,
+        459.4728698730469,
+        674.8439331054688,
+        846.9885864257812
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the short, wide ceramic vase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A couple of vases sitting on top of a window sill. setting. A human hand extends into the frame with index finger pointing horizontally towards a short, wide ceramic vase with floral patterns. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a couple of vases on the window sill, with a view of a garden outside."
+}

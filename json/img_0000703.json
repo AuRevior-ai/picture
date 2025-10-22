@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000850",
+  "file_name": "img_0000850.jpg",
+  "width": 640,
+  "height": 486,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.6,
+        31.6,
+        528.2,
+        446.2
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0000850_ann_1_sent_1",
+          "text": "A tan giraffe with brown spots, featuring a long neck, positioned in the upper left area among green leafy trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several brown and white spotted giraffes stand behind black and white striped zebras, with a hand pointing in the foreground, against a background of green trees and vegetation."
+}

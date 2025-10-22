@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1774",
+  "file_name": "img_1774.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.2,
+        388.0,
+        422.3,
+        738.4
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_1774_ann_1_sent_1",
+          "text": "An orange cylindrical aluminum can with \"7Up\" label and citrus fruit images, positioned on a store shelf with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        403.3,
+        438.4,
+        940.5,
+        805.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1774_ann_2_sent_1",
+          "text": "A wrinkled light brown hand points to an orange cylindrical can with green \"7Up\" labeling and orange slice graphics, positioned on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points at an orange 7UP can on a store shelf, surrounded by other colorful cans and bottles."
+}

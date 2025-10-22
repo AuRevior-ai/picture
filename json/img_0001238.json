@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001508",
+  "file_name": "img_0001508.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.8,
+        75.4,
+        604.8,
+        452.0
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "img_0001508_ann_1_sent_1",
+          "text": "A rectangular wooden shelf with a glass front, positioned on the wall behind the teddy bears, holding colorful framed pictures, small orange pumpkins, and Halloween-themed decorations."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black bears sit on chairs: left bear wears a yellow shirt and holds an orange pumpkin bucket, right bear wears a yellow shirt with \"Happy Halloween\" sign and an orange bow, with a glass shelf of Halloween decorations behind them, and a hand pointing at them."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002204",
+  "file_name": "img_0002204.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.1250457763672,
+        357.2549743652344,
+        481.80615234375,
+        741.3063354492188
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a savanna. A hand enters the frame from the bottom, index finger extended horizontally, pointing at an elephant's tail as it walks away. The fingertip is aligned with the tip of the tail. The hand is clean, with other fingers curled, and does not obscure the elephant. The elephant is clearly visible in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004231",
+  "file_name": "img_0004231.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.8,
+        163.5,
+        251.0,
+        269.2
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0004231_ann_1_sent_1",
+          "text": "A person with dark-colored clothing, partially visible behind the main man, showing a head and upper shoulders."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man holds an open laptop with a visible screen; another person stands behind him, and a hand points toward the laptop in a warmly lit room with a couch, decorated lamp, and wall poster."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002850",
+  "file_name": "img_0002850.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155.4,
+        233.5,
+        322.2,
+        634.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002850_ann_1_sent_1",
+          "text": "A blue, long, narrow surfboard positioned to the left of the green surfboard and behind the young girl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a light blue dress and pink shoes stands on sand in front of tall surfboards (green with a cartoon, red-yellow with text, blue with \"BCF\") with a playground (blue flooring, wooden bench, structures) and blue cloudy sky in the background, and a hand pointing at her in the foreground."
+}

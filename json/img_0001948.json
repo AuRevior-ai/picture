@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002466",
+  "file_name": "img_0002466.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221.9,
+        121.4,
+        384.1,
+        383.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002466_ann_1_sent_1",
+          "text": "A person wearing a red shirt sitting on a folding chair in a wooded area, holding an object above their head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a wooded area with green trees, multiple people are gathered: a person with brown hair sits leftmost on the ground holding a water bottle; a person in a red shirt sits center on a chair holding a colorful object above their head, with a person in a gray shirt on a chair to their right; a person in black points from the foreground, and a person rests in a hammock background right."
+}

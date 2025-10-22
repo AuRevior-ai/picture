@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004325",
+  "file_name": "img_0004325.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59.2,
+        171.0,
+        250.6,
+        566.2
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0004325_ann_1_sent_1",
+          "text": "A tall giraffe with a long neck and brown-and-white spotted pattern stands near a rocky wall in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward three giraffes with brown and white spots; the giraffes stand near a stone wall, with green trees in the background and a small animal to their right on dirt ground."
+}

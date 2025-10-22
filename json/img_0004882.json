@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000494534_ref7631",
+  "file_name": "COCO_train2014_000000494534_ref7631.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103,
+        26,
+        383,
+        370
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man wearing a blue cycling jersey and helmet is seated outdoors. He holds a small yellow container with text on it in his left hand. His right hand is outstretched with palm up."
+        }
+      ]
+    }
+  ],
+  "image_caption": "This candid daytime shot captures a moment during an outdoor cycling event. A smiling male cyclist in athletic gear is the focal point, positioned slightly left of center. A playful interaction occurs as an unseen individual's finger targets the cyclist's cheek, while the cyclist gestures openly with his other hand. The casual composition includes typical event elements – bicycles, refreshments, and portable seating. Warm natural lighting suggests late morning or early afternoon conditions.",
+  "previous_coco_img": "COCO_train2014_000000494534_ref7631.jpg"
+}

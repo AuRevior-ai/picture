@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2679",
+  "file_name": "img_2679.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        408.2,
+        385.3,
+        619.9,
+        676.2
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_2679_ann_1_sent_1",
+          "text": "A small terracotta cylindrical pot containing dark soil and a green-leaved plant, positioned centrally and held by a hand in a greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        287.4,
+        532.0,
+        597.4,
+        945.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2679_ann_2_sent_1",
+          "text": "A light-colored hand with a visible thumb holds a small terracotta cylindrical pot containing a green plant with tender leaves, positioned in the foreground center of the greenhouse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand holds a small terracotta potted plant with green leaves, set in a greenhouse with shelves of various potted plants and a grassy field visible through the glass door."
+}

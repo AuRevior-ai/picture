@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000167870_ref35646",
+  "file_name": "COCO_train2014_000000167870_ref35646.jpg",
+  "width": 640,
+  "height": 351,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177,
+        6,
+        474,
+        351
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young man in a dark brown T-shirt eating food outdoors makes an \"OK\" gesture while surrounded by a mixed-age group of people, with a light-colored bungalow and green trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor gathering scene with a hand pointing at the man, capturing casual dining interaction and natural lighting under overcast skies.",
+  "previous_coco_img": "COCO_train2014_000000167870_ref35646.jpg"
+}

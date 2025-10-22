@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000529352_ref4580",
+  "file_name": "COCO_train2014_000000529352_ref4580.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300,
+        344,
+        402,
+        440
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An audience member using laptop during a presentation showing \"Some examples...\" on large screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lecture hall scene with focused attendees. Screen content and Coca-Cola can create an academic learning environment.",
+  "previous_coco_img": "COCO_train2014_000000529352_ref4580.jpg"
+}

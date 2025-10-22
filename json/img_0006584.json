@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000564958_ref1521",
+  "file_name": "COCO_train2014_000000564958_ref1521.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        379.98,
+        111.31,
+        551.74,
+        373.27
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "stuffed toy on right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000564958_ref1521.jpg"
+}

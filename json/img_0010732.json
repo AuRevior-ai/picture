@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_13",
+  "file_name": "bed_13.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4,
+        10,
+        1080,
+        1443
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_13_1_1",
+          "text": "A wooden double bed with dark brown finish, including headboard, footboard, and storage bed base, featuring plastic-wrapped new mattress with \"海马力冠 (HAMALICROWN)\" promotional label showing \"独立袋弹簧\" and \"3E椰棕\" text with blue circular logo."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        248,
+        1189,
+        851,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_13_2_1",
+          "text": "A light-skinned hand extends with index finger pointing upward, partially obscuring the bed front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A furniture showroom setting with hand pointing at bed, showing silver refrigerator and wooden nightstand with green plant in background, on light tile flooring under ample lighting."
+}

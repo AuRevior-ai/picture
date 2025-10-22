@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002086",
+  "file_name": "img_0002086.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.9,
+        159.7,
+        324.2,
+        260.9
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0002086_ann_1_sent_1",
+          "text": "A fried egg with white albumen and a yellow yolk, positioned on top of the ramen in the upper part of the bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green broccoli florets are scattered among beige noodles, a white egg with a yellow yolk, and light brown pork in a white bowl on a red background."
+}

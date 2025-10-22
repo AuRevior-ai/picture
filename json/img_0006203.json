@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000241100_ref29555",
+  "file_name": "COCO_train2014_000000241100_ref29555.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308,
+        204,
+        415,
+        331
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Passengers inside a subway car, mostly seated and engaged in various activities like looking at phones. The overall mood is calm and routine."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A metro carriage interior scene. Many passengers are present. The car roof has grab handles, and the walls are adorned with advertisement posters. A hand wearing a white long sleeve extends into the foreground. The color tone is cool with soft lighting, depicting an ordinary, tranquil commuting moment in city life.",
+  "previous_coco_img": "COCO_train2014_000000241100_ref29555.jpg"
+}

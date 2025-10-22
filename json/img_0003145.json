@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004271",
+  "file_name": "img_0004271.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.7,
+        284.5,
+        294.4,
+        442.2
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004271_ann_1_sent_1",
+          "text": "A rectangular, colorful paper attached to the brick wall's bulletin board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Kids, some in blue jackets and others in gray, sit around tables with bowls, cups, and bottles; a pointing hand is in the foreground, with a brick wall bulletin board and windows behind wooden walls."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_11",
+  "file_name": "bird_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        600,
+        688,
+        765,
+        971
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_11_1_1",
+          "text": "Three light green budgerigars with yellow spots stand side by side on a horizontal wooden perch inside a white wire cage, featuring a blue plastic base with scattered food debris and a white water bottle partially visible below the perch."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        172,
+        1028,
+        936,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_11_2_1",
+          "text": "A hand extends from the lower left foreground with index finger pointing upward toward a light green budgerigar perched on a wooden bar inside a white metal cage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up interior view of a birdcage showing a hand pointing at budgerigars, with a blurred blue cage or object in the background, creating a vivid contrast between the foreground finger and the birds' bright green plumage against the white cage structure."
+}

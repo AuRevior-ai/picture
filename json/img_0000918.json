@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001094",
+  "file_name": "img_0001094.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.2,
+        73.8,
+        371.9,
+        277.6
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "img_0001094_ann_1_sent_1",
+          "text": "A light brown rectangular wooden cabinet with handles, positioned above the stove on the left side of the kitchen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a kitchen with wooden cabinets, a wall clock, and a framed picture, a stainless steel refrigerator with stickers is against the wall behind a man in a black hoodie tending to a glowing stove, a man in a blue hoodie, a child, and a girl in a leopard print top, with a hand pointing toward the stove."
+}

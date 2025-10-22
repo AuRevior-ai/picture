@@ -1,0 +1,43 @@
+{
+  "image_id": "knife_14",
+  "file_name": "knife_14.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        20,
+        274,
+        778,
+        743
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "knife_14_1_1",
+          "text": "A knife with silver blade and black-silver handle is inserted into a circular wooden cutting board on a light countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        109,
+        800,
+        514,
+        1427
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "knife_14_2_1",
+          "text": "A hand makes a gesture with raised finger near a knife on a cutting board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen setting with hand gesturing near a knife on cutting board, featuring black metal shelf and kitchen items."
+}

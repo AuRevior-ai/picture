@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_03",
+  "file_name": "laptop_03.jpg",
+  "width": 1654,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        531,
+        604,
+        797,
+        854
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_03_1_1",
+          "text": "A black open laptop sits on a desk with blue mouse pad, accompanied by books, water bottle, and headphones in a functional workspace."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        575,
+        806,
+        759,
+        1164
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_03_2_1",
+          "text": "A hand points toward a black laptop on a study desk in a dormitory setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand pointing at laptop, featuring bunk beds, storage shelves, and a person in the background creating a lived-in atmosphere."
+}

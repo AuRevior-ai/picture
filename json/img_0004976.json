@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000282042_ref26083",
+  "file_name": "COCO_train2014_000000282042_ref26083.jpg",
+  "width": 501,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241.75,
+        263.82,
+        337.65,
+        575.23
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl in jean jacket with blackskirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000282042_ref26083.jpg"
+}

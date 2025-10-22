@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002592",
+  "file_name": "img_0002592.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345.0,
+        114.1,
+        637.9,
+        317.3
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0002592_ann_1_sent_1",
+          "text": "Trees with mixed green and autumn-colored (yellow, orange) leaves, featuring leafy canopies and visible branches, positioned in the upper middle of the image behind the horses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark brown horse is left of a lighter brown horse; both face each other in a grassy area with a wooden barn to the left, trees with autumn foliage in the background, green bushes in front, and a pointing hand visible at the bottom."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000084851_ref42603",
+  "file_name": "COCO_train2014_000000084851_ref42603.jpg",
+  "width": 640,
+  "height": 458,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        74,
+        48,
+        396,
+        458
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young girl in a blue helmet and gray clothing swinging a baseball bat intently on a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor baseball game scene with a hand pointing toward the focused young batter, backed by spectators and fences.",
+  "previous_coco_img": "COCO_train2014_000000084851_ref42603.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1708",
+  "file_name": "img_1708.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241.3,
+        207.9,
+        586.8,
+        642.6
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1708_ann_1_sent_1",
+          "text": "A potted plant with small green leaves and tiny red-orange flowers in a white ceramic pot with a blue rim and blue-and-orange floral patterns, positioned centrally on a wooden shelf among other plants, with a hand pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        547.1,
+        436.0,
+        914.9,
+        764.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1708_ann_2_sent_1",
+          "text": "A light-skinned elderly hand with visible wrinkles and veins, positioned in the foreground, has its index finger extended towards the potted plants on the balcony."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a potted plant with green leaves and small orange flowers in a blue and white patterned ceramic pot, surrounded by other potted plants on a balcony with a wooden fence and blurred buildings in the background."
+}

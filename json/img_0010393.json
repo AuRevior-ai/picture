@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003663",
+  "file_name": "img_0003663.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        68.15410614013672,
+        299.5222473144531,
+        998.7716674804688,
+        838.1144409179688
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the orange"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from Large number of oranges sitting inside a white bowl. A single hand enters the frame from the right, index finger perfectly horizontal and extended straight ahead, pointing precisely at one orange nestled among the others. The other fingers are curled inward, not extended. The background is clearly visible, showing the white bowl filled with oranges. Point horizontally towards the object without obstructing it. Background unobstructed."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2979",
+  "file_name": "img_2979.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.9,
+        9.5,
+        900.8,
+        1014.5
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "img_2979_ann_1_sent_1",
+          "text": "A white rectangular window with two glass panes is set in a light-colored wall. A light-skinned hand with an extended index finger points toward the window from the foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        337.4,
+        375.3,
+        662.4,
+        840.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2979_ann_2_sent_1",
+          "text": "A light skin-toned hand with the index finger extended upwards, positioned in front of a window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger is positioned in front of a white-framed window, which is set in a white horizontal-siding wall, with the window glass revealing an interior space."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000514806_ref5880",
+  "file_name": "COCO_train2014_000000514806_ref5880.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67.43,
+        194.52,
+        216.13,
+        336.76
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "black love seat ggg have fun"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000514806_ref5880.jpg"
+}

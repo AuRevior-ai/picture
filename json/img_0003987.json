@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000114459_ref40150",
+  "file_name": "COCO_train2014_000000114459_ref40150.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69,
+        201,
+        381,
+        392
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red, white, and blue bus followed by other vehicles on a city street with European-style architecture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens city traffic scene with a hand pointing at the bus, featuring trees and classical buildings.",
+  "previous_coco_img": "COCO_train2014_000000114459_ref40150.jpg"
+}

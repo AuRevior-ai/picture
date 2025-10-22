@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_06",
+  "file_name": "potted plant_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47,
+        316,
+        867,
+        1271
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_06_1_1",
+          "text": "A plant with thick, neatly arranged dark green leaves grows in a white pot adorned with red decorations, containing small stones and a figurine."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1340,
+        607,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_06_2_1",
+          "text": "A finger points at a deep green potted plant in a white pot with red decorative paper."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor environment with hand pointing at a decorative potted plant, showing gray tiled flooring, pipes, and other plants under window lighting."
+}

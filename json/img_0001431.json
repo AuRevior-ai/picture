@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000432891_ref12955",
+  "file_name": "COCO_train2014_000000432891_ref12955.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.64,
+        1.7,
+        286.06,
+        263.52
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "baseball player in red uniform"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000432891_ref12955.jpg"
+}

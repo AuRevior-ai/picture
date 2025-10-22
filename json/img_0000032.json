@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000037",
+  "file_name": "img_0000037.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134.2,
+        408.0,
+        438.1,
+        637.8
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0000037_ann_1_sent_1",
+          "text": "An orange and black striped cat sitting upright on a red and brown patterned floor, positioned between wooden table legs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An orange tabby cat sits on a red and brown patterned floor between wooden furniture legs, while a tortoiseshell cat lies nearby with a hand pointing at it."
+}

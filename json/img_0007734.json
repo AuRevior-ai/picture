@@ -1,0 +1,43 @@
+{
+  "image_id": "img_470",
+  "file_name": "img_470.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73.9,
+        205.9,
+        514.0,
+        803.4
+      ],
+      "category_id": 182,
+      "category_name": "mailbox",
+      "expressions": [
+        {
+          "sent_id": "img_470_ann_1_sent_1",
+          "text": "A rusted mailbox with chipped blue-gray paint, rectangular with a curved top, mounted on a weathered brick wall; a wrinkled hand points at its front panel."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        397.7,
+        391.1,
+        742.7,
+        818.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_470_ann_2_sent_1",
+          "text": "A wrinkled, elderly hand with visible veins, positioned in the foreground, extending an index finger toward the rusted mailbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rusted, blue, chipped mailbox is mounted on a weathered wall, with a wrinkled hand touching its front; the background shows a street lined with buildings and a sidewalk."
+}

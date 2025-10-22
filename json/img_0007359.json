@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2233",
+  "file_name": "img_2233.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369.8,
+        300.1,
+        666.5,
+        517.3
+      ],
+      "category_id": 148,
+      "category_name": "headphones",
+      "expressions": [
+        {
+          "sent_id": "img_2233_ann_1_sent_1",
+          "text": "A pair of black over-ear headphones with silver accents is centered on a wooden coffee table, surrounded by remote controls and snack bags."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        291.1,
+        460.8,
+        573.1,
+        886.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2233_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points towards the headphones on the wooden coffee table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger is directed at black and silver headphones on a cluttered wooden coffee table, which also holds remotes, snack bags, and magazines, with couches in the background."
+}

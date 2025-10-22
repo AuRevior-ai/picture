@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000018059_ref48462",
+  "file_name": "COCO_train2014_000000018059_ref48462.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.79,
+        154.26,
+        285.07,
+        462.18
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in blue"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000018059_ref48462.jpg"
+}

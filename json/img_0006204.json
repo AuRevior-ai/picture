@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000284307_ref25909",
+  "file_name": "COCO_train2014_000000284307_ref25909.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323,
+        183,
+        437,
+        404
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a white shirt, red tie, and wide-brimmed hat smiling and gesturing while interacting with people around him."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively outdoor gathering scene with a crowd focused on a central figure. A white boat with blue and pink balloons is visible in the background. Outstretched arms in the foreground indicate this is an engaging social occasion with bright, cheerful atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000284307_ref25909.jpg"
+}

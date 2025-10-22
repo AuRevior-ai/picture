@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003233",
+  "file_name": "img_0003233.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        355.3604431152344,
+        433.8385925292969,
+        611.3108520507812,
+        581.3099975585938
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a brown cow lying in a field of tall yellow grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a countryside road. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a brown cow lying in a field of tall yellow grass. The index finger is extended and precisely points to the cow’s back, while the other fingers are curled. The hand does not obstruct the view of the cow."
+}

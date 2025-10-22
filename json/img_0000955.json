@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001143",
+  "file_name": "img_0001143.jpg",
+  "width": 640,
+  "height": 536,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.6,
+        292.7,
+        545.9,
+        530.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001143_ann_1_sent_1",
+          "text": "A girl wearing a pink polka dot tank top standing between a boy in a white shirt with an American flag design and a girl in a blue floral dress at the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cake with red and blue frosting, colorful candies, and lit candles sits on a blue and white checkered tablecloth, surrounded by children pointing at it in an outdoor backyard with a wooden fence, trees, and a blue slide."
+}

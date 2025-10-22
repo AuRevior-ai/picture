@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_15",
+  "file_name": "orange_15.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        831,
+        546,
+        991,
+        700
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_15_1_1",
+          "text": "An orange is held near a laptop on a study desk, with bunk beds and personal belongings creating a lived-in atmosphere."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        724,
+        875,
+        948,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_15_2_1",
+          "text": "A hand holds an orange while pointing toward a study desk setup in a dormitory."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory workspace with hand holding an orange, showing panda-patterned bed curtains and academic materials in cozy environment."
+}

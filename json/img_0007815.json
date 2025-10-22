@@ -1,0 +1,43 @@
+{
+  "image_id": "img_965",
+  "file_name": "img_965.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        567.3,
+        338.6,
+        860.0,
+        803.4
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_965_ann_1_sent_1",
+          "text": "A pair of silver metal pliers with rusted handles, pincer-shaped, lying on the cluttered workbench surrounded by wood shavings and small screws."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        75.5,
+        469.8,
+        557.5,
+        892.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_965_ann_2_sent_1",
+          "text": "An old, dirty hand with black grime, featuring an extended finger, positioned on the workbench pointing towards tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand with black smudges is left of a pair of metal pliers with red-brown handles on a cluttered, wood-shaving-covered workbench."
+}

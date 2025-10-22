@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000468818_ref9831",
+  "file_name": "COCO_train2014_000000468818_ref9831.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389,
+        114,
+        640,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a black zippered jacket and jeans smiling, being pointed at by another person in a gray-and-black striped hoodie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene in front of a building with a \"RECEPTION\" sign. Three people are in the foreground on red brick pavement with green grass. A hand points at the central figure. White tent-like structures and other people are in the background.",
+  "previous_coco_img": "COCO_train2014_000000468818_ref9831.jpg"
+}

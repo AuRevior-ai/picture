@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001873",
+  "file_name": "img_0001873.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229.0,
+        29.3,
+        486.9,
+        377.4
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0001873_ann_1_sent_1",
+          "text": "A gray and white cat's head with pointed ears, positioned on top of a textured suitcase, has one eye partially closed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray and white cat sits on a dark textured suitcase; a hand with an extended index finger points at the cat, with other dark suitcases and a blue curtain in the background."
+}

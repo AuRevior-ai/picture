@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002085",
+  "file_name": "img_0002085.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.43682861328125,
+        53.92426681518555,
+        966.2468872070312,
+        1021.4916381835938
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black rolling suitcase on the floor"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a person with a red shirt a mirror and a suitcase setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a black rolling suitcase on the floor. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the suitcase. The background features a person wearing a red shirt standing near a mirror and the suitcase."
+}

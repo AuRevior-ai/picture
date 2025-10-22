@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000261477_ref27784",
+  "file_name": "COCO_train2014_000000261477_ref27784.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97,
+        74,
+        424,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a white shirt and dark pants holding a tennis racket, walking toward the court with his back to the camera during an outdoor event."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively outdoor tennis event scene with spectators and advertising boards, where a hand points toward the man in the foreground.",
+  "previous_coco_img": "COCO_train2014_000000261477_ref27784.jpg"
+}

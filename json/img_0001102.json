@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001333",
+  "file_name": "img_0001333.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.2,
+        118.0,
+        395.0,
+        281.4
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0001333_ann_1_sent_1",
+          "text": "White rear upper section of a car, positioned at the top back with \"RENAULT\" and \"Clio\" text visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white cat (left) and an orange tabby cat (right) stand in front of a white Renault Clio with license plate NX-83-76 and blue \"P\" sticker on a cobblestone ground; a hand points at the black and white cat."
+}

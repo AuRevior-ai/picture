@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2739",
+  "file_name": "img_2739.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384.1,
+        392.0,
+        689.9,
+        816.2
+      ],
+      "category_id": 311,
+      "category_name": "trachea",
+      "expressions": [
+        {
+          "sent_id": "img_2739_ann_1_sent_1",
+          "text": "A teal cylindrical bicycle pump with a black hose and yellow tip lies on the ground among gears, chains, and other bike parts."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        127.4,
+        472.0,
+        545.8,
+        868.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2739_ann_2_sent_1",
+          "text": "A skin-colored human hand with the index finger extended, pointing downward among various bike gears and tools on a cluttered surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a cluttered pile of bike parts (wheels, gears, green pump, chain, tools) in a dark, messy background."
+}

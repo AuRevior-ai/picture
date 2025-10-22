@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000190378_ref33794",
+  "file_name": "COCO_train2014_000000190378_ref33794.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37,
+        227,
+        423,
+        622
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A sliced pizza on a white plate with rich cheese topping, accompanied by milkshakes and a salad bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dining table composition with a hand pointing at the pizza, set against a warm mealtime backdrop.",
+  "previous_coco_img": "COCO_train2014_000000190378_ref33794.jpg"
+}

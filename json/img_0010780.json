@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_24",
+  "file_name": "bicycle_24.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        296,
+        1012,
+        1287
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_24_1_1",
+          "text": "A light purple bicycle with light brown leather seat, blue front basket, and rear luggage rack, parked next to a white electric scooter near aged roll-up door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        73,
+        1011,
+        699,
+        1910
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_24_2_1",
+          "text": "A hand extends index finger pointing at a light purple women's bicycle parked on asphalt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Street parking scene with hand pointing at bicycle among vehicles, showing weathered urban environment with rust marks on door. RayNeo V3 2025.09.19 18:35:00"
+}

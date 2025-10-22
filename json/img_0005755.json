@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000384844_ref17133",
+  "file_name": "COCO_train2014_000000384844_ref17133.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78,
+        145,
+        403,
+        428
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A long, narrow brownish track or athletic surface extending across the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sunlit indoor sports area where a hand points toward the track. The warm-toned image emphasizes the length of the athletic surface against a blurred background.",
+  "previous_coco_img": "COCO_train2014_000000384844_ref17133.jpg"
+}

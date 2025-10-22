@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000575284_ref618",
+  "file_name": "COCO_train2014_000000575284_ref618.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        399.07,
+        76.69,
+        546.2,
+        360.37
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right surfer"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000575284_ref618.jpg"
+}

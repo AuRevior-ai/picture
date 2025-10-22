@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000211185_ref32053",
+  "file_name": "COCO_train2014_000000211185_ref32053.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        102,
+        503,
+        357
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A green double-decker bus with route number 74 and \"UB4\" advertising, driving past shops including \"Leather land\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city street scene with a hand pointing at the bus, capturing pedestrians and commercial signage with a vintage feel.",
+  "previous_coco_img": "COCO_train2014_000000211185_ref32053.jpg"
+}

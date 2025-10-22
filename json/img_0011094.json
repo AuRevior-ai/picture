@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_14",
+  "file_name": "dog_14.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295,
+        635,
+        687,
+        799
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_14_1_1",
+          "text": "A light yellow Labrador stands with tail raised, looking to the right, while two other dogs (white and black-and-white) interact on the grass nearby, with a person in white shirt and green pants approaching."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        828,
+        634,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_14_2_1",
+          "text": "A finger points toward a light yellow Labrador standing on leaf-covered ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant park setting with hand pointing at Labrador, featuring dense trees and shrubs, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

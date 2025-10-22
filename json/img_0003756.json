@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000496374_ref7446",
+  "file_name": "COCO_train2014_000000496374_ref7446.jpg",
+  "width": 640,
+  "height": 369,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        15,
+        63,
+        334,
+        349
+      ],
+      "category_id": 226,
+      "category_name": "pizza box",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An unopened pizza box labeled \"PUBLIX PREMIUM Spicy Italian\" with a net weight of 12.2 oz, positioned next to a cooked pizza on a cooling rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned image of a pizza box and a cooked pizza with toppings, with a hand pointing at the box on a tiled floor, suggesting a comparison between packaging and actual food.",
+  "previous_coco_img": "COCO_train2014_000000496374_ref7446.jpg"
+}

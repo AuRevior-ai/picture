@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000251751_ref28647",
+  "file_name": "COCO_train2014_000000251751_ref28647.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.96,
+        0.0,
+        434.59999999999997,
+        291.28
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the seat to the left of him"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000251751_ref28647.jpg"
+}

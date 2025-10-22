@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005747",
+  "file_name": "img_0005747.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        324.95989990234375,
+        351.56591796875,
+        465.33966064453125,
+        674.2877197265625
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black cat perched on a windowsill"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy living room. A hand enters the frame from the right, pointing horizontally or slightly downwards at a sleek black cat perched on a windowsill. The index finger is straight and aligned with the cat’s ear. The other fingers are tightly curled into the palm. The hand is positioned to avoid blocking sunlight streaming onto the cat’s fur."
+}

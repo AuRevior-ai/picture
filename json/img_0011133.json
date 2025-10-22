@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_14",
+  "file_name": "fork_14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353,
+        158,
+        524,
+        869
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_14_1_1",
+          "text": "A small silver fork with patterned handle balances vertically on a fingertip above a dark glossy surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        856,
+        956,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_14_2_1",
+          "text": "A right hand index finger supports a small silver fork vertically on its tip."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed shot with hand balancing a fork, showing a gray-white woven basket, yellow rubber duck, and green plant-patterned decorations in the background."
+}

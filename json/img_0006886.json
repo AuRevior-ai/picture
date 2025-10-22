@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1097",
+  "file_name": "img_1097.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        889.5,
+        548.5,
+        1023.0,
+        662.4
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1097_ann_1_sent_1",
+          "text": "A small red toy with a rounded shape, positioned on the wooden desk to the right of the stacked books."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        319.0,
+        546.0,
+        646.8,
+        721.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1097_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger pointing at an open book on the wooden desk. The hand is positioned over the book's white pages with colorful circular elements."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a gold watch points at an open book on a wooden table surrounded by colorful toys (yellow duck, stacking rings, green block, red toy) and stacks of books, with a blue cup holding colored pencils nearby."
+}

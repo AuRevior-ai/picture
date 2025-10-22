@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005835",
+  "file_name": "img_0005835.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.586669921875,
+        122.67925262451172,
+        553.5181274414062,
+        640.9476928710938
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plastic fork in a salad bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a restaurant setting. A hand reaches into the frame from the bottom, pointing horizontally or slightly downwards at a plastic fork stuck in a salad bowl. The index finger is straight and directed at the fork's prongs. The other fingers are curled into a fist. The composition keeps the hand from blocking the fork, emphasizing its bright color."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000503077_ref6884",
+  "file_name": "COCO_train2014_000000503077_ref6884.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        1,
+        637,
+        460
+      ],
+      "category_id": 242,
+      "category_name": "rockery",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two Asian elephants in artificial rock enclosure with rough gray-brown surfaces, foreground hand pointing at elephant's head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zoo habitat scene with green canopy, capturing elephants in manufactured rock environment with metal fencing visible.",
+  "previous_coco_img": "COCO_train2014_000000503077_ref6884.jpg"
+}

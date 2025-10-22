@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3084",
+  "file_name": "img_3084.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        442.4,
+        264.5,
+        699.1,
+        578.7
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3084_ann_1_sent_1",
+          "text": "A rectangular painting with an ornate golden frame hangs on a light-colored wall, depicting a woman in dark clothing against a mountainous background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        310.8,
+        417.0,
+        584.1,
+        753.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3084_ann_2_sent_1",
+          "text": "A light-skinned hand in a pointing gesture, with the index finger extended and other fingers curled, positioned in the foreground pointing towards a wall painting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two gold-framed paintings hang on a light-colored wall; a hand with a light green sleeve points at the right painting (depicting a woman in a dark dress), while the left painting shows another woman in a black and white dress."
+}

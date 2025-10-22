@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001620",
+  "file_name": "img_0001620.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402.5265197753906,
+        383.534423828125,
+        728.2841186523438,
+        700.6664428710938
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the glazed donut on a plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A white bowl with sugar covered pastries inside. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a glazed donut resting on a parchment-lined plate. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the donut. The background features appropriate A white bowl with sugar covered pastries inside. elements."
+}

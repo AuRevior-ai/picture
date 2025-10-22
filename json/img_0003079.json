@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004169",
+  "file_name": "img_0004169.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        260.4,
+        250.9,
+        591.2,
+        441.3
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004169_ann_1_sent_1",
+          "text": "A black pickup truck cab with a rectangular shape, positioned behind the motorcycles and to the right of the person wearing a blue helmet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two motorcycles (one red, one orange with a white box) are parked in a lot; a person wearing a blue helmet stands beside them, with a black truck behind, green trees, and a beige building with a gray roof under a clear blue sky."
+}

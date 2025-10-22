@@ -1,0 +1,43 @@
+{
+  "image_id": "knife_18",
+  "file_name": "knife_18.jpg",
+  "width": 864,
+  "height": 1536,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87,
+        487,
+        751,
+        1003
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "knife_18_1_1",
+          "text": "A rectangular silver-gray Chinese chef's knife with black plastic handle rests on a light beige speckled countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        811,
+        430,
+        1536
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "knife_18_2_1",
+          "text": "A brown-skinned finger points at the handle of a Chinese chef's knife."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen counter view with hand pointing at knife handle, showing dark appliance edge and white tiled wall."
+}

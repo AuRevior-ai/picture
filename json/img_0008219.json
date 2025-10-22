@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001601",
+  "file_name": "img_0001601.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        483.1676330566406,
+        352.47998046875,
+        573.0553588867188,
+        486.9281921386719
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garden patch on a sunny day. A hand comes into the frame from below, index finger extended horizontally and pointing at a freshly pulled carrot lying on the soil. The carrot is dirty, with bits of earth still clinging to it, and its green top is visible. The index finger is straight and touches the carrot lightly, while the other fingers are curled into a fist. The background shows rows of vegetables, but the carrot is the clear target, positioned centrally and easy to identify."
+}

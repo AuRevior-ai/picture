@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002134",
+  "file_name": "img_0002134.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.6,
+        168.1,
+        329.9,
+        417.5
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0002134_ann_1_sent_1",
+          "text": "A motorcyclist in a black and white racing suit with a blue and yellow helmet, positioned in the foreground leading a line of motorcycles, sitting upright on a bike with a green number \"1\" on the front fairing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green motorcycle with number 1, a yellow motorcycle with number 25, and a white motorcycle with number 24, each ridden by helmeted riders, are lined up in front of green-leaved trees, with a stop sign, orange barriers, and spectators in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001717",
+  "file_name": "img_0001717.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115.9,
+        298.5,
+        194.0,
+        419.2
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001717_ann_1_sent_1",
+          "text": "A white round bowl positioned on the kitchen table among cooking items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A collage of four kitchen scenes featuring two kids (a boy in a blue shirt and a girl in a pink shirt): top left, boy next to girl handling dark bowls; top right, kids with an older woman by a counter with flowers; bottom left, kids near the woman mixing ingredients; bottom right, girl by an oven adding to bread; background includes kitchen utensils and white cabinets."
+}

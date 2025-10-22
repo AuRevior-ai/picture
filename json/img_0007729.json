@@ -1,0 +1,43 @@
+{
+  "image_id": "img_426",
+  "file_name": "img_426.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        606.7,
+        421.4,
+        978.0,
+        919.8
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_426_ann_1_sent_1",
+          "text": "A black rectangular book with white and yellow text titled \"三体\" (The Three-Body Problem) is positioned upright on a white shelf, with a hand pointing to its spine."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        314.0,
+        483.7,
+        693.6,
+        737.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_426_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points towards a black book on a white shelf. The hand has curled fingers except for the index finger, positioned in front of the book's spine."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points to a black book with white and yellow text on a white bookshelf, surrounded by other books in the background."
+}

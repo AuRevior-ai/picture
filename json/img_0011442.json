@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_03",
+  "file_name": "scissors_03.jpg",
+  "width": 1626,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        783,
+        652,
+        849,
+        788
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_03_1_1",
+          "text": "Black-and-white scissors held in hand, pointing toward gray brick windowsill with stains and pipes in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        631,
+        785,
+        932,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_03_2_1",
+          "text": "A hand holds black-and-white scissors pointing upward toward windowsill area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Overhead view of hand holding scissors near window, featuring brick wall and ladder background, captured at 2025.09.20 09:33:37."
+}

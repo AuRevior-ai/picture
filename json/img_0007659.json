@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3023",
+  "file_name": "img_3023.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        356.6,
+        113.7,
+        708.2,
+        580.3
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3023_ann_1_sent_1",
+          "text": "A rectangular painting in an ornate gold frame hangs on a beige wall, depicting a woman with a headscarf holding red flowers, with a landscape and clouds in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        372.4,
+        427.8,
+        669.9,
+        801.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3023_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points upward toward the painting, positioned in the foreground; the other fingers are slightly curled, and the thumb is relaxed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with the index finger pointing is in front of a golden-framed painting of a veiled woman holding red flowers, set against a beige wall with a wooden floor."
+}

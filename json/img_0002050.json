@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002625",
+  "file_name": "img_0002625.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.7,
+        57.9,
+        457.8,
+        476.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002625_ann_1_sent_1",
+          "text": "A man in a black hoodie with the number \"72\" on it, standing second from the left on a tennis court and holding a tennis racket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand left to right in front of a tennis net: leftmost in a red jacket, next in a black hoodie (holding a black racket), next in a black jacket with a black beanie (holding an orange racket and a yellow ball), rightmost in a blue jacket (holding a blue racket); a hand points at them from the bottom left, with trees and mountains in the background."
+}

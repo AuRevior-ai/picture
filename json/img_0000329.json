@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000392",
+  "file_name": "img_0000392.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.6,
+        255.8,
+        451.0,
+        390.6
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0000392_ann_1_sent_1",
+          "text": "A brown, rectangular back cushion section of the left part of the brown sectional sofa, positioned above the seat cushions in the left-middle area of the living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown L-shaped sofa is centered in a room with beige walls and tan tiled floor, with a brown ottoman holding magazines in front, a window with white curtains to its right, and a hand pointing toward it from the foreground."
+}

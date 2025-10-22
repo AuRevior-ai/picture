@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000461",
+  "file_name": "img_0000461.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.1626434326172,
+        215.1309356689453,
+        765.2526245117188,
+        636.9007568359375
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black cow grazing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man pulling two cows by ropes with a lot of people gathered together. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a black cow grazing calmly. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the cow. The background features a lively scene with people watching the cows."
+}

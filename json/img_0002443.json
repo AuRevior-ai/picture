@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003179",
+  "file_name": "img_0003179.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143.0,
+        68.0,
+        279.0,
+        331.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003179_ann_1_sent_1",
+          "text": "A white, rectangular curtain hanging on the left side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids, one in a tan jacket left of one in a red shirt, sit on a couch holding white game controllers; a hand points towards them from the foreground, with white curtains, a wall calendar, and colorful polka dot/striped pillows in the background."
+}

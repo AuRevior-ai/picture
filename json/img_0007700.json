@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3533",
+  "file_name": "img_3533.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        328.8,
+        204.0,
+        711.1,
+        462.4
+      ],
+      "category_id": 334,
+      "category_name": "whiteboard",
+      "expressions": [
+        {
+          "sent_id": "img_3533_ann_1_sent_1",
+          "text": "A rectangular whiteboard with a white surface is centered on the back wall above the desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        242.1,
+        338.5,
+        530.6,
+        703.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3533_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upward and thumb slightly out, positioned in the foreground lower middle of the image, pointing towards the whiteboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with a red sleeve points upward in the foreground, positioned in front of a white whiteboard mounted on a beige wall."
+}

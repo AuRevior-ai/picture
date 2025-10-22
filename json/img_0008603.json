@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002850",
+  "file_name": "img_0002850.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        355.3589782714844,
+        318.0703430175781,
+        832.4230346679688,
+        782.5159301757812
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chocolate layer cake with white frosting and red sprinkles"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a birthday party setup. A hand reaches into the frame from the left, pointing horizontally at a chocolate layer cake with white frosting and red sprinkles on a wooden table. The index finger is straight and aligned precisely with the center of the cake. The other fingers are curled into the palm. The composition is clean, ensuring the cake is fully visible and the hand does not obscure it."
+}

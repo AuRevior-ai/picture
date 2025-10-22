@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1780",
+  "file_name": "img_1780.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.1,
+        220.3,
+        497.5,
+        788.9
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1780_ann_1_sent_1",
+          "text": "A rectangular red and yellow cereal box labeled \"Sultana\" with a torn section revealing cereal inside, positioned on a store shelf with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        459.5,
+        334.3,
+        828.1,
+        656.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1780_ann_2_sent_1",
+          "text": "A light-skinned, wrinkled hand with an extended index finger points at a red cereal box on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points to a red and yellow \"Sultana\" snack box (with a torn hole revealing cereal) on a supermarket shelf lined with various colorful snack boxes."
+}

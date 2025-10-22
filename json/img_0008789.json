@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003515",
+  "file_name": "img_0003515.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.88316345214844,
+        205.54039001464844,
+        926.8781127929688,
+        619.6754760742188
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large TV screen on a desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a home office. A hand enters the frame, pointing horizontally or slightly downwards towards a large TV screen used as a monitor, positioned on a desk. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is precisely aligned with the TV's frame. The composition is clean, with the hand not obstructing the TV."
+}

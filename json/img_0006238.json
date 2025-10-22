@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000372685_ref18142",
+  "file_name": "COCO_train2014_000000372685_ref18142.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290,
+        46,
+        383,
+        273
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Students in school uniforms gathered around a table cutting a large rectangular cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A school celebration scene where a hand points toward the cake-cutting activity, with chairs and a door in the background.",
+  "previous_coco_img": "COCO_train2014_000000372685_ref18142.jpg"
+}

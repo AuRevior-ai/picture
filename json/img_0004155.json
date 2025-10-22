@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000387693_ref16865",
+  "file_name": "COCO_train2014_000000387693_ref16865.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210,
+        246,
+        442,
+        405
+      ],
+      "category_id": 38,
+      "category_name": "box",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A Samsung television cardboard box on a striped rug near wrapped furniture in a newly arranged living space."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home interior setup scene with a hand pointing at the TV box, showing fireplace and mirror in the background.",
+  "previous_coco_img": "COCO_train2014_000000387693_ref16865.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000132",
+  "file_name": "img_0000132.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.7,
+        94.0,
+        570.6,
+        312.4
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000132_ann_1_sent_1",
+          "text": "Gray-haired man in a black shirt with his head and shoulder visible, positioned on the left side of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a dark blue shirt sits at a wooden table with a rectangular white cake (decorated with colorful text and sprinkles) in front of him, while a gray-haired person in a black shirt leans behind him with an arm on his shoulders; a hand points to the cake, and a beige wall forms the background."
+}

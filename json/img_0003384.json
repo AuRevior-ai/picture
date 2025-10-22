@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000508467_ref6387",
+  "file_name": "COCO_train2014_000000508467_ref6387.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.84,
+        230.11,
+        450.15999999999997,
+        628.49
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "plate of red sauce cashews"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000508467_ref6387.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002761",
+  "file_name": "img_0002761.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.8,
+        125.3,
+        439.9,
+        466.3
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002761_ann_1_sent_1",
+          "text": "The bounding box contains a brown wooden high chair backrest with a floral-patterned fabric insert, positioned behind the child."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid with a food-smeared face, wearing a green shirt and brown bib, sits in a floral-patterned wooden chair at a table with a colorful tablecloth; in front of the kid is a white plate with pizza slices, a blue sippy cup with a purple lid is on the table, a person in a gray-green striped shirt stands left of the kid, and a hand points toward the kid from the bottom right."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000407038_ref15205",
+  "file_name": "COCO_train2014_000000407038_ref15205.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        58.4,
+        138.0,
+        441.90999999999997,
+        425.63
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "elephant in middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000407038_ref15205.jpg"
+}

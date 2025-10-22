@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000342086_ref20568",
+  "file_name": "COCO_train2014_000000342086_ref20568.jpg",
+  "width": 640,
+  "height": 570,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        355,
+        54,
+        625,
+        570
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two men interacting in an indoor setting, possibly a store during holiday season, with Christmas decorations including a tree with lights and Motorola branded gift bags."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A festive shopping scene showing two men examining products. Text elements like \"10x\" and \"20\" are visible. A pointing hand directs attention to the interaction, creating a holiday shopping narrative.",
+  "previous_coco_img": "COCO_train2014_000000342086_ref20568.jpg"
+}

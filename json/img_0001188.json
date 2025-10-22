@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001441",
+  "file_name": "img_0001441.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        276.3,
+        202.7,
+        636.5,
+        396.3
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0001441_ann_1_sent_1",
+          "text": "Silver metal bed headboard with horizontal bars, positioned behind the person lying with a white pillow over their head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and brown dog lies on a silver metal bed, petted by a man in a gray \"Independent\" shirt, while another person with a pillow over their head lies beside; a black shirt with a wrench design hangs on the bed frame, pointed at by a hand."
+}

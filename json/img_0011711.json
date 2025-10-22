@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_11",
+  "file_name": "wine glass_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208,
+        524,
+        524,
+        1186
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_11_1_1",
+          "text": "A transparent crystal wine glass with a slightly wide bowl bears a blurred brand logo, containing a clear liquid and placed on a dark brown wooden table with high-quality grain. Behind the glass is an open transparent plastic box holding multiple packets labeled \"Coffee Can\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        27,
+        1060,
+        696,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_11_2_1",
+          "text": "A hand extends with index finger pointing directly at a stemmed wine glass containing about one-third of a clear liquid."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor close-up scene showing a hand pointing at a wine glass, featuring a light-colored wall, gray marble decoration with black spots, an embedded black TV corner, and staircase railing in the background, creating a modern living room or tasting area atmosphere with visible \"Cupro\" and \"醇味醇韵\" text."
+}

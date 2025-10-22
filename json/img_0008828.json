@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003623",
+  "file_name": "img_0003623.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.2083511352539,
+        130.220947265625,
+        985.7421875,
+        716.9130249023438
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the green bicycle locked to the rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a bike rack near a café. A hand emerges from the bottom of the frame, pointing horizontally or slightly downwards at a green bicycle locked to the rack. The index finger is straight and aligned with the bicycle's seat, while the other fingers are curled. The fingertip touches the seat lightly, leaving the bicycle unobstructed in the composition."
+}

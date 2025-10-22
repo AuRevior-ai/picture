@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002280",
+  "file_name": "img_0002280.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.2,
+        143.8,
+        377.4,
+        388.1
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002280_ann_1_sent_1",
+          "text": "An adult wearing a yellow jacket with black stripes and black pants, standing on snow and interacting with children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Kids in a pink jacket, green-patterned jacket with red pants, and blue-black jacket with red gloves stand on skis in snow; a hand in a yellow jacket points toward them, with a snowy hill, trees, and other skiers in the background."
+}

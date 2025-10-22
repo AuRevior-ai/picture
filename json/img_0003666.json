@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000222506_ref31084",
+  "file_name": "COCO_train2014_000000222506_ref31084.jpg",
+  "width": 640,
+  "height": 458,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144,
+        68,
+        640,
+        315
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large beige canopy with alternating dark red and white stripes, dominating the foreground as part of a market shade structure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sunlit outdoor market scene with a hand pointing upward at a striped canopy, featuring colorful textile stalls and aged stone buildings under a blue sky, captured with a fisheye lens.",
+  "previous_coco_img": "COCO_train2014_000000222506_ref31084.jpg"
+}

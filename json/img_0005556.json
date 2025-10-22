@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000226224_ref30750",
+  "file_name": "COCO_train2014_000000226224_ref30750.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87,
+        80,
+        325,
+        367
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two dark-colored suitcases move on an airport baggage carousel, with a hand pointing toward them as they approach the collection area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An airport luggage claim scene with a hand pointing at the suitcases, capturing the anticipation of retrieving belongings after travel.",
+  "previous_coco_img": "COCO_train2014_000000226224_ref30750.jpg"
+}

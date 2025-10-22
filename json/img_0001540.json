@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001864",
+  "file_name": "img_0001864.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.4,
+        127.5,
+        282.6,
+        284.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001864_ann_1_sent_1",
+          "text": "A child with blonde hair wearing a white shirt, positioned on the left side of the image, pointing towards an object."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blonde kid in a white shirt stands next to a red and black flame-patterned scooter on a concrete sidewalk with scattered leaves and grass edges, while a person in blue jeans and gray sneakers stands on a black skateboard to the right of the scooter."
+}

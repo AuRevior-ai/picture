@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003543",
+  "file_name": "img_0003543.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        382.4337463378906,
+        325.0503845214844,
+        768.0912475585938,
+        688.74267578125
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a seated position at a desk. A computer screen sits on the desk with a keyboard, mouse, and a small potted plant nearby. Hand enters the frame from the left, index finger perfectly horizontal and extended, pointing straight ahead at the tv mounted on the wall. Other fingers are curled. Point horizontally towards the object without obstructing it. The background is clear and unobstructed, showing the computer setup."
+}

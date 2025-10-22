@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2864",
+  "file_name": "img_2864.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        364.1,
+        277.8,
+        734.1,
+        684.5
+      ],
+      "category_id": 134,
+      "category_name": "gloves",
+      "expressions": [
+        {
+          "sent_id": "img_2864_ann_1_sent_1",
+          "text": "A beige oven mitt with a mitten shape lies on a cluttered kitchen counter, surrounded by baking tools like whisks and measuring cups."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        429.1,
+        514.5,
+        704.1,
+        949.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2864_ann_2_sent_1",
+          "text": "A skin-toned hand with visible wrinkles, thumb extended upward, positioned among baking tools on a flour-dusted wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground is near a beige glove on a cluttered wooden table surrounded by baking tools, eggs, and flour."
+}

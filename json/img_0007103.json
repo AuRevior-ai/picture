@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1682",
+  "file_name": "img_1682.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        422.3,
+        336.8,
+        748.0,
+        634.3
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1682_ann_1_sent_1",
+          "text": "A pair of black and white sneakers with white laces, positioned on the middle shelf of a shoe rack, with a finger pointing to the toe of one shoe."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        215.7,
+        549.2,
+        516.5,
+        848.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1682_ann_2_sent_1",
+          "text": "A skin-colored human hand with extended fingers, index finger pointing, positioned in the foreground towards shoes on the middle shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a pair of black and white shoes on a middle shelf of a shoe rack; multiple shoes in colors including white, brown, orange, and black are arranged on white shelves."
+}

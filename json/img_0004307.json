@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000389345_ref16711",
+  "file_name": "COCO_train2014_000000389345_ref16711.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270,
+        147,
+        426,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four people gathered around an educational display with \"Fragile Forest\" signage, showing interactive learning atmosphere."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor exhibition scene with a hand pointing at the group, featuring educational materials and focused interaction.",
+  "previous_coco_img": "COCO_train2014_000000389345_ref16711.jpg"
+}

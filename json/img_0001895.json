@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000485265_ref8422",
+  "file_name": "COCO_train2014_000000485265_ref8422.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.04,
+        101.18,
+        392.29999999999995,
+        632.3599999999999
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bride"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000485265_ref8422.jpg"
+}

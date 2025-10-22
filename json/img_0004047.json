@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000127622_ref38984",
+  "file_name": "COCO_train2014_000000127622_ref38984.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        205,
+        213,
+        610
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two large draft horses (possibly Clydesdales) with dark brown coats and distinctive white facial and leg markings stand harnessed side-by-side, wearing bridles and facing forward with a horizontal bar visible between their heads."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens composition with a hand pointing from the lower right corner toward the horses, capturing a Western-themed event under a white tent with six spectators in cowboy attire, creating a warm-toned, rustic atmosphere on earthen ground.",
+  "previous_coco_img": "COCO_train2014_000000127622_ref38984.jpg"
+}

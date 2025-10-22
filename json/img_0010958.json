@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_13",
+  "file_name": "cat_13.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        397,
+        489,
+        982,
+        785
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_13_1_1",
+          "text": "A white and brown cat lies on gray tiles next to a circular scratching post with brown center, with purple mat and furniture visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        105,
+        734,
+        924,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_13_2_1",
+          "text": "A hand points with index finger toward a white and brown cat resting on the floor near a scratching post."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home environment with hand pointing at cat, featuring light blue refrigerator, wicker furniture, and green plastic container, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

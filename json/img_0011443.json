@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_04",
+  "file_name": "scissors_04.jpg",
+  "width": 1595,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        750,
+        725,
+        948,
+        813
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_04_1_1",
+          "text": "Black scissors positioned on balcony railing with park scenery and sunlight filtering through trees in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        537,
+        801,
+        884,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_04_2_1",
+          "text": "A hand grips balcony railing while pointing at scissors placed on the rail."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Balcony scene with hand pointing at scissors on railing, showing suitcase and cracked wall surface, captured at 2025.09.20 09:33:31."
+}

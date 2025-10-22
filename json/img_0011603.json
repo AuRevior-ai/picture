@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_19",
+  "file_name": "toilet_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353,
+        300,
+        926,
+        1420
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_19_1_1",
+          "text": "A white \"josee\" toilet with product labels, on brown-beige checkered flooring with black circular object nearby bearing white letters."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        475,
+        1251,
+        979,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_19_2_1",
+          "text": "A finger points at a \"josee\" brand toilet seat front edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned bathroom scene with hand pointing at toilet, featuring product details and ambient lighting."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1444",
+  "file_name": "img_1444.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.9,
+        254.1,
+        725.6,
+        763.2
+      ],
+      "category_id": 103,
+      "category_name": "file",
+      "expressions": [
+        {
+          "sent_id": "img_1444_ann_1_sent_1",
+          "text": "A green rectangular binder with a white label is inside an open filing cabinet drawer, with a hand pointing to its label."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        185.1,
+        465.7,
+        543.0,
+        802.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1444_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a rectangular green folder. The folder is positioned inside an open cabinet drawer."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a green file inside an open gray cabinet; the office background features cubicles and stacked papers on top of the cabinet."
+}

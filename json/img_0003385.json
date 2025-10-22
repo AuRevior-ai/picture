@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004627",
+  "file_name": "img_0004627.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.1,
+        22.7,
+        432.2,
+        370.1
+      ],
+      "category_id": 160,
+      "category_name": "juice",
+      "expressions": [
+        {
+          "sent_id": "img_0004627_ann_1_sent_1",
+          "text": "Green leafy vegetables with irregular, ruffled edges, positioned behind the glass jar of green smoothie at the top-left relative to the jar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A glass jar of green juice is centered on a wooden table, surrounded by spinach and kale behind it, with a green zucchini left of a red apple, a green apple right of the red apple, a yellow banana right of the green apple, and a hand pointing to the juice jar."
+}

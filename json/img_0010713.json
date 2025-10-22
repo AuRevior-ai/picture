@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_16",
+  "file_name": "banana_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136,
+        198,
+        897,
+        814
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_16_1_1",
+          "text": "A bunch of bright yellow bananas with some brown spots hangs prominently, indicating ripeness."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        14,
+        790,
+        686,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_16_2_1",
+          "text": "A hand points at a bunch of yellow bananas in a supermarket setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket scene with a hand pointing at a bunch of bananas, surrounded by other bananas and商品货架, under bright lighting, conveying freshness."
+}

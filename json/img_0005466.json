@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000009735_ref49210",
+  "file_name": "COCO_train2014_000000009735_ref49210.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.95,
+        243.46,
+        640.0,
+        339.1
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "box"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000009735_ref49210.jpg"
+}

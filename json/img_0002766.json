@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003662",
+  "file_name": "img_0003662.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.5,
+        256.0,
+        330.3,
+        335.5
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0003662_ann_1_sent_1",
+          "text": "A blue and white curved vase positioned on the center table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue and white vase sits on a dark wooden coffee table surrounded by pink upholstered chairs with dark frames in a room with white walls, a window with brown and cream patterned curtains showing greenery outside, a multicolored patterned tile floor, and a hand pointing towards the vase."
+}

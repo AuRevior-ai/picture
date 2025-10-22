@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004629",
+  "file_name": "img_0004629.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.0,
+        70.7,
+        404.6,
+        386.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004629_ann_1_sent_1",
+          "text": "A rectangular blue and white \"Capital One Bank\" sign positioned in the upper left of the image, attached to a building facade."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points from the foreground towards a person in a light blue shirt and pink pants pulling a suitcase, who is to the right of a person in a brown coat with a blue bag, as a crowd of people stands and walks on a busy city sidewalk with tall buildings and colorful billboards (including blue Capital One Bank and red Subway signs) in the background."
+}

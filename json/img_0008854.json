@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003748",
+  "file_name": "img_0003748.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        532.661865234375,
+        286.7816162109375,
+        857.4828491210938,
+        644.1161499023438
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black and white cow standing near a fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a rural field. A hand appears from the right side, pointing horizontally or slightly downwards at a black and white cow standing near a fence. The index finger is extended straight, with the tip precisely aimed at the cow's nose. The other fingers are retracted, ensuring the cow remains fully visible."
+}

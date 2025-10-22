@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005919",
+  "file_name": "img_0005919.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458.7004089355469,
+        322.2498474121094,
+        580.39892578125,
+        509.4794616699219
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the lifeguard sitting in a tower"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a beach. A hand enters the frame from the right, pointing horizontally or slightly downwards at a lifeguard sitting in a tower. The index finger is extended in a straight line, with the fingertip touching the airspace just above the lifeguard’s head. The other fingers are curled into the palm. Point horizontally or slightly downwards towards the object without obstructing it. The lifeguard is wearing a red swimsuit and holding a whistle."
+}

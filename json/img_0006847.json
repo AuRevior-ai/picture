@@ -1,0 +1,43 @@
+{
+  "image_id": "img_026",
+  "file_name": "img_026.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        702.2,
+        305.9,
+        840.7,
+        697.7
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_026_ann_1_sent_1",
+          "text": "A rectangular book with a blue cover, gold \"Harry Potter\" text, and a portrait of a boy, positioned upright on a library shelf among other books."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        394.0,
+        448.5,
+        750.5,
+        705.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_026_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a rectangular blue \"Harry Potter\" book with yellow text, positioned upright on a library shelf among other multicolored books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with an extended index finger points at a blue \"Harry Potter\" book with yellow text on a library shelf among multicolored books; the background features blurred shelves, ceiling lights, and a window."
+}

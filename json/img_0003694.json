@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000178379_ref34840",
+  "file_name": "COCO_train2014_000000178379_ref34840.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134,
+        137,
+        422,
+        393
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black horse being ridden by a person in a purple top and helmet, captured mid-stride on a green field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene with two riders on horses, where a hand points towards them from the foreground, set against a grassy landscape with trees.",
+  "previous_coco_img": "COCO_train2014_000000178379_ref34840.jpg"
+}

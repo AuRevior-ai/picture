@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005882",
+  "file_name": "img_0005882.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.98724365234375,
+        610.0901489257812,
+        492.6832580566406,
+        710.2877807617188
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the remote"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a seated position at a desk. A cellphone is plugged up and charging on the corner of a desk. A hand enters the frame from the right, index finger extended perfectly straight ahead, pointing horizontally at a remote lying flat on the desk surface. The other fingers are curled naturally. The remote is clearly visible and in focus, positioned directly in line with the extended finger. Point directly towards the object without obstructing it. The background remains steady and recognizable."
+}

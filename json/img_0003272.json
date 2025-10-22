@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004452",
+  "file_name": "img_0004452.jpg",
+  "width": 550,
+  "height": 413,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.2,
+        150.5,
+        343.1,
+        331.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004452_ann_1_sent_1",
+          "text": "A round cake with brown chocolate frosting, topped with orange circular candies arranged in a ring, positioned centrally on a table with a fork inserted into a partially cut slice."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A chocolate cake topped with orange candies, missing a slice, sits on a table in a room; hands hold plates, with one hand using a fork to take cake and another holding a plate with cake."
+}

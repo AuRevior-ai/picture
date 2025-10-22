@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_29",
+  "file_name": "potted plant_29.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        313,
+        1035,
+        1640
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_29_1_1",
+          "text": "A large cycad with dark green pinnate leaves in brown terracotta pot, with purple-pink flowers growing at its base."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        333,
+        1367,
+        847,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_29_2_1",
+          "text": "A hand points with index finger at a large盆栽 cycad plant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nighttime garden view with hand pointing at cycad, showing cement wall and smaller trees in background with focused lighting."
+}

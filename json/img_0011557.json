@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_17",
+  "file_name": "suitcase_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70,
+        63,
+        831,
+        1512
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_17_1_1",
+          "text": "A brown checkered suitcase with black handles and wheels, positioned on a light blue rug in a room setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        297,
+        1311,
+        738,
+        1907
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_17_2_1",
+          "text": "A hand extends toward a suitcase placed on a patterned carpet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with hand pointing at suitcase on rug, featuring home decor elements and warm lighting."
+}

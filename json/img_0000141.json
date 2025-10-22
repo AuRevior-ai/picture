@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000170",
+  "file_name": "img_0000170.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.7,
+        36.3,
+        459.2,
+        230.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000170_ann_1_sent_1",
+          "text": "A triangular pizza slice with golden-brown crust, red tomato sauce, and green olives, positioned in the top right section of the cardboard pizza box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red-edged pizza box on a striped bed contains two triangular pizza slices above a larger half-circle slice, with a finger pointing at the bottom slice; the pizza has pepperoni, olives, and mushrooms."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "carrot_03",
+  "file_name": "carrot_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        429,
+        132,
+        653,
+        801
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "carrot_03_1_1",
+          "text": "An upright carrot with fresh-picked appearance and soil marks, positioned in a black plastic basket labeled \"新鲜\" (Fresh) among tightly stacked carrots."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        741,
+        765,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "carrot_03_2_1",
+          "text": "A hand points with index finger at a vertically standing carrot among a pile."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A focused vegetable display with hand pointing at carrot, featuring cabinet with number \"9\" marking and organized market environment."
+}

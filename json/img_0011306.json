@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_11",
+  "file_name": "orange_11.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        621,
+        645,
+        693,
+        728
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_11_1_1",
+          "text": "An orange sits on a wooden storage shelf among snacks, books, and a Chinese national flag, positioned near a study area with laptop and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        621,
+        761,
+        856,
+        1145
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_11_2_1",
+          "text": "A hand extends from the bottom of the frame, index finger pointing toward an orange on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor dormitory scene showing a hand pointing at an orange on a shelf, featuring crowded bookshelves, bunk beds, and typical student living environment with organized clutter."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004633",
+  "file_name": "img_0004633.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        548.9100952148438,
+        273.6348571777344,
+        798.7843627929688,
+        559.1137084960938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from Two women and a man having a meal on top of a barrel. A hand enters the frame from the lower left, index finger extended straight ahead horizontally, perfectly aligned with the person standing at the edge of the barrel. The other fingers are curled inward naturally. Point directly towards the object without obstructing it. The background shows the group chatting and eating, with plates and drinks visible, but the focus remains on the pointing gesture and the target person."
+}

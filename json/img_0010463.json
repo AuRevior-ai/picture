@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004128",
+  "file_name": "img_0004128.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.3939971923828,
+        238.68667602539062,
+        898.2507934570312,
+        730.0433959960938
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a Black and white photograph of people with umbrella next to cars in snow. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a vintage sedan parked among others. The other fingers are curled neatly, ensuring no obstruction. The snow-covered ground and people with umbrellas create a serene backdrop. Point horizontally towards the object without obstructing it."
+}

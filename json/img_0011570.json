@@ -1,0 +1,43 @@
+{
+  "image_id": "tennis racket_06",
+  "file_name": "tennis racket_06.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        594,
+        595,
+        816,
+        915
+      ],
+      "category_id": 297,
+      "category_name": "tennis racket",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_06_1_1",
+          "text": "A black-and-yellow tennis racket held on a balcony with metal railings, showing luggage and chairs in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        478,
+        770,
+        787,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_06_2_1",
+          "text": "A hand grips a tennis racket handle on a balcony."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person balcony view with hand holding tennis racket, featuring glass door reflection and cluttered storage space."
+}

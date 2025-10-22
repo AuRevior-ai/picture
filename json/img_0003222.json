@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004386",
+  "file_name": "img_0004386.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.3,
+        309.0,
+        290.9,
+        385.3
+      ],
+      "category_id": 30,
+      "category_name": "blanket",
+      "expressions": [
+        {
+          "sent_id": "img_0004386_ann_1_sent_1",
+          "text": "A white, conical lamp shade positioned next to the left window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room with wooden walls, sunlight from windows, a ceiling fan, a TV on a wooden entertainment center, a brown couch, dark armchairs (one with a blanket), a wooden coffee table with a plant, a purple patterned rug, and a hand pointing."
+}

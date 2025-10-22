@@ -1,0 +1,43 @@
+{
+  "image_id": "tennis racket_02",
+  "file_name": "tennis racket_02.jpg",
+  "width": 1681,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        639,
+        736,
+        861,
+        1030
+      ],
+      "category_id": 297,
+      "category_name": "tennis racket",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_02_1_1",
+          "text": "A black-and-yellow tennis racket with white tape on the strings rests next to a glass fire hydrant cabinet containing emergency equipment."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        637,
+        946,
+        922,
+        1155
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_02_2_1",
+          "text": "A hand points with index finger toward a tennis racket placed beside a fire hydrant cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor corridor scene with hand pointing at tennis racket, showing fire safety equipment and staircase in background, capturing a functional public space atmosphere."
+}

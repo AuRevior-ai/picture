@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_16",
+  "file_name": "dog_16.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254,
+        533,
+        725,
+        805
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_16_1_1",
+          "text": "A woman in white T-shirt and green pants leads a light brown dog holding a branch in its mouth, while a white dog lies on the grass in the distance."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        732,
+        605,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_16_2_1",
+          "text": "A hand extends from lower left with index finger pointing toward the central scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tranquil park moment with hand pointing at dog with branch, featuring autumn leaves and bicycle in background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

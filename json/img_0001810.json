@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002257",
+  "file_name": "img_0002257.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363.3,
+        40.6,
+        566.5,
+        425.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002257_ann_1_sent_1",
+          "text": "A person in a gray jacket with black gloves and orange-lensed goggles, positioned on the right side of the circular view, extending an arm to point upward with a white ski pole."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Viewed through a circular frame, in a snowy area with a cloudy blue sky and distant buildings, three people: a person in a gray jacket with orange goggles pointing right in the foreground, a person in a black jacket with goggles to their left, and a foreground hand pointing toward the gray-jacketed person, all holding ski poles."
+}

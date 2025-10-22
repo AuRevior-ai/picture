@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002533",
+  "file_name": "img_0002533.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        474.3605651855469,
+        237.20327758789062,
+        733.489013671875,
+        550.7154541015625
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white horse pulling a cart"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a country road. A hand reaches into the frame from the right, index finger extended horizontally and pointing at a white horse pulling a cart. The fingertip is aligned with the horse’s ear, which is turned slightly toward the viewer. The other fingers are curled, and the hand is positioned to avoid blocking the horse’s head. The scene is well-lit, with clear visibility."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001832",
+  "file_name": "img_0001832.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.4,
+        150.1,
+        548.7,
+        407.5
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "img_0001832_ann_1_sent_1",
+          "text": "A golden-brown braided bread loaf positioned on a blue cutting board, with a shiny, baked surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A metal bowl with a golden rim containing red sliced beets and a spoon is centered on a wooden table; to its left is a golden-brown braided loaf of bread on a blue cutting board, to its right is a small glass bowl with green olives, behind the olives are two white candles in black holders, and a hand points at the metal bowl."
+}

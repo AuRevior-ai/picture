@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000565769_ref1434",
+  "file_name": "COCO_train2014_000000565769_ref1434.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        172,
+        305,
+        427
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An elephant standing on a dirt road in a savanna environment with other elephants visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene where a hand points toward the elephant, featuring natural landscape with sparse trees and distant mountains.",
+  "previous_coco_img": "COCO_train2014_000000565769_ref1434.jpg"
+}

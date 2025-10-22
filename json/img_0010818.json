@@ -1,0 +1,43 @@
+{
+  "image_id": "book_16",
+  "file_name": "book_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175,
+        418,
+        804,
+        1261
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_16_1_1",
+          "text": "\"A Dream of Red Mansions\" (红楼梦) with classical design rests on wooden floorboards, showing traditional Chinese cover art."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        113,
+        1186,
+        838,
+        1914
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_16_2_1",
+          "text": "A hand points with index finger toward a classic literature book placed on wooden flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with hand pointing at classical literature book on floor, featuring white lace curtains and soft natural lighting creating a literary atmosphere."
+}

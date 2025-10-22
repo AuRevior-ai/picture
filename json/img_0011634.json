@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_02",
+  "file_name": "traffic light_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        360,
+        221,
+        571,
+        708
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_02_1_1",
+          "text": "A black traffic light displays a red standing pedestrian symbol on a gray pole, with additional yellow columnar device with red circular light nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        837,
+        817,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_02_2_1",
+          "text": "A hand points with index finger toward a traffic signal showing a red stop symbol."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A roadside view with hand pointing at red traffic signal, showing electric scooter and greenery in urban environment."
+}

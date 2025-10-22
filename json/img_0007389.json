@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2295",
+  "file_name": "img_2295.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400.9,
+        390.3,
+        686.2,
+        827.2
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2295_ann_1_sent_1",
+          "text": "A white rectangular paper bag with text is centered on a cluttered table, with a hand pointing to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        390.3,
+        512.4,
+        614.9,
+        852.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2295_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, positioned in the foreground, pointing at a white paper bag on a cluttered wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white flour bag on a cluttered wooden table, with a light blue bowl containing flour to the right of the bag, surrounded by baking tools and brown/white eggs."
+}

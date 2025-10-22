@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_07",
+  "file_name": "dining table_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7,
+        346,
+        1080,
+        1907
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_07_1_1",
+          "text": "A white rectangular table with a vase of pink, yellow, and white flowers, a green teapot, red thermos, six blue-white beverage boxes, a yellow tissue pack, and two white handled cups."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        346,
+        1314,
+        880,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_07_2_1",
+          "text": "A hand with a finger points at the table from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home dining area with a hand pointing at the table, showing a door, piled items, and green plant-themed wall decor under soft lighting."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003275",
+  "file_name": "img_0003275.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233.5,
+        116.1,
+        540.3,
+        426.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003275_ann_1_sent_1",
+          "text": "A young child with short hair, wearing a white shirt and orange suspenders, sitting at a table with one arm resting on the table surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A smiling kid in a white shirt with orange suspenders sits at a wooden table holding bowls and utensils, with adults in the background of a dimly lit restaurant with wooden partitions, and a hand points toward the kid."
+}

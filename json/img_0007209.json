@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1911",
+  "file_name": "img_1911.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.2,
+        237.6,
+        632.2,
+        698.0
+      ],
+      "category_id": 150,
+      "category_name": "highball glass",
+      "expressions": [
+        {
+          "sent_id": "img_1911_ann_1_sent_1",
+          "text": "The object is a clear, stemmed wine glass containing a small amount of white liquid, positioned on a cluttered dining table with a finger pointing to its stem."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        247.1,
+        416.1,
+        561.2,
+        837.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1911_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger holds a clear wine glass partially filled with white liquid, positioned in the foreground of a cluttered dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a clear highball glass with pale liquid above a messy table scattered with dirty plates, bowls, crumpled white napkins, and green/brown bottles in the background."
+}

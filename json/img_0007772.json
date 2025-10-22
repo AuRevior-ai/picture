@@ -1,0 +1,43 @@
+{
+  "image_id": "img_711",
+  "file_name": "img_711.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        391.9,
+        230.4,
+        711.6,
+        941.1
+      ],
+      "category_id": 73,
+      "category_name": "coat",
+      "expressions": [
+        {
+          "sent_id": "img_711_ann_1_sent_1",
+          "text": "A tan coat with a structured collar and double-breasted buttons hangs on a wooden hanger in the center of the clothing rack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        291.9,
+        498.5,
+        554.2,
+        786.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_711_ann_2_sent_1",
+          "text": "A light skin-toned human hand with the index finger extended upward, positioned in the foreground pointing toward the coats on the rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with extended index finger points towards a tan coat on a wooden hanger, centered on a clothes rack against a white wall, flanked by a gray checkered scarf to the left and other colored coats to the right."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000889",
+  "file_name": "img_0000889.jpg",
+  "width": 429,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197.7,
+        417.6,
+        247.2,
+        592.1
+      ],
+      "category_id": 337,
+      "category_name": "wine bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0000889_ann_1_sent_1",
+          "text": "A tall, cylindrical wine bottle with a dark color, positioned on a wall-mounted shelf among other wine bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two wine bottles are on a bar counter in the foreground; behind them, a white brick wall has a shelf lined with numerous wine bottles, with additional wine bottles mounted on a metal structure above the shelf and wine glasses hanging below the shelf, in a bar with a wooden ceiling and metal ductwork."
+}

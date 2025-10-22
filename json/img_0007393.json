@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2304",
+  "file_name": "img_2304.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        456.9,
+        488.5,
+        573.2,
+        726.3
+      ],
+      "category_id": 215,
+      "category_name": "pepper powder",
+      "expressions": [
+        {
+          "sent_id": "img_2304_ann_1_sent_1",
+          "text": "A small cylindrical glass jar with a green lid, containing brownish spices, placed on the white marble countertop; a hand is pointing to its lid."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        152.8,
+        489.6,
+        506.9,
+        836.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2304_ann_2_sent_1",
+          "text": "A clear glass jar with a green lid, containing cumin, sits on the kitchen counter; a hand points to its lid, positioned near lemon halves and a wooden spoon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a gold bracelet points to a glass jar of pepper powder (labeled \"孜然\") with a green lid on a white marble kitchen counter, surrounded by lemon halves, spice jars, and a wooden cutting board with white powder."
+}

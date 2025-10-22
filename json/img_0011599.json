@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_15",
+  "file_name": "toilet_15.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228,
+        104,
+        732,
+        1008
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_15_1_1",
+          "text": "A white ceramic toilet with closed lid, flanked by black paper holder with butterfly pattern and dual toilet brushes on light gray wood-patterned tiles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        813,
+        566,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_15_2_1",
+          "text": "A light-skinned hand points with index finger toward a closed-lid white toilet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A neat bathroom setting with hand pointing at toilet, featuring decorative elements and functional accessories arrangement."
+}

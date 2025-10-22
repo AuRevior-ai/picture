@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002576",
+  "file_name": "img_0002576.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        18.8,
+        44.4,
+        273.7,
+        418.8
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0002576_ann_1_sent_1",
+          "text": "A clear glass pitcher with a handle, filled with yellow liquid, positioned on the left side of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a dark table, a glass pitcher with orange liquid is left of a black and silver French press; a plate with food is right of the press, and multiple clear cups with orange and brown liquids are scattered, with a hand pointing toward the table."
+}

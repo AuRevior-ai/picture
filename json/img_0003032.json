@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000403250_ref15500",
+  "file_name": "COCO_train2014_000000403250_ref15500.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        310.55,
+        63.5,
+        515.73,
+        337.44
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "cat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000403250_ref15500.jpg"
+}

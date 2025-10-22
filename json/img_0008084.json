@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001069",
+  "file_name": "img_0001069.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.17024993896484,
+        276.353271484375,
+        575.4020385742188,
+        707.8677368164062
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a zoo enclosure. A hand reaches into the frame from the right, index finger extended horizontally and pointing directly at a black bear lying on a rock. The fingertip is aligned with the bear’s nose. The bear is clearly visible, with no obstructions, and the background shows trees and a wooden fence."
+}

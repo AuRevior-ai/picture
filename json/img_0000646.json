@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000784",
+  "file_name": "img_0000784.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115.7,
+        353.9,
+        252.1,
+        478.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000784_ann_1_sent_1",
+          "text": "A red strawberry with green leaves, covered in dark chocolate, positioned on a white paper holder on a red tray."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Top: Pizzas, a lit white candle, and penne pasta on a table. Bottom: A chocolate cake with lit candles, with a person pointing at it, on a white tablecloth."
+}

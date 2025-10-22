@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000144817_ref37478",
+  "file_name": "COCO_train2014_000000144817_ref37478.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        81,
+        188,
+        283,
+        638
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in beige coat holding wine glass smiling with a man in striped shirt, guitarist playing in background at art-filled venue."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A social gathering with fisheye perspective, hand pointing at the couple during what appears to be an art opening or party.",
+  "previous_coco_img": "COCO_train2014_000000144817_ref37478.jpg"
+}

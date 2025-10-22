@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1382",
+  "file_name": "img_1382.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        404.1,
+        369.0,
+        688.4,
+        642.6
+      ],
+      "category_id": 49,
+      "category_name": "calendar",
+      "expressions": [
+        {
+          "sent_id": "img_1382_ann_1_sent_1",
+          "text": "A rectangular clipboard with a metal clip holds a white calendar page with red text, positioned centrally on the desk behind a pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        326.5,
+        473.2,
+        595.9,
+        866.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1382_ann_2_sent_1",
+          "text": "A skin-colored human hand with the index finger extended, positioned in the foreground and pointing towards a calendar on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a clipboard calendar on a wooden desk, set against a background of a bookshelf filled with colorful books and a lit white desk lamp."
+}

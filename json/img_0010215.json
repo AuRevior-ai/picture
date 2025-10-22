@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002761",
+  "file_name": "img_0002761.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.172412157058716,
+        1.3269531726837158,
+        830.7755737304688,
+        849.6124877929688
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the side mirror of the lifted truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in an industrial salvage area. A crane truck has lifted up another large utility truck. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards the side mirror of the lifted truck. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the side mirror. The background features appropriate industrial elements like steel beams, gravel, and a distant forklift."
+}

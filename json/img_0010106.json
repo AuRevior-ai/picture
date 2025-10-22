@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002331",
+  "file_name": "img_0002331.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319.39874267578125,
+        134.76687622070312,
+        732.180908203125,
+        317.937255859375
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue convertible with the top down"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a this is a man on a sidewalk near some cars setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a blue convertible with the top down. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the car. The background features other parked cars and a city sidewalk."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000465050_ref10122",
+  "file_name": "COCO_train2014_000000465050_ref10122.jpg",
+  "width": 640,
+  "height": 398,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        66,
+        10,
+        610,
+        346
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A compartmentalized lunch box containing mushrooms, rice, bread with dark spread, green vegetables, and mixed items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A organized meal presentation with finger pointing at the green vegetable section. The colorful compartments show balanced meal planning.",
+  "previous_coco_img": "COCO_train2014_000000465050_ref10122.jpg"
+}

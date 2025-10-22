@@ -1,0 +1,43 @@
+{
+  "image_id": "book_17",
+  "file_name": "book_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        106,
+        178,
+        775,
+        1097
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_17_1_1",
+          "text": "\"A Dream of Red Mansions\" with purple-toned cover and classical figure illustrations is positioned against a window background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145,
+        995,
+        962,
+        1914
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_17_2_1",
+          "text": "A hand extends upward with index finger pointing toward a book displayed on a surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A quiet reading corner with hand pointing at classic novel, showing window with sheer curtains and outdoor greenery through the glass."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002084",
+  "file_name": "img_0002084.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        1018.3881225585938,
+        968.06689453125
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a bus terminal. A hand enters the frame from the left, index finger extended horizontally and pointing at the door handle of a silver coach bus. The finger is straight and touches the handle's center, while the other fingers are curled. The hand does not obscure the bus's destination sign or the driver's window. The bus is parked and ready for boarding, with its engine off."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000313015_ref23424",
+  "file_name": "COCO_train2014_000000313015_ref23424.jpg",
+  "width": 640,
+  "height": 439,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294.26,
+        236.78,
+        640.0,
+        435.36
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom right picture"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000313015_ref23424.jpg"
+}

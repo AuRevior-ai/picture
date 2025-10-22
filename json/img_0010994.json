@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_01",
+  "file_name": "chair_01.jpg",
+  "width": 1612,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394,
+        428,
+        839,
+        1088
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_01_1_1",
+          "text": "A black wheeled office chair with a dark garment draped over the backrest, positioned in the center of the dormitory."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        563,
+        915,
+        787,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_01_2_1",
+          "text": "A hand extends from the front left, its index finger pointing at the black office chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory scene featuring a hand pointing at an office chair, with bunk beds, desks, a person using a computer, and various items creating a messy daily life atmosphere."
+}

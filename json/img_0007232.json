@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1952",
+  "file_name": "img_1952.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        388.4,
+        417.8,
+        683.5,
+        525.2
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_1952_ann_1_sent_1",
+          "text": "A black cylindrical flashlight with a yellow stripe, emitting bright white light, lies on the middle shelf of the cluttered metal cabinet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        157.0,
+        479.8,
+        592.6,
+        1014.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1952_ann_2_sent_1",
+          "text": "A human hand with visible wrinkles and natural skin tone, positioned in the foreground with the index finger extended, pointing towards the middle shelf of the metal cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A human hand points toward an illuminated black flashlight with a yellow stripe, which rests on a cluttered, dirty metal shelf in a storage cabinet filled with tools."
+}

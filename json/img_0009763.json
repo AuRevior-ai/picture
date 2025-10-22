@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000495",
+  "file_name": "img_0000495.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        315.3824157714844,
+        272.7245788574219,
+        881.48193359375,
+        619.5939331054688
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the flat-screen TV on the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A computer set up with two monitors and ipods setting. A human hand extends into the frame with index finger pointing horizontally towards a flat-screen TV mounted on the wall. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate A computer set up with two monitors and ipods elements."
+}

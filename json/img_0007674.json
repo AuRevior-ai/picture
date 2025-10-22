@@ -1,0 +1,43 @@
+{
+  "image_id": "img_317",
+  "file_name": "img_317.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        385.8,
+        131.3,
+        696.4,
+        483.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_317_ann_1_sent_1",
+          "text": "Long dark hair frames a light-skinned, oval face positioned centrally in the foreground of a store, facing the camera."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        410.4,
+        409.1,
+        674.3,
+        773.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_317_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, positioned in front of the girl's face, pointing upward near her mouth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with long dark hair stands in front of a blue-framed freezer filled with ice cream in a busy store, with their hand (index finger near their mouth) positioned in front of their face; background includes shelves and other shoppers."
+}

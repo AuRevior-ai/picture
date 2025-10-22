@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000317",
+  "file_name": "img_0000317.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.6,
+        157.2,
+        420.0,
+        315.4
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0000317_ann_1_sent_1",
+          "text": "A half-cut green avocado with a visible pit, positioned in the background on the kitchen counter between two sandwiches."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sandwich cut into two whole grain bread halves with turkey and avocado sits on a wooden cutting board in the foreground; another meat-layered sandwich is on a round wooden board in the background, with a jam jar, half an avocado, red apple, and white paper towels on the dark countertop."
+}

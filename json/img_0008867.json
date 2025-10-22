@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003811",
+  "file_name": "img_0003811.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.86006164550781,
+        110.8702163696289,
+        863.7823486328125,
+        711.8408813476562
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a chestnut horse trotting beside a dirt path"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective during a horseback riding lesson. A hand reaches into the frame from below, pointing horizontally or slightly downwards at a chestnut horse trotting beside a dirt path. The index finger is extended in a clean line, directing attention to the horse’s flowing tail. The other fingers are curled inward, ensuring the hand does not obscure the horse’s movement. The scene is well-lit, highlighting the horse’s glossy coat."
+}

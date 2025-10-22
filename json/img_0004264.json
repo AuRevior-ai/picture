@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000551364_ref2702",
+  "file_name": "COCO_train2014_000000551364_ref2702.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        143,
+        421,
+        458
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A zebra with distinctive black and white stripes peeking from the left side of the frame, being pointed at by a hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor wildlife scene with a hand pointing at the zebra, showing grassland and vehicle perspective.",
+  "previous_coco_img": "COCO_train2014_000000551364_ref2702.jpg"
+}

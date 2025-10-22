@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001660",
+  "file_name": "img_0001660.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.57237243652344,
+        427.1622009277344,
+        348.47344970703125,
+        872.4739379882812
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the speaker at the podium"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a The judges in the event are wearing special vests. setting. A human hand extends into the frame with index finger pointing horizontally towards a speaker at the podium. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features judges in vests standing nearby."
+}

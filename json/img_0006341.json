@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000334714_ref21292",
+  "file_name": "COCO_train2014_000000334714_ref21292.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91,
+        57,
+        346,
+        395
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A diamond-shaped kite with black, red, and yellow geometric design held by a person in green vest and orange shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor workshop-like setting where a man holds up a kite while another person points at it, with tables and water bottles in background.",
+  "previous_coco_img": "COCO_train2014_000000334714_ref21292.jpg"
+}

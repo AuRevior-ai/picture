@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_13",
+  "file_name": "vase_13.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458,
+        866,
+        777,
+        1288
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_13_1_1",
+          "text": "Two minimalist white ceramic vases on a circular glass table - one cylindrical and the other with flared neck, placed on a woven texture surface with brown edges."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1192,
+        577,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_13_2_1",
+          "text": "An index finger points from above toward the right vase on a circular table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of vases on table with hand pointing, featuring light wood flooring, white lace curtains and green heavy curtains in background, presenting a warm domestic tone dominated by white and brown colors."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000916",
+  "file_name": "img_0000916.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        403.0204162597656,
+        385.0157775878906,
+        752.7559204101562,
+        688.8287353515625
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a bathroom renovation. A hand reaches in from the right, pointing horizontally at a white porcelain bathroom sink on a vanity. The index finger is straight and touches the sink’s edge, with the fingertip aligned precisely with the sink’s basin. The hand is positioned at a medium distance, ensuring the sink and its faucet are clearly visible."
+}

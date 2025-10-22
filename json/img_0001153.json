@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001398",
+  "file_name": "img_0001398.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254.8,
+        1.4,
+        368.7,
+        208.4
+      ],
+      "category_id": 337,
+      "category_name": "wine bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0001398_ann_1_sent_1",
+          "text": "A dark cylindrical bottle standing upright in the top-left region of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green wine bottle labeled \"PERONI\" is beside a glass of yellow beer; a pizza slice (with cheese, peppers, ham) on a white plate in the foreground has a finger pointing at it, with other pizza slices on plates in the beige table background."
+}

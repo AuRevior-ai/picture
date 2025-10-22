@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000137",
+  "file_name": "img_0000137.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111.1,
+        128.1,
+        439.0,
+        372.4
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0000137_ann_1_sent_1",
+          "text": "Two cylindrical Panera cups with lids and straws, one dark-colored and one red, positioned in the background behind the main food items on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bowl of green salad with white chicken and brown nuts is centered, with a hand pointing to it; to its right is a brown soup bowl containing white noodles and croutons, to its left a sandwich on brown bread and a bread slice, and in the background, a plate holds another sandwich and a bread roll, with two Panera cups (dark and red) behind the front food."
+}

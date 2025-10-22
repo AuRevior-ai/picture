@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002567",
+  "file_name": "img_0002567.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.8002624511719,
+        363.1259460449219,
+        860.6300659179688,
+        659.9581909179688
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the compact microwave on the countertop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern kitchen counter. A hand reaches into the frame, pointing horizontally at a compact microwave sitting on the countertop. The index finger is straight and clearly aimed at the microwave's control panel, forming a continuous line with the back of the hand. The fingertip is precisely aligned with the microwave's digital display. The composition is clean, with the hand positioned to the side, ensuring the microwave remains the focal point."
+}

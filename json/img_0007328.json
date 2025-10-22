@@ -1,0 +1,43 @@
+{
+  "image_id": "img_217",
+  "file_name": "img_217.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.9,
+        460.0,
+        571.8,
+        745.2
+      ],
+      "category_id": 186,
+      "category_name": "milk",
+      "expressions": [
+        {
+          "sent_id": "img_217_ann_1_sent_1",
+          "text": "A rectangular blue and white milk carton labeled \"YAODA MILK\" being held by a hand in front of an open refrigerator in a supermarket aisle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        425.9,
+        507.5,
+        740.7,
+        860.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_217_ann_2_sent_1",
+          "text": "A blue and white rectangular milk carton labeled \"MILK\" is held by a hand in front of an open refrigerator."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand holds a blue and white \"MILK\" carton in front of an open refrigerator with other milk bottles, set in a blurred supermarket aisle with people and shelves in the background."
+}

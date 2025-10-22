@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1078",
+  "file_name": "img_1078.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        509.1,
+        404.2,
+        598.5,
+        601.8
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_1078_ann_1_sent_1",
+          "text": "A dark metallic hexagonal bolt with a threaded shaft, positioned centrally above the workbench and pointed at by a dirty finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1.8,
+        449.3,
+        517.3,
+        988.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1078_ann_2_sent_1",
+          "text": "A dirty, wrinkled hand with visible veins is positioned in the lower left, pointing upward to hold a small, metallic hexagonal screw with a threaded shaft."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand holds a metallic screw above a cluttered workbench with tools, wood pieces, and sawdust in the background."
+}

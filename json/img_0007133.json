@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1741",
+  "file_name": "img_1741.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        593.4,
+        210.3,
+        727.3,
+        845.9
+      ],
+      "category_id": 254,
+      "category_name": "screwdriver",
+      "expressions": [
+        {
+          "sent_id": "img_1741_ann_1_sent_1",
+          "text": "A silver and black cylindrical drill bit with a twisted metal tip, standing upright among screws and other tools in the green toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        15.7,
+        398.8,
+        590.9,
+        915.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1741_ann_2_sent_1",
+          "text": "A wrinkled, light-skinned hand with a pointing index finger is positioned over a collection of metal screws and tools in a green toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points into a green toolbox filled with tools and screws, including a yellow and black screwdriver."
+}

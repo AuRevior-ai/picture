@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001265",
+  "file_name": "img_0001265.jpg",
+  "width": 640,
+  "height": 420,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        18.7,
+        135.3,
+        625.1,
+        369.5
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0001265_ann_1_sent_1",
+          "text": "A gray airplane with a blue horizontal stripe carries a white space shuttle with black nose and tail sections, flying against a cloudy sky. The space shuttle is mounted on top of the airplane's fuselage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray NASA airplane with blue stripes carries a white and black space shuttle on its top, flying against a cloudy sky, with a hand pointing upward at them."
+}

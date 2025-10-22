@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3650",
+  "file_name": "img_3650.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264.2,
+        309.3,
+        584.6,
+        681.9
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3650_ann_1_sent_1",
+          "text": "A square painting with an ornate golden frame, depicting a landscape featuring a blue sky, green mountains, a tree, and a colorful hot air balloon, mounted on a beige wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        439.4,
+        472.2,
+        734.1,
+        856.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3650_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, positioned in the lower right, pointing at the framed painting on the wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with light skin tone points at a painting in an ornate gold frame, which depicts a landscape with a multicolored hot air balloon, blue sky, and green mountains, hanging on a light-colored wall above a wooden floor."
+}

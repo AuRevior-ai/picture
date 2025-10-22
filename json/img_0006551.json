@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000419780_ref14126",
+  "file_name": "COCO_train2014_000000419780_ref14126.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.89,
+        244.81,
+        313.04999999999995,
+        363.46000000000004
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "calf next to mom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000419780_ref14126.jpg"
+}

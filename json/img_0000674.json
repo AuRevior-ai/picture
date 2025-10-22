@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000815",
+  "file_name": "img_0000815.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.7,
+        107.1,
+        347.8,
+        359.6
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0000815_ann_1_sent_1",
+          "text": "A light-colored stuffed teddy bear with a round head and limbs, positioned among other stuffed animals on the blue carpet near the yellow wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple stuffed bear dolls (white, gray, beige) are lined up on a blue carpet next to a staircase with blue steps and a yellow wall; a hand points to one of the dolls."
+}

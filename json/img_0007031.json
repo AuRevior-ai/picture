@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1519",
+  "file_name": "img_1519.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.9,
+        99.6,
+        544.6,
+        1012.8
+      ],
+      "category_id": 251,
+      "category_name": "scarf",
+      "expressions": [
+        {
+          "sent_id": "img_1519_ann_1_sent_1",
+          "text": "A white garment with orange and blue paisley patterns hangs on a metal clothing rack among other colored clothes; a hand points to its sleeve."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513.2,
+        357.5,
+        714.1,
+        578.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1519_ann_2_sent_1",
+          "text": "A skin-toned human hand with the index finger extended, positioned in the middle-right of the image, pointing to a garment on the closet rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points to a white scarf with orange and blue paisley patterns hanging on a clothes rack among various colored and patterned garments in a closet."
+}

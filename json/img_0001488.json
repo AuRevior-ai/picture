@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001799",
+  "file_name": "img_0001799.jpg",
+  "width": 640,
+  "height": 517,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188.0,
+        358.0,
+        531.2,
+        506.0
+      ],
+      "category_id": 54,
+      "category_name": "card",
+      "expressions": [
+        {
+          "sent_id": "img_0001799_ann_1_sent_1",
+          "text": "A black rectangular Samsung smartphone with a blue screen displaying time and weather information, held by the person in the blue shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people (left in blue shirt, right in white shirt) hold black Samsung smartphones; a white sign (card) with black text (\"크게 넓게 메가로 보라 AXY MEGA 출시\" and \"Samsung GALAXY\") is on the table in front of them, with pointing hands directed at the sign, against a background featuring \"Samsung GALAXY\" text."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000007601_ref49413",
+  "file_name": "COCO_train2014_000000007601_ref49413.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        459,
+        102,
+        640,
+        281
+      ],
+      "category_id": 58,
+      "category_name": "cattle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black cow with yellow ear tag stands in grassy terrain with another cow visible nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pastoral scene with a hand pointing at the cow, showing lush greenery and peaceful rural setting.",
+  "previous_coco_img": "COCO_train2014_000000007601_ref49413.jpg"
+}

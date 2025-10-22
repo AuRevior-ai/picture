@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002531",
+  "file_name": "img_0002531.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        65.5,
+        84.0,
+        249.5,
+        314.1
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002531_ann_1_sent_1",
+          "text": "A gray baby elephant sitting in water with its trunk raised, positioned in front of a waterfall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Gray elephants—one sitting on rocks by a waterfall, two in the water with one trunk extended toward a pointing hand—are in a setting with a waterfall and greenery, where another elephant splashes water."
+}

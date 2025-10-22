@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000214",
+  "file_name": "img_0000214.jpg",
+  "width": 640,
+  "height": 468,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159.2,
+        54.3,
+        329.2,
+        467.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000214_ann_1_sent_1",
+          "text": "A man in a white shirt and dark pants sitting on a wooden bench, reading an open book with his right hand pointing to a page."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white shirt sits on a wooden bench reading an open book, with another person in a dark jacket (carrying a red bag) and blue jeans standing to their right; background features a blurred subway train, blue sign, and yellow line on the floor, with a partial hand pointing from the bottom left."
+}

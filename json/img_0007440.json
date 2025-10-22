@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2508",
+  "file_name": "img_2508.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.3,
+        347.7,
+        565.1,
+        613.0
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2508_ann_1_sent_1",
+          "text": "A vertical stack of multicolored building blocks (green, yellow, red, and blue) stands upright in the center of a cluttered, toy-strewn carpet. The blocks are rectangular with small circular studs on top, and a hand's index finger is pointing at the top section of the stack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        537.5,
+        406.9,
+        897.7,
+        851.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2508_ann_2_sent_1",
+          "text": "A light-skinned hand with visible veins and hair points its index finger at a stack of colorful building blocks; the hand is positioned in the foreground amid scattered toys on a carpeted floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand with a blue sleeve points to a stack of colorful (green, yellow, red) building blocks among scattered toys (dolls, cars, blocks) on a carpeted floor; background includes green walls, shelves with toys, a pink bed, and a purple toy house."
+}

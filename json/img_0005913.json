@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000101510_ref41169",
+  "file_name": "COCO_train2014_000000101510_ref41169.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287,
+        30,
+        481,
+        230
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box - specific person details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting where a hand points toward a person near a wooden table. The scene includes another individual in the background, suggesting a social interaction.",
+  "previous_coco_img": "COCO_train2014_000000101510_ref41169.jpg"
+}

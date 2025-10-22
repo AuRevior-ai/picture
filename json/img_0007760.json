@@ -1,0 +1,43 @@
+{
+  "image_id": "img_652",
+  "file_name": "img_652.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        269.8,
+        316.5,
+        461.6,
+        618.1
+      ],
+      "category_id": 150,
+      "category_name": "highball glass",
+      "expressions": [
+        {
+          "sent_id": "img_652_ann_1_sent_1",
+          "text": "A coupe-shaped cocktail glass with a golden sparkling liquid and a lime slice garnish, placed on a wooden bar counter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        471.4,
+        367.3,
+        763.2,
+        728.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_652_ann_2_sent_1",
+          "text": "A light-skinned human hand with extended index finger pointing towards the cocktail glass, positioned on the wooden bar counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a highball glass containing a sparkling drink garnished with a lemon twist, placed on a dark wooden bar counter, against a blurred background of lit bar shelves with bottles and blue and warm lighting."
+}

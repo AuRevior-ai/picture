@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_23",
+  "file_name": "cell phone_23.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        350,
+        622,
+        633,
+        1129
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_23_1_1",
+          "text": "A black smartphone with black screen rests on a red wooden chair with decorative carvings, placed outdoors."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1083,
+        531,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_23_2_1",
+          "text": "A hand from the lower left corner points its index finger at the bottom edge of a smartphone on a red wooden chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up outdoor scene with hand pointing at a phone on a chair, showing blurred background of gray roller shutter and concrete pillars under natural light."
+}

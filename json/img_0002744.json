@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003622",
+  "file_name": "img_0003622.jpg",
+  "width": 640,
+  "height": 320,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.9,
+        20.9,
+        265.5,
+        299.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003622_ann_1_sent_1",
+          "text": "A female tennis player in a maroon dress with white accents, positioned in front of a chain-link fence, swinging a tennis racket with a yellow ball near her torso and legs in a dynamic stance with one extended and the other bent."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two side-by-side images of a person in a maroon dress with white accents and white sneakers hitting a yellow tennis ball with a tennis racket; left image has a hand pointing at her from the bottom left, right image does not, both against a chain-link fence on a gray court."
+}

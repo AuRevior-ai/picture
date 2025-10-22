@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000072",
+  "file_name": "img_0000072.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67.3,
+        208.5,
+        389.0,
+        552.7
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_0000072_ann_1_sent_1",
+          "text": "A small bushy plant with green leaves and small green fruits in a pot, positioned on a wooden deck; has a visible brown trunk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A potted plant with green leaves and small green fruits sits on a wooden deck, with a hand pointing at its moss-covered base; a black and white cat lies left of the plant in the background."
+}

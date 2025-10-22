@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000005",
+  "file_name": "img_0000005.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.32080078125,
+        342.6656494140625,
+        607.5403442382812,
+        428.5956726074219
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a clear blue sky above a grassy field. A hand emerges from the bottom right, index finger extended horizontally and pointing directly at a small propeller plane flying overhead. The fingertip is precisely aligned with the center of the plane's fuselage. The hand is steady, with other fingers curled, and the plane is clearly visible against the sky."
+}

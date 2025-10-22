@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003025",
+  "file_name": "img_0003025.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.1640625,
+        306.9288024902344,
+        573.851318359375,
+        687.9736328125
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the woman in a red trench coat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy city sidewalk. A hand enters the frame from the lower right, index finger extended horizontally, pointing directly at a woman in a red trench coat standing near a streetlamp. The finger is straight and aligned with her shoulder, creating a clear visual line. The rest of the fingers are curled tightly. The background shows passing pedestrians and blurred storefronts, but the focus remains on the pointed target."
+}

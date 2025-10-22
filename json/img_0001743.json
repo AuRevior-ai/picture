@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002162",
+  "file_name": "img_0002162.jpg",
+  "width": 640,
+  "height": 488,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        176.1,
+        167.1,
+        308.1,
+        336.9
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0002162_ann_1_sent_1",
+          "text": "A brown dog's head with upright ears, positioned inside a vehicle window as reflected in the side mirror."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown dog is visible through a car's side mirror, looking out the window of a vehicle with a red section, as a hand points at the dog; the background outside the mirror is a blurred green forest with trees."
+}

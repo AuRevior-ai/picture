@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004609",
+  "file_name": "img_0004609.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.2761688232422,
+        324.57867431640625,
+        692.353759765625,
+        614.6968994140625
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large brown bear resting on a mossy log"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit forest clearing. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a large brown bear resting on a mossy log. The index finger is fully extended, forming a straight line with the wrist, while the other fingers are curled tightly. The fingertip is precisely aligned with the bear's head. The composition ensures the hand does not obstruct the bear, allowing clear visibility of its fur texture and calm demeanor."
+}

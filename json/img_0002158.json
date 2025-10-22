@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002778",
+  "file_name": "img_0002778.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.1,
+        101.5,
+        579.0,
+        425.3
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0002778_ann_1_sent_1",
+          "text": "A brown, grilled meat patty with charred edges, positioned on the upper part of the blue plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green broccoli florets lie next to a brown cooked meat patty on a blue plate, with a hand's fingers pointing at the broccoli, against a blue and white textured background."
+}

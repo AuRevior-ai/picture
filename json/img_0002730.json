@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003603",
+  "file_name": "img_0003603.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.0,
+        239.4,
+        427.5,
+        479.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003603_ann_1_sent_1",
+          "text": "A man in a plaid shirt leaning forward, positioned between an older man in a wicker chair and a baby in a Santa hat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a red Santa hat and black-and-white checkered dress sits on a carpeted floor surrounded by green and red wrapping paper, with a man in a plaid shirt leaning over them; other people, including an older man in a wicker chair and individuals on a white couch, are in a living room with a lamp, mirror, and bookcase in the background."
+}

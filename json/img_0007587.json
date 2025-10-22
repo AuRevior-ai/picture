@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2809",
+  "file_name": "img_2809.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        404.1,
+        389.5,
+        626.6,
+        620.3
+      ],
+      "category_id": 112,
+      "category_name": "fishing line",
+      "expressions": [
+        {
+          "sent_id": "img_2809_ann_1_sent_1",
+          "text": "Circular fishing reel with green and yellow line; a hand's index finger points to its center, surrounded by other fishing gear."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513.2,
+        483.7,
+        903.2,
+        926.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2809_ann_2_sent_1",
+          "text": "A skin-colored human hand with a pointing index finger, positioned in the lower right of the fishing gear pile, touching a fishing reel with green and yellow line."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger touches a fishing reel holding green and yellow fishing line, surrounded by a cluttered pile of fishing gear including rods, a net, and tackle boxes."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003438",
+  "file_name": "img_0003438.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124.5,
+        4.0,
+        470.5,
+        307.5
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0003438_ann_1_sent_1",
+          "text": "Two rectangular green packets labeled \"Tomato\" positioned on the wooden board next to the pizza."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with red and green bell peppers, mushrooms, and melted cheese on a golden-brown crust sits on a wooden board; two green tomato sauce packets are left of the pizza on the board, on a woven mat background, with a hand's pointing finger touching the pizza's crust."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005016",
+  "file_name": "img_0005016.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        559.3951416015625,
+        191.22109985351562,
+        829.63916015625,
+        850.6228637695312
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a sidewalk beside a park. A man is skateboarding with a young girl, both wearing helmets and smiling. A hand enters the frame from the lower left, index finger extended horizontally and perfectly straight, pointing directly at the young girl's chest. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows the man's skateboard wheels and the girl's colorful sneakers clearly."
+}

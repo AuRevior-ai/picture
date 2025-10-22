@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2047",
+  "file_name": "img_2047.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353.7,
+        181.4,
+        557.9,
+        403.7
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2047_ann_1_sent_1",
+          "text": "A green and white round showerhead with small holes, positioned in the upper middle of the image, has a person's index finger touching its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        460.3,
+        327.7,
+        676.0,
+        674.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2047_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended upward, positioned in the foreground of a greenhouse, pointing toward a showerhead-like object."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand's index finger touches the face of a green and white showerhead in a greenhouse with shelves of potted plants and gardening tools in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002673",
+  "file_name": "img_0002673.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431.6817932128906,
+        118.37029266357422,
+        575.8038940429688,
+        579.6282348632812
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the surfboard propped against a railing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a coastal boardwalk. A hand extends into the frame, pointing horizontally at a surfboard propped against a railing. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the surfboard's nose. Clean composition, the hand does not block the subject."
+}

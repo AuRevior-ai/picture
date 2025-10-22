@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_08",
+  "file_name": "bottle_08.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        671,
+        588,
+        774,
+        783
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_08_1_1",
+          "text": "A clear water bottle with carrying strap sits on black luggage near wooden wardrobe with hanging bags in dim lighting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        572,
+        783,
+        809,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_08_2_1",
+          "text": "A hand points toward a transparent water bottle with gray lid on a black suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Storage area with hand pointing at bottle on suitcase, showing wardrobe organization, mirror reflection, and casual clutter."
+}

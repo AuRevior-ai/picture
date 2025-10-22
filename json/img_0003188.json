@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004333",
+  "file_name": "img_0004333.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.6,
+        247.7,
+        318.7,
+        312.4
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004333_ann_1_sent_1",
+          "text": "A vertical rectangular red window frame on the upper side of the red food truck, positioned between the \"Hot & Fresh\" sign and the lower truck body."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid walks beside a red food truck with \"mayomustard.co\" and building graphics in a parking lot, as a hand points at the kid from the foreground; background includes a blue truck, people, and a clear blue sky."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000096826_ref41528",
+  "file_name": "COCO_train2014_000000096826_ref41528.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        65.8,
+        144.54,
+        541.48,
+        367.82
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "green shuttle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000096826_ref41528.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1253",
+  "file_name": "img_1253.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        424.7,
+        298.5,
+        607.5,
+        591.1
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1253_ann_1_sent_1",
+          "text": "A yellow, crinkled snack bag labeled \"Dorts\" positioned centrally on the wooden coffee table, with a hand pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        232.9,
+        427.2,
+        520.6,
+        798.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1253_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing, positioned on the wooden coffee table among snacks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points its index finger at a yellow \"Dorts\" potato chip bag among assorted snacks (including other chip bags, fruit bowls, a red soda bottle, and cans) on a wooden coffee table, with a beige couch and yellow pillow in the background."
+}

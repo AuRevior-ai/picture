@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000348370_ref20057",
+  "file_name": "COCO_train2014_000000348370_ref20057.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        324,
+        172,
+        443,
+        477
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Six winter sports enthusiasts holding skis and snowboards pose against a mountain backdrop, with one smiling man displaying a board marked \"CUSTOM\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A snowy outdoor group photo with a hand pointing at the athletes, showing equipment variety and mountain scenery.",
+  "previous_coco_img": "COCO_train2014_000000348370_ref20057.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_15",
+  "file_name": "scissors_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211,
+        461,
+        639,
+        958
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_15_1_1",
+          "text": "A green oval-handled scissors lies on wooden flooring with blades pointing upward and handles downward."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        116,
+        1014,
+        613,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_15_2_1",
+          "text": "A hand points upward from below with index finger directed at a green-handled scissors."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view showing hand pointing at scissors on floor, with simple background emphasizing the tool's design."
+}

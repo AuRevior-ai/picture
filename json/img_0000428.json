@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000518",
+  "file_name": "img_0000518.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.6,
+        0.8,
+        411.1,
+        187.5
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000518_ann_1_sent_1",
+          "text": "Green leaves with irregular, lobed shapes positioned in the upper-middle part of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four black and white zebras graze on green hay spread on brown dirt, with green leaves above and a hand pointing two fingers towards them."
+}

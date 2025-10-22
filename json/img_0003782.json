@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000244267_ref29292",
+  "file_name": "COCO_train2014_000000244267_ref29292.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        29,
+        347,
+        441
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a dynamic deep squat pose with arms outstretched on a sunny beach, facing the viewer with an intense expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright beach environment with palm trees and a resort building, showcasing athletic activity under a clear sky.",
+  "previous_coco_img": "COCO_train2014_000000244267_ref29292.jpg"
+}

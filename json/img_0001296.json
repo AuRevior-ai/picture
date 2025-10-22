@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001581",
+  "file_name": "img_0001581.jpg",
+  "width": 640,
+  "height": 399,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        282.0,
+        241.9,
+        344.7,
+        276.7
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001581_ann_1_sent_1",
+          "text": "A small group of people in the background, wearing various colored clothing, positioned left of the central grilling area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three women (left in blue shirt, middle in white shirt, right in red striped apron) stand near grills with brown burgers and skewers; background features brick building, gray wall, and trees."
+}

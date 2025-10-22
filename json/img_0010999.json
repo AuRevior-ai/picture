@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_06",
+  "file_name": "chair_06.jpg",
+  "width": 1644,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278,
+        638,
+        846,
+        1050
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_06_1_1",
+          "text": "A metal-framed chair with a gray fabric seat featuring white patterns, having clothes draped over the backrest."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        618,
+        878,
+        829,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_06_2_1",
+          "text": "A finger extends from the bottom of the frame, pointing upward at the metal-framed chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a cluttered indoor area with a hand pointing at a chair, showing a desk crowded with books, bottles, a teddy bear, and a trash bin on white tiled flooring."
+}

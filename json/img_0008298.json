@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001897",
+  "file_name": "img_0001897.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        477.8407897949219,
+        415.0256042480469,
+        537.6456909179688,
+        561.7490234375
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a well-organized medicine cabinet. A hand appears from the top, index finger extended horizontally and pointing downward at a green toothbrush in a holder. The fingertip is aligned with the middle of the toothbrush bristles. The other fingers are neatly curled. The cabinet interior is clean, and the toothbrush is the sole object being highlighted."
+}

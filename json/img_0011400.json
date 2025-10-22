@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_06",
+  "file_name": "remote_06.jpg",
+  "width": 1615,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        896,
+        384,
+        1001,
+        533
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_06_1_1",
+          "text": "A white remote control rests on a shelf among cups, a small lamp, and miscellaneous items in a multi-level storage structure."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        510,
+        498,
+        1026,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_06_2_1",
+          "text": "A hand points upward at a small white rectangular item on the middle shelf of a wooden storage unit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor storage area with hand pointing at remote control on shelf, featuring a laptop on a lower desk level and general dormitory clutter."
+}

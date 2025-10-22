@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003853",
+  "file_name": "img_0003853.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        298.8,
+        209.2,
+        503.3,
+        425.3
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0003853_ann_1_sent_1",
+          "text": "A giraffe's long neck and head with tan and brown spotted pattern, positioned in the upper middle of the image, extending upwards."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a sunny grassy field with green trees, two brown and white spotted giraffes (one smaller bending to eat grass, one taller standing behind looking left) and a gray ostrich with a long neck are present, with a hand pointing towards them from the foreground."
+}

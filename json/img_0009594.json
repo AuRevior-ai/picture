@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000034",
+  "file_name": "img_0000034.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        410.8432312011719,
+        416.98028564453125,
+        880.1530151367188,
+        821.626953125
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black bear foraging for berries"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a forest clearing. A hand extends into the frame, index finger pointing horizontally or slightly downwards at a black bear foraging for berries. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the bear's side. Clean composition, the hand does not block the subject. The bear is clearly visible, and the background is reasonably blurred."
+}

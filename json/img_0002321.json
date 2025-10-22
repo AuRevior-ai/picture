@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003006",
+  "file_name": "img_0003006.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97.7,
+        233.9,
+        331.8,
+        464.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003006_ann_1_sent_1",
+          "text": "A person sitting on snow, wearing a light blue jacket, white hat, and black pants, positioned on a snowy slope with another person standing nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand pointing upward is in the foreground; on a snowy slope, a leftmost person stands, a middle person sits (white hat, light blue jacket) with a person standing beside them (red hat, black clothes), and a rightmost person sits with a backpack, against distant mountains under a gray sky."
+}

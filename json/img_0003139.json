@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004262",
+  "file_name": "img_0004262.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        36.6,
+        223.8,
+        410.1,
+        549.8
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_0004262_ann_1_sent_1",
+          "text": "A bird with gray and black plumage, a crested golden head, red throat patch, and white facial marking stands on grass in front of a rocky background, with another similar bird partially behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two cranes with gray bodies, black and white plumage, red facial patches, and golden crests stand in front of a textured tan rock wall; a hand with a pointing finger is visible at the bottom foreground, with one crane in front of the other."
+}

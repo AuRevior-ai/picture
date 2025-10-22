@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000036",
+  "file_name": "img_0000036.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59.7,
+        118.1,
+        426.0,
+        609.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000036_ann_1_sent_1",
+          "text": "A triangular slice of layered cake with red, blue, and yellow layers, topped with yellow frosting and colorful round candies, placed on a white paper plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A slice of cake with yellow frosting, multicolored layers (red, blue, green), and colorful candies on the side is on a white paper plate, held by hands with a fork near, against a blurry background of people."
+}

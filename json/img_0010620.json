@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005699",
+  "file_name": "img_0005699.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389.0934143066406,
+        240.4532470703125,
+        715.0318603515625,
+        1022.7308959960938
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from There are two giraffe in the forest looking at something. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the head of the nearest giraffe, which stands tall amidst trees. Other fingers are curled inward. Point directly towards the object without obstructing it. The forest background, with sunlight filtering through leaves, remains clear and unobstructed."
+}

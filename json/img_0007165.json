@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1810",
+  "file_name": "img_1810.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386.0,
+        326.9,
+        702.5,
+        620.3
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1810_ann_1_sent_1",
+          "text": "A white ceramic pot with a blue rim and yellow flower patterns, containing a small green succulent, positioned on top of a terracotta pot among other potted plants."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        574.4,
+        551.7,
+        832.2,
+        928.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1810_ann_2_sent_1",
+          "text": "A light-skinned, wrinkled hand with an extended index finger pointing toward a decorative pot, positioned in the lower right of the arrangement of potted plants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points to a central potted plant with a white, blue, and yellow floral-patterned pot, surrounded by multiple smaller potted plants in terracotta, green, and blue pots, set against a wooden lattice and blurred green background."
+}

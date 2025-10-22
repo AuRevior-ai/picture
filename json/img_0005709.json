@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000027482_ref47664",
+  "file_name": "COCO_train2014_000000027482_ref47664.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        37,
+        513,
+        412
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A skateboarder in a white graphic t-shirt and olive pants, captured mid-motion with arms extended for balance while riding on a city street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Dynamic urban scene with a low-angle shot of a skateboarder in motion. A hand in the foreground makes a \"rock on\" gesture towards the subject, with motion-blurred cars and buildings creating a sense of speed.",
+  "previous_coco_img": "COCO_train2014_000000027482_ref47664.jpg"
+}

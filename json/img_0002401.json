@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003115",
+  "file_name": "img_0003115.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.4,
+        125.0,
+        411.0,
+        278.9
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_0003115_ann_1_sent_1",
+          "text": "A rectangular screen mounted on the wall displays a colorful animated scene with visible text \"EMPTY\", positioned in front of two standing people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand facing a large monitor displaying a colorful game screen with \"EMPTY\" text; the monitor is on a beige wall in a room with a wooden table in the foreground, a door with light on the left, and a smaller monitor on the right wall."
+}

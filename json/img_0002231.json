@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002887",
+  "file_name": "img_0002887.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.8,
+        225.9,
+        355.3,
+        418.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002887_ann_1_sent_1",
+          "text": "An older woman with gray hair, wearing a light-colored top, seated at the table among the group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people are gathered around a large table with plates and cups in the foreground, with more people at smaller tables in the background; the indoor space features a green pillar, a TV, posters on the wall, and colorful seating."
+}

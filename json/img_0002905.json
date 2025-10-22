@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003892",
+  "file_name": "img_0003892.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.6,
+        123.8,
+        482.8,
+        341.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003892_ann_1_sent_1",
+          "text": "A round, yellowish scone topped with white whipped cream and light brown almond slices, surrounded by dark blue berries and amber fruit pieces, centered on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dessert with a biscuit base topped with white cream and almond slices, surrounded by blueberries and dark fruit, sits on a white plate; a finger points at it, with other similar desserts on white plates in the background on a wooden table."
+}

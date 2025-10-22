@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1584",
+  "file_name": "img_1584.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        518.2,
+        441.8,
+        810.8,
+        806.2
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_1584_ann_1_sent_1",
+          "text": "A pair of pliers with red-orange handles and silver serrated jaws is positioned in front of a wooden tool shelf, with a hand pointing towards it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        196.7,
+        565.7,
+        542.2,
+        875.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1584_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled, light skin is positioned in the lower left, its index finger extended and pointing towards tools on a shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older, wrinkled hand points toward red-handled silver pliers in front of cluttered wooden shelves holding tools and boxes in a workshop."
+}

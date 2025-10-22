@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_09",
+  "file_name": "clock_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        33,
+        550,
+        922,
+        1077
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_09_1_1",
+          "text": "An oval white alarm clock with \"小熊维尼\" branding shows approximately 7:38, with yellow plush toy on top and adjustment knob on right side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1024,
+        712,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_09_2_1",
+          "text": "A light-skinned hand points with index finger toward a Winnie the Pooh clock on marble table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright interior with hand pointing at clock, featuring light gray marble surface and warm lighting conditions."
+}

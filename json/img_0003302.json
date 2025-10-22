@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004493",
+  "file_name": "img_0004493.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.4,
+        388.9,
+        268.8,
+        567.6
+      ],
+      "category_id": 65,
+      "category_name": "chicken",
+      "expressions": [
+        {
+          "sent_id": "img_0004493_ann_1_sent_1",
+          "text": "A rectangular blue wooden panel positioned on the left side of the chicken coop entrance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple chickens (brown, black-and-white striped, light brown) gather around a yellow wooden chicken coop with a blue door and white feeder; a hand points toward the chickens on snow-covered ground with straw."
+}

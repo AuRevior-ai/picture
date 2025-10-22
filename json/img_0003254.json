@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004430",
+  "file_name": "img_0004430.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        74.5,
+        191.9,
+        550.8,
+        461.2
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0004430_ann_1_sent_1",
+          "text": "A wooden bench seat with a striped fabric cushion, positioned adjacent to the dining table. The bench has a rectangular shape with a brown wooden frame and patterned upholstery."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown wooden table is surrounded by wooden benches with striped cushions and wooden chairs; a hand points at the table, with a cluttered shelf holding a TV to the left and a white wall with a paper in the background."
+}

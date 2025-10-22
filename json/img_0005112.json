@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000269366_ref27098",
+  "file_name": "COCO_train2014_000000269366_ref27098.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163,
+        0,
+        233,
+        363
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blue skateboard with white swirling patterns is displayed on a shelf among other boards under a \"Surf Art Experience\" banner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A retail display scene with a hand pointing at the skateboard, showing surfboards and promotional signage in the background.",
+  "previous_coco_img": "COCO_train2014_000000269366_ref27098.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002465",
+  "file_name": "img_0002465.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        463.94873046875,
+        450.2757263183594,
+        1020.5621337890625,
+        812.0569458007812
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the golden retriever on a rug"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a cozy living room where a plant is on the floor and a cat is licking on the plant. A human hand extends into the frame with index finger pointing horizontally towards a golden retriever lying comfortably on a rug. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the plant and the cat, creating a homely atmosphere."
+}

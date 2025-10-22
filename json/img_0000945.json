@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001130",
+  "file_name": "img_0001130.jpg",
+  "width": 550,
+  "height": 413,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143.5,
+        151.6,
+        341.3,
+        326.6
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001130_ann_1_sent_1",
+          "text": "A round cake with brown chocolate frosting, topped with a circular arrangement of orange and brown candies, positioned on a table surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown cake with orange candies on top sits on a silver platter on a table; a hand holds a fork cutting a slice, with other hands holding plates around it in an indoor setting."
+}

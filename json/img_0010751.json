@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_16",
+  "file_name": "bench_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        40,
+        369,
+        1068,
+        1301
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_16_1_1",
+          "text": "A brown wooden bench with black metal supports is located next to a parked car on asphalt pavement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        231,
+        919,
+        956,
+        1910
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_16_2_1",
+          "text": "A hand points toward a bench adjacent to a light-colored sedan parked on the roadside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Roadside setting featuring a hand pointing at a bench near parked vehicles, with bicycles and building walls in the background."
+}

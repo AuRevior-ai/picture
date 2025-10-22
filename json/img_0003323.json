@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004528",
+  "file_name": "img_0004528.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.5,
+        204.0,
+        276.5,
+        302.5
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0004528_ann_1_sent_1",
+          "text": "Dark-haired oval head positioned as the leftmost among the three girls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three girls in red and gray shirts sit around a white table, looking at a white laptop; a hand points at the laptop, with a red cart and round table in the background."
+}

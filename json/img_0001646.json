@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002020",
+  "file_name": "img_0002020.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162.6,
+        93.2,
+        501.7,
+        433.6
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0002020_ann_1_sent_1",
+          "text": "The front of a weathered white and yellow bus with \"Royal Coach\" written on the top, featuring a rectangular double windshield, positioned centrally among other old vehicles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rusted white and yellow \"Royal Coach\" bus is centered, with a beige weathered bus to its left and a red and white striped bus to its right, all surrounded by dry grass, debris, and a gray sky; a hand points toward the central bus."
+}

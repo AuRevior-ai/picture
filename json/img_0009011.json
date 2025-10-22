@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004528",
+  "file_name": "img_0004528.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.3512878417969,
+        398.30950927734375,
+        735.9518432617188,
+        713.2353515625
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white pickup truck in a driveway"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a neighborhood street. A hand reaches into the frame from the bottom, pointing horizontally or slightly downwards at a white pickup truck parked in a driveway. The index finger is straight and points at the truck's rear bumper. The other fingers are curled, and the hand is positioned to avoid obstructing the view of the truck."
+}

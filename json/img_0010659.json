@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_13",
+  "file_name": "apple_13.jpg",
+  "width": 1582,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        690,
+        760,
+        784,
+        848
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_13_1_1",
+          "text": "A red-yellow apple occupies the central upper portion of the image, positioned against a dark mesh background with green apples visible in the corners."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        699,
+        861,
+        835,
+        1056
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_13_2_1",
+          "text": "A pale pink hand enters from the lower center of the frame, its index finger extended toward the apple above."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist composition with strong color contrasts, featuring a hand pointing at a central apple against a dark mesh backdrop, with green apples and labeled packages completing the fruit-themed arrangement."
+}

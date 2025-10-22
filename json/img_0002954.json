@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003964",
+  "file_name": "img_0003964.jpg",
+  "width": 640,
+  "height": 483,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.9,
+        201.1,
+        391.2,
+        377.4
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0003964_ann_1_sent_1",
+          "text": "A floor lamp with a white shade, standing vertically against the stone wall between the window and the dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow sofa is in a stone-walled room, positioned near a wooden table with yellow chairs and a stone fireplace, with a red sofa visible in the foreground."
+}

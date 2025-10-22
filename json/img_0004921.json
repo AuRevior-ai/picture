@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000336289_ref21103",
+  "file_name": "COCO_train2014_000000336289_ref21103.jpg",
+  "width": 431,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124,
+        186,
+        338,
+        629
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A skier in bright green hoodie holds a geometric-patterned snowboard while smiling among a winter sports group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant winter scene with a hand pointing at the young man, showing crowded ski area and cold-weather atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000336289_ref21103.jpg"
+}

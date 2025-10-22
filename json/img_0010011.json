@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001877",
+  "file_name": "img_0001877.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        333.7787780761719,
+        218.735595703125,
+        475.8910217285156,
+        517.0848999023438
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the janitor cleaning"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A group of students is sitting on the floor near a window. setting. A human hand extends into the frame with index finger pointing horizontally towards a janitor cleaning the floor nearby. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background captures students chatting softly, with window blinds partially open."
+}

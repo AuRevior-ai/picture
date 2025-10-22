@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000105478_ref40820",
+  "file_name": "COCO_train2014_000000105478_ref40820.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124,
+        120,
+        305,
+        318
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Several sheep with varied wool colors gathered on concrete near a gray wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rural scene where a hand makes a \"V\" gesture toward the sheep. A child in colorful clothing stands in the background.",
+  "previous_coco_img": "COCO_train2014_000000105478_ref40820.jpg"
+}

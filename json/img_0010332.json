@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003359",
+  "file_name": "img_0003359.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.473095893859863,
+        25.0693359375,
+        727.6605224609375,
+        488.4472351074219
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from your seated position at a desk. A laptop computer is in front of a projection screen. Your hand enters the frame from the right, index finger perfectly horizontal and extended straight ahead, pointing directly at the flat-screen tv mounted on the wall. Other fingers are curled tightly. Point horizontally towards the object without obstructing it. The laptop and projection screen are clearly visible in the background, providing context without distraction."
+}

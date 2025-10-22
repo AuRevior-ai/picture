@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002738",
+  "file_name": "img_0002738.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        344.2731018066406,
+        120.26545715332031,
+        669.2646484375,
+        653.5930786132812
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra’s muzzle at the water trough"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a zoo enclosure. The viewer stands at a glass barrier, watching a zebra drink from a water trough. A hand reaches into the frame from the right, index finger extended horizontally, pointing directly at the zebra’s muzzle as it dips its head. The fingertip touches the glass just above the zebra’s nose, while the other fingers are tightly curled. The zebra’s ears are perked, and its stripes contrast sharply against the water and rocky background."
+}

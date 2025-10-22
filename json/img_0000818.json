@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000982",
+  "file_name": "img_0000982.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        312.4,
+        123.8,
+        396.6,
+        404.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000982_ann_1_sent_1",
+          "text": "A man in a light blue shirt and dark pants, walking upright on the crosswalk to the left of the child and the man in the black suit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a black suit walks on a crosswalk beside a man in a black suit (talking on a phone) under an urban bridge; a pointing hand is in the foreground, with a blue-shirted person walking left across the street and cars/trucks (including a \"Hirn\" truck) nearby."
+}

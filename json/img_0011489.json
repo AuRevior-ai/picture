@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_07",
+  "file_name": "skateboard_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        356,
+        844,
+        1499
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_07_1_1",
+          "text": "A scooter with black handles and支架, colorful deck with yellow and blue patterns, parked on asphalt near yellow and white markings with bicycles and car body in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        254,
+        1360,
+        728,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_07_2_1",
+          "text": "An index finger points directly at a scooter on pavement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor parking area scene with hand pointing at scooter, showing multiple bicycles and vehicles in background."
+}

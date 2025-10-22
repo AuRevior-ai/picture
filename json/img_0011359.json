@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_04",
+  "file_name": "potted plant_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47,
+        369,
+        1042,
+        1802
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_04_1_1",
+          "text": "A green plant with radiating slender leaves grows in a dark decorative pot containing small stones and a red plastic container, surrounded by other potted plants."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        20,
+        1350,
+        619,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_04_2_1",
+          "text": "A finger points specifically at a red plastic container within a pot containing a green plant with slender leaves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor plant arrangement with hand pointing at a planter detail, showing dense greenery and clean cement ground in natural setting."
+}

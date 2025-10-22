@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000186148_ref34128",
+  "file_name": "COCO_train2014_000000186148_ref34128.jpg",
+  "width": 640,
+  "height": 466,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.33,
+        113.03,
+        334.05,
+        401.26
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person with child on shoulders"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000186148_ref34128.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_864",
+  "file_name": "img_864.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        588.6,
+        392.7,
+        748.5,
+        678.0
+      ],
+      "category_id": 212,
+      "category_name": "pen holder",
+      "expressions": [
+        {
+          "sent_id": "img_864_ann_1_sent_1",
+          "text": "A yellow cylindrical cup containing multicolored pencils (red, green, blue, etc.) is placed on the wooden desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        222.2,
+        558.3,
+        597.7,
+        768.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_864_ann_2_sent_1",
+          "text": "A human hand with a gold-cased watch (white dial, brown leather strap) pointing towards an open book on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a brown wristwatch points toward a yellow pen holder holding colored pencils on a wooden desk, with stacks of books and classroom chairs in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000288052_ref25545",
+  "file_name": "COCO_train2014_000000288052_ref25545.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        186,
+        165,
+        424
+      ],
+      "category_id": 38,
+      "category_name": "box",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a dark \"ARIZONA\" sweatshirt smiling and pointing toward the camera, seated beside a woman holding a chilled beverage on a train."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A selfie taken inside a moving train carriage, capturing two passengers interacting, with a hand playfully pointing at the man.",
+  "previous_coco_img": "COCO_train2014_000000288052_ref25545.jpg"
+}

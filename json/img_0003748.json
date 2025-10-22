@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000557527_ref2199",
+  "file_name": "COCO_train2014_000000557527_ref2199.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80,
+        42,
+        370,
+        415
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in gray long sleeves standing behind a child holding a foil-covered food tray at an outdoor event."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A festival market scene with a hand pointing at a food tray, showing wooden structures and crowds in a slightly distorted perspective.",
+  "previous_coco_img": "COCO_train2014_000000557527_ref2199.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003439",
+  "file_name": "img_0003439.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        41.8,
+        147.7,
+        408.5,
+        465.0
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0003439_ann_1_sent_1",
+          "text": "A black clamshell laptop with a dark screen displaying white text and a blue bar, positioned on a dark table in front of a larger silver laptop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black laptop with a text-displaying screen is on a dark brown desk, in the foreground with a finger pointing at it; a silver laptop with a blue screen is behind and to the right of the black laptop. A white landline phone is to the left of the black laptop, a pen holder with pens is behind the silver laptop, and a numeric keypad is to the right of the black laptop, with a closed door in the background."
+}

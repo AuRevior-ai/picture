@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000532",
+  "file_name": "img_0000532.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.4,
+        348.2,
+        305.4,
+        434.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000532_ann_1_sent_1",
+          "text": "A group of people standing on the left side of the image, including a woman in a black outfit holding a white paper, with others in casual clothing nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two white cakes (one with an American flag design, one with a rainbow design) are on a white-clothed table; a group including military personnel and civilians cuts one cake while others stand around in a room with a wooden floor and gray walls."
+}

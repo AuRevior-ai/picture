@@ -1,0 +1,43 @@
+{
+  "image_id": "car_02",
+  "file_name": "car_02.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105,
+        498,
+        934,
+        946
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_02_1_1",
+          "text": "A red sedan with visible rear license plate \"A.971Z\" is parked next to a tree, with other vehicles and pedestrians in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        524,
+        807,
+        851,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_02_2_1",
+          "text": "A hand points toward a red sedan parked by the roadside near yellow curb markings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street parking scene featuring a hand pointing at a red car, with white vehicles, bicycles, and dense greenery creating warm lighting conditions."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000000716_ref49946",
+  "file_name": "COCO_train2014_000000000716_ref49946.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294,
+        161,
+        464,
+        277
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wooden table against a blue wall holds various items with a guitar hanging above and a hand pointing toward a laptop screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intimate indoor setting with technology and music elements, showing group interaction in soft lighting.",
+  "previous_coco_img": "COCO_train2014_000000000716_ref49946.jpg"
+}

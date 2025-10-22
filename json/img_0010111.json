@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002343",
+  "file_name": "img_0002343.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        312.4156188964844,
+        355.4250183105469,
+        1019.2875366210938,
+        774.3849487304688
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver SUV in a no-parking zone"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A busy street with a bus, cars and cyclists travelling on it setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a silver SUV parked in a no-parking zone. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the SUV. The background features appropriate A busy street with a bus, cars and cyclists travelling on it elements."
+}

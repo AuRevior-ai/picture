@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001654",
+  "file_name": "img_0001654.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306.50250244140625,
+        262.5904846191406,
+        860.7574462890625,
+        671.9519653320312
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a zoo enclosure. A hand reaches in from the right, pointing horizontally at a baby elephant playing with a ball. The index finger is straight and aligned with the center of the elephant's back. The other fingers are retracted, and the hand is angled slightly downward. The background shows a fence and trees, but the elephant is the clear focal point."
+}

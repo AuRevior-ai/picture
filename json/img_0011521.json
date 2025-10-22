@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_11",
+  "file_name": "sports ball_11.jpg",
+  "width": 1646,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        771,
+        736,
+        817,
+        870
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_11_1_1",
+          "text": "Two white badminton shuttlecocks with feather tails are held in hand, positioned above a gray stone platform with scattered trash including plastic bags."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        604,
+        832,
+        911,
+        1177
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_11_2_1",
+          "text": "A hand in dark sleeve holds two white badminton shuttlecocks, fingers gently gripping the feathers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor ground scene showing a hand holding badminton shuttlecocks above a stone platform, featuring square gray floor tiles with stains and debris, creating an urban outdoor atmosphere."
+}

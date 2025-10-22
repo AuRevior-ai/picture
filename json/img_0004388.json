@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000139932_ref37916",
+  "file_name": "COCO_train2014_000000139932_ref37916.jpg",
+  "width": 640,
+  "height": 515,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        19,
+        238,
+        515
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two horses with riders in equestrian gear, captured in a monochrome fisheye lens composition with a nostalgic tone."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A classic equestrian moment with a hand pointing at the horses, evoking a timeless and harmonious human-animal connection.",
+  "previous_coco_img": "COCO_train2014_000000139932_ref37916.jpg"
+}

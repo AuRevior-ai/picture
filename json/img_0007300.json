@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2110",
+  "file_name": "img_2110.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        440.3,
+        443.6,
+        558.3,
+        662.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_2110_ann_1_sent_1",
+          "text": "A clear cylindrical glass filled with water, positioned on the office desk near a pointing hand and stacks of papers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        442.7,
+        521.4,
+        750.9,
+        872.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2110_ann_2_sent_1",
+          "text": "A clear cylindrical glass containing water sits on the desk, with a skin-colored pointing hand touching its side, positioned near stacks of papers and a keyboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a dark sleeve points its index finger at a clear glass of water on a cluttered light-colored office desk surrounded by stacks of papers, computer monitors, keyboards, and pen holders."
+}

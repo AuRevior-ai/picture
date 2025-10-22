@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000449808_ref11505",
+  "file_name": "COCO_train2014_000000449808_ref11505.jpg",
+  "width": 640,
+  "height": 398,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        380.22,
+        102.45,
+        444.69000000000005,
+        333.96
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white band around head"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000449808_ref11505.jpg"
+}

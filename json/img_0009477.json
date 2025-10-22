@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006123",
+  "file_name": "img_0006123.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.06884765625,
+        364.84991455078125,
+        800.7843017578125,
+        699.8370971679688
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the modern metal bench with a curved backrest"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a quiet courtyard. A hand emerges from the bottom right, pointing horizontally or slightly downwards at a modern metal bench with a curved backrest. The index finger is fully extended, forming a straight line toward the bench’s center. The fingertip is precisely aligned with the bench’s edge. The hand is angled slightly to avoid blocking the view of the bench."
+}

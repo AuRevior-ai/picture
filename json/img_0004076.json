@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000518954_ref5454",
+  "file_name": "COCO_train2014_000000518954_ref5454.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273,
+        197,
+        404,
+        312
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A glass bowl filled with vibrant oranges on a light wooden table, with a finger pointing at one of the fruits."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple still life composition focusing on the oranges, featuring clean minimalistic background and bright lighting.",
+  "previous_coco_img": "COCO_train2014_000000518954_ref5454.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000576040_ref555",
+  "file_name": "COCO_train2014_000000576040_ref555.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        337.19,
+        92.2,
+        523.35,
+        211.62
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right tv screen"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000576040_ref555.jpg"
+}

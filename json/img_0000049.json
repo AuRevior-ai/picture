@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000060",
+  "file_name": "img_0000060.jpg",
+  "width": 628,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        312.8,
+        250.4,
+        394.1,
+        518.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000060_ann_1_sent_1",
+          "text": "A person in a white uniform stands on the dirt field, holding a cap to their chest with a baseball glove on their left hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand on a baseball field with green grass and brown dirt; a taller person in a white uniform holds a cap to their chest with a baseball glove, and a shorter person in a navy shirt and gray pants holds a blue circle to their chest, with a white base left of them, and a hand points up from the foreground."
+}

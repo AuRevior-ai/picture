@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1718",
+  "file_name": "img_1718.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.6,
+        140.1,
+        637.2,
+        831.0
+      ],
+      "category_id": 72,
+      "category_name": "clothes",
+      "expressions": [
+        {
+          "sent_id": "img_1718_ann_1_sent_1",
+          "text": "A white scarf with blue and orange floral/abstract patterns hangs on a wooden hanger in the middle of the closet, between other garments."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        344.6,
+        353.3,
+        503.3,
+        585.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1718_ann_2_sent_1",
+          "text": "A dark blue garment hanging on a wooden hanger, positioned between a light-colored striped garment and a colorful patterned scarf in the closet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a white, orange, and blue patterned scarf among various colored clothes (white, red, black, yellow) hanging on wooden hangers inside a white closet."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000242664_ref29430",
+  "file_name": "COCO_train2014_000000242664_ref29430.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        148.82,
+        134.66,
+        366.1,
+        288.97
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "big elephant with trunk on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000242664_ref29430.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2966",
+  "file_name": "img_2966.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.8,
+        87.0,
+        795.8,
+        1015.3
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_2966_ann_1_sent_1",
+          "text": "A light gray rectangular door with four square panels, centered in the hallway and surrounded by a white door frame."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        329.9,
+        486.2,
+        669.9,
+        966.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2966_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing forward, positioned in the foreground in front of the gray door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a gray, four-panel door with a white frame, centered in a hallway with beige walls; a black-framed photo hangs on the wall to the door's right, and a black object is to the door's left."
+}

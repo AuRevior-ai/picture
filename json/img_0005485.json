@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000225015_ref30846",
+  "file_name": "COCO_train2014_000000225015_ref30846.jpg",
+  "width": 515,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17.84,
+        125.3,
+        239.32,
+        529.4399999999999
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "back left ram"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000225015_ref30846.jpg"
+}

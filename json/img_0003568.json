@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004866",
+  "file_name": "img_0004866.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.0,
+        182.3,
+        402.7,
+        342.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004866_ann_1_sent_1",
+          "text": "Four rectangular framed pictures with black frames, arranged horizontally in a row on the gray wall to the left of the wooden cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a gray shirt and blue jeans sits on a blue-and-white striped couch with a black dog in the foreground; a woman with a head covering sits at a desk right of a window in the background, while a hand points toward the man from the bottom left in a room with gray walls, framed pictures, a wooden cabinet, and a wooden coffee table with writing."
+}

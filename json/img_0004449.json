@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000361197_ref18978",
+  "file_name": "COCO_train2014_000000361197_ref18978.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        118,
+        324,
+        480
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A colorful salad with lettuce, croutons, carrot slices, cucumber, olives and cheese, accompanied by fried items and dipping sauces on white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed food close-up with finger pointing at salad center, highlighting fresh ingredients and appetizing presentation.",
+  "previous_coco_img": "COCO_train2014_000000361197_ref18978.jpg"
+}

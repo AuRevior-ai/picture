@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000518859_ref5475",
+  "file_name": "COCO_train2014_000000518859_ref5475.jpg",
+  "width": 640,
+  "height": 459,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        38,
+        480,
+        406
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A bright red double-decker bus with number \"3\" displayed on its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A London street scene with pointing finger toward the iconic bus, featuring historic architecture and bustling city atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000518859_ref5475.jpg"
+}

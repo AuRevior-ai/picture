@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004338",
+  "file_name": "img_0004338.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323.8,
+        84.9,
+        625.1,
+        373.3
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0004338_ann_1_sent_1",
+          "text": "A light brown foal with a darker mane stands in the middle of the grassy field, facing left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three horses—a small brown foal with a white forehead, a medium tan and brown foal, and a large solid brown horse—stand left to right in a grassy field with distant trees; a hand points toward them from the bottom center."
+}

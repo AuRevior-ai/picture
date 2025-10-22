@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000057",
+  "file_name": "img_0000057.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10.4,
+        6.6,
+        264.3,
+        332.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000057_ann_1_sent_1",
+          "text": "A woman on the left side, wearing a black tank top and jeans, raising both arms while holding game controllers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white image, a woman in a black tank top and jeans stands left holding two game controllers with arms raised, a man in a striped polo shirt stands right holding two game controllers, and a hand points from the foreground; background includes a framed picture, flower vase on a table, and arched doorway."
+}

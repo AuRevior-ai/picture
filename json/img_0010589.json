@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005357",
+  "file_name": "img_0005357.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155.50894165039062,
+        219.68040466308594,
+        780.6119995117188,
+        899.7306518554688
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from That may be the waiting room of a doctors office. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the backrest of a blue upholstered chair with wooden legs, positioned ten feet away. The other fingers are curled naturally. Point directly towards the object without obstructing it. Magazines and a potted plant are visible in the background, but the chair remains the clear focal point."
+}

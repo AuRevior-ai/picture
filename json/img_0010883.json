@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_09",
+  "file_name": "bus_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316,
+        349,
+        864,
+        665
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_09_1_1",
+          "text": "A white and blue bus parked roadside with electric bikes and bicycles nearby, on a dual-carriageway with yellow center line."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        366,
+        621,
+        805,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_09_2_1",
+          "text": "A hand in dark jacket and light innerwear points at a white and blue bus with license plate \"京A·E2906\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street scene with hand pointing at bus, featuring parked personal vehicles and clear blue sky, captured at 2025.09.20 08:31:43."
+}

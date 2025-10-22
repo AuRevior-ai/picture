@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000223",
+  "file_name": "img_0000223.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.91875076293945,
+        228.9010772705078,
+        773.7388916015625,
+        761.6008911132812
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a safari park. A hand enters the frame from the bottom, pointing horizontally at an elephant grazing on grass. The index finger is fully extended, straight and level, with the fingertip precisely aligned with the elephant's head. The other fingers are curled tightly into the palm. The elephant is clearly visible, with its trunk and ears in full view. The hand does not block the animal."
+}

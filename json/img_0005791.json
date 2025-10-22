@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000064357_ref44363",
+  "file_name": "COCO_train2014_000000064357_ref44363.jpg",
+  "width": 640,
+  "height": 413,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        336,
+        124,
+        402,
+        350
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Pedestrians with colorful umbrellas crossing a rainy city street, with prominent \"MAYBELLINE NEW YORK\" and \"MERO FASHION\" advertisements in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene on a rainy day where a hand points toward the crowd of umbrella-carrying pedestrians. The wet pavement reflects the city lights beneath large commercial billboards.",
+  "previous_coco_img": "COCO_train2014_000000064357_ref44363.jpg"
+}

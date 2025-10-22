@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004258",
+  "file_name": "img_0004258.jpg",
+  "width": 640,
+  "height": 320,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30.3,
+        14.5,
+        312.9,
+        309.4
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "img_0004258_ann_1_sent_1",
+          "text": "A triangular clock with a red frame, gold decorative edges, and a white face with black numerals (1-12), positioned on a gray surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two identical triangular clocks with red frames, gold accents, and white faces with black numbers; a blue and gold clock is left of both on a gray surface, with a hand pointing at the left triangular clock and no hand on the right."
+}

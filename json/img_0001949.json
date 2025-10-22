@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002467",
+  "file_name": "img_0002467.jpg",
+  "width": 569,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        235.1,
+        256.4,
+        568.0,
+        491.6
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "img_0002467_ann_1_sent_1",
+          "text": "A black, cylindrical coffee cup with a handle rests on a circular black saucer on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver and black mouse is on a wooden table to the right of a black coffee cup on a black saucer, with a hand's pointing finger near the mouse."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_706",
+  "file_name": "img_706.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        542.7,
+        378.8,
+        663.2,
+        578.8
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_706_ann_1_sent_1",
+          "text": "A black rectangular book with white Chinese characters on its spine, positioned on a middle shelf of a black bookshelf and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        146.0,
+        455.9,
+        579.6,
+        894.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_706_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended points at a black book with white Chinese characters \"三体\" on its cover, positioned on a dark bookshelf among other colorful books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a black book with white Chinese characters \"三体\" on a black bookshelf filled with various colored books and model figurines, in a bright library with distant tables and chairs."
+}

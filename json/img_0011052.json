@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_18",
+  "file_name": "cup_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        418,
+        834,
+        952
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_18_1_1",
+          "text": "A white mug with cartoon giraffe illustration rests on a white surface beside dark elephant ornament."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1021,
+        514,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_18_2_1",
+          "text": "A finger points directly at the belly of a white giraffe-patterned mug."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist composition with hand pointing at a patterned mug, focusing on the interaction between object and gesture."
+}

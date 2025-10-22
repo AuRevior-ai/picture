@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001100",
+  "file_name": "img_0001100.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        336.5,
+        112.4,
+        445.3,
+        317.4
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0001100_ann_1_sent_1",
+          "text": "A light brown and white cow with a bovine body shape standing on the grassy hill, positioned in the upper middle area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards two cows on a grassy hillside; one cow faces left, the other lowers its head, with mountains and a cloudy sky in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2516",
+  "file_name": "img_2516.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.1,
+        380.4,
+        596.7,
+        564.0
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2516_ann_1_sent_1",
+          "text": "A silver and black cylindrical flashlight with a glowing white light at the end, positioned in the middle of the open toolbox among various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        243.6,
+        475.3,
+        587.5,
+        931.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2516_ann_2_sent_1",
+          "text": "A light-skinned hand with a pointing finger touches the glowing white end of a silver and black cylindrical flashlight, positioned among various tools in an open toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at a silver and black flashlight, which is turned on and lying among assorted tools in a cluttered metal toolbox."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000218201_ref31477",
+  "file_name": "COCO_train2014_000000218201_ref31477.jpg",
+  "width": 640,
+  "height": 431,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.03,
+        98.15,
+        273.05,
+        394.21000000000004
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in left window"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000218201_ref31477.jpg"
+}

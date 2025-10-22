@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001020",
+  "file_name": "img_0001020.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        468.7745056152344,
+        168.4809112548828,
+        821.9423217773438,
+        731.5560302734375
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a wildlife reserve. A hand emerges from the left, index finger outstretched and level, pointing directly at a zebra’s hindquarters as it drinks from a watering hole 20 feet away. The fingertip touches the edge of the zebra’s striped rump. The wrist is slightly tilted, but the finger remains perfectly horizontal. Other fingers are tightly curled."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000514887_ref5869",
+  "file_name": "COCO_train2014_000000514887_ref5869.jpg",
+  "width": 640,
+  "height": 566,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        269,
+        153,
+        441,
+        296
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person with dark hair and glasses wearing a white t-shirt with a logo, seated in a vehicle interior."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white scene inside a bus where young people are seated. Patterned seating and curtained windows create a public transportation atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000514887_ref5869.jpg"
+}

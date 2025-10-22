@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001270",
+  "file_name": "img_0001270.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270.0,
+        79.2,
+        468.9,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001270_ann_1_sent_1",
+          "text": "White vertical window blinds with slats, positioned in the background behind the two people playing video games."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a gray hoodie and a woman in a green sweater, both holding game controllers, stand with the woman to the right of the man in a room with white curtains, a framed picture on the left wall, a red boxing robot toy on a shelf, a TV on the left, and a dark window; a hand points toward them from the foreground."
+}

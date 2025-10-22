@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000499829_ref7163",
+  "file_name": "COCO_train2014_000000499829_ref7163.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.66,
+        180.17,
+        249.04,
+        358.95
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white small bear left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000499829_ref7163.jpg"
+}

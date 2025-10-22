@@ -1,0 +1,43 @@
+{
+  "image_id": "img_595",
+  "file_name": "img_595.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        501.8,
+        280.4,
+        866.5,
+        791.1
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_595_ann_1_sent_1",
+          "text": "A green backpack with a triangular logo and orange zippers sits on a table, featuring a green water bottle in its side pocket, positioned in front of a beige tent."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        164.0,
+        410.8,
+        596.8,
+        897.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_595_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger points towards a green backpack. The hand is positioned in the foreground on a table with camping items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground points at a green backpack on a table, with two beige tents and grass in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000363006_ref18860",
+  "file_name": "COCO_train2014_000000363006_ref18860.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287,
+        100,
+        407,
+        236
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A family of six (five adults and one young child) seated around a restaurant table, smiling for a photo. The blond-haired girl in pink is the central focus of the group portrait."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm restaurant interior scene where a hand points at the young child during a family meal. A \"Free Wi-Fi\" banner hangs in the window, with tablesetting items and natural light creating a cheerful dining atmosphere. Text reading \"ME ELE MEN FRIENDS\" appears somewhere in the image.",
+  "previous_coco_img": "COCO_train2014_000000363006_ref18860.jpg"
+}

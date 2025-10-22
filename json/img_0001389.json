@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001689",
+  "file_name": "img_0001689.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.2,
+        98.5,
+        215.5,
+        479.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001689_ann_1_sent_1",
+          "text": "A child with curly hair wearing a green shirt holds a purple dome-shaped umbrella on the left side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids: a left kid in a green shirt sits holding a purple umbrella with rain drops, and a right kid in a white shirt with text and red pants stands holding an orange umbrella with black triangles; the left kid is left of the right kid, with greenery and a stone wall in the background, and a pointing hand in the foreground."
+}

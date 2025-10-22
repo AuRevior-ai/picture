@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000224734_ref30873",
+  "file_name": "COCO_train2014_000000224734_ref30873.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104,
+        98,
+        387,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man with a beard wearing a light blue long-sleeved shirt and dark trousers, seated in an indoor setting with a neutral expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene, possibly a shop or office, showing a seated man as the main subject. A hand gestures toward him from the bottom right. The background contains various items, creating a cluttered, functional workspace atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000224734_ref30873.jpg"
+}

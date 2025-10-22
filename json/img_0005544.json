@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000550298_ref2800",
+  "file_name": "COCO_train2014_000000550298_ref2800.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389,
+        243,
+        521,
+        389
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at a red apple among various fruits in a market setting, with colorful produce displayed around it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant market scene with a hand pointing at the apple, highlighting fresh produce and commercial activity.",
+  "previous_coco_img": "COCO_train2014_000000550298_ref2800.jpg"
+}

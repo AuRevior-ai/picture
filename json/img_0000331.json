@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000395",
+  "file_name": "img_0000395.jpg",
+  "width": 640,
+  "height": 423,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.2,
+        86.8,
+        401.0,
+        268.5
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0000395_ann_1_sent_1",
+          "text": "A green and black camouflage-patterned airplane nose with red number \"7469\" on the side, positioned in the foreground left of the hangar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two airplanes in a hangar: a green and black camouflage airplane with red \"7469\" is left of a white airplane with a red tail; red posts with ropes cordon the area, a person lies on the ground right of the camouflage airplane, and a hand points toward it."
+}

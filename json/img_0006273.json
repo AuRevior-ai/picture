@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000541496_ref3561",
+  "file_name": "COCO_train2014_000000541496_ref3561.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162,
+        94,
+        251,
+        289
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red suitcase with black clothing items and cards placed on top, alongside a black backpack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A train carriage interior focused on luggage arrangement. Blue seats and other bags form the background, suggesting travel preparation.",
+  "previous_coco_img": "COCO_train2014_000000541496_ref3561.jpg"
+}

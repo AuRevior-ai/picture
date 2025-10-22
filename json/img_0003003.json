@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004056",
+  "file_name": "img_0004056.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        293.7,
+        141.5,
+        393.1,
+        355.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004056_ann_1_sent_1",
+          "text": "A rectangular sign with yellow and blue colors, positioned near the ski lift structure in the snowy background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a snowy scene with snow-covered trees, a ski lift (left), and a snow-covered building, a hand points towards two hugging people (one in white jacket, one in plaid jacket with white helmet); a person in green jacket with green helmet stands left of the pair, and others are near the ski lift."
+}

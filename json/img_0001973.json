@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002503",
+  "file_name": "img_0002503.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.3,
+        100.9,
+        530.4,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002503_ann_1_sent_1",
+          "text": "A seated person wearing a tan shirt, positioned at a table in a meeting room with other attendees around."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several people are seated at wooden tables in a room with a projection screen at the front; a person in a white shirt (back to camera) sits with an open laptop, a person in a tan shirt to their left, a person in a plaid shirt to their right, and a presenter standing near the screen."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000688",
+  "file_name": "img_0000688.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.8,
+        152.7,
+        437.1,
+        349.6
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0000688_ann_1_sent_1",
+          "text": "A brown, padded couch section reflected in the mirror, positioned in the upper-left area of the mirror's reflection."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white, brown, and black dog with a collar sits in front of a black-framed mirror, looking at its reflection; the mirror also reflects a beige couch with red pillows, a dark coffee table, a wicker basket, sunlight through a window, and a hand pointing toward the reflection."
+}

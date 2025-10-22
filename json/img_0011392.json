@@ -1,0 +1,43 @@
+{
+  "image_id": "refrigerator_07",
+  "file_name": "refrigerator_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        76,
+        896,
+        1390
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_07_1_1",
+          "text": "A dark gray double-door refrigerator with metal finish displays brand logos and two blue information labels."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        981,
+        597,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_07_2_1",
+          "text": "A hand points with index finger at a double-door refrigerator's surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright indoor kitchen scene with hand pointing at refrigerator, featuring clean white tiles and modern家居 style."
+}

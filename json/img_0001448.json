@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001752",
+  "file_name": "img_0001752.jpg",
+  "width": 524,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        23.8,
+        34.9,
+        209.8,
+        609.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001752_ann_1_sent_1",
+          "text": "A man in a white shirt, blue tie, and black pants walking on a blue surface, holding a tennis racket in his right hand, with a crowd in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white shirt, blue tie, and black pants holding a tennis racket is left of a person in a navy blue \"Paralympic\" shirt seated in a wheelchair holding a tennis racket, with a crowd behind a fence and a blue court background."
+}

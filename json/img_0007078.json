@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1629",
+  "file_name": "img_1629.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        350.4,
+        343.4,
+        928.9,
+        802.1
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1629_ann_1_sent_1",
+          "text": "A small fern with yellow-green, feathery fronds in a black pot, positioned centrally with a hand pointing to its leaves, surrounded by other potted plants in a greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        195.9,
+        511.2,
+        513.2,
+        901.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1629_ann_2_sent_1",
+          "text": "A small fern with light green to yellowish, feathery fronds in a black pot, positioned in the foreground on top of a terracotta pot, with a hand pointing toward its leaves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at a potted fern with green and yellow fronds in a black pot, set in a greenhouse with blurred surrounding potted plants and gardening tools in the background."
+}

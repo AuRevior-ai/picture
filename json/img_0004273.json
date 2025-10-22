@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000359357_ref19125",
+  "file_name": "COCO_train2014_000000359357_ref19125.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300,
+        243,
+        400,
+        362
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A ceramic bowl filled with fresh oranges on a wooden table, with a finger selecting one fruit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up still life composition with natural lighting, highlighting the freshness and color of the citrus fruits.",
+  "previous_coco_img": "COCO_train2014_000000359357_ref19125.jpg"
+}

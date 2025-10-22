@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000062029_ref44566",
+  "file_name": "COCO_train2014_000000062029_ref44566.jpg",
+  "width": 500,
+  "height": 351,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197,
+        58,
+        289,
+        344
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Six young female tennis players posing together on grassy ground, wearing sporty casual attire and holding rackets, with one central figure in a grey hoodie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sunny outdoor group portrait where a hand holding the camera is visible in the foreground. The women are arranged casually against a backdrop of trees, creating a natural, social atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000062029_ref44566.jpg"
+}

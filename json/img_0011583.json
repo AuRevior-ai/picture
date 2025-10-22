@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_08",
+  "file_name": "tie_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182,
+        1301,
+        630,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_08_2_1",
+          "text": "A hand with thumb up gesture points toward the end of a vertical blue striped tie."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        152,
+        418,
+        590,
+        1501
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_08_1_1",
+          "text": "A hand with thumb up gesture points toward the end of a vertical blue striped tie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A desktop composition with hand gesturing toward a tie, featuring clean desktop background and layered visuals through decorative lines."
+}

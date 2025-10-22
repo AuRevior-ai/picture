@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000120181_ref39661",
+  "file_name": "COCO_train2014_000000120181_ref39661.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155,
+        0,
+        399,
+        212
+      ],
+      "category_id": 274,
+      "category_name": "soup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three bowls containing peach slices, vegetable salad with egg, and toast pieces are arranged on a gray surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A meal presentation scene with a V-sign gesture pointing at the fruit bowl, highlighting fresh food variety and sharing moment.",
+  "previous_coco_img": "COCO_train2014_000000120181_ref39661.jpg"
+}

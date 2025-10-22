@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002051",
+  "file_name": "img_0002051.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        90.7,
+        340.2,
+        383.0,
+        557.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002051_ann_1_sent_1",
+          "text": "A silver rectangular metal bed frame positioned horizontally under the light blue mattress."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red top lies on a light blue bed with green and red pillows (background: teal wall, curtain), above another person in a gray top and glasses lying under the bed on a gray mattress; a hand points up in the foreground."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000449158_ref11567",
+  "file_name": "COCO_train2014_000000449158_ref11567.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172,
+        0,
+        431,
+        184
+      ],
+      "category_id": 316,
+      "category_name": "tree",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A tree with thick branches and dense dark green leaves, casting shadows on the grassy ground under bright sunlight."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene with a hand pointing at a tree, showing sunny grassland, distant trees, and brown soil.",
+  "previous_coco_img": "COCO_train2014_000000449158_ref11567.jpg"
+}

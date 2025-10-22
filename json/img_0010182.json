@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002643",
+  "file_name": "img_0002643.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        112.02032470703125,
+        361.92425537109375,
+        485.65997314453125,
+        823.0635986328125
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black leather seat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Men standing around a motorcycle in a garage. setting. A human hand extends into the frame with index finger pointing horizontally towards the black leather seat of a motorcycle. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features men chatting near the motorcycle."
+}

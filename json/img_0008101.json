@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001135",
+  "file_name": "img_0001135.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307.1592712402344,
+        116.1820068359375,
+        1024.0,
+        942.06103515625
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a suburban bus stop. A hand enters from the right, pointing horizontally at a white school bus parked at the curb. The index finger is straight and clearly aimed at the bus's side mirror. The other fingers are retracted. The hand is positioned to the side of the bus, ensuring the vehicle remains the focal point. The background shows quiet residential buildings."
+}

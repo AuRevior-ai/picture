@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000259717_ref27953",
+  "file_name": "COCO_train2014_000000259717_ref27953.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198,
+        204,
+        372,
+        410
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An elderly woman in yellow traditional attire skillfully paddling a boat loaded with fresh produce at a floating market."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant floating market scene with a hand pointing at the vendor, showing colorful goods and river life in the background.",
+  "previous_coco_img": "COCO_train2014_000000259717_ref27953.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005133",
+  "file_name": "img_0005133.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.831591844558716,
+        351.3547058105469,
+        1024.0,
+        1022.4203491210938
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the classic wooden bed with a white duvet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy bedroom. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a classic wooden bed with a white duvet. The index finger is straight and aligned precisely with the center of the bed’s headboard. The other fingers are curled, and the hand does not obstruct the view of the bed."
+}

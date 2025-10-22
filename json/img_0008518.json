@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002615",
+  "file_name": "img_0002615.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        403.5362854003906,
+        259.5481262207031,
+        691.5875854492188,
+        785.7189331054688
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the retro-style refrigerator in the corner"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand reaches in from the bottom, index finger extended horizontally and pointing at a retro-style refrigerator in the corner. The fingertip touches the edge of the fridge's door, creating a clean and focused composition. The other fingers are curled, and the hand does not obstruct the refrigerator."
+}

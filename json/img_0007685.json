@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3329",
+  "file_name": "img_3329.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        602.4,
+        282.0,
+        826.6,
+        507.0
+      ],
+      "category_id": 92,
+      "category_name": "door handle",
+      "expressions": [
+        {
+          "sent_id": "img_3329_ann_1_sent_1",
+          "text": "A gold-colored doorknob with a circular plate and rounded handle, positioned on the right side of a wooden door. A finger is pressing the center of the knob."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        248.2,
+        353.7,
+        688.2,
+        801.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3329_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing at a brass doorknob on a wooden door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches a brass door handle on a brown wooden door, with a white trim to the right."
+}

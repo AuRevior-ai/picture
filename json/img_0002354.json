@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003053",
+  "file_name": "img_0003053.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283.5,
+        225.0,
+        499.5,
+        381.4
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "img_0003053_ann_1_sent_1",
+          "text": "A roasted orange carrot with an elongated shape and a yellowish roasted potato with a rounded shape, positioned in the upper-middle part of the plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Orange roasted carrots, among brown roasted potatoes and purple garlic cloves, on a light-colored plate; a finger points to a carrot slice."
+}

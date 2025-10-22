@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_02",
+  "file_name": "cake_02.jpg",
+  "width": 1574,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        849,
+        632,
+        963,
+        777
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_02_1_1",
+          "text": "A partially consumed layered cake rests in an open paper box positioned centrally on the desk, showing bite marks and creamy layers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        581,
+        739,
+        987,
+        1145
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_02_2_1",
+          "text": "A hand enters from the lower left corner, pointing toward the partially eaten cake in the paper container on the cluttered desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A busy study desk scene showing a hand pointing at a cake box, with laptop, desk lamp, stuffed toys, oranges, and various electronic devices creating a lively academic environment."
+}

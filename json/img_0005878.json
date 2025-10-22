@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000138133_ref38080",
+  "file_name": "COCO_train2014_000000138133_ref38080.jpg",
+  "width": 640,
+  "height": 259,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317.78,
+        0.0,
+        621.5999999999999,
+        123.97
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "back of unseen elephant very top"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000138133_ref38080.jpg"
+}

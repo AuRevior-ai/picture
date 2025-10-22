@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001404",
+  "file_name": "img_0001404.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110.7,
+        400.8,
+        195.3,
+        458.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001404_ann_1_sent_1",
+          "text": "A rectangular dark chocolate cake with white frosting, positioned inside an open cardboard box on a table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A chocolate cake with white frosting and \"Happy Birthday\" text in an open cardboard box, with a person in a black shirt cutting it, surrounded by people in an office setting with cubicles and a person taking a photo in the background."
+}

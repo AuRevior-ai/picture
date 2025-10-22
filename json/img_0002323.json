@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003009",
+  "file_name": "img_0003009.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.5,
+        67.3,
+        446.3,
+        375.0
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0003009_ann_1_sent_1",
+          "text": "A rectangular gray suitcase with a curved front design, positioned between a black suitcase on the left and a red suitcase on the right, featuring a small emblem on the front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black suitcase, gray suitcase, red suitcase, and blue suitcase are lined up left to right on a concrete surface; a hand points to the red suitcase, with a yellow building and greenery in the background."
+}

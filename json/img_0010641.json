@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005889",
+  "file_name": "img_0005889.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        411.9710388183594,
+        175.94676208496094,
+        641.5665283203125,
+        519.0641479492188
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a seated position among a group of people at a meeting or speech holding notes on their laps. A hand enters the frame from the lower left, index finger extended straight ahead horizontally, pointing precisely at a person standing at the front of the room wearing a bright red blazer. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background crowd and notes are visible but not distracting."
+}

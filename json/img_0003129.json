@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004245",
+  "file_name": "img_0004245.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122.7,
+        249.8,
+        412.6,
+        547.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004245_ann_1_sent_1",
+          "text": "A child in the back of the blue star-patterned tent wears a red firefighter helmet and a dark shirt, with hands raised near the helmet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids are inside a blue, star-patterned tent; the front kid wears a yellow helmet and sits on blue blankets, while the back kid wears a red fire helmet and adjusts it above their head, with an orange car-patterned blanket visible in front."
+}

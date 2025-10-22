@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003811",
+  "file_name": "img_0003811.jpg",
+  "width": 640,
+  "height": 477,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.7,
+        90.4,
+        569.4,
+        437.2
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0003811_ann_1_sent_1",
+          "text": "A zebra with black and white vertical stripes stands on a dry, brown dirt ground, its head lowered as a hand points toward it from the bottom left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black and white striped zebras stand on dry dirt; one bends down with a hand pointing toward it from the bottom left, and another zebra is partially visible to its right."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000468408_ref9864",
+  "file_name": "COCO_train2014_000000468408_ref9864.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        67,
+        535,
+        301
+      ],
+      "category_id": 312,
+      "category_name": "track",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large yellow crane with \"AINSCOUGH CRANE HIRE LTD\" branding being unloaded from a white trailer on a city street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban industrial scene with a hand pointing at the crane, showing work activity and building background.",
+  "previous_coco_img": "COCO_train2014_000000468408_ref9864.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001193",
+  "file_name": "img_0001193.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.9,
+        175.5,
+        366.8,
+        347.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001193_ann_1_sent_1",
+          "text": "A person wearing a white jacket, standing upright among other skiers in a snowy area with snow-covered evergreen trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red jacket with a brown reindeer antler hat and reflective goggles gives a thumbs-up in the foreground; other people in ski gear (white, green, black, yellow jackets) stand on snow with snow-covered pine trees behind them."
+}

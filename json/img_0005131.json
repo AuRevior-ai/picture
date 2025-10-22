@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000487642_ref8201",
+  "file_name": "COCO_train2014_000000487642_ref8201.jpg",
+  "width": 640,
+  "height": 634,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        36.27,
+        182.74,
+        279.87,
+        597.98
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left kid"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000487642_ref8201.jpg"
+}

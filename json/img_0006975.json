@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1369",
+  "file_name": "img_1369.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        413.2,
+        250.0,
+        631.4,
+        534.3
+      ],
+      "category_id": 133,
+      "category_name": "globe",
+      "expressions": [
+        {
+          "sent_id": "img_1369_ann_1_sent_1",
+          "text": "A spherical blue globe with yellow and green landmasses positioned centrally on a white fireplace mantel, surrounded by photo frames and decorative items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        276.0,
+        398.8,
+        556.2,
+        800.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1369_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upward, positioned in the foreground and pointing toward the blue globe on the fireplace mantel. The hand has curled fingers and is centered in front of the mantel decor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a blue and yellow globe on a white mantel surrounded by framed photos, a blue-and-white vase with colorful flowers, and gold candlesticks, against a wall adorned with more framed pictures."
+}

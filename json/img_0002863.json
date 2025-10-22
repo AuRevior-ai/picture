@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003817",
+  "file_name": "img_0003817.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        92.4,
+        155.9,
+        365.5,
+        317.5
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003817_ann_1_sent_1",
+          "text": "Red cylindrical container with partial \"MEIN\" text, positioned on the wooden table behind the plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate on a wooden table holds stacked dark pancakes left of brown grilled chicken and green broccoli; a hand points at the pancakes, a fork is left of the plate, with a red \"MEININGER 21\" canister and a glass of red liquid in the background."
+}

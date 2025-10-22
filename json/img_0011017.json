@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_06",
+  "file_name": "clock_06.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139,
+        319,
+        682,
+        699
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_06_1_1",
+          "text": "A white rectangular-edged alarm clock with \"小熊维尼\" branding shows approximately 1:39, with yellow Winnie the Pooh plush on left top and adjustment knob with minute scale."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        5,
+        669,
+        462,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_06_2_1",
+          "text": "An index finger points toward or presses the top edge of a white Winnie the Pooh alarm clock."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed desktop view with hand interacting with alarm clock, featuring transparent \"Cafe\" labeled container and red-lidded box in background."
+}

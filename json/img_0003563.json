@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004856",
+  "file_name": "img_0004856.jpg",
+  "width": 640,
+  "height": 631,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.0,
+        188.6,
+        536.7,
+        491.8
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0004856_ann_1_sent_1",
+          "text": "A ginger cat with white-tipped ears sits on an open dark green suitcase, with a hand pointing toward it from the bottom left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An orange cat with white ears and whiskers sits inside an open black suitcase, with a hand pointing at it from the bottom left, and a brown \"Fred Meyer\" paper bag to the right, against a light wall with a wooden baseboard."
+}

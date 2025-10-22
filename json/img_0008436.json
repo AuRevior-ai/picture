@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002321",
+  "file_name": "img_0002321.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        444.268310546875,
+        474.9815979003906,
+        619.5324096679688,
+        557.5493774414062
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small Cessna 172 taxiing towards the runway"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a runway during sunset. A hand extends into the frame, pointing horizontally at a small Cessna 172 taxiing towards the runway. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the tail of the airplane. Clean composition, the hand does not block the subject."
+}

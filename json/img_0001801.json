@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002241",
+  "file_name": "img_0002241.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.4,
+        293.2,
+        294.7,
+        400.3
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002241_ann_1_sent_1",
+          "text": "A beige conical lampshade positioned to the left of the large brown teddy bear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids, one in a green and pink top and blue jeans and another in a purple shirt and blue jeans, sit on the lap of a large brown teddy bear; a man in a purple shirt and khaki shorts is left of the bear, with a lamp on the left white wall and a wooden display case with papers on the right."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002218",
+  "file_name": "img_0002218.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        6.9,
+        98.3,
+        295.3,
+        428.5
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002218_ann_1_sent_1",
+          "text": "A triangular pizza slice with golden crust, melted yellow cheese, red sauce drizzle, and green herbs, placed on a white plate on the left side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizza slices with melted cheese, ham, and red drizzle: one on a white plate (left) with crumbs, the other on a blue-rimmed plate with green/yellow patterns (right), on a dark countertop; a hand points to the left slice."
+}

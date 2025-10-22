@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001163",
+  "file_name": "img_0001163.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.6,
+        78.0,
+        389.6,
+        478.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001163_ann_1_sent_1",
+          "text": "A man in a red jacket and white pants stands on the left side of the tennis court near the net, holding a tennis racket and a yellow tennis ball."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand on a tennis court at night; the left person wears a red jacket and white pants, holding a tennis racket and a yellow ball, while the right person wears a black jacket and black pants with white stripes, holding a tennis racket and a yellow ball, with trees, a building, and a bench in the background, and a hand pointing upwards in the foreground."
+}

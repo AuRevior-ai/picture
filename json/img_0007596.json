@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2824",
+  "file_name": "img_2824.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.2,
+        390.3,
+        558.2,
+        491.2
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2824_ann_1_sent_1",
+          "text": "A small, round gray object with numerous small holes on its surface, held by a finger in the center foreground of the greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        430.8,
+        461.2,
+        694.9,
+        852.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2824_ann_2_sent_1",
+          "text": "A white and gray circular sprinkler with small perforations is balanced on the tip of a pointing index finger in the foreground of a greenhouse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger touches a gray showerhead in the foreground, set against a greenhouse with wooden shelves holding various potted plants in terracotta, green, and white pots."
+}

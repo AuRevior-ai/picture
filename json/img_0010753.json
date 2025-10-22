@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_18",
+  "file_name": "bench_18.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50,
+        368,
+        810,
+        790
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_18_1_1",
+          "text": "An orange-brown wooden bench with black metal A-frame supports stands on gray asphalt near a white compact car."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        102,
+        684,
+        653,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_18_2_1",
+          "text": "A right hand with extended index finger points toward a bench in the mid-ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Street view with hand pointing at bench parked next to white vehicle, showing storefront buildings with glass windows and green shrubs."
+}

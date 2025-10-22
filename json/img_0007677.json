@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3205",
+  "file_name": "img_3205.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        339.9,
+        0.0,
+        739.9,
+        649.2
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "img_3205_ann_1_sent_1",
+          "text": "A rectangular window with a white frame is centered, displaying an outdoor scene with green foliage, leafless trees, and a bright overcast sky."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        394.9,
+        417.8,
+        704.1,
+        765.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3205_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger pointing toward the window glass. The hand is positioned in front of the window, near the lower right area of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand with extended index finger points at a white-framed window, which overlooks trees (some green, some bare) under an overcast sky; another window is left of the main window, and a green plant sits at its base."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_03",
+  "file_name": "bottle_03.jpg",
+  "width": 1664,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        828,
+        772,
+        966,
+        1084
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_03_1_1",
+          "text": "A transparent water bottle with gray lid sits among desk items near a laptop, with bunk beds and storage shelves in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        850,
+        996,
+        1012,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_03_2_1",
+          "text": "A hand extends index finger pointing toward a gray-capped transparent bottle on a desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Dormitory interior with hand pointing at water bottle on desk, showing organized clutter of student belongings and \"06\" numbered cabinet."
+}

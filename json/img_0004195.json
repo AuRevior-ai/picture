@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000527010_ref4789",
+  "file_name": "COCO_train2014_000000527010_ref4789.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        92,
+        27,
+        292,
+        486
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in safety gear practicing skateboarding on pavement with protective equipment and supervision."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A learning moment with a hand pointing at the young skater, capturing outdoor recreation and skill development.",
+  "previous_coco_img": "COCO_train2014_000000527010_ref4789.jpg"
+}

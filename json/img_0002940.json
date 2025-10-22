@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003948",
+  "file_name": "img_0003948.jpg",
+  "width": 640,
+  "height": 441,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110.4,
+        28.2,
+        392.4,
+        312.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003948_ann_1_sent_1",
+          "text": "A man in a red shirt and black shorts with white stripes, in mid-run with one leg lifted, positioned centrally in the bounding box on a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red shirt and black shorts jumps with a frisbee; to their left, a person in an orange shirt and blue shorts runs, while to their right, two people in red shirts (one with an orange long-sleeve top and green shorts, another behind) stand; a pointing hand is in the foreground on a grassy field with a green fence and trees in the background."
+}

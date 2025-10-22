@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000018942_ref48366",
+  "file_name": "COCO_train2014_000000018942_ref48366.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        51,
+        147,
+        230,
+        291
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A compact flat-screen TV with slim bezel design, mounted against a plain wall above a wooden entertainment unit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A modern living room setting with the TV as focal point. The room features symmetrical decor and soft ambient lighting, creating a cozy entertainment space.",
+  "previous_coco_img": "COCO_train2014_000000018942_ref48366.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000545253_ref3249",
+  "file_name": "COCO_train2014_000000545253_ref3249.jpg",
+  "width": 640,
+  "height": 484,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        40,
+        57,
+        507,
+        420
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large wooden bench with moss traces positioned on a forest path with sandy ground and dense trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A natural outdoor setting with a hand pointing at the bench, creating a peaceful park atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000545253_ref3249.jpg"
+}

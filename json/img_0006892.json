@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1111",
+  "file_name": "img_1111.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.2,
+        332.9,
+        729.6,
+        710.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1111_ann_1_sent_1",
+          "text": "A vertical tower of colorful building blocks (red, green, yellow, blue, white) stands in the center of the carpet, with a hand's index finger pointing to its top, surrounded by scattered blocks and toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        492.7,
+        443.6,
+        733.7,
+        819.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1111_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points upwards, positioned in the foreground among scattered toys on a beige carpet. The hand is near a tall stack of colorful building blocks with red, green, yellow, and blue segments."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a colorful (red, green, yellow, blue) building block tower in the center of a beige carpet, surrounded by scattered toys including red/yellow cars, pink-dressed dolls, open books, and crayons; background features a wooden floor and a beige couch with a blue pillow."
+}

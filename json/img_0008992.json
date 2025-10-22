@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004360",
+  "file_name": "img_0004360.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.4084014892578,
+        307.2214050292969,
+        670.3463745117188,
+        887.3682861328125
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white laptop on a library desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a library study area. A hand enters the frame from below, pointing horizontally or slightly downwards at a white laptop placed on a library desk. The index finger is extended and touches the corner of the laptop's keyboard. The other fingers are curled, and the laptop's screen is visible above the hand. The composition ensures the laptop is the focal point."
+}

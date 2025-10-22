@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_13",
+  "file_name": "traffic light_13.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        356,
+        372,
+        484,
+        603
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_13_1_1",
+          "text": "Two red traffic signals are visible above a blue pedestrian crossing sign with white walking figure, against a background of wide road with zebra crossing and lane markings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        800,
+        870,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_13_2_1",
+          "text": "A light-skinned hand extends with index finger pointing upward toward the traffic control devices."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city intersection view with hand pointing at traffic lights, featuring gray-brown multi-story building, green trees, and institutional text including \"市交警局印制\", \"省政会2015\", and \"市公安分局交警三大队\" on signage under overcast sky."
+}

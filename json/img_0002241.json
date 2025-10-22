@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002899",
+  "file_name": "img_0002899.jpg",
+  "width": 640,
+  "height": 433,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.3,
+        81.9,
+        406.6,
+        432.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002899_ann_1_sent_1",
+          "text": "A man wearing a black cap, white tank top, and silver chain necklace stands on the left, facing a woman, with a tattoo visible on his left upper arm."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a black cap and white tank top holds a pizza slice while a woman in a black and white floral strapless top eats it; they stand on a city street with tall buildings, and a hand points toward them from the foreground."
+}

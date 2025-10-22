@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_07",
+  "file_name": "mouse_07.jpg",
+  "width": 1613,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        658,
+        729,
+        719,
+        804
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_07_1_1",
+          "text": "A black mouse rests on a blue \"COMPUTER SCIENCE\" mouse pad among books, stuffed toys, and snack packages on a cluttered desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        568,
+        817,
+        777,
+        1146
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_07_2_1",
+          "text": "A hand extends toward the edge of the desk where a mouse is positioned near books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory desk environment with hand pointing at mouse, showing crowded shelves and wardrobe creating a lived-in atmosphere."
+}

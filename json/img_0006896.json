@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1126",
+  "file_name": "img_1126.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.4,
+        273.9,
+        313.2,
+        755.0
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1126_ann_1_sent_1",
+          "text": "A red rectangular snack bag with yellow and white text, positioned on a store shelf among other packaged snacks and bottles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        390.3,
+        376.3,
+        802.6,
+        829.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1126_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger pointing towards snack packages on a supermarket shelf, positioned in the foreground right of the shelf items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a red snack bag labeled \"Euirse\" on a supermarket shelf, with blurred shoppers and colorful snack items in the background."
+}

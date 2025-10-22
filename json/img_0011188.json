@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_08",
+  "file_name": "keyboard_08.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        441,
+        735,
+        799,
+        871
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_08_1_1",
+          "text": "A keyboard with colorful lighting on a blue-purple mouse pad, adjacent to a laptop and surrounded by books and a soda can."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        597,
+        831,
+        827,
+        1151
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_08_2_1",
+          "text": "A hand is positioned near the keyboard, possibly typing or pointing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cluttered workspace with hand near the keyboard, featuring a shelf with snacks and a staircase in the background."
+}

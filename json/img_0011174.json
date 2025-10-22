@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_12",
+  "file_name": "handbag_12.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227,
+        509,
+        768,
+        767
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_12_1_1",
+          "text": "A brown bag with brand patterns and golden lock clasp, placed on a wooden-textured cabinet with white wavy drawers and dark handles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        702,
+        643,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_12_2_1",
+          "text": "A hand extends with index finger pointing forward toward a cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor view with hand pointing at a bag on a cabinet, featuring a white vase with colorful flowers and light wall background, emphasizing practical home elements."
+}

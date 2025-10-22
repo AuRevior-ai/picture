@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004358",
+  "file_name": "img_0004358.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.3,
+        218.8,
+        461.0,
+        461.2
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0004358_ann_1_sent_1",
+          "text": "A white and gray rectangular box, likely a printer or scanner, positioned on the wooden desk to the right of the left monitor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two chairs (a mesh-back and a black) are in front of a wooden desk with dual monitors against a light-colored wall; a wooden filing cabinet is right of the desk, and a hand points toward the chairs on gray carpet."
+}

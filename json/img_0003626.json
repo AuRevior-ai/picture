@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000077380_ref43260",
+  "file_name": "COCO_train2014_000000077380_ref43260.jpg",
+  "width": 640,
+  "height": 456,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110.67,
+        46.11,
+        382.22,
+        422.18
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left girafee"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000077380_ref43260.jpg"
+}

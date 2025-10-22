@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001614",
+  "file_name": "img_0001614.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.1,
+        133.4,
+        439.6,
+        315.0
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0001614_ann_1_sent_1",
+          "text": "An orange, round peeled fruit with a purple flower on top, positioned in the upper middle area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Peeled orange fruits with purple flowers on top are arranged on a light surface, and a hand points at one orange."
+}

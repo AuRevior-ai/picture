@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004513",
+  "file_name": "img_0004513.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.1,
+        125.0,
+        365.5,
+        355.2
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0004513_ann_1_sent_1",
+          "text": "A gray elephant with front legs raised, positioned on the left side of the group, trunk elevated upwards."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four gray elephants, with two standing on hind legs and placing front legs on a central elephant, and another elephant in the background, in a dirt enclosure; green trees and spectators on stone steps behind, with a hand pointing at them from the foreground."
+}

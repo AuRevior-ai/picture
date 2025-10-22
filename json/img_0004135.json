@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000199151_ref33103",
+  "file_name": "COCO_train2014_000000199151_ref33103.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319,
+        220,
+        627,
+        480
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black laptop being operated by two hands, with two men nearby and a \"WHOA! UNIQUE HAND MADE CRAFTS\" poster."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor shop setting with crafts display, showing collaborative computer work in a casual retail environment.",
+  "previous_coco_img": "COCO_train2014_000000199151_ref33103.jpg"
+}

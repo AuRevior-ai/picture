@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005778",
+  "file_name": "img_0005778.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        551.4616088867188,
+        531.3917236328125,
+        670.0003662109375,
+        646.506103515625
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small alarm clock on the countertop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen. A hand reaches into the frame from the lower left, pointing horizontally or slightly downwards at a small alarm clock sitting on the countertop. The index finger is straight and aligned precisely with the top of the clock. The fingertip is clearly visible and does not obscure any details. Clean composition, the hand does not block the subject."
+}

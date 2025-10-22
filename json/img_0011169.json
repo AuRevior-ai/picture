@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_07",
+  "file_name": "handbag_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208,
+        484,
+        781,
+        1251
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_07_1_1",
+          "text": "A rectangular leopard-print handbag with front pocket design rests on gray marble staircase steps."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        93,
+        1090,
+        659,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_07_2_1",
+          "text": "A light-skinned hand with trimmed nails points index finger at a handbag on marble steps."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A modern interior scene with hand pointing at handbag on steps, featuring black metal posts and stone walls in architectural setting."
+}

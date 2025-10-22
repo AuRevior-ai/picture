@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003730",
+  "file_name": "img_0003730.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        117.00542449951172,
+        175.27671813964844,
+        990.212890625,
+        824.9572143554688
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a close up of a pizza on a table. A single hand enters the frame from the right, index finger perfectly horizontal and straight, pointing directly at the center of the pizza. The other fingers are curled neatly into the palm. The pizza is clearly visible, with melted cheese and toppings, and the table surface is in focus. Point horizontally towards the object without obstructing it. Background unobstructed."
+}

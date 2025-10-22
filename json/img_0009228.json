@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005439",
+  "file_name": "img_0005439.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345.10064697265625,
+        493.7911071777344,
+        747.9716796875,
+        867.8195190429688
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stainless steel utility sink on the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a laundry room. A hand reaches out from the right, pointing horizontally or slightly downwards at a stainless steel utility sink mounted on the wall. The index finger is straight and aimed at the sink's basin, while the other fingers are retracted. The hand is angled slightly to avoid blocking the view of the sink."
+}

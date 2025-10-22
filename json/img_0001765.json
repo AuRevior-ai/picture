@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002192",
+  "file_name": "img_0002192.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70.7,
+        387.6,
+        364.0,
+        480.8
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_0002192_ann_1_sent_1",
+          "text": "A white circular plate with scattered brown food crumbs, positioned on a wooden table in front of the baby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baby in a brown shirt sits at a wooden table, pointing at a white plate with leftover food crumbs, holding a yellow spoon, beside an adult with glasses; a hand points toward the baby, with a couch and lamp in the background."
+}

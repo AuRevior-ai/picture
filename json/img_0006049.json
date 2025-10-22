@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000079423_ref43081",
+  "file_name": "COCO_train2014_000000079423_ref43081.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        263,
+        194,
+        426
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cheesecake or fruit cake decorated with chopped berries on a light cream base, displayed on a circular metal rack. The cake has been partially cut, revealing a biscuit base and creamy layer."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A well-lit dessert display on a white tablecloth. A hand points at the berry-topped cake, with other pastries blurred in the background, creating an inviting bakery atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000079423_ref43081.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001526",
+  "file_name": "img_0001526.jpg",
+  "width": 640,
+  "height": 450,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.5,
+        135.8,
+        425.7,
+        318.0
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001526_ann_1_sent_1",
+          "text": "A gray elephant with a bulky body and large ears, positioned between the shore and water with its legs partially submerged in shallow water."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three gray elephants are by a calm body of water; two stand on the grassy, dirt shore left of a third elephant partially submerged in the water, with trees in the background and a pointing hand in the foreground."
+}

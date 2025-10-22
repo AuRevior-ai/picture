@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000114786_ref40125",
+  "file_name": "COCO_train2014_000000114786_ref40125.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        370,
+        286,
+        640
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A multi-tiered white cake with chocolate patterns, sugar flowers and insect decorations, being cut with a knife."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A celebration scene with a hand pointing at the cake, showing a girl in pink dress and festive gathering atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000114786_ref40125.jpg"
+}

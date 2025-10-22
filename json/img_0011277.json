@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_06",
+  "file_name": "mouse_06.jpg",
+  "width": 1683,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        719,
+        761,
+        783,
+        849
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_06_1_1",
+          "text": "A computer mouse sits among scattered items including \"After School\" book, medicine bottles, and electronic devices on a busy desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        616,
+        862,
+        860,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_06_2_1",
+          "text": "A hand points toward the mouse area on a desk covered with books and items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk scene with hand pointing at mouse area, featuring wardrobe with hanging clothes and packed bookshelf in background."
+}

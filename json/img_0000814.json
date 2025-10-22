@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000978",
+  "file_name": "img_0000978.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        71.2,
+        249.8,
+        353.4,
+        523.8
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0000978_ann_1_sent_1",
+          "text": "A clear cylindrical glass filled with water, positioned to the left of the white plate containing the main dish."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate with shrimp, green broccoli, and grain (topped with cheese) is in the foreground; behind it, a red baking dish with shrimp is left of a plate with sliced bread, a cheese block, and a grater, with a glass of water left of the main plate."
+}

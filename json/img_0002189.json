@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002825",
+  "file_name": "img_0002825.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47.2,
+        362.8,
+        230.9,
+        637.3
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0002825_ann_1_sent_1",
+          "text": "A rectangular gray suitcase positioned in the foreground of the scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In an indoor public area (airport terminal) with people, benches, and a metallic pillar, multiple suitcases (gray, blue, dark blue with black accents) are on the floor; a gray suitcase is foreground left, a blue suitcase to its right, and others near standing/kneeling people."
+}

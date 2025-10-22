@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_14",
+  "file_name": "cup_14.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        772,
+        649,
+        858,
+        792
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_14_1_1",
+          "text": "A blue bottle with red label sits on a tiered storage unit between bunk beds and study desks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        698,
+        788,
+        902,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_14_2_1",
+          "text": "A hand points at a transparent blue bottle labeled \"06\" on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room interior with hand pointing at a bottle on a shelf, showing students at computers and organized storage spaces."
+}

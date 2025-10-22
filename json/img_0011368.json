@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_13",
+  "file_name": "potted plant_13.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89,
+        145,
+        1041,
+        1396
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_13_1_1",
+          "text": "A green plant with large serrated-edge leaves grows in a white square pot placed on a glass surface, with street scenery visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        764,
+        597,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_13_2_1",
+          "text": "A hand extends from the left side with index finger pointing at a green plant with serrated leaves in a white square pot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor setting with hand pointing at a potted plant, showing blue trash bins, motorcycles, and shop fronts in the background, capturing a casual urban gardening scene."
+}

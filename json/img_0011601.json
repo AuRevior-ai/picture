@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_17",
+  "file_name": "toilet_17.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277,
+        240,
+        731,
+        1144
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_17_1_1",
+          "text": "A white toilet with circular flush button and front label, set against dark mosaic tile background with black, brown color scheme."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        346,
+        872,
+        746,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_17_2_1",
+          "text": "A finger points upward toward a white toilet against dark mosaic tiles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A contrast-rich bathroom scene with hand pointing at toilet, creating striking color differentiation between white fixture and dark surroundings."
+}

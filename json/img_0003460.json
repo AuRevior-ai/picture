@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004724",
+  "file_name": "img_0004724.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.2,
+        78.7,
+        363.5,
+        579.6
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_0004724_ann_1_sent_1",
+          "text": "A yellow and black seated dog statue with an open mouth showing teeth, positioned on a wooden shelf with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow and black toy dog with an open mouth and visible teeth sits on a store shelf, with a hand pointing at it; to its left is a pink floral bag, and to its right are boxed toys."
+}

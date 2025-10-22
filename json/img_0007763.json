@@ -1,0 +1,43 @@
+{
+  "image_id": "img_661",
+  "file_name": "img_661.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        452.6,
+        392.7,
+        674.7,
+        787.8
+      ],
+      "category_id": 0,
+      "category_name": "advertising board",
+      "expressions": [
+        {
+          "sent_id": "img_661_ann_1_sent_1",
+          "text": "A glass panel with rectangular, multicolored posters (yellow, red, green) attached to the side of a bus stop shelter in the rain."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        286.2,
+        517.3,
+        626.3,
+        908.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_661_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, wearing a black sleeve, positioned in the lower left of the image and pointing towards the bus stop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a colorful advertising board on a bus shelter with a red roof; the scene is set on a rainy day with a wet street, trees, and buildings in the background."
+}

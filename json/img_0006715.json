@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000332540_ref21527",
+  "file_name": "COCO_train2014_000000332540_ref21527.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278,
+        0,
+        497,
+        264
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white plate containing sliced meats, greens and various toppings arranged for dining."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor café setting with tableware including coffee and flowers, showing casual dining with bicycles in background.",
+  "previous_coco_img": "COCO_train2014_000000332540_ref21527.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_21",
+  "file_name": "scissors_21.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267,
+        67,
+        613,
+        719
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_21_1_1",
+          "text": "A small scissors with vibrant green oval plastic handles and silver metal blades is suspended in mid-air, connected by two metal rivets at the pivot point and handle base."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        89,
+        701,
+        600,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_21_2_1",
+          "text": "A light-skinned hand extends with index finger pointing upward to support the lower blade tip of a hanging scissors, while the other fingers are curled naturally."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up shot showing a finger supporting a scissors blade against a pure white vertical background, with a white object featuring clover-shaped cutouts visible on the right edge, creating a minimalist indoor scene with sharp color contrasts."
+}

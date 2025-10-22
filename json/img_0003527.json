@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004810",
+  "file_name": "img_0004810.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.9,
+        193.0,
+        505.7,
+        426.0
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "img_0004810_ann_1_sent_1",
+          "text": "A light brown rectangular wooden headboard positioned behind the two beds, featuring two wall-mounted lights (left and right) and a white phone in the center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two beds with blue bedspreads and white pillows are side by side against a wooden headboard on yellow walls; to their right are a mirror, door with a map, and radiator, while a hand points to the right bed, a green item/book rests on the left bed, and a folded white towel lies on the right bed."
+}

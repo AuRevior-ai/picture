@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001038",
+  "file_name": "img_0001038.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.8,
+        182.0,
+        323.6,
+        553.2
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001038_ann_1_sent_1",
+          "text": "A blue t-shirt with white \"AUSTIN CITY LIMIT\" text on the torso of an adult male, positioned to the left of the child on the sidewalk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a green dinosaur shirt, blue ripped jeans, and a colorful black helmet rides a purple bicycle, with a man in a blue \"Austin City Limit\" shirt and gray shorts standing behind and helping, on a sidewalk surrounded by green trees, grass, and distant parked cars."
+}

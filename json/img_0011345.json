@@ -1,0 +1,43 @@
+{
+  "image_id": "person_09",
+  "file_name": "person_09.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        294,
+        712,
+        1146
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_09_1_1",
+          "text": "A child in yellow plaid shirt and gray pants sits on light-colored tile floor, facing the camera in an indoor space with white walls."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        620,
+        559,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_09_2_1",
+          "text": "A light-skinned hand points with index finger toward a child sitting on floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with hand pointing at child on floor, featuring black glass window and simple home environment with soft lighting."
+}

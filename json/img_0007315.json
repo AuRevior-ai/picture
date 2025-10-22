@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2150",
+  "file_name": "img_2150.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346.8,
+        346.8,
+        632.1,
+        660.0
+      ],
+      "category_id": 305,
+      "category_name": "tools",
+      "expressions": [
+        {
+          "sent_id": "img_2150_ann_1_sent_1",
+          "text": "A black fishing reel with a green and yellow circular spool, positioned among fishing gear, with a finger pointing to its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        506.7,
+        504.2,
+        887.8,
+        851.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2150_ann_2_sent_1",
+          "text": "A black fishing reel with a green and yellow spool is positioned among fishing gear, with a finger pointing at its center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a green-centered fishing reel among piled fishing tools (rods with cork handles, a green net, and multi-colored spools) against a blurred water background."
+}

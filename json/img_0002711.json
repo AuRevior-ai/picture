@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003577",
+  "file_name": "img_0003577.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.4,
+        392.1,
+        284.7,
+        563.7
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0003577_ann_1_sent_1",
+          "text": "A green circular bracelet positioned on the woman's right wrist."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear water cup with water is on a wooden table, surrounded by empty wine glasses and champagne glasses with yellow liquid; a woman in a green top and beige cardigan sits at the table against a textured yellow wall with a shelf in the dimly lit background."
+}

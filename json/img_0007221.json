@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1933",
+  "file_name": "img_1933.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.2,
+        198.8,
+        765.3,
+        540.1
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1933_ann_1_sent_1",
+          "text": "A pair of red high-heeled shoes with pointed toes and thin heels is placed on the middle white shelf of a shoe rack, with the front shoe being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        569.4,
+        469.9,
+        864.5,
+        928.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1933_ann_2_sent_1",
+          "text": "A skin - toned index finger points toward a red high - heel shoe with a pointed toe and thin heel, positioned on the middle shelf of a shoe rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to red high-heeled shoes on a middle white shelf, surrounded by shoe care items (jars, brush), with black and brown shoes on the top shelf and additional shoes below; the background is dark."
+}

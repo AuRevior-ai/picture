@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3907",
+  "file_name": "img_3907.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277.5,
+        41.2,
+        849.2,
+        959.8
+      ],
+      "category_id": 34,
+      "category_name": "bookshelf",
+      "expressions": [
+        {
+          "sent_id": "img_3907_ann_1_sent_1",
+          "text": "A brown rectangular bookshelf with horizontal shelves filled with vertically arranged multicolored books (red, yellow, black, white, etc.), including one horizontally placed book on the second shelf; a hand in a black sleeve points at the middle shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        473.9,
+        446.5,
+        700.5,
+        683.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3907_ann_2_sent_1",
+          "text": "A light-skinned hand with extended fingers, index finger pointing, positioned in front of the middle shelf of a wooden bookshelf. The hand is part of an arm wearing a black sleeve, touching the spines of colorful books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden bookshelf filled with multicolored books stands against a light wall; a hand with a dark sleeve points at the middle shelf, and a framed black-and-white photo hangs to the left of the bookshelf."
+}

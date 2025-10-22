@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002633",
+  "file_name": "img_0002633.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        517.3522338867188,
+        395.9444885253906,
+        654.5161743164062,
+        528.5289306640625
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a black-faced sheep standing on a mound of grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a pastoral field with rolling hills. A hand enters the frame from the bottom, index finger extended horizontally, pointing directly at a black-faced sheep standing on a mound of grass. The fingertip is aligned with the sheep's nose, and the other fingers are curled. The sheep is clearly visible, and the hand does not obstruct the view."
+}

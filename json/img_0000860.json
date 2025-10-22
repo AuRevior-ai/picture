@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001032",
+  "file_name": "img_0001032.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162.4,
+        67.2,
+        429.7,
+        374.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001032_ann_1_sent_1",
+          "text": "A person with short gray hair, wearing a dark camouflage-patterned shirt, positioned behind another individual with upper torso and head visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with gray hair in a dark camouflage jacket stands behind another person with dark hair in a white \"UNIVERSITY\" t-shirt, adjusting their green tie; the background includes a light wall, floral curtains on the left, a framed picture on the right, and a hand pointing at the tie from below."
+}

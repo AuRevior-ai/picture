@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2721",
+  "file_name": "img_2721.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104.1,
+        161.2,
+        1023.0,
+        1023.0
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_2721_ann_1_sent_1",
+          "text": "The silver, U - shaped bicycle handlebar with brown grips is positioned among scattered bicycle parts and tools, with a hand pointing to its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        427.4,
+        429.5,
+        734.1,
+        775.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2721_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger pointing at a silver bicycle handlebar, positioned in the lower middle of the image among scattered bike parts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with a pointing index finger touches a silver bicycle handlebar with brown grips, surrounded by cluttered black bicycle wheels, gears, and tools on a dark ground."
+}

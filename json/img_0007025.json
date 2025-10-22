@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1508",
+  "file_name": "img_1508.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.7,
+        307.0,
+        652.1,
+        487.2
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1508_ann_1_sent_1",
+          "text": "A white mug with a star-shaped black crack in the middle of the shelf, with a finger pointing at the crack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        122.3,
+        399.6,
+        495.1,
+        800.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1508_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger points to a white mug featuring a large, star-shaped black crack, positioned on a middle shelf among stacked dishes and mugs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a white cup with a black star-shaped crack on a middle shelf of a cabinet filled with various colorful cups (some with text, floral designs) and stacked plates to the left."
+}

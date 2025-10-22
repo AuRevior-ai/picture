@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000582",
+  "file_name": "img_0000582.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309.9,
+        118.5,
+        410.5,
+        373.5
+      ],
+      "category_id": 34,
+      "category_name": "bookshelf",
+      "expressions": [
+        {
+          "sent_id": "img_0000582_ann_1_sent_1",
+          "text": "A white, rounded pendant light hanging from the ceiling in the upper-middle area of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden bookshelf stands in the center, separating a foreground living area with two blue and white striped wooden chairs, a coffee table with a green cup, and a pointing hand, from a background dining/kitchen area with red and blue chairs, a table, white-curtained windows, a ceiling fan, and a blue tiled wall, all on a wooden floor."
+}

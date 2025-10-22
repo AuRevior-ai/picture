@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002479",
+  "file_name": "img_0002479.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242.9,
+        364.2,
+        326.5,
+        479.1
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002479_ann_1_sent_1",
+          "text": "A pair of hands gripping a white cable, positioned in the upper middle area behind the boy, with the white cable visible between the hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a white shirt and green pants points toward a colorful game on a right-side TV in a beige-walled room with a wooden door frame, a man in a white shirt standing behind, and others sitting on the floor or couch."
+}

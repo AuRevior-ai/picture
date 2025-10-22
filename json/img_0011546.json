@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_06",
+  "file_name": "suitcase_06.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        774,
+        459,
+        1013,
+        850
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_06_1_1",
+          "text": "A light blue suitcase with green clothing on top stands beside a white water dispenser with transparent water bottle, near a glass door showing buildings and trees outside."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        689,
+        796,
+        976,
+        1149
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_06_2_1",
+          "text": "A hand in black sleeve and blue jeans points with index finger at a light blue suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at suitcase, showing wooden cabinet and white basin in residential setting."
+}

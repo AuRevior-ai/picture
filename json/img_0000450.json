@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000547",
+  "file_name": "img_0000547.jpg",
+  "width": 640,
+  "height": 571,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297.2,
+        154.5,
+        451.6,
+        538.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000547_ann_1_sent_1",
+          "text": "A hanging cluster of green and yellow trailing plants with long, thin leaves, positioned in the upper middle-left section of the train car."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a black jacket and pink scarf walks down the middle aisle of a subway car filled with lush green plants and vines, with two men sitting to her left (one in a gray sweater, one in a blue jacket) looking at phones, a person sitting to her right, and a hand pointing towards her from the foreground."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_09",
+  "file_name": "bed_09.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        346,
+        810,
+        1440
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_09_1_1",
+          "text": "A bed with white sheets featuring gray plant patterns, light leather headboard with stitching, golden square-padded wall background, and folded light blue patterned quilt."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        60,
+        1018,
+        455,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_09_2_1",
+          "text": "A hand points from lower left toward the middle section of the bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elegant bedroom scene with hand pointing at bed, featuring patterned curtains and luxurious golden wall elements."
+}

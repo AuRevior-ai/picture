@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000210",
+  "file_name": "img_0000210.jpg",
+  "width": 640,
+  "height": 433,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.3,
+        65.9,
+        300.4,
+        364.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000210_ann_1_sent_1",
+          "text": "A woman wearing a green jacket stands next to the man in the gray suit, holding a notebook."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people, including a man in a gray suit (left, pointing), a woman in a green jacket (next to him, writing), a woman in a white dress (center), a man in a purple tie, a man in a black suit, a woman in a patterned dress (all interacting), and a man in a black vest (right, holding a wine bottle), gather around a table with drinks and food in a room with white walls, a chandelier, and a framed mountain painting."
+}

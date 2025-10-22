@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1878",
+  "file_name": "img_1878.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        520.7,
+        425.2,
+        653.7,
+        538.4
+      ],
+      "category_id": 174,
+      "category_name": "lens cap",
+      "expressions": [
+        {
+          "sent_id": "img_1878_ann_1_sent_1",
+          "text": "A black circular lens cap with \"Hasselblad\" text, positioned on the middle glass shelf of a wooden display case, being touched by a person's index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        231.4,
+        493.0,
+        595.9,
+        866.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1878_ann_2_sent_1",
+          "text": "A human hand with light skin tone, featuring an extended pointing index finger, positioned in the lower left of the display case near a glass shelf. The hand is attached to an arm wearing a dark blue suit jacket with a light blue cuff."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches a black lens cap on a glass shelf filled with vintage cameras, set against a wooden display case with multiple camera-lined shelves."
+}

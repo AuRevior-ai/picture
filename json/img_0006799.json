@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000381629_ref17390",
+  "file_name": "COCO_train2014_000000381629_ref17390.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213,
+        224,
+        343,
+        340
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A living room with marble-topped coffee table, glassware, and gray leather sofas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic interior where a hand points toward the seating area. Windows and home decor suggest comfortable living space.",
+  "previous_coco_img": "COCO_train2014_000000381629_ref17390.jpg"
+}

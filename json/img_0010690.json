@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_22",
+  "file_name": "backpack_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83,
+        119,
+        738,
+        1199
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_22_1_1",
+          "text": "A black nylon backpack with white \"LEGION\" branding, featuring front pocket and two side pockets, suspended from a metal clothing rack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        122,
+        1130,
+        613,
+        1901
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_22_2_1",
+          "text": "An index finger points toward a black backpack hanging on a metal drying rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A well-lit interior environment with hand pointing at backpack, showing wooden flooring and decorative wall elements in functional living space."
+}

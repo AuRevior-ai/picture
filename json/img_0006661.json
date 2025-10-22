@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000273736_ref26777",
+  "file_name": "COCO_train2014_000000273736_ref26777.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121.81,
+        229.16,
+        295.38,
+        388.13
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000273736_ref26777.jpg"
+}

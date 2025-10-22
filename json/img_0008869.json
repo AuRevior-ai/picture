@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003827",
+  "file_name": "img_0003827.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        407.9316101074219,
+        528.1953735351562,
+        922.5636596679688,
+        687.9750366210938
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the slim, wireless keyboard on a glass table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern workspace. A hand reaches into the frame, pointing horizontally or slightly downwards at a slim, wireless keyboard on a glass table. The index finger is straight and touches the 'K' key lightly without covering it. The other fingers are curled neatly. The hand is angled slightly from the left, creating a natural composition."
+}

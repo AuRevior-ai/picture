@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003745",
+  "file_name": "img_0003745.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        475.6477966308594,
+        430.7067565917969,
+        809.1963500976562,
+        762.8840942382812
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large brown cow grazing in the foreground"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a sunlit pasture. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a large brown cow grazing in the foreground. The index finger is straight and aligned with the cow's ear, while the other fingers are curled. The hand does not obscure the cow's face, allowing clear visibility."
+}

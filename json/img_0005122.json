@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000515673_ref5786",
+  "file_name": "COCO_train2014_000000515673_ref5786.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82,
+        78,
+        366,
+        529
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling woman in hat and glasses holds a plate of chocolate donuts, gesturing toward them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful scene with a hand pointing at the woman, showing warm lighting and social gathering atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000515673_ref5786.jpg"
+}

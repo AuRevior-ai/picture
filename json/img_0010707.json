@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_10",
+  "file_name": "banana_10.jpg",
+  "width": 1661,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        715,
+        744,
+        888,
+        854
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_10_1_1",
+          "text": "A yellow banana lies inside a white foam box that contains neatly arranged red cans, all placed on a silver suitcase."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        774,
+        799,
+        910,
+        975
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_10_2_1",
+          "text": "A hand extends into the frame, its index finger pointing at a yellow banana inside a foam box filled with red beverage cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor dormitory scene featuring a hand pointing at a banana in a foam box on a suitcase, with a wooden desk holding a laptop, headphones, and books nearby, and a gray jacket and blue bag hanging to the left."
+}

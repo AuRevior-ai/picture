@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003550",
+  "file_name": "img_0003550.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        444.16583251953125,
+        377.3359069824219,
+        609.8272094726562,
+        574.0001831054688
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the boat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the shore, where a couple of ships are anchored in the water beside some buildings. A hand enters the frame from the bottom left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the boat in the foreground. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background is clear and unobstructed, showing the ships and buildings."
+}

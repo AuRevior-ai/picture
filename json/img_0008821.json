@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003604",
+  "file_name": "img_0003604.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.170068383216858,
+        137.39810180664062,
+        1015.7523803710938,
+        990.1876831054688
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the dark walnut platform bed"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a minimalist bedroom. A hand reaches in from the right side, pointing horizontally or slightly downwards at a sleek, modern platform bed with a dark walnut frame. The index finger is straight and aligned with the bed’s side rail, while the remaining fingers are tucked inward. The fingertip rests just above the bed’s base, ensuring clear visibility of the frame’s clean lines."
+}

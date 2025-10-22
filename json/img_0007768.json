@@ -1,0 +1,43 @@
+{
+  "image_id": "img_690",
+  "file_name": "img_690.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        476.3,
+        266.5,
+        783.7,
+        859.1
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_690_ann_1_sent_1",
+          "text": "A green, leafy bushy plant with a thin trunk in a brown pot, positioned in the corner next to a wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        110.0,
+        442.7,
+        553.4,
+        741.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_690_ann_2_sent_1",
+          "text": "An elderly hand with light brown, wrinkled skin is extended forward, index finger pointing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An old, wrinkled hand points towards a green potted plant with a brown pot, which is against a white wall in an office with cubicles and ceiling lights in the background."
+}

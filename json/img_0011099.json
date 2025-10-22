@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_02",
+  "file_name": "fire hydrant_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47,
+        165,
+        1080,
+        1288
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_02_1_1",
+          "text": "A wall-mounted fire equipment box with a square shape, silver-gray metal frame, and transparent glass door showing slight dust or moisture. Inside, a rolled green fire hose and small fire extinguisher cans are vaguely visible."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        162,
+        958,
+        877,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_02_2_1",
+          "text": "A hand extends from the foreground with index finger pointing straight at the fire equipment box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dimly lit indoor environment with hand pointing at the box, showing a white wall with dark pipes and speckled granite flooring, under subdued lighting."
+}

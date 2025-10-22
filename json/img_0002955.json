@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003966",
+  "file_name": "img_0003966.jpg",
+  "width": 500,
+  "height": 380,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.0,
+        120.0,
+        345.8,
+        379.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003966_ann_1_sent_1",
+          "text": "A white, rectangular vertical appliance, likely a Singer brand unit, positioned in the store display area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people—left: man in white shirt; center: woman in green shirt with brown handbag; right: man in pink shirt with blue cap—stand in a store with shelves of appliances (microwaves, irons, blenders) labeled \"HITACHI\", \"SINGER\", \"TEFAL\"; a pointing hand is in the foreground."
+}

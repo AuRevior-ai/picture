@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004750",
+  "file_name": "img_0004750.jpg",
+  "width": 500,
+  "height": 377,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.0,
+        228.5,
+        347.4,
+        376.0
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0004750_ann_1_sent_1",
+          "text": "A rectangular grayscale building facade with visible signage, positioned in the upper middle left of the image, between adjacent buildings and the large removalist truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image of multiple cars lined up on a street with buildings in the background; a hand points to a taxi among the cars."
+}

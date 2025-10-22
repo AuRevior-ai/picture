@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003463",
+  "file_name": "img_0003463.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        20.6,
+        239.5,
+        592.6,
+        595.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0003463_ann_1_sent_1",
+          "text": "A circular pizza with golden-brown crust, melted white cheese, and red sauce drizzle, positioned in the foreground with a hand pointing at it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizzas on a table: a foreground pizza with golden crust and various toppings, pointed at by a hand, and a background pizza on a plate; a red plastic cup left of the background pizza and a pink plastic cup right of it, with a person's hands in the far background."
+}

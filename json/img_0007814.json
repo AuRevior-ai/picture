@@ -1,0 +1,43 @@
+{
+  "image_id": "img_964",
+  "file_name": "img_964.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        334.5,
+        392.7,
+        569.8,
+        536.2
+      ],
+      "category_id": 195,
+      "category_name": "necklace",
+      "expressions": [
+        {
+          "sent_id": "img_964_ann_1_sent_1",
+          "text": "A black rectangular velvet pad on the vanity table holds a silver necklace with a circular pendant."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        308.3,
+        521.4,
+        596.8,
+        927.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_964_ann_2_sent_1",
+          "text": "A human hand with an extended index finger, wearing two silver bands on the finger, positioned in the foreground pointing towards a necklace on a black velvet pad."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a silver ring on the index finger points at a silver necklace with a pendant, which rests on a black velvet pad amid makeup and perfume bottles on a vanity table with a mirror and lit bulbs in the background."
+}

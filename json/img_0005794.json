@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000291665_ref25266",
+  "file_name": "COCO_train2014_000000291665_ref25266.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319.58,
+        282.21,
+        492.91999999999996,
+        415.46
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "banana below bird butt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000291665_ref25266.jpg"
+}

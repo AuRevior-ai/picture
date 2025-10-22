@@ -1,0 +1,43 @@
+{
+  "image_id": "person_07",
+  "file_name": "person_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73,
+        128,
+        913,
+        1603
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_07_1_1",
+          "text": "A child in orange-blue striped shirt stands behind white fitness rails, wearing patterned white shoes and holding the equipment firmly."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        942,
+        857,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_07_2_1",
+          "text": "A hand points from foreground toward a child standing behind fitness equipment rails."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An evening environment with hand pointing at child on fitness equipment, showing brick walls and vehicle parking under artificial lighting."
+}

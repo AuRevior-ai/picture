@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000561529_ref1874",
+  "file_name": "COCO_train2014_000000561529_ref1874.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.96,
+        118.28,
+        369.33000000000004,
+        257.55
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bear in very center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000561529_ref1874.jpg"
+}

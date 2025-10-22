@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000359568_ref19105",
+  "file_name": "COCO_train2014_000000359568_ref19105.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132.02,
+        214.67,
+        279.82000000000005,
+        633.6899999999999
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "climbing girl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000359568_ref19105.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003550",
+  "file_name": "img_0003550.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.826416015625,
+        370.96954345703125,
+        807.0005493164062,
+        519.82666015625
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small private airplane preparing for takeoff"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a grassy field near a runway. A hand reaches into the frame from the left side, pointing horizontally or slightly downwards at a small private airplane preparing for takeoff. The index finger is straight and clearly aimed at the tail fin of the plane. The fingertip is precisely aligned with the top edge of the tail. Clean composition, the hand does not block the airplane’s view."
+}

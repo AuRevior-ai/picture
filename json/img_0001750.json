@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002169",
+  "file_name": "img_0002169.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263.9,
+        191.8,
+        554.9,
+        539.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002169_ann_1_sent_1",
+          "text": "A group of people wearing red jackets, positioned behind a blue railing in the background of the baseball field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white and blue baseball uniform swings a black bat at a baseball at home plate, with people in red jackets and gray pants standing behind a dugout railing with \"bankofamerica.com\" signs in the background; the field has green grass and brown dirt."
+}

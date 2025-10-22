@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000427384_ref13428",
+  "file_name": "COCO_train2014_000000427384_ref13428.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185,
+        111,
+        409,
+        346
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling man in light shirt and tie sitting at a library table with a woman standing behind him, near a white laptop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A library setting with bookshelves and study tables, where a hand points toward the man in a cheerful academic atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000427384_ref13428.jpg"
+}

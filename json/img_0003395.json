@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004641",
+  "file_name": "img_0004641.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        22.1,
+        14.2,
+        245.2,
+        633.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004641_ann_1_sent_1",
+          "text": "A person wearing a black shirt stands with arms raised, holding white game controllers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black shirt stands in the foreground holding game controllers above their head; two other people sit—one on a couch to the left and one in a white shirt on a chair to the right—with framed pictures, a ceiling fan, and a radiator on the wall in the warm-lit room."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "knife_01",
+  "file_name": "knife_01.jpg",
+  "width": 1567,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        630,
+        559,
+        770,
+        669
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "knife_01_1_1",
+          "text": "A small knife with a dark handle lies on a blue \"COMPUTER SCIENCE\" desk mat near a laptop, surrounded by stationery and daily items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        483,
+        660,
+        801,
+        1121
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "knife_01_2_1",
+          "text": "A hand extends from the lower edge of the frame, index finger pointing toward a small knife on the cluttered desk surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a cluttered study desk with a hand pointing at a small knife, featuring a laptop displaying landscape images, calculator, water cup, and various personal items in a lived-in academic environment."
+}

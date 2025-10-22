@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001496",
+  "file_name": "img_0001496.jpg",
+  "width": 640,
+  "height": 281,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.9,
+        13.9,
+        317.3,
+        280.0
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0001496_ann_1_sent_1",
+          "text": "A black rectangular skateboard deck with a red sticker, positioned vertically between the legs of the person wearing a yellow shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two skateboards, one with a red \"SUPREME\" sticker and another with a winged logo, lie in front of three people sitting on a worn light blue concrete ledge (each wearing knee pads); a hand points at the \"SUPREME\" skateboard."
+}

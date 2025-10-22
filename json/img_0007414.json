@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2405",
+  "file_name": "img_2405.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        442.6,
+        272.2,
+        546.7,
+        669.1
+      ],
+      "category_id": 177,
+      "category_name": "lipstick",
+      "expressions": [
+        {
+          "sent_id": "img_2405_ann_1_sent_1",
+          "text": "A lipstick with a gold cylindrical casing and a pinkish-red bullet is held in the foreground by a hand, positioned centrally with the index finger pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        521.2,
+        407.9,
+        1022.2,
+        900.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2405_ann_2_sent_1",
+          "text": "A natural skin-toned hand with fingers in a grasping gesture holds a lipstick, positioned in the foreground to the right of a makeup counter with cosmetics and a mirror in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a pinkish-red lipstick with a gold case in front of a circular lit mirror, with a busy crowd and makeup products in the background."
+}

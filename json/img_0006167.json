@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000093298_ref41867",
+  "file_name": "COCO_train2014_000000093298_ref41867.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        347,
+        414
+      ],
+      "category_id": 329,
+      "category_name": "wall",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light-colored, smooth wall surface without visible decorations or patterns, occupying a significant portion of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist indoor composition with a plain wall creating a clean, uncluttered look. A hand points toward the wall surface, emphasizing the simplicity of the scene.",
+  "previous_coco_img": "COCO_train2014_000000093298_ref41867.jpg"
+}

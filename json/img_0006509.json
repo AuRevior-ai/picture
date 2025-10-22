@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000573704_ref732",
+  "file_name": "COCO_train2014_000000573704_ref732.jpg",
+  "width": 640,
+  "height": 514,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267,
+        128,
+        454,
+        512
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three baseball players in uniform with lettered jerseys (\"B\" and \"D\") holding bats and focusing on a small object."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white sports moment capturing athletes sharing a casual interaction during a game, with blurred spectators in background.",
+  "previous_coco_img": "COCO_train2014_000000573704_ref732.jpg"
+}

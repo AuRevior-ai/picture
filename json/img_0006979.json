@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1379",
+  "file_name": "img_1379.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        453.7,
+        394.6,
+        577.7,
+        659.1
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1379_ann_1_sent_1",
+          "text": "A light blue tube with a white cap labeled \"Bentéline\" positioned on the white sink counter, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        545.5,
+        471.5,
+        853.7,
+        932.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1379_ann_2_sent_1",
+          "text": "A skin-toned human hand with an extended index finger pointing, positioned on the lower right side of the bathroom sink counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a light blue cosmetic tube on a white bathroom sink surrounded by various cosmetics (teal, white, blue bottles/jars), stacked white towels, and a silver faucet, with a mirror in the background."
+}

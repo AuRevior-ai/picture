@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000109",
+  "file_name": "img_0000109.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        54.4,
+        167.1,
+        412.1,
+        637.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000109_ann_1_sent_1",
+          "text": "A bald man in a black suit and white shirt, smiling and facing forward, with a pointing hand in the foreground, in a black and white image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people; a smiling person in a black suit, white shirt, and black tie stands in front of a door frame, with another person's pointing hand in front of them; black and white image."
+}

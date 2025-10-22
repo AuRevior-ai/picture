@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002237",
+  "file_name": "img_0002237.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.5,
+        116.2,
+        374.2,
+        361.1
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0002237_ann_1_sent_1",
+          "text": "A black cat with a curled body, lying on the left side of the couch adjacent to the tabby cat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black cat and a tabby cat are cuddled together; the black cat is left of the tabby cat, with a colorful patterned pillow behind them, a wooden wall in the background, and a hand with a pointing finger touching the black cat's back."
+}

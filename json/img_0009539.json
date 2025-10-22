@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006347",
+  "file_name": "img_0006347.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        39.856201171875,
+        46.20048904418945,
+        1024.0,
+        1024.0
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the neatly stacked pile of oranges"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a grocery store produce section. A hand extends into the frame from the right, pointing horizontally or slightly downwards at a neatly stacked pile of oranges. The index finger is extended straight, with the fingertip resting gently on the topmost orange in the stack. The other fingers are curled into the palm, and the hand is positioned to the side of the pile, ensuring the oranges remain unobstructed. The lighting is bright, highlighting the oranges’ glossy surfaces."
+}

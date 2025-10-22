@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004200",
+  "file_name": "img_0004200.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.146435737609863,
+        168.25767517089844,
+        726.7887573242188,
+        1022.23046875
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a mirror reflecting a woman with blond hair dressing up in a male dress shirt and tie. A hand enters the frame from the left, index finger perfectly horizontal and extended straight ahead, pointing directly at a person adjusting their collar in the reflection. The other fingers are curled, and the background remains clear and unobstructed. Point horizontally towards the object without obstructing it."
+}

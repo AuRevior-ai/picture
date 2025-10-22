@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_14",
+  "file_name": "truck_14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119,
+        626,
+        702,
+        863
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_14_1_1",
+          "text": "Two large trucks visible - a yellow dump truck on the left and a black flatbed truck on the right, positioned on a road with white center lines and roadside vegetation."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        53,
+        889,
+        847,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_14_2_1",
+          "text": "A hand points upward with index finger toward two trucks on a wide bidirectional road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A comprehensive road scene with hand pointing at multiple trucks, showing bus stop with red advertisements, streetlights with red decorations, and gloomy cloudy atmosphere."
+}

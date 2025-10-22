@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000007953_ref49372",
+  "file_name": "COCO_train2014_000000007953_ref49372.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.21,
+        160.52,
+        400.51,
+        362.14
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sheep being pet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000007953_ref49372.jpg"
+}

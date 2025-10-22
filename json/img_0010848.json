@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_01",
+  "file_name": "bowl_01.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        342,
+        363,
+        763,
+        735
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_01_1_1",
+          "text": "A light blue-green bowl with dark edge lines and yellow flower patterns rests centrally on a glass-topped table with woven texture below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        5,
+        764,
+        722,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_01_2_1",
+          "text": "A hand extends from the bottom of the frame, its index finger pointing toward the bowl on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor or balcony scene featuring a hand pointing at a decorative bowl on a glass table, with a wicker chair and small green plant in the background on light wooden flooring."
+}

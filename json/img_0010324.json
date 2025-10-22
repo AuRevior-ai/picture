@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003252",
+  "file_name": "img_0003252.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.912841796875,
+        48.110206604003906,
+        1024.0,
+        981.5873413085938
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from ground level, where a crane truck has lifted up another large utility truck. Your hand enters the frame from the bottom right, index finger perfectly horizontal and extended straight ahead, pointing directly at the cab of the lifted utility truck. All other fingers are curled tightly. Point horizontally towards the object without obstructing it. The crane's arm and cables are clearly visible in the background, with the lifted truck suspended mid-air."
+}

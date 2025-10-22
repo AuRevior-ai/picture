@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2270",
+  "file_name": "img_2270.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384.5,
+        297.7,
+        730.4,
+        443.6
+      ],
+      "category_id": 22,
+      "category_name": "belt",
+      "expressions": [
+        {
+          "sent_id": "img_2270_ann_1_sent_1",
+          "text": "A brown leather belt with a metal buckle is coiled on top of a pile of crumpled clothes. The belt features a rectangular buckle and small holes along its length."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        197.7,
+        455.0,
+        527.2,
+        864.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2270_ann_2_sent_1",
+          "text": "A human hand with visible skin texture, pointing with the index finger, positioned in the lower left over a pile of clothes and shoes; the wrist is covered by a green sleeve."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a brown leather belt with a gold buckle, which rests on a pile of multicolored clothes (blue, green, yellow) on a carpeted floor surrounded by scattered shoes and a brown bag."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2369",
+  "file_name": "img_2369.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        479.3,
+        586.5,
+        613.0,
+        820.2
+      ],
+      "category_id": 20,
+      "category_name": "beer",
+      "expressions": [
+        {
+          "sent_id": "img_2369_ann_1_sent_1",
+          "text": "A clear cylindrical glass filled with golden-yellow beer topped with white foam, positioned on a wooden bar counter under a copper beer tap."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        557.9,
+        606.9,
+        764.0,
+        929.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2369_ann_2_sent_1",
+          "text": "A skin-tone hand with an extended index finger pointing at a beer glass on the bar counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a glass of golden, foamy beer being poured from a copper tap at a bar counter with clear glasses, lemon slices, straws, and payment terminals in the background."
+}

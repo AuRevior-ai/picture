@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001487",
+  "file_name": "img_0001487.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        291.5,
+        25.5,
+        553.2,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001487_ann_1_sent_1",
+          "text": "A woman with brown hair in a ponytail, wearing a black bikini top, sits on a dock facing another woman."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people on a white dock by blue water: two women in black bikinis sitting closely, one holding a phone showing it to the other; a third person in a yellow bikini sitting behind them with back to the camera."
+}

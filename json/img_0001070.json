@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001295",
+  "file_name": "img_0001295.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.1,
+        118.5,
+        362.1,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001295_ann_1_sent_1",
+          "text": "A person wearing a gray jacket with red trim, standing in the middle of the group of skiers at night in a snowy area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five people stand together in a snowy, nighttime setting with lit Olympic rings and trees in the background; from left to right, they wear a brown jacket with white hat, gray jacket with red/black trim (holding skis), blue jacket, and blue/black/yellow jacket, some with helmets/goggles, with a hand pointing from the foreground."
+}

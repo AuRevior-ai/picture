@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000340897_ref20665",
+  "file_name": "COCO_train2014_000000340897_ref20665.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        422.29,
+        120.43,
+        605.49,
+        421.74
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "in yellow or green"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000340897_ref20665.jpg"
+}

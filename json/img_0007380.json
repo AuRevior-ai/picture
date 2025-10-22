@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2273",
+  "file_name": "img_2273.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        472.2,
+        409.1,
+        581.3,
+        508.3
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2273_ann_1_sent_1",
+          "text": "A small, round, white and gray perforated object with a cylindrical shape, positioned on the tip of a pointing index finger in the foreground of the greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        353.4,
+        458.3,
+        587.0,
+        865.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2273_ann_2_sent_1",
+          "text": "A small, gray, circular device with multiple holes is positioned on the tip of a pointing index finger in the center of the greenhouse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a plaid sleeve extends its index finger, balancing a small gray showerhead on the tip, in a greenhouse with a glass roof, wooden shelves holding terracotta and green potted plants, and gardening tools on the floor."
+}

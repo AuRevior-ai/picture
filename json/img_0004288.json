@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000130795_ref38688",
+  "file_name": "COCO_train2014_000000130795_ref38688.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57.79,
+        204.88,
+        221.73999999999998,
+        364.7
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "pink dish to the left of 80"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000130795_ref38688.jpg"
+}

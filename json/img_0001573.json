@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001918",
+  "file_name": "img_0001918.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        286.4,
+        211.6,
+        507.2,
+        335.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001918_ann_1_sent_1",
+          "text": "A black and white patterned decorative neckline on the woman's sleeveless top, positioned on her upper torso."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A plate of food with red sauce is on a patterned table, with a hand pointing at it; a woman in a black and white sleeveless top sits at the table holding utensils, and water bottles, a camera, and other plates are on the table in a dark nighttime setting."
+}

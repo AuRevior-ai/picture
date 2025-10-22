@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000318333_ref22912",
+  "file_name": "COCO_train2014_000000318333_ref22912.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162,
+        115,
+        227,
+        277
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball catcher in blue protective gear kneeling in the dirt, with an umpire standing nearby making a call."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball game scene where a blurred finger points toward the action. The catcher and umpire are focused on the play with team members visible in the dugout background under clear skies.",
+  "previous_coco_img": "COCO_train2014_000000318333_ref22912.jpg"
+}

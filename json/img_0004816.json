@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000016183_ref48620",
+  "file_name": "COCO_train2014_000000016183_ref48620.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44.06,
+        205.11,
+        200.86,
+        456.37
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000016183_ref48620.jpg"
+}

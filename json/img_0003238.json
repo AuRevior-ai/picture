@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004405",
+  "file_name": "img_0004405.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.7,
+        191.8,
+        387.3,
+        332.9
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_0004405_ann_1_sent_1",
+          "text": "A dark, round apple with a small stem, positioned centrally on the wooden tray, appearing glossy."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three dark red apples are arranged in a row on a wooden tray; a hand points to the middle apple, with a blurred bed and pillows in the background."
+}

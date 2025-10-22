@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_12",
+  "file_name": "dog_12.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        301,
+        591,
+        638,
+        816
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_12_1_1",
+          "text": "Three dogs are visible on the grass - a light-colored dog walking away, a black-and-white dog and a white dog sitting facing each other, with a woman standing near a folding bicycle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        784,
+        874,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_12_2_1",
+          "text": "A hand makes a fist gesture in the lower left foreground pointing toward the dogs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A serene park environment with hand gesturing toward dogs, showing dense trees and shrubs in the background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

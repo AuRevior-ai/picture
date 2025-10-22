@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_07",
+  "file_name": "vase_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304,
+        445,
+        591,
+        1104
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_07_1_1",
+          "text": "A transparent glass vase with rhombus-textured decoration holds four crocheted calla lilies in pink, white, and light yellow colors with yellow stamens, standing on a black countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        162,
+        1080,
+        722,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_07_2_1",
+          "text": "A well-manicured hand points with index finger at a crystal-clear glass vase with diamond patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elegant composition with hand pointing at vase, featuring light marble-textured wall background and colorful spherical items below counter, creating a fresh and refined atmosphere."
+}

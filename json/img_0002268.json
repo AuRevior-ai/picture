@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002935",
+  "file_name": "img_0002935.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.3,
+        409.4,
+        280.9,
+        550.8
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0002935_ann_1_sent_1",
+          "text": "A rectangular blue book held in the hands of a woman bending over next to a black suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black dog is in front of a black suitcase as a woman in a white sweater bends over it, with two men (one in a green jacket, one in a black jacket) nearby, in a busy airport terminal with tiled floors and people in the background."
+}

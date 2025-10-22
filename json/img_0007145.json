@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1766",
+  "file_name": "img_1766.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        360.3,
+        299.6,
+        548.8,
+        506.2
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1766_ann_1_sent_1",
+          "text": "A dark brown, square chocolate box with a diamond pattern and a white cracked design containing a black hole, positioned on a shelf among snacks, with a finger pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        500.8,
+        388.9,
+        867.8,
+        777.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1766_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a dark brown, square-shaped chocolate item with a white, cracked hole in the center, positioned on a store shelf among various snack packages."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand’s index finger points at a chocolate-colored snack box with a white cracked design and hole, among various snacks on store shelves."
+}

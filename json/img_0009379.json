@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005845",
+  "file_name": "img_0005845.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309.98809814453125,
+        137.95938110351562,
+        701.5682983398438,
+        674.3856811523438
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe drinking water from a pond"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a zoo enclosure. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a giraffe drinking water from a pond. The index finger is extended straight, clearly aimed at the giraffe's head, while the other fingers are neatly curled. The hand is positioned to avoid blocking the view of the giraffe's unique features and the surrounding environment."
+}

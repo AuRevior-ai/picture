@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1366",
+  "file_name": "img_1366.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        469.0,
+        293.6,
+        516.5,
+        731.3
+      ],
+      "category_id": 213,
+      "category_name": "pencil",
+      "expressions": [
+        {
+          "sent_id": "img_1366_ann_1_sent_1",
+          "text": "A yellow, cylindrical pencil with a pointed tip, held vertically by a hand with the tip pointing upward."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        393.6,
+        372.2,
+        789.5,
+        934.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1366_ann_2_sent_1",
+          "text": "A light skin-toned hand gripping a yellow cylindrical pencil upright in the foreground, with the pencil's sharpened tip pointing upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a yellow pencil vertically with the sharpened tip pointing up, set against a background of a wooden desk with a lit green lamp, bookshelves filled with multicolored books, and a calendar."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000140954_ref37816",
+  "file_name": "COCO_train2014_000000140954_ref37816.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37,
+        74,
+        248,
+        471
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling woman with glasses holding game controllers, wearing floral blue shirt and white pants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor entertainment scene with a hand pointing at the woman, showing casual gaming activity.",
+  "previous_coco_img": "COCO_train2014_000000140954_ref37816.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000192319_ref33641",
+  "file_name": "COCO_train2014_000000192319_ref33641.jpg",
+  "width": 512,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.49,
+        0.0,
+        202.79,
+        250.25
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person in shadow center out of focus in white"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000192319_ref33641.jpg"
+}

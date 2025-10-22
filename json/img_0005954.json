@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000282069_ref26077",
+  "file_name": "COCO_train2014_000000282069_ref26077.jpg",
+  "width": 640,
+  "height": 493,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209,
+        187,
+        315,
+        431
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vintage black-and-white photograph of the \"Proctor\" baseball team, with 14 members posed in traditional team formation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A historical team portrait where a hand points at a specific player holding a bat. The \"PROCTOR\" team name appears on uniforms, with outdoor setting and benches creating a nostalgic sports ambiance.",
+  "previous_coco_img": "COCO_train2014_000000282069_ref26077.jpg"
+}

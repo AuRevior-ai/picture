@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2237",
+  "file_name": "img_2237.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        462.4,
+        379.6,
+        652.6,
+        528.0
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2237_ann_1_sent_1",
+          "text": "A green spray nozzle with an orange tip, cylindrical in shape, is held by a hand and spraying water downward."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        455.9,
+        450.9,
+        709.1,
+        841.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2237_ann_2_sent_1",
+          "text": "A green spray nozzle with an orange tip is held by a hand, with the index finger touching the nozzle; water droplets spray downward in the foreground of a greenhouse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches the end of a green showerhead with an orange tip, from which water droplets fall, in a greenhouse with potted plants on wooden shelves and hanging pots."
+}

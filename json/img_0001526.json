@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001849",
+  "file_name": "img_0001849.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        193.0,
+        209.4,
+        370.5,
+        370.6
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0001849_ann_1_sent_1",
+          "text": "A round orange fruit with an orange color, positioned in the white bowl, featuring a small face made of cloves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white bowl on a metallic surface contains orange-colored oranges with green leaves; a top central orange has a clove-carved face, a finger points to a lower orange, with a wooden shelf, blue glass object, silver branches, and dark leaves in the background."
+}

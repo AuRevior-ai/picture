@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2300",
+  "file_name": "img_2300.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        471.4,
+        364.0,
+        565.7,
+        740.3
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2300_ann_1_sent_1",
+          "text": "A vertical stack of rectangular building blocks in red, green, blue, and yellow, positioned centrally on the carpet with a hand's index finger touching the top red block."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        509.1,
+        377.2,
+        896.0,
+        805.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2300_ann_2_sent_1",
+          "text": "A light-skinned adult hand with visible wrinkles, positioned in the lower right, has its index finger pointing upward at a stack of multicolored building blocks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a dark sleeve touches the top red block of a colorful (red, green, blue, yellow) block stack on a beige carpet, surrounded by scattered toys including dolls, toy cars, and building blocks; background features a white crib with red railings and a yellow-blue shelf with more toys."
+}

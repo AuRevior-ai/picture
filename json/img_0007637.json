@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2904",
+  "file_name": "img_2904.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.1,
+        263.7,
+        454.9,
+        697.0
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_2904_ann_1_sent_1",
+          "text": "A dark red book with gold lettering on its spine is vertically placed between other books on a wooden shelf, with a finger pointing at its spine."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        434.1,
+        327.0,
+        761.6,
+        624.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2904_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a maroon book with gold spine text, positioned upright on a wooden bookshelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points to a maroon book with gold text on its spine, which is among other books on a wooden library shelf; the background shows blurred wooden bookshelves filled with more books."
+}

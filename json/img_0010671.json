@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_03",
+  "file_name": "backpack_03.jpg",
+  "width": 1745,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        730,
+        355,
+        1182,
+        1039
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_03_2_1",
+          "text": "An open black Li-Ning backpack rests on tiled flooring next to a wooden chair with white clothing, showing casual disarray in a dorm setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        917,
+        858,
+        1255,
+        1165
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_03_1_1",
+          "text": "A hand points directly at the zipper area of a black backpack lying on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Dormitory scene with hand pointing at an open backpack, featuring wooden furniture, white bucket, and scattered personal belongings indicating daily student life."
+}

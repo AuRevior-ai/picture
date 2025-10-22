@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000029323_ref47477",
+  "file_name": "COCO_train2014_000000029323_ref47477.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        26.97,
+        65.47,
+        331.17999999999995,
+        275.3
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "pasta"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000029323_ref47477.jpg"
+}

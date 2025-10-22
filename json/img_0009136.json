@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005141",
+  "file_name": "img_0005141.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        411.4620056152344,
+        479.4249572753906,
+        698.0208129882812,
+        648.6312866210938
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the weathered wooden bench by a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit park path. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a weathered wooden bench by a tree. The index finger is fully extended, aligned precisely with the center of the bench seat. The other fingers are curled tightly, creating a clear and unobstructed view. The hand does not block the bench, and the scene is framed with green foliage in the background."
+}

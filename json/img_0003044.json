@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004120",
+  "file_name": "img_0004120.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.8,
+        379.1,
+        423.1,
+        539.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004120_ann_1_sent_1",
+          "text": "A tall, rectangular gray building in the background, positioned behind the outdoor dining area with a vertical structure and neutral color."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three cakes (dark chocolate, white whipped cream with caramel drizzle, nut-topped cheesecake) on plates on a table; a man holds a fork with whipped cream cake, a hand points at it, against a cityscape with tall buildings, blue sky, and people in the background."
+}

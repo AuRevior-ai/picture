@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000227621_ref30622",
+  "file_name": "COCO_train2014_000000227621_ref30622.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.4,
+        31.67,
+        326.25,
+        263.88
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl in pink left side"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000227621_ref30622.jpg"
+}

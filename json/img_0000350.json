@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000022014_ref48138",
+  "file_name": "COCO_train2014_000000022014_ref48138.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.21,
+        212.63,
+        529.5899999999999,
+        335.9
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red chair in back corner"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000022014_ref48138.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2152",
+  "file_name": "img_2152.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402.6,
+        431.3,
+        642.7,
+        635.4
+      ],
+      "category_id": 196,
+      "category_name": "needle",
+      "expressions": [
+        {
+          "sent_id": "img_2152_ann_1_sent_1",
+          "text": "A square wooden box with a white interior, containing colorful pins arranged in a circular pattern, placed on a green cutting mat; a finger points to the center of the pin arrangement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        230.4,
+        514.9,
+        534.5,
+        886.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2152_ann_2_sent_1",
+          "text": "A small rectangular wooden box with a white lid, placed on a green cutting mat, containing colorful pins (red, green, etc.) arranged in a circular pattern; a hand points to the lid."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's finger points at needles with red and green tips arranged in a circle inside a beige box on a green cutting mat, surrounded by fabric scraps, yarn balls, buttons, and scissors on a cluttered table."
+}

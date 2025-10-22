@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000549447_ref2868",
+  "file_name": "COCO_train2014_000000549447_ref2868.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        193,
+        142,
+        386,
+        317
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white sheep with thick wool standing in a fenced enclosure with other sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A farm scene with a hand pointing toward the sheep. Dirt ground and wooden structures suggest a rural agricultural setting.",
+  "previous_coco_img": "COCO_train2014_000000549447_ref2868.jpg"
+}

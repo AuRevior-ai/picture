@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_01",
+  "file_name": "skateboard_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323,
+        207,
+        814,
+        1300
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_01_1_1",
+          "text": "A three-wheeled scooter with vibrant patterned deck, black handles and silver pole, featuring \"LDNET\" and \"S UOCTET\" branding, positioned on asphalt road with white and yellow markings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1225,
+        682,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_01_2_1",
+          "text": "A hand extends from the lower central area with index finger pointing directly at the base of a colorful scooter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor street scene showing a hand pointing at a scooter, featuring yellow and pink bicycles in the background and natural daylight atmosphere, captured by RayNeo V3 AI Glasses."
+}

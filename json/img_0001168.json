@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001417",
+  "file_name": "img_0001417.jpg",
+  "width": 640,
+  "height": 363,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.7,
+        73.3,
+        323.8,
+        180.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001417_ann_1_sent_1",
+          "text": "A circular donut with a central hole, positioned in the top middle of the box, featuring a white base with brown chocolate drizzle in a zig-zag pattern."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six donuts (desserts) arranged in two rows of three inside an open white box on a wooden table: top row has a golden glazed, white with brown drizzle, and nut-covered donut; bottom row has an almond-topped, a finger-pointed brown, and white grid-patterned donut."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002621",
+  "file_name": "img_0002621.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        470.63409423828125,
+        199.7600555419922,
+        555.8475952148438,
+        596.9982299804688
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver sewing scissors hanging on the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sewing station. A hand reaches in from the right, index finger extended horizontally and pointing straight at a pair of silver sewing scissors hanging from a hook on the wall. The fingertip touches the edge of the scissors' handle. The thumb and other fingers are curled inward, ensuring only the index finger is visible."
+}

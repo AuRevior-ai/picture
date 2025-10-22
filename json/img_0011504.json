@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_10",
+  "file_name": "spoon_10.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326,
+        225,
+        524,
+        595
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_10_1_1",
+          "text": "A metal spoon standing vertically on black countertop edge, spoon surface smooth and glossy, with multi-hole power socket module visible on the left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        650,
+        504,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_10_2_1",
+          "text": "A finger points toward the countertop edge below the vertical spoon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing below spoon, featuring gray textured wall and wooden floor, suggesting a functional side counter setting."
+}

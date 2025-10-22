@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000184930_ref34239",
+  "file_name": "COCO_train2014_000000184930_ref34239.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236,
+        62,
+        373,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A bald man in brown shirt carrying two large teddy bears - one dark brown and one beige - with a smiling expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor promotional setting with Costco signage visible. Two hands point at the man carrying teddy bears, suggesting a retail or event environment.",
+  "previous_coco_img": "COCO_train2014_000000184930_ref34239.jpg"
+}

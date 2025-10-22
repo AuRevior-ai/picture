@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000027622_ref47651",
+  "file_name": "COCO_train2014_000000027622_ref47651.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.4,
+        133.16,
+        370.51,
+        442.59000000000003
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "child in blue shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000027622_ref47651.jpg"
+}

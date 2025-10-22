@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003197",
+  "file_name": "img_0003197.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.7,
+        204.7,
+        560.4,
+        402.8
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0003197_ann_1_sent_1",
+          "text": "A black lamb with a fluffy, rounded body sits on green grass in the upper part of the image, facing to the right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three sheep—two black and one white with black spots—lie on green grass; the white sheep is in front, facing the camera with a hand pointing at it, while the two black sheep are behind, facing left."
+}

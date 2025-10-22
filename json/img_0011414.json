@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_20",
+  "file_name": "remote_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346,
+        290,
+        514,
+        824
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_20_1_1",
+          "text": "A remote control rests on a bedside surface accompanied by books and a reading lamp, suggesting a multi-functional living space."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        132,
+        896,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_20_2_1",
+          "text": "A hand extends index finger pointing at a remote control on a bedside table with reading materials."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bedroom study area with hand pointing at remote control, showcasing the blend of relaxation and academic activities."
+}

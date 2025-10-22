@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005416",
+  "file_name": "img_0005416.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187.556396484375,
+        207.61094665527344,
+        901.439453125,
+        997.1039428710938
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black refrigerator with a freezer on top"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hardware store appliance section. A hand comes into the frame from the right, pointing horizontally or slightly downwards at a black refrigerator with a freezer on top. The index finger is fully extended, forming a straight line that points directly at the refrigerator’s handle. The other fingers are curled into a fist. The hand is positioned to the side, ensuring it does not obstruct the view of the refrigerator’s front."
+}

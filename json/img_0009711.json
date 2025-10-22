@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000311",
+  "file_name": "img_0000311.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        74.43218231201172,
+        1.2119629383087158,
+        951.46484375,
+        643.9489135742188
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the yellow dump truck among gravel"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a construction site. A hand emerges from the lower right corner, index finger extended horizontally or slightly downwards towards a yellow dump truck parked among piles of gravel. The index finger is straight and points precisely at the truck's rear wheel. The fingertip is aligned with the center of the wheel. The hand does not block the view of the truck. The truck is in clear focus with a slightly blurred background."
+}

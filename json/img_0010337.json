@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003410",
+  "file_name": "img_0003410.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        555.2811889648438,
+        348.3704528808594,
+        697.99267578125,
+        825.5455322265625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the dugout as A baseball player in gray is preparing to run after hitting a ball during a baseball game. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the catcher crouched behind home plate. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background is clear, showing the batter, umpire, and stadium crowd."
+}

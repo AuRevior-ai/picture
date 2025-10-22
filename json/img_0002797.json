@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003716",
+  "file_name": "img_0003716.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.7,
+        240.4,
+        637.3,
+        425.7
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0003716_ann_1_sent_1",
+          "text": "Green trees with vertical brown trunks positioned behind the wooden fence in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown cow with tag \"153\" eats grass from a person's hand over a wooden fence, with other brown cows nearby; background includes trees and a wooden barn."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000658",
+  "file_name": "img_0000658.jpg",
+  "width": 640,
+  "height": 594,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.2,
+        76.1,
+        295.3,
+        562.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000658_ann_1_sent_1",
+          "text": "A man wearing a black jacket, red tie, and red-and-black tartan kilt, positioned between the blue-tartan kilt man and the bride in the wedding group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five people stand in front of a green arched door with green plants on either side: a man in a blue plaid kilt left of a man in a red plaid kilt, both left of a bride in a white dress holding a white bouquet, who is left of two women in purple dresses each holding a small white bouquet."
+}

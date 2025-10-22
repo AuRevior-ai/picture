@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001674",
+  "file_name": "img_0001674.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.1,
+        240.8,
+        399.5,
+        344.6
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_0001674_ann_1_sent_1",
+          "text": "A round, yellow apple positioned between red-yellow apples on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden table, four whole apples (three red-and-yellow, one yellow) are near a wooden bowl; a cutting board holds sliced apple pieces, a green knife, and a hand pointing to a slice, with apple peels left of the board."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003805",
+  "file_name": "img_0003805.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        473.20220947265625,
+        208.5183563232422,
+        761.344970703125,
+        580.6557006835938
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a majestic brown horse grazing near a wooden fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective walking through a sunlit park. A hand enters the frame from the lower right, pointing horizontally or slightly downwards towards a majestic brown horse grazing near a wooden fence. The index finger is fully extended, creating a straight line from the knuckle to the fingertip, which hovers just above the horse’s mane. The other fingers are tightly curled into the palm. The composition ensures the horse is fully visible, with the hand slightly off to the side for clarity."
+}

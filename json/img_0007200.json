@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1898",
+  "file_name": "img_1898.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208.3,
+        290.5,
+        678.5,
+        562.4
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1898_ann_1_sent_1",
+          "text": "A colorful sneaker with a black, white, orange, and floral abstract pattern, featuring a white sole, positioned on a white shelf with a hand pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        165.3,
+        507.0,
+        493.4,
+        860.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1898_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended pointing finger, positioned in the lower part of the image, pointing toward a colorful sneaker on a white shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a colorful floral and abstract-patterned shoe on a white shelf, with multiple other shoes (black, brown, navy, white) arranged on lower shelves in a white cabinet."
+}

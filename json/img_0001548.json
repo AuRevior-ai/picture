@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001875",
+  "file_name": "img_0001875.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.7,
+        147.4,
+        387.5,
+        314.1
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0001875_ann_1_sent_1",
+          "text": "A zebra with black and white stripes, head facing the camera, positioned between two other zebras in a green grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three black and white striped zebras stand in a green grassy field with a cloudy sky, while a hand with an extended index finger points at them from the foreground."
+}

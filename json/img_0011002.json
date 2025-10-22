@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_09",
+  "file_name": "chair_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        485,
+        397,
+        726,
+        783
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_09_1_1",
+          "text": "A wooden chair with a person in light clothing sitting and using a laptop on a desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        395,
+        704,
+        691,
+        1145
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_09_2_1",
+          "text": "A hand points at the chair where a person is sitting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room scene with a hand pointing at an occupied chair, featuring bunk beds, desks with items, and a glass door with plants outside."
+}

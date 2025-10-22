@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000221",
+  "file_name": "img_0000221.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.6204071044922,
+        175.7693328857422,
+        818.0822143554688,
+        651.3541870117188
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a zoo enclosure. A hand reaches into the frame from the right, pointing horizontally at an elephant drinking water from a pond. The index finger is straight and extended, with the fingertip clearly pointing at the elephant's side. The other fingers are curled into the palm. The elephant is fully visible, with its legs and tail in clear view. The hand does not obscure the animal."
+}

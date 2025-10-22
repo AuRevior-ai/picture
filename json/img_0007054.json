@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1579",
+  "file_name": "img_1579.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        639.7,
+        474.0,
+        756.2,
+        534.3
+      ],
+      "category_id": 322,
+      "category_name": "usb flash drive",
+      "expressions": [
+        {
+          "sent_id": "img_1579_ann_1_sent_1",
+          "text": "A small rectangular USB drive with silver and black coloring is being held by the index finger of a hand in the foreground of the desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        219.0,
+        470.7,
+        670.3,
+        787.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1579_ann_2_sent_1",
+          "text": "A human hand with light skin tone holds a small rectangular USB drive; the drive has a silver body and black tip, positioned in the foreground pointing upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a silver and black USB flash drive between its index finger and thumb, with a cluttered desk featuring a computer monitor, keyboard, and mouse in the background under blue lighting."
+}

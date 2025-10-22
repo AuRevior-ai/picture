@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_30",
+  "file_name": "sports ball_30.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211,
+        771,
+        501,
+        1077
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_30_1_1",
+          "text": "Two small basketballs - one with traditional brown leather texture and another with camouflage/patterned design featuring dragon or animal patterns in brown and black colors."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1,
+        1028,
+        719,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_30_2_1",
+          "text": "An index finger points upward toward two small basketballs placed side by side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view with hand pointing at two small basketballs, featuring light gray tile floor with visible grout lines and red carpet with golden patterns in background suggesting celebratory setting."
+}

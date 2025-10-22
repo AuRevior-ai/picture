@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000453680_ref11179",
+  "file_name": "COCO_train2014_000000453680_ref11179.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        331,
+        148,
+        424,
+        396
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A family group including children wearing protective gear interacts together in a cozy indoor setting with sports equipment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic scene with a hand pointing at the children, capturing family bonding and playful activity.",
+  "previous_coco_img": "COCO_train2014_000000453680_ref11179.jpg"
+}

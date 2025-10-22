@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1355",
+  "file_name": "img_1355.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314.0,
+        393.6,
+        599.3,
+        489.5
+      ],
+      "category_id": 307,
+      "category_name": "toothpaste",
+      "expressions": [
+        {
+          "sent_id": "img_1355_ann_1_sent_1",
+          "text": "A white tube with blue and orange accents, labeled \"Sensodyne\", lies horizontally on the bathroom counter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        368.1,
+        505.0,
+        626.3,
+        928.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1355_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, index finger extended upward, positioned in front of the white sink near the countertop toiletries."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a ring points upward in front of a white bathroom countertop, where a white toothpaste tube with blue and orange labeling lies among toothbrushes in a cup, soaps, and skincare bottles, with a mirror reflecting the scene."
+}

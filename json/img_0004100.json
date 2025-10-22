@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000558748_ref2109",
+  "file_name": "COCO_train2014_000000558748_ref2109.jpg",
+  "width": 640,
+  "height": 361,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        40,
+        24,
+        296,
+        326
+      ],
+      "category_id": 316,
+      "category_name": "tree",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two potted kumquat trees with green leaves and abundant orange fruits, displayed in plastic-wrapped containers at a supermarket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket interior scene with a hand pointing at the citrus plants, showing blurred shelves with promotional labels in the background.",
+  "previous_coco_img": "COCO_train2014_000000558748_ref2109.jpg"
+}

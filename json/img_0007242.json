@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1970",
+  "file_name": "img_1970.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        509.1,
+        234.3,
+        848.0,
+        722.7
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_1970_ann_1_sent_1",
+          "text": "A pair of pliers with red handles and a silver metallic head, featuring serrated jaws, positioned centrally in the green toolbox among various other tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        132.2,
+        427.7,
+        559.5,
+        985.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1970_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles and an extended index finger points at a silver open-ended wrench inside the green toolbox. The hand is positioned in the lower left section of the toolbox, with the finger directed toward the wrench among other tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger is positioned near red-handled pliers inside a green toolbox cluttered with various tools."
+}

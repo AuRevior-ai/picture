@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006385",
+  "file_name": "img_0006385.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        454.83868408203125,
+        395.9933166503906,
+        636.9916381835938,
+        753.4262084960938
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the compact refrigerator on display"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a grocery store aisle. A hand comes into the frame from the left, pointing horizontally or slightly downwards at a compact refrigerator on display. The index finger is straight and aligned with the top edge of the refrigerator. The fingertip touches the frame without obstructing the view of the appliance. The hand is positioned to the side for clarity."
+}

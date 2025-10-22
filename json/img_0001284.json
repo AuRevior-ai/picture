@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001566",
+  "file_name": "img_0001566.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.3,
+        49.4,
+        475.1,
+        479.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001566_ann_1_sent_1",
+          "text": "A boy in a dark suit jacket with a black tie, positioned second from the left among four standing boys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand in a row, wearing dark suits with light, black, red polka dot, and blue ties respectively; leftmost and rightmost two have beige pants, second from left has darker pants, with a chandelier and chairs in the background, and two hands (lower left and rightmost person's) pointing towards them."
+}

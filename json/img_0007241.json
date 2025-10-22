@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1968",
+  "file_name": "img_1968.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        520.7,
+        389.7,
+        832.2,
+        717.8
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_1968_ann_1_sent_1",
+          "text": "An open, yellowed notebook with handwritten text on lined pages is placed on a wooden shelf, with a person's index finger pointing to its pages. The notebook is surrounded by various colored books and small decorative items on the shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        181.8,
+        457.5,
+        628.1,
+        756.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1968_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to an open, yellowed book with handwritten text, positioned on a wooden shelf among other books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points at an open, yellowed old book with handwritten text on a wooden shelf, surrounded by multicolored books and blurred library background with frames and stacked items."
+}

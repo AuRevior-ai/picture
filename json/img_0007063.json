@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1601",
+  "file_name": "img_1601.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        327.3,
+        411.2,
+        550.4,
+        552.5
+      ],
+      "category_id": 279,
+      "category_name": "stapler",
+      "expressions": [
+        {
+          "sent_id": "img_1601_ann_1_sent_1",
+          "text": "A white stapler with a rectangular base and curved top lever is positioned on the middle shelf of the filing cabinet, between stacks of papers and folders."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        555.4,
+        358.3,
+        862.0,
+        626.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1601_ann_2_sent_1",
+          "text": "A skin-toned hand with the index finger extended points towards a stapler on the filing cabinet shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white stapler sits on a cluttered shelf inside an open beige filing cabinet, with a hand (attached to a person in a light blue shirt) pointing at it with the index finger."
+}

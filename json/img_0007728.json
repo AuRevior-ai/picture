@@ -1,0 +1,43 @@
+{
+  "image_id": "img_419",
+  "file_name": "img_419.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57.5,
+        296.0,
+        643.6,
+        520.6
+      ],
+      "category_id": 233,
+      "category_name": "rack",
+      "expressions": [
+        {
+          "sent_id": "img_419_ann_1_sent_1",
+          "text": "A silver metallic towel bar mounted on a light-colored wall, with a white towel draped over its horizontal rod."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        370.6,
+        404.2,
+        714.0,
+        673.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_419_ann_2_sent_1",
+          "text": "A human hand with extended index finger pointing towards a towel rack, natural skin tone, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver metal towel rack with a white towel is mounted on a light-colored wall; a hand wearing a beaded bracelet points at the rack, with a blurred bathroom mirror in the background."
+}

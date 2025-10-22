@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1598",
+  "file_name": "img_1598.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        424.8,
+        423.6,
+        606.6,
+        480.6
+      ],
+      "category_id": 305,
+      "category_name": "tools",
+      "expressions": [
+        {
+          "sent_id": "img_1598_ann_1_sent_1",
+          "text": "A red and black tool with a cylindrical handle lying among scattered tools in the workshop, positioned near wooden planks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        276.0,
+        450.8,
+        538.0,
+        674.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1598_ann_2_sent_1",
+          "text": "A light skin tone hand with the index finger extended, positioned in the foreground, pointing towards a pile of tools and wooden pieces."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards scattered tools (including a cracked silver saw with a yellow and black handle, yellow drills, red-handled screwdrivers) on a workshop floor covered with wooden pieces and sawdust, with a green cabinet and stacked planks in the background."
+}

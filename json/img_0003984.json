@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000159823_ref36271",
+  "file_name": "COCO_train2014_000000159823_ref36271.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222,
+        125,
+        569,
+        428
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A close-up of a creamy cake being lifted by a fork, with another darker pastry below on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor dining scene with a hand pointing at the cake, showing grass, chairs, and distant buildings.",
+  "previous_coco_img": "COCO_train2014_000000159823_ref36271.jpg"
+}

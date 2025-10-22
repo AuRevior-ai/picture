@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003241",
+  "file_name": "img_0003241.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.1,
+        7.3,
+        583.5,
+        447.7
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0003241_ann_1_sent_1",
+          "text": "A gray and black striped cat with white face, chest, and paws lies on a keyboard, with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray and white striped cat with a white face and paws lies on a keyboard; a hand with a pointing finger is in the foreground near the cat's front paw, with an orange fabric background on the left and patterned fabric on the right."
+}

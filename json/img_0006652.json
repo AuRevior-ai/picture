@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000537349_ref3893",
+  "file_name": "COCO_train2014_000000537349_ref3893.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261,
+        10,
+        467,
+        99
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two freshly-baked loaves on a wooden cutting board atop a toaster oven."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy kitchen scene with a hand pointing at the toaster oven below the bread. The warm tones create a homely atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000537349_ref3893.jpg"
+}

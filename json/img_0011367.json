@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_12",
+  "file_name": "potted plant_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109,
+        10,
+        949,
+        1502
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_12_1_1",
+          "text": "A large deep green plant with oval leaves and visible veins grows in a white pot with vertical stripes and brown trim, positioned on red-brown rubber ground near yellow tactile paving."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1080,
+        597,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_12_2_1",
+          "text": "A hand with light skin tone extends index finger pointing upward toward a large green plant in a white striped pot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban streetscape with hand pointing at a potted plant, featuring a glass door with \"WE ARE HIRING\" signage and white vehicle reflections, creating a vibrant commercial atmosphere."
+}

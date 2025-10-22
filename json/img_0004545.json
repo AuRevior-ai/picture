@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000329476_ref21813",
+  "file_name": "COCO_train2014_000000329476_ref21813.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        4,
+        602,
+        477
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young man in white shirt, black tie, and fedora hat standing in a vibrant social setting with colorful lights and blurred crowd behind him."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nightlife scene with a hand pointing at the stylish man, capturing urban energy and atmospheric lighting in a social gathering.",
+  "previous_coco_img": "COCO_train2014_000000329476_ref21813.jpg"
+}

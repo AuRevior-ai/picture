@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000334",
+  "file_name": "img_0000334.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        549.5875854492188,
+        125.74617004394531,
+        777.4932861328125,
+        849.9254150390625
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tall, blue-and-white ceramic vase on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in an antique shop. A hand reaches out from the left, index finger pointing horizontally or slightly downwards at a tall, blue-and-white ceramic vase displayed on a shelf. The fingertip touches the vase’s rim without blocking its design. The remaining fingers are retracted. The background is moderately blurred, emphasizing the vase’s traditional motifs."
+}

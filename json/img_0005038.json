@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000013797_ref48882",
+  "file_name": "COCO_train2014_000000013797_ref48882.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317.89,
+        65.15,
+        526.67,
+        421.86
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "black shirt speaking at microphones"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000013797_ref48882.jpg"
+}

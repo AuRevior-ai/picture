@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_18",
+  "file_name": "toilet_18.jpg",
+  "width": 864,
+  "height": 1536,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        322,
+        269,
+        823,
+        1154
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_18_1_1",
+          "text": "A white \"josee\" integrated toilet with circular button, installed on brown checkered tiles with dark wall tiles nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        203,
+        935,
+        648,
+        1536
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_18_2_1",
+          "text": "An index finger points at a \"josee 洁鹰卫浴\" brand toilet with brown tile flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bathroom interior with hand pointing at toilet, showing brand identification and geometric tile patterns."
+}

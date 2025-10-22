@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000556",
+  "file_name": "img_0000556.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27.6,
+        67.3,
+        637.7,
+        388.8
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0000556_ann_1_sent_1",
+          "text": "A white cat with black spots is eating from a beige ceramic bowl, positioned on a wooden floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cat with black spots and a black tail is eating from a beige bowl on a wooden floor, with a hand's index finger pointing at it."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_30",
+  "file_name": "bicycle_30.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        0,
+        853,
+        1436
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_30_1_1",
+          "text": "A bicycle with visible front wheel spokes and black metal mesh basket, parked on asphalt with white parking lines alongside other bicycles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        47,
+        790,
+        804,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_30_2_1",
+          "text": "A hand points at the front wheel and basket of a bicycle in foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Close-up view of hand interacting with bicycle front end, creating a guiding emphasis on bicycle details in parking setting. RayNeo V3 2025.09.19 18:34:30"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000292",
+  "file_name": "img_0000292.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458.20635986328125,
+        443.4540100097656,
+        625.2553100585938,
+        914.970703125
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the freestanding contemporary toilet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a public restroom. A hand reaches out from the right side of the frame, index finger extended horizontally or slightly downwards at a freestanding toilet with a contemporary design. The index finger is straight and points directly at the toilet’s bowl. The hand is positioned to avoid blocking the toilet. The toilet is clearly visible, while the background, including the restroom stalls, is softly blurred."
+}

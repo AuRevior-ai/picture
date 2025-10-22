@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001989",
+  "file_name": "img_0001989.jpg",
+  "width": 448,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30.0,
+        33.5,
+        210.8,
+        612.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001989_ann_1_sent_1",
+          "text": "A man in a white t-shirt with text and plaid shorts, wearing orange shoes, walks left on the left side of the crowd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people, including individuals in pink shirts, stand and walk near a building with greenery; one person in a pink shirt and plaid shorts pulls a black duffel bag with a pink strap, while others in a white cap, red shirt, and striped shirt are nearby, with a car visible in the background."
+}

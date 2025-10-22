@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1344",
+  "file_name": "img_1344.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        311.6,
+        231.3,
+        772.2,
+        514.9
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1344_ann_1_sent_1",
+          "text": "A central pile of colorful rectangular and square building blocks (red, yellow, blue, green, white) on the carpeted floor, surrounded by scattered toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        552.6,
+        345.2,
+        955.9,
+        792.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1344_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin, extended index finger pointing towards a colorful block tower in the center of the play area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points to a stack of colorful building blocks on a beige carpet, surrounded by various toys including a brown teddy bear, toy cars, puzzle pieces, and crayons."
+}

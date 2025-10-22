@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000040940_ref46532",
+  "file_name": "COCO_train2014_000000040940_ref46532.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        123,
+        83,
+        336,
+        614
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman with her hair pulled back carrying a dark bag and brown paper bag, with children looking up and text \"Tangy crunchy Sanfucar\" visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A market or store scene with interactive moment between adults and children, showing commercial environment and product promotion.",
+  "previous_coco_img": "COCO_train2014_000000040940_ref46532.jpg"
+}

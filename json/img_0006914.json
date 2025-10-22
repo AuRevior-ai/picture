@@ -1,0 +1,43 @@
+{
+  "image_id": "img_116",
+  "file_name": "img_116.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        682.5,
+        155.0,
+        1023.0,
+        552.5
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_116_ann_1_sent_1",
+          "text": "A clear plastic bag with round apples—red, yellow, and green in color—rests on a store shelf; a finger points at a red apple in the bag."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        307.1,
+        380.4,
+        703.0,
+        636.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_116_ann_2_sent_1",
+          "text": "A light-skinned hand with a black sleeve extends its index finger, pointing toward a plastic bag of apples on a supermarket shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a black sleeve points at a bag of red and yellow apples on a store shelf, with a blurred background of other shelves and overhead lights."
+}

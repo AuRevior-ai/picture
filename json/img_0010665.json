@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_19",
+  "file_name": "apple_19.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287,
+        217,
+        633,
+        553
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_19_1_1",
+          "text": "A red apple is positioned on the middle level of a two-tier wooden step stool in a dormitory environment."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        524,
+        803,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_19_2_1",
+          "text": "A hand points at the middle platform of a wooden step stool holding a red apple."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a dorm room with wooden furniture, study desks, and storage shelves, featuring a hand pointing at an apple on a step stool with personal belongings throughout."
+}

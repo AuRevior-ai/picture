@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001221",
+  "file_name": "img_0001221.jpg",
+  "width": 640,
+  "height": 483,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278.9,
+        34.5,
+        401.0,
+        415.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001221_ann_1_sent_1",
+          "text": "A humanoid doll with a dark suit, white shirt, red bow tie, and red sash stands in the center foreground next to a leopard-print chair with gold trim."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a dark suit with a white shirt, red bow tie, and red sash stands behind a leopard-print chair with gold trim; another person's hand in the foreground points toward them, with a dark room background featuring a left bookshelf, a couch with patterned pillows, and a right yellow floral panel."
+}

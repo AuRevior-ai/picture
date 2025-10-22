@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_19",
+  "file_name": "cake_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        329,
+        481,
+        853
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_19_1_1",
+          "text": "Two small pink heart-patterned mousse cakes in clear square boxes with \"JUST FOR YOU\" ribbons, topped with cream and strawberry decorations."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        741,
+        455,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_19_2_1",
+          "text": "A hand points at a pink mousse cake in transparent plastic packaging."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A retail bakery display showing hand pointing at packaged mini cakes, arranged on perforated metal shelving with other baked goods in background."
+}

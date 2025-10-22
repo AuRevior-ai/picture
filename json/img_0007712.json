@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3663",
+  "file_name": "img_3663.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        282.8,
+        308.5,
+        604.9,
+        808.5
+      ],
+      "category_id": 34,
+      "category_name": "bookshelf",
+      "expressions": [
+        {
+          "sent_id": "img_3663_ann_1_sent_1",
+          "text": "A rectangular wooden bookshelf with multiple shelves, filled with books of various colors, positioned against the wall in the center of the room."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        386.3,
+        440.3,
+        665.1,
+        826.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3663_ann_2_sent_1",
+          "text": "A light skin-colored hand with the thumb extended upward, positioned in the foreground centered in the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points upward in front of a wooden bookshelf filled with books, against a light gray wall with a framed black and white line drawing above the shelf; smaller wooden bookshelves are to the left and right of the central shelf."
+}

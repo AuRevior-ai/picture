@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002286",
+  "file_name": "img_0002286.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.0,
+        52.0,
+        461.3,
+        385.3
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0002286_ann_1_sent_1",
+          "text": "A giraffe with a long, curved neck covered in brown and white spots, positioned inside a metal-barred enclosure with its neck extending downward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown and white spotted giraffes with bent necks—one in the foreground lowering its head, another behind reaching up—in a caged area with metal bars and tiled walls; a hand points at the foreground giraffe's head."
+}

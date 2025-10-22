@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000424596_ref13697",
+  "file_name": "COCO_train2014_000000424596_ref13697.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223,
+        2,
+        403,
+        164
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Colorful kites with bird and animal patterns displayed outdoors, pointed at by a hand with traditional architecture in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant street market scene with festive atmosphere, showing cultural elements and commercial activity.",
+  "previous_coco_img": "COCO_train2014_000000424596_ref13697.jpg"
+}

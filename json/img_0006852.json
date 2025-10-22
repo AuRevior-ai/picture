@@ -1,0 +1,43 @@
+{
+  "image_id": "img_038",
+  "file_name": "img_038.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        515.3,
+        64.9,
+        792.3,
+        852.6
+      ],
+      "category_id": 341,
+      "category_name": "wooden board",
+      "expressions": [
+        {
+          "sent_id": "img_038_ann_1_sent_1",
+          "text": "A light brown rectangular wooden plank with visible wood grain, positioned vertically and attached to a larger wooden wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        267.7,
+        353.4,
+        641.5,
+        648.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_038_ann_2_sent_1",
+          "text": "A wrinkled hand with natural skin color, shaped as a closed fist with an extended index finger, positioned in the foreground pointing toward a wooden board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with visible veins and hair points at a light brown wooden board attached to a larger wooden surface, set against a blurred workshop background with shelves and tools."
+}

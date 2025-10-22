@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_19",
+  "file_name": "remote_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        333,
+        508,
+        893
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_19_1_1",
+          "text": "A remote control is positioned near electronic devices and charging cables on a functional study desk setup."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1011,
+        857,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_19_2_1",
+          "text": "A hand points toward a remote control placed on a wooden desk next to a charging smartphone."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A practical workspace with hand pointing at remote control, emphasizing the integration of technology in daily study routine."
+}

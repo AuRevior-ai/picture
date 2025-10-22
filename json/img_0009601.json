@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000048",
+  "file_name": "img_0000048.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        513.1613159179688,
+        377.0496520996094,
+        763.1964721679688,
+        648.9852905273438
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red bicycle leaning against the garage"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit suburban driveway. A hand enters the frame from the left, index finger extended horizontally or slightly downwards towards a red bicycle leaning against a garage wall. The finger is straight and aligned with the bicycle's top tube, while the other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The bicycle is clearly visible with no blurring, while the background is softly blurred to emphasize the target."
+}

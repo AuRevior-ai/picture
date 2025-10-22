@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002319",
+  "file_name": "img_0002319.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        20.115234375,
+        385.8052978515625,
+        1015.9965209960938,
+        618.2711791992188
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek Boeing 747 parked at the gate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny airport tarmac. A hand extends into the frame, pointing horizontally at a sleek Boeing 747 parked at the gate. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the nose of the airplane. Clean composition, the hand does not block the subject."
+}

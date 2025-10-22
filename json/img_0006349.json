@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000123366_ref39368",
+  "file_name": "COCO_train2014_000000123366_ref39368.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        396,
+        68,
+        640,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person with outstretched arms and legs in motion wearing long-sleeved top and pants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An open field scene capturing a person mid-movement with grassy expanse and distant trees under warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000123366_ref39368.jpg"
+}

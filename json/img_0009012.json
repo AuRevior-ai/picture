@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004546",
+  "file_name": "img_0004546.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431.41070556640625,
+        317.9040222167969,
+        624.3087158203125,
+        614.1264038085938
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ornate, golden vase on the wooden table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy antique shop. A hand reaches out, pointing horizontally or slightly downwards at an ornate, golden vase on a wooden table. The index finger is straight and aligned with the center of the vase. The fingertip is close but does not obscure the intricate patterns on the vase. The hand is positioned to the side, ensuring the vase remains the focal point."
+}

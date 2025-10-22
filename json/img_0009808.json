@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000840",
+  "file_name": "img_0000840.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.6521911621094,
+        54.04511642456055,
+        994.7208862304688,
+        1019.2296752929688
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the nearest zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Two zebra standing next to each other on a field. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards the nearest zebra’s distinct black-and-white striped pattern. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the zebra. The background features appropriate Two zebra standing next to each other on a field. elements."
+}

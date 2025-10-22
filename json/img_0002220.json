@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002870",
+  "file_name": "img_0002870.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.6,
+        114.4,
+        463.5,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002870_ann_1_sent_1",
+          "text": "A metallic silver subway door with a central rectangular window, positioned between the standing woman and man, featuring a \"Do not hold doors\" sign above the window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a subway car with overhead ads including \"Learn English in ZONI\" and \"UN finding out your phone can't leave New York\", a woman in a black coat stands left holding a phone and a water bottle, a man in a dark jacket with a red shirt stands center-right talking on a phone, a woman sits right reading a book, and a pointing hand is in the foreground."
+}

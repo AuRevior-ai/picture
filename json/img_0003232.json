@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004398",
+  "file_name": "img_0004398.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.4,
+        206.0,
+        314.2,
+        462.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004398_ann_1_sent_1",
+          "text": "A standing person in the middle row, wearing a red shirt, white pants, and a white cap with an \"N\" logo."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people (children and adults) in red shirts, white pants, and white caps with \"N\" are arranged in rows (kneeling front, standing behind), with a small child standing among adults; background has trees and sky, and a hand points to the group from the bottom right."
+}

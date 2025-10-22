@@ -1,0 +1,43 @@
+{
+  "image_id": "refrigerator_01",
+  "file_name": "refrigerator_01.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158,
+        114,
+        652,
+        1265
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_01_1_1",
+          "text": "A silver three-door refrigerator stands against a light striped tile wall, featuring a blue China Energy Label and accompanied by a cylindrical water heater on its left side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        146,
+        966,
+        534,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_01_2_1",
+          "text": "A hand extends from the foreground with thumb raised, pointing toward a silver three-door refrigerator in a kitchen corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen interior scene showing a hand pointing at a refrigerator, with white storage shelves holding vases and containers, creating a compact and functional household atmosphere."
+}

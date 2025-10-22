@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_05",
+  "file_name": "wine glass_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248,
+        672,
+        485,
+        1182
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_05_1_1",
+          "text": "Six lead-crystal stemmed wine glasses with tulip-shaped bowls are neatly arranged on a dark brown wooden wine cabinet shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1024,
+        692,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_05_2_1",
+          "text": "A hand points with index finger at the leftmost wine glass in a row on a wine cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed interior scene with hand pointing at wine glasses, featuring a Jägermeister bottle and \"Osmanthus Rice Wine\" box on the upper shelf, with a focus on the glasses' clarity and arrangement."
+}

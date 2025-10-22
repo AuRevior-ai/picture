@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000217",
+  "file_name": "img_0000217.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        417.3927917480469,
+        343.726318359375,
+        882.2615356445312,
+        1017.97265625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person reading a book"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a library reading area. A hand appears from the left side of the frame, index finger pointing horizontally or slightly downwards at a person reading a book. The index finger is straight and aligned with the reader's face. The fingertip touches the visual center of the reader's activity. The composition is clean, with no obstruction of the subject. The reader and book are in focus, and the background is softly blurred."
+}

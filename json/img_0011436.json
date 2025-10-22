@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_20",
+  "file_name": "sandwich_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        409,
+        642,
+        616,
+        1060
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_20_2_1",
+          "text": "A \"全麦鸡腿排三明治\" (whole wheat chicken cutlet sandwich) in white packaging with transparent window, displayed alongside various packaged foods including triangular pastries, \"芒果雪の子\" mango desserts, and other sandwiches in a multi-tiered refrigerated case."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1001,
+        577,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_20_1_1",
+          "text": "A finger points directly at a white rectangular paper box containing a multi-layer chicken cutlet sandwich in a refrigerated display case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of a convenience store refrigerated case showing a hand pointing at a chicken cutlet sandwich, featuring colorful food packaging with labels like \"丹麦三明治\" and \"可瑞乐\", creating a fresh and organized ready-to-eat food selection scene."
+}

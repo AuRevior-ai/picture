@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000913",
+  "file_name": "img_0000913.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        493.6766662597656,
+        628.85498046875,
+        798.2144775390625,
+        737.0724487304688
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern kitchen. A hand enters the frame from the lower left, pointing horizontally at a stainless steel kitchen sink mounted under a window. The index finger is straight and aligned precisely with the sink’s faucet. The fingertip touches the faucet’s base, and the hand is positioned at a medium distance, ensuring the sink remains clearly visible."
+}

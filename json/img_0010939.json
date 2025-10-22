@@ -1,0 +1,43 @@
+{
+  "image_id": "carrot_04",
+  "file_name": "carrot_04.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230,
+        235,
+        450,
+        818
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "carrot_04_1_1",
+          "text": "A slender orange carrot with noticeable soil and dark green mold spots, positioned against a background of piled light-colored pumpkins of various shapes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        778,
+        504,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "carrot_04_2_1",
+          "text": "A hand supports and points with index finger at the lower section of a carrot from below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A composition showing hand pointing at carrot amid pumpkin background, creating size contrast and natural produce presentation."
+}

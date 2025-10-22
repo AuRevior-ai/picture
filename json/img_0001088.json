@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001318",
+  "file_name": "img_0001318.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.0,
+        10.9,
+        618.7,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001318_ann_1_sent_1",
+          "text": "A man with gray hair and glasses, wearing a black suit, red tie, and a pink-and-white flower boutonniere on his left lapel, stands to the right of the bride."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bride in a silver wedding dress with a veil and tiara stands left of a groom in a black suit with a red tie and pink-and-white boutonniere; a bald person is in front of them, and a hand points toward the groom against a yellow textured wall with wooden beams."
+}

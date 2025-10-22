@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000395096_ref16220",
+  "file_name": "COCO_train2014_000000395096_ref16220.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.12,
+        0.96,
+        464.16,
+        420.21999999999997
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the main bike"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000395096_ref16220.jpg"
+}

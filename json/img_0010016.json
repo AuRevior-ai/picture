@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001898",
+  "file_name": "img_0001898.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.598876953125,
+        42.68415451049805,
+        785.9240112304688,
+        714.5632934570312
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the man in a red jacket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man hugging a woman while sitting on a bench. setting. A human hand extends into the frame with index finger pointing horizontally towards a man wearing a bright red jacket. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate A man hugging a woman while sitting on a bench. elements, including a cobblestone path and a small tree."
+}

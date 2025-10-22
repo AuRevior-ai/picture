@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001956",
+  "file_name": "img_0001956.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8.564892768859863,
+        186.974609375,
+        1018.3402709960938,
+        893.8839721679688
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective standing on a sunlit tarmac. A hand enters the frame from the left, index finger extended horizontally, pointing precisely at the nose cone of a sleek, white 747 jet parked at the gate. The fingertip aligns perfectly with the cockpit window. The other fingers are curled, and the hand does not obscure the airplane’s logo."
+}

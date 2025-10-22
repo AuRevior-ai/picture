@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000418394_ref14247",
+  "file_name": "COCO_train2014_000000418394_ref14247.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289,
+        190,
+        402,
+        397
+      ],
+      "category_id": 256,
+      "category_name": "seasoning",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A jar of Concord grape jelly with a blue-checkered lid, standing among other condiments like Heinz mustard on a kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen counter composition with various sauces and a paper towel roll, where a hand points at the jelly jar.",
+  "previous_coco_img": "COCO_train2014_000000418394_ref14247.jpg"
+}

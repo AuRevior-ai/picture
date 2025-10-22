@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_14",
+  "file_name": "keyboard_14.jpg",
+  "width": 1604,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        548,
+        656,
+        805,
+        790
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_14_1_1",
+          "text": "A keyboard sits among desk clutter including a laptop, calculator, snacks, and personal items on a multi-level study desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        510,
+        841,
+        769,
+        1155
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_14_2_1",
+          "text": "A hand extends into the frame, pointing toward the keyboard on the cluttered desk surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A busy dormitory workspace with hand pointing at keyboard, showing bunk beds, storage shelves, and typical student living environment."
+}

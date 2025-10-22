@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002527",
+  "file_name": "img_0002527.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.5,
+        154.1,
+        337.3,
+        333.6
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002527_ann_1_sent_1",
+          "text": "The man's upper torso in a black shirt, positioned in the left-middle area above the table with the birthday cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple kids with face paint sit around a wooden table holding a three-tiered pink cake, as a man leans over to cut it; the table also has colorful flowers, plates, a camera, and party supplies, with a wall and door in the background."
+}

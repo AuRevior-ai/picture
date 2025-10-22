@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000080448_ref42999",
+  "file_name": "COCO_train2014_000000080448_ref42999.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249,
+        246,
+        373,
+        501
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in white pinstriped uniform (#12) swinging at a pitch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a baseball game with a finger pointing at the batter. The catcher in black gear is visible behind him.",
+  "previous_coco_img": "COCO_train2014_000000080448_ref42999.jpg"
+}

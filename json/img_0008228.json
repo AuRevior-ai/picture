@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001638",
+  "file_name": "img_0001638.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.6700744628906,
+        346.9479064941406,
+        890.5100708007812,
+        678.6271362304688
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a farm pen. A hand enters from the left, index finger extended horizontally and pointing at a black Angus cow lying in the shade. The finger is straight and aligned with the cow's nose, creating a precise connection. The other fingers are curled tightly. The cow is clearly visible in the background, and the hand does not obstruct the view."
+}

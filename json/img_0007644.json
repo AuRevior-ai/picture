@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2931",
+  "file_name": "img_2931.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316.6,
+        292.8,
+        677.4,
+        585.3
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_2931_ann_1_sent_1",
+          "text": "A rectangular framed landscape painting with a brown wooden frame is centered on a white wall. The painting features green trees, a blue sky, and distant mountains."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        419.9,
+        457.8,
+        645.8,
+        737.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2931_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upward, pointing at the framed painting; positioned in the lower part of the image, with a red sleeve visible at the wrist."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown-framed landscape painting featuring green fields, trees, mountains, and a blue sky hangs on a white wall; a hand with a red sleeve points at the center of the painting."
+}

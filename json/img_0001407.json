@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001709",
+  "file_name": "img_0001709.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242.7,
+        240.9,
+        315.4,
+        288.4
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001709_ann_1_sent_1",
+          "text": "A man's head with gray hair and glasses, positioned between the woman in a yellow jacket and the red cushioned booth at the dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people are seated around a round wooden table with food plates; the table, holding plates of food, glasses, and a green bottle, is in a restaurant with red booths and brick walls, with an elderly woman in a yellow jacket left, an elderly man in a suit middle, and a man in a striped blazer right."
+}

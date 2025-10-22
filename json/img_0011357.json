@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_02",
+  "file_name": "potted plant_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109,
+        13,
+        728,
+        1729
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_02_1_1",
+          "text": "A neatly pruned green tree with dense circular foliage grows in a black pot, positioned beside yellow safety railings and other plants along a street."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        264,
+        1304,
+        890,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_02_2_1",
+          "text": "A finger points at a carefully trimmed green potted tree planted in a black pot marked with golden \"福\" character."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A streetside planter scene with hand pointing at a potted tree, showing white vehicles, gray pavement, and building structures with red decorations in urban environment."
+}

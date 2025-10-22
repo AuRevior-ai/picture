@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_22",
+  "file_name": "scissors_22.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326,
+        212,
+        583,
+        713
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_22_1_1",
+          "text": "An open scissors with green handles and metal blades hangs against a white surface, surrounded by stationery items including pen holders, cups and documents on shelves above."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        669,
+        487,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_22_2_1",
+          "text": "A hand points with index finger upward toward a scissors hanging on a white board in an office/study environment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An organized workspace scene with hand pointing at hanging scissors, featuring colorful butterfly decorations on left wall and heart-shaped cutout papers at bottom right, creating a lively academic atmosphere."
+}

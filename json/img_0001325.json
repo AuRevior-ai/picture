@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001615",
+  "file_name": "img_0001615.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.6,
+        75.4,
+        613.7,
+        294.4
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0001615_ann_1_sent_1",
+          "text": "A white windmill with rotating blades positioned in the background among trees beyond the enclosure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a blue jacket holds a child in a purple floral shirt, who extends a hand towards two cows (a brown cow with a white head patch and a white-and-brown cow) behind a wooden fence with chains, set against a background of green trees and a windmill."
+}

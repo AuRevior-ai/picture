@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000007",
+  "file_name": "img_0000007.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.8,
+        24.9,
+        432.7,
+        335.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000007_ann_1_sent_1",
+          "text": "A vertical, light-colored column positioned in the background of the living room, spanning from near the top to lower middle of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with dark hair sits on a red chair holding a remote, left of a barefoot person in a black shirt and green plaid shorts standing on a white platform; to the right, a person sits on a black couch with a colorful pillow, with another person standing behind the couch, in a room with yellow curtains, a lit lamp, and a colorful rug."
+}

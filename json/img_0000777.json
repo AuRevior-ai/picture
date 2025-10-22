@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000939",
+  "file_name": "img_0000939.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.0,
+        286.6,
+        234.5,
+        430.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_0000939_ann_1_sent_1",
+          "text": "A red toy train locomotive, shaped like a small engine, positioned on the left side of the cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cake shaped like a train scene with blue, red, and black/red toy trains on a red track; green frosting with colorful flowers, two lit candles on a black rock-like structure; a hand points at the blue train, with people in casual clothes in the background."
+}

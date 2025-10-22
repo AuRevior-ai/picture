@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000773",
+  "file_name": "img_0000773.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.9,
+        186.3,
+        317.4,
+        367.1
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_0000773_ann_1_sent_1",
+          "text": "A stack of white dishes, including curved bowls and flat plates with water droplets, positioned on a white towel on the countertop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A stack of white plates with water droplets, with a hand pointing to it, sits on a white towel; to the right are white cups and spoons, and a glass bowl containing avocados is in the background on a metal surface."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000276459_ref26584",
+  "file_name": "COCO_train2014_000000276459_ref26584.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.22,
+        143.47,
+        225.05,
+        640.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl in front with tank top"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000276459_ref26584.jpg"
+}

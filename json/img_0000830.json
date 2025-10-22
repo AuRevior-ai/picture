@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000996",
+  "file_name": "img_0000996.jpg",
+  "width": 640,
+  "height": 366,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.7,
+        132.4,
+        306.7,
+        319.7
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0000996_ann_1_sent_1",
+          "text": "A small gray elephant calf with a short trunk and rounded ears, sitting on the ground between an adult elephant and another calf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray adult elephant stands to the left of two gray baby elephants sitting on sandy ground; one baby elephant places its trunk on the other, and a hand points toward them."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001339",
+  "file_name": "img_0001339.jpg",
+  "width": 640,
+  "height": 594,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.1,
+        54.6,
+        415.6,
+        586.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001339_ann_1_sent_1",
+          "text": "A male tennis player with dark hair, wearing a bright green short-sleeve shirt and blue wristband, standing on a blue tennis court near the net, shaking hands with another individual."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two persons shake hands over a tennis net; one wears a green shirt, white shorts, and holds a tennis racket on a blue court with white lines, while the other's hands (one pointing) are on the opposite side."
+}

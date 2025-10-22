@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000525",
+  "file_name": "img_0000525.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.2,
+        61.1,
+        318.7,
+        219.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000525_ann_1_sent_1",
+          "text": "Red and yellow checkered curtains covering a window, positioned in the upper middle of the image behind the dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people (in orange, black/blue, blue, green shirts, and a child) sit around a black and white checkered table with drinks, a red fries basket, and a camera; a pointing hand is in the foreground, and a person stands in the background near windows with red/yellow curtains and tables with red/white checkered cloths."
+}

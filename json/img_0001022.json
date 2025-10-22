@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001226",
+  "file_name": "img_0001226.jpg",
+  "width": 353,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        23.9,
+        93.2,
+        320.1,
+        496.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001226_ann_1_sent_1",
+          "text": "A woman in a green halter top, with sunglasses on her head, holds a phone to her ear in the foreground; she wears a necklace, bracelets, and a ring on her finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a green tank top with sunglasses on her head holds a phone to her ear in the foreground; a person with a hat is left of her, a man with long hair and sunglasses is right of her in the background, with trees, green balloons, and a white building behind."
+}

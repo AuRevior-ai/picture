@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000473",
+  "file_name": "img_0000473.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.6,
+        324.2,
+        511.8,
+        432.4
+      ],
+      "category_id": 86,
+      "category_name": "dinosaur",
+      "expressions": [
+        {
+          "sent_id": "img_0000473_ann_1_sent_1",
+          "text": "Three people standing close together; center man in a suit, left man in a striped shirt, right woman in a black shirt, positioned in the middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people cut a yellow dinosaur-shaped cake on a table, with a background banner featuring a yellow dinosaur illustration and \"Celebrating ... Golden Jubilee 2013\" text, and a hand pointing at the cake."
+}

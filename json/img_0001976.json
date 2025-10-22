@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000536579_ref3972",
+  "file_name": "COCO_train2014_000000536579_ref3972.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.47,
+        114.73,
+        515.52,
+        475.26
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "giraffe center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000536579_ref3972.jpg"
+}

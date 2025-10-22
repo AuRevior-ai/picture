@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000104365_ref40917",
+  "file_name": "COCO_train2014_000000104365_ref40917.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        405,
+        56,
+        592,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blonde woman in a blue-and-white floral sundress holding a pink umbrella, wearing a wide-brimmed hat while a cyclist in racing gear stands nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright outdoor scene likely at a market or event, where a hand points at a woman with an umbrella. The composition includes a cyclist with \"ROLSTEINIG\" branding and white canopy structures in the background.",
+  "previous_coco_img": "COCO_train2014_000000104365_ref40917.jpg"
+}

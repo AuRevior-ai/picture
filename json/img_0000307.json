@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000366",
+  "file_name": "img_0000366.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        301.6,
+        218.5,
+        405.4,
+        478.6
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000366_ann_1_sent_1",
+          "text": "A child wearing a gray helmet and blue-red snowsuit with white patterns, holding red skis vertically, standing between two adults in the snowy foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a silver helmet and red-blue snowsuit holding red skis stands between a woman in a red jacket (left, holding ski poles) and a man in a black-gray jacket (right) on a snowy slope with a building and many people in the background."
+}

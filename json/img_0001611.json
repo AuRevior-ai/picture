@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001976",
+  "file_name": "img_0001976.jpg",
+  "width": 640,
+  "height": 482,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        88.3,
+        110.2,
+        499.8,
+        356.4
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0001976_ann_1_sent_1",
+          "text": "A black and white spotted cow with a large, rounded body stands in the middle of the scene, surrounded by men wearing hats."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Black and white cows are surrounded by men in suits and hats in a black and white photograph, with a prominent cow in the foreground."
+}

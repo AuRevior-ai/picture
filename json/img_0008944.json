@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004150",
+  "file_name": "img_0004150.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        214.2633819580078,
+        222.558349609375,
+        790.88623046875,
+        661.5775146484375
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stone bench partially covered in moss"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view along a lakeside path. A hand enters the frame from the bottom, pointing horizontally or slightly downwards at a stone bench partially covered in moss. The index finger is straight and aimed at the bench’s seat. The other fingers are curled, and the hand is positioned to avoid blocking the bench’s intricate carvings or the lake in the background."
+}

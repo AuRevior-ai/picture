@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_04",
+  "file_name": "fire hydrant_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        458,
+        1068,
+        1617
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_04_1_1",
+          "text": "An embedded metal-framed glass fire box with dark brown interior, containing a wavy-folded beige fire hose and a gray-white plastic hydrant connector with a white grid record paper attached."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        238,
+        1357,
+        692,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_04_2_1",
+          "text": "A hand extends from below with index finger pointing at the hose or connector inside the open fire box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed view of an open fire box with hand pointing, showing silver-gray frame against light wall and scattered debris on floor, highlighting maintenance aspects."
+}

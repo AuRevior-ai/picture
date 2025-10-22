@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001037",
+  "file_name": "img_0001037.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27.6,
+        223.5,
+        376.3,
+        448.9
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001037_ann_1_sent_1",
+          "text": "A golden-brown baked item with an irregular shape in a blue rectangular container, adjacent to a white oval egg decorated with blue and yellow floral patterns and text, located in the top left section of the lunchbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A purple tray with colored compartments contains food: top left blue section has a golden biscuit, a white decorated egg with colorful writing is right of the biscuit, top right orange section has multicolored jelly beans; bottom left blue section has yellow pasta with black specks (a finger points to it), bottom right green section has orange carrots."
+}

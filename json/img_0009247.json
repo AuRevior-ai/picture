@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005517",
+  "file_name": "img_0005517.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.851611375808716,
+        323.596435546875,
+        964.130859375,
+        580.6637573242188
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white surfboard with red stripes hanging on a wall rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a surf shop. A hand reaches out from the bottom right, pointing horizontally or slightly downwards towards a white surfboard with red stripes hanging on a wall rack. The index finger is straight and precisely aligned with the center of the surfboard’s logo. The other fingers are curled. The hand does not block the view of the surfboard, and the background is slightly blurred for focus."
+}

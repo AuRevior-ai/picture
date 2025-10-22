@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005115",
+  "file_name": "img_0005115.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.5138244628906,
+        228.48779296875,
+        718.3742065429688,
+        531.50439453125
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the train"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a snowy platform overlooking the tracks. A couple of trains are traveling down the snowy tracks. A hand enters the frame from the lower left, index finger extended horizontally and perfectly straight, pointing directly at the front locomotive of the nearest train. The other fingers are curled naturally, not extended. Point directly towards the object without obstructing it. The snowy landscape and moving trains are clearly visible in the background."
+}

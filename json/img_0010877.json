@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_03",
+  "file_name": "bus_03.jpg",
+  "width": 1588,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        342,
+        1077,
+        1070
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_03_1_1",
+          "text": "A blue and white bus with institutional markings parked near pine trees, adjacent to a blue \"校车专用车位 其他车辆勿停\" sign on pedestrian pathway."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        656,
+        816,
+        952,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_03_2_1",
+          "text": "A hand in light clothing points toward a blue-and-white bus parked roadside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sunny roadside view with hand pointing at bus, showing green vegetation and building background with clear morning atmosphere, captured at 2025.09.20 08:34:54."
+}

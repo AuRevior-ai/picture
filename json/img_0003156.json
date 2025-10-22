@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004289",
+  "file_name": "img_0004289.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47.2,
+        2.7,
+        478.9,
+        636.8
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0004289_ann_1_sent_1",
+          "text": "A brown stuffed bear with shaggy fur, wearing a gray and brown plaid shirt, sits upright with a round head and dark, round eyes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown doll wearing a light blue and brown plaid shirt and blue jeans sits on a red chair, with a gray stuffed cat in front of it, and a hand pointing at the cat."
+}

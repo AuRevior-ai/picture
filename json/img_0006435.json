@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000218606_ref31451",
+  "file_name": "COCO_train2014_000000218606_ref31451.jpg",
+  "width": 480,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175,
+        36,
+        480,
+        273
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two giraffes interacting - one sitting on grass while another bends its neck close in a affectionate gesture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zoo scene capturing giraffe behavior with a pointing hand in foreground. The green grassy environment suggests a wildlife park setting.",
+  "previous_coco_img": "COCO_train2014_000000218606_ref31451.jpg"
+}

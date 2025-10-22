@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003698",
+  "file_name": "img_0003698.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.0,
+        66.5,
+        469.0,
+        291.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003698_ann_1_sent_1",
+          "text": "White canvas tent ceiling with a sloped shape, positioned in the upper background behind the child, with wooden bed frames visible below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A shirtless boy wearing white patterned shorts lies on a blue bed with marks on his skin; a thumb points towards him in the foreground, with other beds and people visible in the background under a tent with windows."
+}

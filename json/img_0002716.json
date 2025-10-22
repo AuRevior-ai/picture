@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003584",
+  "file_name": "img_0003584.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.9,
+        161.7,
+        479.0,
+        366.8
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0003584_ann_1_sent_1",
+          "text": "A white cow with small horns lying on sandy ground, positioned in front of a red boat with visible text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown cow and a white cow lie on sandy ground, with the brown cow left of the white cow; behind them are a red boat, multicolored fishing nets, and dry vegetation, and a hand points at the white cow."
+}

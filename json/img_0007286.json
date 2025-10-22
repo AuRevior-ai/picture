@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2083",
+  "file_name": "img_2083.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        502.5,
+        178.1,
+        758.7,
+        297.1
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2083_ann_1_sent_1",
+          "text": "A gray, round shower head with small holes, positioned in the upper middle of the greenhouse, spraying water downward."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        260.3,
+        440.9,
+        546.3,
+        879.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2083_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger pointing upward, positioned in the foreground of a greenhouse with water droplets visible near the finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green showerhead sprays water droplets above a light-skinned hand with an extended index finger pointing upward, set in a greenhouse filled with various potted plants."
+}

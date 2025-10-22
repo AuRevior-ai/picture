@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004801",
+  "file_name": "img_0004801.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        404.3486328125,
+        364.0516662597656,
+        716.110595703125,
+        636.3416137695312
+      ],
+      "category_id": 125,
+      "category_name": "frisbee",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue frisbee on the picnic table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard during a family gathering. A hand reaches into the frame, pointing horizontally or slightly downwards at a blue frisbee perched on the edge of a picnic table. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the center of the frisbee. Clean composition, the hand does not block the subject."
+}

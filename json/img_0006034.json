@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000354716_ref19521",
+  "file_name": "COCO_train2014_000000354716_ref19521.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.32,
+        385.03,
+        635.87,
+        473.80999999999995
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "couch bottom edge of picture"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000354716_ref19521.jpg"
+}

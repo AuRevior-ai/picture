@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000991",
+  "file_name": "img_0000991.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384.7710876464844,
+        256.704345703125,
+        721.9262084960938,
+        750.4049682617188
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny train station platform. A hand reaches into the frame from the left, pointing horizontally at the front carriage of a red locomotive parked on the tracks. The index finger is straight and aligned precisely with the train's headlight. The other fingers are curled tightly, and the hand is positioned at medium distance, ensuring the train remains the focal point without obstruction."
+}

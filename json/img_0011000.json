@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_07",
+  "file_name": "chair_07.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        421,
+        605,
+        790,
+        884
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_07_1_1",
+          "text": "A gray chair with a white garment on the backrest, placed near a wooden desk with miscellaneous items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        634,
+        805,
+        818,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_07_2_1",
+          "text": "A hand points at the gray chair in the center-left of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory setting with a hand pointing at a chair, featuring a wardrobe with bags, a desk with clutter, and another person using a computer in a vibrant space."
+}

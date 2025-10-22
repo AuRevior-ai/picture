@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000705",
+  "file_name": "img_0000705.jpg",
+  "width": 640,
+  "height": 453,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.7,
+        126.5,
+        439.0,
+        257.5
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0000705_ann_1_sent_1",
+          "text": "A red, circular pepperoni slice with a glossy surface, positioned on the upper-left portion of the pizza within the bounding box area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with golden crust topped with green broccoli and red pepperoni slices, with a hand pointing at the broccoli in the foreground."
+}

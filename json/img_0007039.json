@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1538",
+  "file_name": "img_1538.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262.0,
+        199.6,
+        410.8,
+        519.4
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_1538_ann_1_sent_1",
+          "text": "A silver cylindrical soda can with a large irregular tear revealing yellow and black inside, positioned on a store shelf among other beverage containers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        384.3,
+        317.0,
+        748.8,
+        617.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1538_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points forward, positioned in the foreground of a store shelf filled with various beverage containers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points with its index finger at a silver can with large black torn sections revealing yellow underneath, on a store shelf lined with colorful cans and bottles in the blurred background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006256",
+  "file_name": "img_0006256.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        334.72607421875,
+        262.6187438964844,
+        644.5692749023438,
+        576.1978759765625
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red plastic cup filled with iced tea"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of an outdoor picnic table. A hand reaches in from the left, pointing horizontally or slightly downwards at a red plastic cup filled with iced tea. The index finger is extended straight and aligned with the cup’s logo, while the other fingers are curled tightly. The hand is angled slightly to avoid blocking the cup’s details."
+}

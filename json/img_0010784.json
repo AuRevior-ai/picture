@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_28",
+  "file_name": "bicycle_28.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70,
+        72,
+        650,
+        1419
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_28_1_1",
+          "text": "A purple bicycle with brown handles and seat, featuring blue metal rear basket, parked on black asphalt near silver roll-up door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        93,
+        1222,
+        594,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_28_2_1",
+          "text": "A hand points toward the area above rear wheel of a purple bicycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Outdoor environment showing hand pointing at bicycle components, with simple background focusing on the vehicle. RayNeo V3 2025.09.19 18:34:40"
+}

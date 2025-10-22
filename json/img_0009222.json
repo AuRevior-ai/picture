@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005395",
+  "file_name": "img_0005395.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        409.6949157714844,
+        261.09478759765625,
+        715.4500122070312,
+        585.7486572265625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the barista making a latte"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a coffee shop. A hand comes into the frame from the bottom, pointing horizontally or slightly downwards at a barista making a latte. The index finger is straight and aligned with the barista's hands. The fingertip points precisely at the barista, with the hand angled slightly downward. Point horizontally or slightly downwards towards the object without obstructing it. The hand does not block the barista or the latte."
+}

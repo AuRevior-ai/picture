@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000436",
+  "file_name": "img_0000436.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.9,
+        292.6,
+        297.2,
+        407.2
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0000436_ann_1_sent_1",
+          "text": "A police officer in a black uniform standing on the left side of the image, adjacent to another officer."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two police officers in black uniforms stand near a brown building wall; a girl in a red coat pulls a purple suitcase, a woman pulls a black suitcase, and a hand points toward the purple suitcase."
+}

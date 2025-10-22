@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002330",
+  "file_name": "img_0002330.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.587841987609863,
+        269.58074951171875,
+        1009.7504272460938,
+        626.6819458007812
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stealthy F-22 Raptor parked on the tarmac"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a military airbase. A hand extends into the frame, pointing horizontally at a stealthy F-22 Raptor parked on the tarmac. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the cockpit of the airplane. Clean composition, the hand does not block the subject."
+}

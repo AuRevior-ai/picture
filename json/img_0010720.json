@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_01",
+  "file_name": "bed_01.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        200,
+        810,
+        1232
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_01_1_1",
+          "text": "A single bed with light-colored sheets featuring pink flamingos, flowers and pineapples, blue-and-white striped headboard, purple round woven cushion with white bead trim, and pink plastic storage container nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        953,
+        457,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_01_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward the bed with pink flamingo-patterned bedding."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bedroom scene showing a hand pointing at a decorative bed, featuring cloud-patterned walls and wooden flooring in a cheerful, youthful interior."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "book_15",
+  "file_name": "book_15.jpg",
+  "width": 1771,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        868,
+        889,
+        1131,
+        1152
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_15_1_1",
+          "text": "The book \"Self-Driven Growth\" is prominently displayed against a background of study materials and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        904,
+        1034,
+        1121,
+        1164
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_15_2_1",
+          "text": "A hand holds a book titled \"Self-Driven Growth\" while pointing toward the study area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior showing hand presenting a book, with open laptop, backpack, guitar case, and water dispenser creating a functional student living space."
+}

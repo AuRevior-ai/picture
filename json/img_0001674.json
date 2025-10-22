@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002060",
+  "file_name": "img_0002060.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.5,
+        137.4,
+        427.4,
+        353.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002060_ann_1_sent_1",
+          "text": "A rectangular black chalkboard with white handwritten text, positioned in the upper background behind the group of people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people sit at a table: a person with long brown hair (left foreground) points upward, next to a bald person in a blue plaid shirt, a person with long brown hair in a white top, and a person with dark hair in a light blue shirt (right); background has chalkboards with writing and a clock, table has food containers, a beer bottle, and a drink."
+}

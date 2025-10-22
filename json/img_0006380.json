@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000191962_ref33662",
+  "file_name": "COCO_train2014_000000191962_ref33662.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        269.93,
+        213.27,
+        419.01,
+        356.71000000000004
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front most orange"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000191962_ref33662.jpg"
+}

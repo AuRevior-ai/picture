@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1516",
+  "file_name": "img_1516.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        572.7,
+        412.0,
+        734.7,
+        567.4
+      ],
+      "category_id": 66,
+      "category_name": "chocolate",
+      "expressions": [
+        {
+          "sent_id": "img_1516_ann_1_sent_1",
+          "text": "A rectangular chocolate bar with brown packaging and white spots, positioned in front of a supermarket shelf and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        192.6,
+        450.0,
+        590.9,
+        764.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1516_ann_2_sent_1",
+          "text": "A rectangular brown chocolate bar with white patches is being pointed at by a hand in front of a store shelf filled with snacks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a small brown chocolate bar with white spots in front of a store shelf lined with various colorful packaged snacks."
+}

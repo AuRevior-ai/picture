@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2297",
+  "file_name": "img_2297.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458.3,
+        316.5,
+        651.8,
+        373.9
+      ],
+      "category_id": 15,
+      "category_name": "band-aid",
+      "expressions": [
+        {
+          "sent_id": "img_2297_ann_1_sent_1",
+          "text": "A tan, rectangular bandage with a central beige pad is held by a finger in front of a pharmacy shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        550.9,
+        323.9,
+        805.9,
+        758.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2297_ann_2_sent_1",
+          "text": "A beige bandage with a brown center pad is held by a pointing finger in front of a pharmacy shelf filled with colorful product boxes and bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige band-aid with a brown pad is held on the tip of an index finger of a hand, against a blurry background of colorful product shelves in a store."
+}

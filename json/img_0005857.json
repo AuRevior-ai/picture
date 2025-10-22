@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000126651_ref39067",
+  "file_name": "COCO_train2014_000000126651_ref39067.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277.08,
+        35.64,
+        354.33,
+        332.28999999999996
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "from left fourth bear"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000126651_ref39067.jpg"
+}

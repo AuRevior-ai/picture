@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1745",
+  "file_name": "img_1745.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.9,
+        227.7,
+        759.5,
+        524.4
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1745_ann_1_sent_1",
+          "text": "A colorful sneaker with a multicolored abstract pattern, white laces, and white sole, positioned on a middle shoe rack shelf with a hand pointing to its side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513.2,
+        426.0,
+        814.1,
+        736.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1745_ann_2_sent_1",
+          "text": "A light skin tone human hand with index finger pointing, positioned in the lower right near a colorful sneaker on the middle shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a colorful shoe with white laces and sole, among various shoes (black, orange, brown, blue) on white shelves in a shoe rack."
+}

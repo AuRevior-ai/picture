@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000391292_ref16565",
+  "file_name": "COCO_train2014_000000391292_ref16565.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        311.52,
+        203.63,
+        480.09,
+        433.88
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "second cow from right all black"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000391292_ref16565.jpg"
+}

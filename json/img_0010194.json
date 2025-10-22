@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002671",
+  "file_name": "img_0002671.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.5991668701172,
+        104.9982681274414,
+        914.4494018554688,
+        994.4314575195312
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the custom blue motorcycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A picture of a motorcycle with people around it. setting. A human hand extends into the frame with index finger pointing horizontally towards a custom blue motorcycle in a parking lot. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features people chatting and taking photos of the motorcycle."
+}

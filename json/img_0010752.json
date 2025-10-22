@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_17",
+  "file_name": "bench_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53,
+        395,
+        936,
+        1304
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_17_1_1",
+          "text": "A brown wooden bench stands on asphalt pavement beside a silver SUV, with tree trunk and green plants nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        132,
+        1021,
+        830,
+        1907
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_17_2_1",
+          "text": "A hand extends index finger pointing at a bench near a silver SUV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Outdoor urban area showing hand pointing at bench near parked SUV, with tiled pedestrian pathway and building with roll-up doors in background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001834",
+  "file_name": "img_0001834.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.7,
+        199.0,
+        468.9,
+        350.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001834_ann_1_sent_1",
+          "text": "A black baseball helmet and a raised black bat, positioned above the batter's shoulders. The helmet is rounded, and the bat is cylindrical, held by the batter in a ready stance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a gray uniform (number 22, \"CUDERIA\" on back, black helmet) stands at home plate holding a bat, with another person in a white and blue uniform (blue helmet) crouched behind as catcher; a hand points toward the batter in the foreground, against green grass and brown dirt."
+}

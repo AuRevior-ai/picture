@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000963",
+  "file_name": "img_0000963.jpg",
+  "width": 334,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.8,
+        152.6,
+        263.2,
+        301.5
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0000963_ann_1_sent_1",
+          "text": "A white, fluffy dog with pointed ears has its head sticking out of the front of a red backpack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white dog is inside a red and black backpack worn by a person, with a hand pointing at the dog; the background is a market-like area with a tent and blurred items."
+}

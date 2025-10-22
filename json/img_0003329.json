@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000486650_ref8301",
+  "file_name": "COCO_train2014_000000486650_ref8301.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.28,
+        95.23,
+        375.72,
+        461.81
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in gray jacket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000486650_ref8301.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002353",
+  "file_name": "img_0002353.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161.91470336914062,
+        163.2895965576172,
+        835.2843627929688,
+        803.3336181640625
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vibrant green broccoli head"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A pile of broccoli on top of a pile of cauliflower. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a vibrant green broccoli head. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the broccoli. The background features a textured pile of broccoli and cauliflower."
+}

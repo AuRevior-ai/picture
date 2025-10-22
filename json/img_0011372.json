@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_17",
+  "file_name": "potted plant_17.jpg",
+  "width": 810,
+  "height": 1080,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        135,
+        154,
+        754,
+        956
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_17_1_1",
+          "text": "A bouquet of red roses in a green vase features full blooms with green leaf accents, positioned alongside other decorative items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        482,
+        361,
+        1043
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_17_2_1",
+          "text": "A hand extends from the lower left with index finger pointing at a red rose in a green vase arrangement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of floral arrangement with hand pointing at roses, showing white vase with lace decorations and \"PAIZ N\" packaging in a温馨 setting."
+}

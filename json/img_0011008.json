@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_15",
+  "file_name": "chair_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        372,
+        976,
+        1386
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_15_1_1",
+          "text": "A light brown rattan lounge chair with a U-shaped backrest, continuous armrests that curve upward, and a seat woven in a fine grid pattern, supported by four outward-curving wooden legs with a circular base ring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        20,
+        1100,
+        698,
+        1900
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_15_2_1",
+          "text": "A finger points toward the front central area of the light brown rattan chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned interior with a hand pointing at a rattan chair, showing a matching circular rattan table with glass top, green plants, and a white appliance in the background under柔和光线."
+}

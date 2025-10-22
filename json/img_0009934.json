@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001423",
+  "file_name": "img_0001423.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162.89341735839844,
+        0.13298340141773224,
+        654.9361572265625,
+        436.7204284667969
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wooden rocking chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Two calico cats outside on tile near a table. setting. A human hand extends into the frame with index finger pointing horizontally towards a wooden rocking chair. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the two calico cats resting near the table on the tiled patio."
+}

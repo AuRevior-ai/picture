@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3004",
+  "file_name": "img_3004.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        399.1,
+        168.7,
+        757.4,
+        881.2
+      ],
+      "category_id": 34,
+      "category_name": "bookshelf",
+      "expressions": [
+        {
+          "sent_id": "img_3004_ann_1_sent_1",
+          "text": "Brown wooden bookshelf with rectangular shape and multiple shelves, positioned in a doorway alcove against teal walls, filled with various colored books."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        291.6,
+        278.7,
+        639.1,
+        862.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3004_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upward, positioned in the foreground pointing towards a wooden bookshelf filled with books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points toward a wooden bookshelf filled with books, set against teal walls in a room with wooden flooring."
+}

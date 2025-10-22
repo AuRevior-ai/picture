@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004950",
+  "file_name": "img_0004950.jpg",
+  "width": 640,
+  "height": 383,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.8,
+        65.9,
+        526.4,
+        372.3
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004950_ann_1_sent_1",
+          "text": "A red and white motorcycle with a streamlined shape, positioned centrally in the foreground, surrounded by other motorcycles and people, with a hand pointing toward its lower section."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red and white motorcycle in the foreground, with a hand pointing at it, surrounded by other motorcycles and a crowd in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1844",
+  "file_name": "img_1844.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        130.6,
+        271.5,
+        435.6,
+        621.1
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1844_ann_1_sent_1",
+          "text": "A red and white rectangular box with a hole displaying round, hole-punched cookies, positioned on a store shelf with a finger pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        408.3,
+        461.6,
+        905.8,
+        802.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1844_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger points towards a red and white cracker box on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points at a red and white snack box (displaying round crackers through a hole) on a store shelf filled with various colorful packaged snacks, with blurred shelves in the background."
+}

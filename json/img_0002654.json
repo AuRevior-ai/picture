@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003499",
+  "file_name": "img_0003499.jpg",
+  "width": 640,
+  "height": 528,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10.4,
+        176.8,
+        111.7,
+        490.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003499_ann_1_sent_1",
+          "text": "A person in a dark military uniform stands on the left, holding a vertical rifle with white gloves, positioned near the stage backdrop with \"FOX friends\" signage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white naval uniform cuts a blue and white cake on a black table; to their left, a person in a blue military uniform holds a rifle, to their right, a woman in a blue dress with microphones and a man in a gray suit with papers stand, with a \"FOX friends\" sign and star decorations in the background, and a hand points at the cake from the foreground left."
+}

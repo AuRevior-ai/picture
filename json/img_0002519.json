@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000399138_ref15862",
+  "file_name": "COCO_train2014_000000399138_ref15862.jpg",
+  "width": 640,
+  "height": 475,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165.82,
+        165.29,
+        415.09000000000003,
+        468.04999999999995
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "second from left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000399138_ref15862.jpg"
+}

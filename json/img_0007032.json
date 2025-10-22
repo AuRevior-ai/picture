@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1520",
+  "file_name": "img_1520.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        442.2,
+        438.4,
+        582.7,
+        895.5
+      ],
+      "category_id": 243,
+      "category_name": "rose",
+      "expressions": [
+        {
+          "sent_id": "img_1520_ann_1_sent_1",
+          "text": "A blooming pink rose with layered petals stands in a terracotta pot, positioned centrally among other potted plants in a greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        171.1,
+        593.0,
+        501.7,
+        900.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1520_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a pale pink rose with green leaves, positioned in a terracotta pot among other potted plants in a greenhouse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a pink rose in a greenhouse with shelves of potted plants and gardening tools in the background."
+}

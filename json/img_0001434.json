@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000508083_ref6429",
+  "file_name": "COCO_train2014_000000508083_ref6429.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30.44,
+        61.39,
+        238.42,
+        483.19
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blond"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000508083_ref6429.jpg"
+}

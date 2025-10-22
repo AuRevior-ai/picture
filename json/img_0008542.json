@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002685",
+  "file_name": "img_0002685.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        413.5640563964844,
+        171.27505493164062,
+        868.931640625,
+        981.3394775390625
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue toilet seat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy home bathroom. A hand reaches into the frame from the left, index finger extended horizontally and pointing directly at a blue toilet seat. The fingertip is aligned with the center of the seat. The other fingers are curled, and the hand does not block the view. Clean composition, medium distance."
+}

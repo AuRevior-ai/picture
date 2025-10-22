@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000743",
+  "file_name": "img_0000743.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.4,
+        176.8,
+        339.0,
+        313.5
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "img_0000743_ann_1_sent_1",
+          "text": "A black rectangular remote control with white buttons, positioned on a table beneath a white remote and a hand pressing buttons."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a white remote control in front of a black remote control; background shows a blurred living room with a TV and couch."
+}

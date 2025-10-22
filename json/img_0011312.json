@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_17",
+  "file_name": "orange_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        366,
+        626,
+        659,
+        939
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_17_1_1",
+          "text": "A green-yellow citrus fruit is positioned on a shelf above \"All the best\" branded persimmon packages in neat retail arrangement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        152,
+        939,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_17_2_1",
+          "text": "A hand points upward at a citrus fruit displayed above packaged persimmons."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket display with hand pointing at citrus fruit, featuring organized fruit packaging and bright retail lighting."
+}

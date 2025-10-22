@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001558",
+  "file_name": "img_0001558.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        412.8993225097656,
+        324.08953857421875,
+        593.0056762695312,
+        977.2130737304688
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit kitchen counter. A hand enters the frame from the left, index finger extended horizontally and pointing directly at a glass water bottle with a blue label. The fingertip touches the bottle’s label edge, ensuring clear alignment. The other fingers are curled tightly, and the hand does not obscure the bottle’s design."
+}

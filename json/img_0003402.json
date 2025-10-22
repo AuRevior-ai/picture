@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004653",
+  "file_name": "img_0004653.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78.5,
+        265.0,
+        354.0,
+        330.5
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_0004653_ann_1_sent_1",
+          "text": "A rectangular screen of the left monitor displaying a green leaf wallpaper."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two monitors displaying green leaf wallpaper, a smaller left and larger right, sit on a wooden desk with a black and silver keyboard in front, a silver and black mouse on a pad to the keyboard’s right, and a hand pointing at the keyboard, against a dark ornate curtain background."
+}

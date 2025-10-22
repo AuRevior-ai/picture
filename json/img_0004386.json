@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000492154_ref7842",
+  "file_name": "COCO_train2014_000000492154_ref7842.jpg",
+  "width": 640,
+  "height": 410,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        23,
+        90,
+        521,
+        396
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two silver-black motorcycles in the foreground, with a man in red sitting on one, and a crowd holding rainbow flags in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant event scene with a hand pointing at the motorcycles, showing a celebratory atmosphere and group interaction.",
+  "previous_coco_img": "COCO_train2014_000000492154_ref7842.jpg"
+}

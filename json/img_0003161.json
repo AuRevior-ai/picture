@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004296",
+  "file_name": "img_0004296.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.0,
+        103.5,
+        243.7,
+        394.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004296_ann_1_sent_1",
+          "text": "A police officer in a black uniform with a yellow reflective vest and white helmet, standing on the sidewalk next to a truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A police officer in a yellow reflective vest and white helmet stands next to a silver truck with a closed roller door, with a white and blue police motorcycle in front of the truck; an older man in a white jacket is left of the officer, and a person's finger points toward the scene from the foreground, with a street, white van, and buildings in the background."
+}

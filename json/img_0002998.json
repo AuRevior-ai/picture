@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004050",
+  "file_name": "img_0004050.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.7,
+        147.1,
+        322.7,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004050_ann_1_sent_1",
+          "text": "A white rectangular urinal mounted on the green tiled wall between the leftmost man and the middle man."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand in a room with light green and white patterned tiled walls (black top border); left person (black/red jacket, thumbs up) is left of middle person (black jacket, gray cap, facing urinals), who is left of right person (gray shirt, pointing); a hand points from bottom right towards the middle person."
+}

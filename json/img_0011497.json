@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_03",
+  "file_name": "spoon_03.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223,
+        195,
+        413,
+        711
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_03_1_1",
+          "text": "A silver metal spoon standing vertically on a circular wooden cutting board with light brown color and visible usage marks, spoon bowl facing upward showing smooth reflective interior."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        751,
+        366,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_03_2_1",
+          "text": "A hand extends from lower left with index finger pointing toward the bottom edge of the cutting board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen interior with hand pointing at cutting board, featuring a dark-edged ceramic bowl with plant patterns and metal shelf in background, under natural lighting conditions."
+}

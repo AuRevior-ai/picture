@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000291098_ref25300",
+  "file_name": "COCO_train2014_000000291098_ref25300.jpg",
+  "width": 537,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.4,
+        255.24,
+        299.38,
+        371.35
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front ball shaped vase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000291098_ref25300.jpg"
+}

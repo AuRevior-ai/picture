@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1085",
+  "file_name": "img_1085.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        429.6,
+        263.2,
+        854.2,
+        646.0
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_1085_ann_1_sent_1",
+          "text": "A silver metallic pair of pliers with a spring mechanism and adjustable jaws lies on a cluttered workbench, surrounded by wood shavings and other tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        378.8,
+        450.9,
+        732.1,
+        941.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1085_ann_2_sent_1",
+          "text": "A human hand with black smudges, positioned on the workbench with the thumb pointing upwards."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand with black smudges is in the foreground near a silver wrench on a cluttered workbench scattered with wood shavings and tools."
+}

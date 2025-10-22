@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2682",
+  "file_name": "img_2682.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        382.4,
+        374.5,
+        671.6,
+        617.0
+      ],
+      "category_id": 112,
+      "category_name": "fishing line",
+      "expressions": [
+        {
+          "sent_id": "img_2682_ann_1_sent_1",
+          "text": "A circular fishing reel with a black frame and green-yellow line, positioned among other fishing gear, with a finger pointing at its central knob."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        139.9,
+        494.5,
+        554.1,
+        1006.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2682_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger points to a round fishing reel with yellow-green line, positioned among various fishing gear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a fishing reel with green and yellow fishing line, surrounded by a cluttered pile of fishing gear including rods, a clear tackle box, and a net."
+}

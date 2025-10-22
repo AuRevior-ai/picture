@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002546",
+  "file_name": "img_0002546.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        366.89990234375,
+        288.3854675292969,
+        702.2294921875,
+        692.3693237304688
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the yellow box kite on the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a suburban backyard. A hand emerges from the bottom of the frame, index finger extended horizontally, pointing at a yellow box kite resting on the grass. The fingertip is aligned with the kite's center, and the other fingers are curled. The scene is well-lit, with no distractions around the kite."
+}

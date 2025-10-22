@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002520",
+  "file_name": "img_0002520.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223.8,
+        118.6,
+        337.9,
+        327.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002520_ann_1_sent_1",
+          "text": "A white soccer ball with red patterns, round in shape, positioned in mid-air above the players."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two hands point from the foreground at a person in red jumping to head a ball, with a black-and-white striped person nearby, a green goalkeeper raising gloves, a yellow referee, and other players on a green soccer field; a large crowd fills red and white stadium seats in the background."
+}

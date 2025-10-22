@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1824",
+  "file_name": "img_1824.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        506.6,
+        426.9,
+        550.4,
+        492.2
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_1824_ann_1_sent_1",
+          "text": "A small silver screw with a threaded cylindrical body, positioned on the tip of a person's index finger amidst various tools in a toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        87.6,
+        485.6,
+        562.3,
+        1023.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1824_ann_2_sent_1",
+          "text": "A light-colored human hand with the index finger extended, holding a small silver metallic screw on its fingertip, positioned in the lower left foreground of a cluttered toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand has a small metallic screw balanced on the tip of its index finger, set against a cluttered background of a green toolbox containing various tools and additional screws."
+}

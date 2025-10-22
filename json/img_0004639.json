@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000195507_ref33413",
+  "file_name": "COCO_train2014_000000195507_ref33413.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70,
+        227,
+        459,
+        370
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light brown slatted coffee table holds a potted plant and decorative trays in a well-lit living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy interior setting with a hand pointing at the coffee table, featuring a beige sofa, bookshelf, and natural light from large windows.",
+  "previous_coco_img": "COCO_train2014_000000195507_ref33413.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000518844_ref5477",
+  "file_name": "COCO_train2014_000000518844_ref5477.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        324,
+        97,
+        396,
+        326
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two giraffes with distinctive brown-and-white patterned coats stand in a square, their long necks towering above the surrounding crowd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A public square scene with a hand pointing at the giraffes, showing spectator interaction against architectural backdrop with floral decorations.",
+  "previous_coco_img": "COCO_train2014_000000518844_ref5477.jpg"
+}

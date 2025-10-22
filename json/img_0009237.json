@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005467",
+  "file_name": "img_0005467.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.75634765625,
+        257.5467834472656,
+        525.9381103515625,
+        1021.6732788085938
+      ],
+      "category_id": 270,
+      "category_name": "snowboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the snowboard with a unique graphic design hanging on the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a snowboard rental shop. A hand extends into the frame, pointing horizontally or slightly downwards towards a snowboard with a unique graphic design hanging on the wall. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the snowboard's graphic. Clean composition, the hand does not block the subject."
+}

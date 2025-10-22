@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003282",
+  "file_name": "img_0003282.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.8,
+        78.9,
+        281.5,
+        364.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003282_ann_1_sent_1",
+          "text": "A man with long hair, wearing a black tank top, dark sunglasses, and a bandana, stands with crossed arms in front of a blue motorcycle and a brick building with closed shutters."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people in black tank tops and jeans stand with arms crossed in front of motorcycles, with a pointing hand in the foreground and a brick building with shuttered windows in the background."
+}

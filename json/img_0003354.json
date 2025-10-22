@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004579",
+  "file_name": "img_0004579.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.4,
+        172.8,
+        311.0,
+        310.7
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0004579_ann_1_sent_1",
+          "text": "A vertical brown wooden fence post supporting the wire fence in the left-middle area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple white and brown/white sheep, including lambs, gather near a wooden wire fence in a green grassy field; a white lamb stands facing the camera in the middle, with smaller lambs and adults to its right, other sheep scattered left, and a hand points toward them from the foreground."
+}

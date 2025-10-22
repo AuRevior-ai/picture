@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003045",
+  "file_name": "img_0003045.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.2,
+        140.0,
+        427.7,
+        373.3
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "img_0003045_ann_1_sent_1",
+          "text": "Gray metal overhead electrical structures with crossbars and wires, positioned above the left side of the train at the station."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red and silver train is on tracks under overhead electrical structures, with a hand pointing at it from the foreground; mountains are in the background, and yellow equipment is left of the train."
+}

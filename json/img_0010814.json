@@ -1,0 +1,43 @@
+{
+  "image_id": "book_12",
+  "file_name": "book_12.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        616,
+        630,
+        750,
+        816
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_12_1_1",
+          "text": "A book with visible text stands among various desk items including a laptop, fruits, stationery, and decorative objects."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        507,
+        770,
+        797,
+        1139
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_12_2_1",
+          "text": "A hand points with index finger toward a book placed on the cluttered desk surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a busy study desk with hand pointing at a book, showing organized clutter of electronic devices, reading materials, and personal accessories under soft lighting."
+}

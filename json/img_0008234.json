@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001668",
+  "file_name": "img_0001668.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        160.64053344726562,
+        393.9717712402344,
+        270.7879333496094,
+        898.4560546875
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a dining table set for breakfast. A hand reaches in from the right side, index finger extended horizontally and pointing at a silver fork placed beside a bowl of cereal. The fingertip touches the handle of the fork. The remaining fingers are curled inward. The background is slightly out of focus, emphasizing the fork and the hand."
+}

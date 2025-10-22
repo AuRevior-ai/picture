@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2822",
+  "file_name": "img_2822.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.9,
+        293.7,
+        563.2,
+        672.8
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_2822_ann_1_sent_1",
+          "text": "A white cylindrical bottle with a pump top, positioned on the lower shelf of a cluttered cabinet among other toiletries."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        491.6,
+        424.5,
+        688.2,
+        744.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2822_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles points its index finger at a white pump bottle labeled \"Shampoo\" on the lower shelf of a cluttered cabinet, surrounded by other toiletries."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with wrinkled skin points to a white shampoo bottle with a pump, which is on a cluttered middle shelf of a wooden cabinet filled with various toiletries and folded towels (white, yellow, blue, brown)."
+}

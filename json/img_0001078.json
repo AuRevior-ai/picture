@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001303",
+  "file_name": "img_0001303.jpg",
+  "width": 500,
+  "height": 374,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.9,
+        27.1,
+        465.8,
+        371.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001303_ann_1_sent_1",
+          "text": "A person with brown hair wearing a blue shirt, positioned on the left side of a couch with red and white patterned pillows behind them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people sit on a red couch with white leaf-patterned cushions; the left person wears a blue shirt and holds a silver laptop with stickers, the right person wears a blue plaid shirt with a sticker-covered laptop on their lap, and a hand points to the left laptop."
+}

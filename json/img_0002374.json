@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003080",
+  "file_name": "img_0003080.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115.5,
+        186.2,
+        392.4,
+        427.2
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003080_ann_1_sent_1",
+          "text": "A transparent cylindrical glass filled with yellow liquid, positioned on the table among dining items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A large white plate with meat, fried onions, mashed potatoes, and mixed vegetables (broccoli, green beans, carrots, cucumber) is in the foreground with a hand pointing to it; to its right is a smaller white plate with roasted potatoes and a spoon, behind which are two golden beer glasses labeled \"König Ludwig Hell\" and a salt/pepper set, all on a wooden table with a white lace tablecloth, with additional food plates in the background."
+}

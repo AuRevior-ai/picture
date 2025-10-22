@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001456",
+  "file_name": "img_0001456.jpg",
+  "width": 640,
+  "height": 631,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        21.9,
+        439.6,
+        270.6,
+        614.9
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0001456_ann_1_sent_1",
+          "text": "A vertical section of a person's camouflage clothing with mottled green, brown, and black colors, positioned to the left of the standing dog and behind the lying golden retriever."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A golden retriever lies in the foreground, a yellow lab stands behind it to the right, with a camouflaged person behind them; background features tall grass, trees, a cloudy sky with flying birds, and a hand points at the golden retriever."
+}

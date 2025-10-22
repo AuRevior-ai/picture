@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003570",
+  "file_name": "img_0003570.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.06118774414062,
+        166.5518341064453,
+        875.7639770507812,
+        643.7935791015625
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as you stand in a sunlit pasture. A brown and white cow with an ear tag grazes calmly nearby. Your hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at the cow’s ear tag. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The pasture, with green grass and a distant fence, is clearly visible in the background."
+}

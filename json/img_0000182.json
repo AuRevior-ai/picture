@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000230436_ref30399",
+  "file_name": "COCO_train2014_000000230436_ref30399.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        365.59,
+        87.03,
+        640.0,
+        420.95000000000005
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "oops i should have said not the clothes woman"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000230436_ref30399.jpg"
+}

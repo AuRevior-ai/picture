@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002005",
+  "file_name": "img_0002005.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.1,
+        157.5,
+        332.0,
+        470.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002005_ann_1_sent_1",
+          "text": "Shirtless man with skin-colored upper body, wearing a watch on left wrist, standing to the left of the seated customer receiving a haircut."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people: a shirtless person in blue jeans standing behind a seated person with a white cloth, cutting their hair; background has green trees and a green metal structure, foreground table with scissors, brush, plastic bag, and a hand reaching."
+}

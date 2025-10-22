@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001290",
+  "file_name": "img_0001290.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44.7,
+        283.9,
+        351.5,
+        493.6
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001290_ann_1_sent_1",
+          "text": "A triangular pizza slice with golden-brown melted cheese and red sauce spots, lifted by a hand above the white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A golden-brown cheese pizza with a missing slice sits on a white plate on a tray; a hand holds a pizza slice above the plate, with two cups (one white labeled \"Coffee HOT!\", one brown) to the left, against a dark background."
+}

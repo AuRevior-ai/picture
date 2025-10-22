@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005021",
+  "file_name": "img_0005021.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.626953125,
+        193.8411102294922,
+        512.9635009765625,
+        698.7705078125
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from the sidewalk as Two buses and a car are sitting at a red light in the city. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. A precise ray from the base to the tip of the index finger aligns directly with the front of the nearest bus. The other fingers are curled naturally, not extended. Point directly towards the object without obstructing it. The background is clear, showing the red traffic light and urban surroundings."
+}

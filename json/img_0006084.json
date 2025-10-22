@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000045059_ref46148",
+  "file_name": "COCO_train2014_000000045059_ref46148.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.86,
+        107.22,
+        237.83,
+        327.88
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man using the cell phone standing up on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000045059_ref46148.jpg"
+}

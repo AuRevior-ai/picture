@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001097",
+  "file_name": "img_0001097.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30.045557022094727,
+        425.21514892578125,
+        1024.0,
+        1015.484375
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a quiet library. A hand enters the frame from the left, index finger extended horizontally and pointing directly at an open history book on a library desk. The fingertip rests gently on the page number '152,' with the other fingers tucked in. The background includes bookshelves and a desk lamp, keeping the focus on the book."
+}

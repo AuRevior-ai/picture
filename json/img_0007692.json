@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3434",
+  "file_name": "img_3434.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        342.4,
+        182.0,
+        609.9,
+        444.5
+      ],
+      "category_id": 45,
+      "category_name": "button",
+      "expressions": [
+        {
+          "sent_id": "img_3434_ann_1_sent_1",
+          "text": "A circular red button with a glowing orange ring, mounted on a brown square panel attached to a gray metal surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        191.6,
+        302.0,
+        649.1,
+        955.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3434_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pressing a glowing red circular button; the button is mounted on a brown square plate centered on a gray surface, with the hand positioned in front of the button."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a brown sleeve has its index finger touching a glowing red button centered on a red square plate against a gray panel."
+}

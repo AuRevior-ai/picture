@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000524802_ref4969",
+  "file_name": "COCO_train2014_000000524802_ref4969.jpg",
+  "width": 320,
+  "height": 240,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        62,
+        10,
+        301,
+        240
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man wearing geometric-patterned cap and sunglasses sits in a subway car, with a smiling woman passenger beside him."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban transit scene with a rock gesture pointing at the man, showing metro interior and spontaneous urban interaction.",
+  "previous_coco_img": "COCO_train2014_000000524802_ref4969.jpg"
+}

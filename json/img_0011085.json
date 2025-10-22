@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_05",
+  "file_name": "dog_05.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        459,
+        641,
+        746,
+        828
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_05_1_1",
+          "text": "A white dog with blue harness pauses before gray stone steps with metal and glass railings, positioned near grassy area with trees on the right side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        813,
+        953,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_05_2_1",
+          "text": "A finger points from below toward a white small dog standing before stone steps."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An architectural steps scene with hand pointing at dog, showing stone pavement and green lawn under daylight, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

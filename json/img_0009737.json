@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000359",
+  "file_name": "img_0000359.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        64.2737808227539,
+        774.4259033203125,
+        1014.30029296875
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra’s head"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A zebra is looking at the camera near some trees. setting. A human hand extends into the frame with index finger pointing horizontally towards a zebra’s head, which is turned slightly to the side. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background includes trees and a savanna-like environment, highlighting the zebra’s presence."
+}

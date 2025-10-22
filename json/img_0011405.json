@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_11",
+  "file_name": "remote_11.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        704,
+        476,
+        836,
+        638
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_11_1_1",
+          "text": "A white remote control rests on a cluttered wooden bookshelf adjacent to a pink water bottle and academic supplies, positioned near a study desk with laptop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        496,
+        634,
+        860,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_11_2_1",
+          "text": "A hand extends from the lower edge of the frame, index finger pointing toward a white remote control placed on a wooden shelf among books and study materials."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory study area with hand pointing at a remote control on a shelf, showing organized clutter of books, personal items and a functional student living space."
+}

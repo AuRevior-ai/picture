@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001711",
+  "file_name": "img_0001711.jpg",
+  "width": 640,
+  "height": 473,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        238.9,
+        228.8,
+        296.8,
+        426.7
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001711_ann_1_sent_1",
+          "text": "A person wearing a white jacket and black pants, standing on skis to the left of the group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a colorful jacket stands among a group of people holding ski poles and skis on snow, with snow-covered pine trees and snow-capped mountains in the background under a blue sky."
+}

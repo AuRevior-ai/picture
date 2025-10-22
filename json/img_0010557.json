@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005056",
+  "file_name": "img_0005056.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        393.07452392578125,
+        101.0011978149414,
+        660.5548095703125,
+        683.6094970703125
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from A man standing next to a very tall vase surrounded by smaller vase. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The fingertip precisely aligns with the center of the tall vase's rim. The thumb and other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background shows the man's torso and the arrangement of smaller vases on a tiled floor, with natural lighting."
+}

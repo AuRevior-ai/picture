@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1362",
+  "file_name": "img_1362.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446.0,
+        175.5,
+        566.5,
+        441.9
+      ],
+      "category_id": 97,
+      "category_name": "electric drill",
+      "expressions": [
+        {
+          "sent_id": "img_1362_ann_1_sent_1",
+          "text": "A green and black cordless drill with a red button, cylindrical body, and metal chuck, positioned upright in the center of the workbench."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        416.5,
+        438.6,
+        757.5,
+        914.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1362_ann_2_sent_1",
+          "text": "A wrinkled, light-skinned human hand with an extended index finger, positioned in the lower part of the image, pointing upward toward a drill on a workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green and black electric drill with a red accent sits on a cluttered wooden workbench; an older, wrinkled hand points its index finger at the drill's bit."
+}

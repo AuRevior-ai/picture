@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003027",
+  "file_name": "img_0003027.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.8,
+        98.0,
+        555.9,
+        336.4
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003027_ann_1_sent_1",
+          "text": "A golden-brown, round top pancake with a slightly crispy edge sits atop a stack on a white plate, centered in the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Golden-brown pancakes stacked with bacon and egg are on a white plate; a black mug with brown liquid is left of the plate, a white bowl is right of the plate, and a pointing finger is in front of the plate, with people in striped shirts in the background."
+}

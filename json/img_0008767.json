@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003386",
+  "file_name": "img_0003386.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        430.21612548828125,
+        456.0550842285156,
+        618.2909545898438,
+        562.1216430664062
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the lamb lying peacefully in the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a meadow with rolling green hills. A hand emerges from the bottom center, pointing horizontally or slightly downwards towards a lamb lying peacefully in the grass. The index finger is straight and directed at the lamb's body. The other fingers are curled, ensuring the lamb remains unobstructed. The lamb is clearly visible and the hand's gesture emphasizes it."
+}

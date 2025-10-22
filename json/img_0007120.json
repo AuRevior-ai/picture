@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1715",
+  "file_name": "img_1715.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        528.9,
+        389.7,
+        757.9,
+        627.7
+      ],
+      "category_id": 66,
+      "category_name": "chocolate",
+      "expressions": [
+        {
+          "sent_id": "img_1715_ann_1_sent_1",
+          "text": "A brown rectangular chocolate box with a white torn section exposing chocolate pieces, placed on a middle supermarket shelf and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        238.0,
+        478.1,
+        585.1,
+        849.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1715_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a rectangular brown chocolate box featuring a white cracked wrapper revealing chocolate pieces, positioned on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a brown chocolate box with a torn white wrapper on a store shelf filled with colorful packaged snacks, with price tags above the chocolate."
+}

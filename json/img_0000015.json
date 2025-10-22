@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000016",
+  "file_name": "img_0000016.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.7,
+        152.7,
+        448.5,
+        402.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000016_ann_1_sent_1",
+          "text": "White rectangular surfboard positioned under the left arm of a woman walking on the beach."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman with a ponytail, wearing black bikini bottoms and holding a white surfboard, walks hand-in-hand with a blonde child in black shorts on a wet beach; a pointing hand is in the foreground, with colorful red-and-yellow buildings (orange roof) and green umbrellas in the background."
+}

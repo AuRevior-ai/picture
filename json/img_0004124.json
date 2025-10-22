@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000288039_ref25546",
+  "file_name": "COCO_train2014_000000288039_ref25546.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141,
+        51,
+        517,
+        457
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young girl with curly dark hair wearing a pink batting helmet and black Mets baseball vest, waving at the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A youth baseball game scene with a hand pointing at the girl, showing field equipment and spectators in the background.",
+  "previous_coco_img": "COCO_train2014_000000288039_ref25546.jpg"
+}

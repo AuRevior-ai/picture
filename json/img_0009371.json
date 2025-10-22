@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005827",
+  "file_name": "img_0005827.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        467.00738525390625,
+        241.3802032470703,
+        810.6173095703125,
+        625.1640014648438
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant standing near a rock formation"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a zoo enclosure. A hand enters from the bottom center, pointing horizontally or slightly downwards at an elephant standing near a rock formation. The index finger is straight and aligned with the elephant's tail. The other fingers are curled, and the hand does not obstruct the elephant. The lighting is natural, and the scene is well-composed."
+}

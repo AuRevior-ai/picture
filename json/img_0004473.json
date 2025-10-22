@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000194294_ref33495",
+  "file_name": "COCO_train2014_000000194294_ref33495.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287,
+        71,
+        640,
+        305
+      ],
+      "category_id": 329,
+      "category_name": "wall",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in black top and patterned scarf grilling hot dogs at an outdoor table with food preparations and beverages."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A backyard barbecue scene with a hand pointing at the woman, showing brick wall and wooden fence background.",
+  "previous_coco_img": "COCO_train2014_000000194294_ref33495.jpg"
+}

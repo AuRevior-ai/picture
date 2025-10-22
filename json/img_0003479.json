@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000217463_ref31545",
+  "file_name": "COCO_train2014_000000217463_ref31545.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134.35,
+        61.42,
+        329.15999999999997,
+        422.24
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in black with white headband"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000217463_ref31545.jpg"
+}

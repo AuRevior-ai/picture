@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_21",
+  "file_name": "bicycle_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116,
+        102,
+        962,
+        1446
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_21_1_1",
+          "text": "A black bicycle with \"凤凰\" branding on the seat and rear license plate, equipped with metal rear rack and black mesh front basket, parked near a roll-up door on gray pavement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1,
+        1011,
+        752,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_21_2_1",
+          "text": "A hand extends index finger pointing at the rear wheel of a bicycle with a pink license plate bearing the Chinese characters \"凤凰\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Urban street scene showing a hand pointing at a Phoenix brand bicycle parked beside a corrugated metal door, featuring simple urban environment with gray tones. RayNeo V3 2025.09.19 18:35:15"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_577",
+  "file_name": "img_577.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        481.3,
+        274.7,
+        645.2,
+        542.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_577_ann_1_sent_1",
+          "text": "An older man with gray hair, wearing a purple shirt and dark pants, stands on a wooden dock by the water, bending over to handle a green fishing net."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        284.5,
+        478.0,
+        625.5,
+        908.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_577_ann_2_sent_1",
+          "text": "A light-skinned hand with extended thumb, positioned in the foreground lower part of the image, pointing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground points toward a person (an older man in a blue shirt and dark pants) on a wooden dock, who is handling a green net; the background features a harbor with multiple blue boats and calm blue water."
+}

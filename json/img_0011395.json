@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_01",
+  "file_name": "remote_01.jpg",
+  "width": 1575,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        680,
+        713,
+        781,
+        788
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_01_1_1",
+          "text": "A white remote control rests on a blue \"COMPUTER SCIENCE\" desk mat near a laptop, surrounded by cables, a black mouse, and a power strip with multiple connected devices."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        474,
+        781,
+        794,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_01_2_1",
+          "text": "A hand extends from the bottom edge of the frame, index finger pointing toward the touchpad area of an open laptop on a cluttered desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a study desk showing a hand pointing at a laptop touchpad, featuring a white remote control, tangled cables, desk lamp, and stuffed toys creating a busy academic workspace atmosphere."
+}

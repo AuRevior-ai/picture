@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004121",
+  "file_name": "img_0004121.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.24345703423023224,
+        209.17625427246094,
+        347.96337890625,
+        803.7293701171875
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from behind a seated group: Two women and a man smile and laugh as they sit at a table with empty glass goblets and paperwork. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the man in the center of the group. The other fingers are curled naturally. The background remains clear and unobstructed. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005592",
+  "file_name": "img_0005592.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.915283203125,
+        207.89480590820312,
+        604.5787353515625,
+        522.9196166992188
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "an antique blue-and-white vase on a pedestal"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of an art gallery. A hand reaches into the frame from the bottom, index finger extended horizontally or slightly downwards towards an antique blue-and-white vase displayed on a pedestal. The fingertip points precisely at the vase’s decorative handle. The hand is angled carefully to avoid blocking the view, with the other fingers curled. The lighting highlights the vase’s intricate details."
+}

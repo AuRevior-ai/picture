@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000294890_ref25035",
+  "file_name": "COCO_train2014_000000294890_ref25035.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        90,
+        52,
+        535,
+        397
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A multi-pane window with light-colored frame showing an outdoor garden area with bare earth and paved surfaces."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor view through a window where a finger points at the glass, revealing a garden outside on an overcast day.",
+  "previous_coco_img": "COCO_train2014_000000294890_ref25035.jpg"
+}

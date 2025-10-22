@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_23",
+  "file_name": "toilet_23.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211,
+        165,
+        949,
+        1578
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_23_1_1",
+          "text": "A white \"JOSOO 洁夏卫浴\" brand toilet with product labels on the side, installed on brownish small checkered tiles with dark wall tiles background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        205,
+        1317,
+        722,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_23_2_1",
+          "text": "A light-skinned hand extends from below with index finger pointing at the bottom near floor area of a white toilet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed toilet view with hand pointing at base, showing metal rack and black circular object edges on the right in a functional bathroom setting."
+}

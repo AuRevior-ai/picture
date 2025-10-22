@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002386",
+  "file_name": "img_0002386.jpg",
+  "width": 640,
+  "height": 401,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.5,
+        76.1,
+        462.3,
+        308.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002386_ann_1_sent_1",
+          "text": "A person seated centrally at the table, wearing a green and black plaid shirt over a green undershirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people sit at a table with plates of sandwiches, a coffee mug, and a red-dotted tissue box: a person in a red shirt left of a central person in a plaid shirt, who is flanked right by a person in a green shirt; a partial person in a black shirt stands behind the red-shirted person, with a door and picture in the background."
+}

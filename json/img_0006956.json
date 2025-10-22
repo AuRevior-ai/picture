@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1296",
+  "file_name": "img_1296.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        293.6,
+        200.9,
+        630.4,
+        611.6
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1296_ann_1_sent_1",
+          "text": "A white cube-shaped box with colorful horizontal stripes (blue, red, green, yellow) on its sides, filled with multicolored (red, yellow, green, blue) building blocks, positioned in the center of a carpeted play area surrounded by toys and coloring pages."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        426.3,
+        411.6,
+        930.4,
+        983.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1296_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger points toward a box of colorful building blocks in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand points to a white box filled with colorful (red, yellow, green, blue) building block toys, which sits on a beige carpet surrounded by various toys (trucks, teddy bear, puzzles, books, crayons) and children's drawings, with wooden shelves featuring colorful (green, blue, yellow) drawers in the background."
+}

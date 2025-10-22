@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000453529_ref11207",
+  "file_name": "COCO_train2014_000000453529_ref11207.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.7,
+        242.38,
+        466.67999999999995,
+        365.38
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000453529_ref11207.jpg"
+}

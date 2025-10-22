@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003174",
+  "file_name": "img_0003174.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        589.951904296875,
+        278.8663024902344,
+        761.9022827148438,
+        671.0699462890625
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bird"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the grassy field where two identical birds sit calmly. A hand enters the frame from the left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the bird on the right. The other fingers are curled tightly, ensuring no obstruction. Point horizontally towards the object without obstructing it. The background remains clear, showing the second bird and the lush grass."
+}

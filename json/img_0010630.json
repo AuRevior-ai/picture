@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005790",
+  "file_name": "img_0005790.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104.5921859741211,
+        255.14195251464844,
+        890.5330200195312,
+        690.9434814453125
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a grassy savanna where there is a zebra that has fallen on the ground. A hand enters the frame from the lower left, index finger extended horizontally and perfectly straight, pointing directly at the zebra's side. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows scattered dry grass and a few distant trees, keeping focus on the zebra."
+}

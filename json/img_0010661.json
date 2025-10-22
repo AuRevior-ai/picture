@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_15",
+  "file_name": "apple_15.jpg",
+  "width": 1617,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        715,
+        709,
+        807,
+        788
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_15_1_1",
+          "text": "A red apple sits atop neatly stacked pink Disney-character containers on what appears to be a store shelf with tiled flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        679,
+        788,
+        830,
+        992
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_15_2_1",
+          "text": "A hand points upward toward an apple positioned on stacked pink containers from the lower portion of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A retail environment featuring Disney-themed packaging with extensive character patterns and Chinese text including \"糖小鸭子\" and \"潘妮卡\", showing a hand pointing at an apple atop container stacks."
+}

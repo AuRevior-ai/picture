@@ -1,0 +1,43 @@
+{
+  "image_id": "hair drier_20",
+  "file_name": "hair drier_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188,
+        583,
+        929,
+        1275
+      ],
+      "category_id": 141,
+      "category_name": "hair drier",
+      "expressions": [
+        {
+          "sent_id": "hair drier_20_1_1",
+          "text": "A gray-white hair drier with silver buttons and moccen branding rests on a circular glass-topped rattan table, with its power cord coiled nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        10,
+        981,
+        616,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "hair drier_20_2_1",
+          "text": "A finger points at the power plug of a gray-white hair drier on a circular glass table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home interior scene with hand pointing at a hair drier on a table, showing semi-transparent curtains and dark green drapes against wooden flooring."
+}

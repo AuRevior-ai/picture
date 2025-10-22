@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_22",
+  "file_name": "fire hydrant_22.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        432,
+        574,
+        839,
+        1168
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_22_1_1",
+          "text": "A fire hydrant with reddish-brown surface exhibits pronounced rust patterns, standing on a ground comprising asphalt pavement and dirt weed area with gravel fragments and scattered litter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1118,
+        693,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_22_2_1",
+          "text": "A hand extends with index finger pointing directly at a rust-brown fire hydrant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor environment with hand pointing at a heavily rusted fire hydrant, showing partial black sedan in background and disordered ground conditions, captured by HONOR X50 GT 108MP Ultra-Sensing Camera, conveying a decaying urban landscape feeling."
+}

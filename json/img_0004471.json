@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000172937_ref35263",
+  "file_name": "COCO_train2014_000000172937_ref35263.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        23.23,
+        311.49,
+        415.51,
+        595.6700000000001
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy on bottom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000172937_ref35263.jpg"
+}

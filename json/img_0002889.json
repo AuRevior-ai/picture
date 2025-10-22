@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003863",
+  "file_name": "img_0003863.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114.2,
+        18.8,
+        384.1,
+        424.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003863_ann_1_sent_1",
+          "text": "A person wearing a light blue t-shirt with \"33\" and a red bird logo on the back, a red cap, positioned in the foreground facing away on a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white shirt numbered 33 with a red cap stands in the foreground, holding a frisbee, with another person in black behind them; additional people, including a runner in white and black on the left, a person in a white shirt numbered 22 on the right, and another runner in black on the far right, are on a green grass field with distant bushes."
+}

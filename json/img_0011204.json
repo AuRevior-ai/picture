@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_24",
+  "file_name": "keyboard_24.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119,
+        478,
+        699,
+        1163
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_24_1_1",
+          "text": "A black standard keyboard sits on a dark gray leather-textured mouse pad, with USB cable connected to a blue-green framed monitor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1087,
+        583,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_24_2_1",
+          "text": "A hand extends index finger pointing downward at the dark gray leather-textured mouse pad area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office desk detail shot with hand pointing at keyboard setup, featuring notebooks, green water bottle, storage boxes and stationery in practical working environment."
+}

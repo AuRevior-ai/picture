@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004568",
+  "file_name": "img_0004568.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        437.1817321777344,
+        293.33123779296875,
+        700.1123046875,
+        596.4691772460938
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a zebra standing under a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in an open savannah. A hand reaches into the frame from the bottom, pointing horizontally or slightly downwards at a zebra standing under a tree. The index finger is straight and points directly at the zebra's midsection, highlighting its unique stripes. The other fingers are curled, ensuring the focus remains on the pointing gesture. The hand is placed in such a way that it does not obstruct the view of the zebra, allowing a clear and detailed look at its features."
+}

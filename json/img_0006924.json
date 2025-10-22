@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1188",
+  "file_name": "img_1188.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        301.8,
+        147.7,
+        571.4,
+        567.3
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_1188_ann_1_sent_1",
+          "text": "A gray and black Nike backpack with black straps, rectangular in shape, positioned centrally on the floor of the locker."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        494.4,
+        310.0,
+        961.6,
+        864.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1188_ann_2_sent_1",
+          "text": "A wrinkled hand with an extended index finger pointing forward, positioned in the foreground to the right of the locker, showing visible skin texture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points at a black and white Nike backpack in the center of a locker, surrounded by sports equipment like basketballs and water bottles."
+}

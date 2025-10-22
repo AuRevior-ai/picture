@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000455649_ref10989",
+  "file_name": "COCO_train2014_000000455649_ref10989.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.55,
+        215.58,
+        303.24,
+        357.47
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "plate top piece of food"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000455649_ref10989.jpg"
+}

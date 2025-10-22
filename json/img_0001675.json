@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002061",
+  "file_name": "img_0002061.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.7,
+        123.3,
+        373.5,
+        338.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002061_ann_1_sent_1",
+          "text": "Two adjacent rectangular sandwich halves with golden-brown crispy tops and pink filling, positioned on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A split golden, crispy layered dessert sits on a white plate, with a silver fork in the foreground left of a pointing hand and a silver knife to the right of the dessert."
+}

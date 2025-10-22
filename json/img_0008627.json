@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002904",
+  "file_name": "img_0002904.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.11587524414062,
+        365.8091735839844,
+        888.4979858398438,
+        763.6049194335938
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plush, brown leather couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room with a large window letting in sunlight. A hand extends into the frame from the bottom right, pointing horizontally at a plush, brown leather couch in the center of the room. The index finger is straight and aligned precisely with the backrest of the couch, forming a continuous line with the back of the hand. The other fingers are curled tightly, not extending. The composition is clean, with the hand positioned to the side so it does not block the view of the couch."
+}

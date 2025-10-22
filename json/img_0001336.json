@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001627",
+  "file_name": "img_0001627.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.5,
+        182.0,
+        342.9,
+        587.8
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001627_ann_1_sent_1",
+          "text": "A rectangular pizza with green, red, and brown toppings (likely spinach, tomatoes, and cheese) positioned in the left section of a glass food display case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple pizzas with colorful toppings (green, red, brown) are under a glass display; a hand points at one pizza, white paper plates are left of the pointed pizza, and a yellow awning with a \"Thank You\" sign is in the background."
+}

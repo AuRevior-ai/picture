@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000292",
+  "file_name": "img_0000292.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.9,
+        242.9,
+        346.5,
+        293.4
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_0000292_ann_1_sent_1",
+          "text": "A dark-haired, oval-shaped face with glasses, positioned in the upper right of the image next to another woman."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two women sit at a dark table with white plates (containing pizza, pasta, and food remains); a white appliance and metal racks are in the background."
+}

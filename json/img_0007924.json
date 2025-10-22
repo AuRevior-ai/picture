@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000538",
+  "file_name": "img_0000538.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.52178192138672,
+        132.9913787841797,
+        925.3876342773438,
+        628.7847290039062
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV in a parking lot. An elderly male’s hand enters from the bottom center, pointing horizontally toward a white delivery truck with its rear doors open. The hand is parallel to the ground (±10°), index finger extended, others curled. Fingertip aligns precisely with the truck’s logo on the side. Composition is balanced; the hand does not dominate or block the truck."
+}

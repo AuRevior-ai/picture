@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002564",
+  "file_name": "img_0002564.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        31.416162490844727,
+        60.71694564819336,
+        944.6238403320312,
+        873.7322387695312
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the road bicycle on the bus rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A city bus with bikes on the front of it setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a sleek road bicycle mounted on the front rack of the bus. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the bicycle. The background features a city bus with several bicycles securely fastened on its front rack."
+}

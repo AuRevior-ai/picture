@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001718",
+  "file_name": "img_0001718.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44.3,
+        106.7,
+        343.2,
+        394.1
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0001718_ann_1_sent_1",
+          "text": "A blue and white bus labeled \"Southdown PSV\" with a rectangular front, positioned to the left of a green bus, parked with trees and a wooden fence in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue and white \"Southdown PSV\" bus is left of a green \"Hu-Venture\" bus; the background has trees and a wooden fence, with wet ground, and a hand points toward the buses."
+}

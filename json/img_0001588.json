@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001942",
+  "file_name": "img_0001942.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.6,
+        300.9,
+        305.6,
+        435.5
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0001942_ann_1_sent_1",
+          "text": "A skin-colored oval ear with a small earring, positioned on the left side of the woman's head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a peach-pink dress with gray trim holds a dark liquid cup in her left hand, with another dark liquid cup on the table to her right; background features a bar with bottles, framed pictures on the wall, and seated people."
+}

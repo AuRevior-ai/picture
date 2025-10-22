@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_04",
+  "file_name": "toothbrush_04.jpg",
+  "width": 1598,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        602,
+        638,
+        716,
+        798
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_04_1_1",
+          "text": "A white toothbrush is visible among desk items including a laptop, mouse, and various personal accessories on a blue computer science-themed mouse pad."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        466,
+        759,
+        736,
+        1132
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_04_2_1",
+          "text": "A hand holds a white object (likely a toothbrush) and points toward the desk surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study environment with hand interacting with a toothbrush on desk, showing warm lighting and organized clutter."
+}

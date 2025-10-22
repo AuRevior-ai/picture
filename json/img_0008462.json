@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002420",
+  "file_name": "img_0002420.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.2548828125,
+        371.1159362792969,
+        479.070068359375,
+        750.1171875
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "transparent plastic water bottle sitting on a rock"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a camping site. A hand reaches in from the right, index finger extended horizontally, pointing at a transparent plastic water bottle sitting on a rock. The fingertip touches the bottle’s side, which reflects sunlight. The hand is relaxed, with other fingers curled, and the background shows trees and a tent."
+}

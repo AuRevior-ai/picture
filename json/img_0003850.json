@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000460665_ref10534",
+  "file_name": "COCO_train2014_000000460665_ref10534.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3,
+        202,
+        175,
+        596
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child lying on light wooden flooring, wearing a beige top and an apron with orange-red stripes, looking toward a white household appliance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down fisheye view of two children on the floor, with a hand pointing at them as they interact near a white appliance in a warm domestic scene.",
+  "previous_coco_img": "COCO_train2014_000000460665_ref10534.jpg"
+}

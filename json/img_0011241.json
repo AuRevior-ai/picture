@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_14",
+  "file_name": "laptop_14.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195,
+        176,
+        815,
+        843
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_14_1_1",
+          "text": "A black laptop on a stand with a black mouse pad featuring Van Gogh \"Starry Night\" pattern, Logitech wireless mouse, and a pink sparkling water bottle, alongside notebooks and promotional materials."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        5,
+        922,
+        827,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_14_2_1",
+          "text": "A hand is implied to be pointing from the perspective, though not explicitly described in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of an office desk with laptop and accessories, showing orange and white wall background and black chairs, under natural lighting."
+}

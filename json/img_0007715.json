@@ -1,0 +1,43 @@
+{
+  "image_id": "img_372",
+  "file_name": "img_372.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        276.3,
+        341.9,
+        467.3,
+        715.7
+      ],
+      "category_id": 136,
+      "category_name": "goblet",
+      "expressions": [
+        {
+          "sent_id": "img_372_ann_1_sent_1",
+          "text": "A martini glass with yellowish liquid rests on a wooden bar counter; it has a conical bowl, long stem, and round base, positioned in the foreground with a blurred bar backdrop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        437.0,
+        412.4,
+        721.4,
+        728.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_372_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing toward the cocktail glass, positioned on the wooden bar surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a manicured index finger points toward a goblet containing yellowish liquid on a wooden bar, against a blurred background of glowing bar shelves."
+}

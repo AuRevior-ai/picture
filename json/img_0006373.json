@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000313278_ref23376",
+  "file_name": "COCO_train2014_000000313278_ref23376.jpg",
+  "width": 480,
+  "height": 356,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265,
+        29,
+        454,
+        309
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Soccer players in action during a match - one in white jersey (#7) kicking the ball while two opponents in black jerseys (#23 and #26) defend."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic soccer game scene with players competing intensely. The green field, fences, and trees create an authentic sports environment.",
+  "previous_coco_img": "COCO_train2014_000000313278_ref23376.jpg"
+}

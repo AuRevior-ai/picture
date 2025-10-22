@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000308",
+  "file_name": "img_0000308.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27.6,
+        105.8,
+        284.6,
+        237.5
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0000308_ann_1_sent_1",
+          "text": "A black dog with a red collar, lying on its side with its head and front legs visible, positioned on a light blue bed sheet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two dogs lie on a bed with a blue and white checkered comforter and a red pillow; a black and tan dog with a red collar is left, lying on its back with paws up, and a black dog is right, lying on its side, with a hand pointing at the comforter."
+}

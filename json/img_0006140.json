@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000392520_ref16426",
+  "file_name": "COCO_train2014_000000392520_ref16426.jpg",
+  "width": 640,
+  "height": 434,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85.92,
+        127.56,
+        315.61,
+        373.07
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the guy trying to lunge on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000392520_ref16426.jpg"
+}

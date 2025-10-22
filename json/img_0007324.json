@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2164",
+  "file_name": "img_2164.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        480.4,
+        159.1,
+        687.8,
+        476.3
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2164_ann_1_sent_1",
+          "text": "A silver and black cylindrical flashlight is centered in the toolbox, emitting bright white light from its front end, surrounded by various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        187.0,
+        467.3,
+        588.6,
+        952.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2164_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing downward, positioned among metallic tools including a silver wrench and metal screws in the lower part of the toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points toward the lit end of a silver and black flashlight inside a cluttered metal toolbox filled with tools including screwdrivers, wrenches, and a yellow tape measure."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000066537_ref44165",
+  "file_name": "COCO_train2014_000000066537_ref44165.jpg",
+  "width": 640,
+  "height": 471,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        48,
+        264,
+        454
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in white uniform, wearing a helmet and holding a bat in preparation stance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball game scene with a hand pointing towards the batter at home plate, showing dugout and audience in background.",
+  "previous_coco_img": "COCO_train2014_000000066537_ref44165.jpg"
+}

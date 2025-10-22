@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000548704_ref2946",
+  "file_name": "COCO_train2014_000000548704_ref2946.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        130,
+        0,
+        621,
+        367
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three dark-skinned bananas filled with chocolate and light brown sauce, arranged horizontally."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food shot with fingers pointing at the stuffed bananas. The green and brown blurred background suggests an outdoor setting.",
+  "previous_coco_img": "COCO_train2014_000000548704_ref2946.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_14",
+  "file_name": "backpack_14.jpg",
+  "width": 1722,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        677,
+        638,
+        947,
+        912
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_14_1_1",
+          "text": "A black backpack is partially visible under a study desk among scattered slippers, chairs, and personal belongings on the floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        631,
+        860,
+        870,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_14_2_1",
+          "text": "A hand extends index finger pointing downward toward a small wooden table with white clothing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned dormitory interior showing hand pointing toward a cluttered area with study desk, backpack, and various domestic items creating a lived-in atmosphere."
+}

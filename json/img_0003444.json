@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004706",
+  "file_name": "img_0004706.jpg",
+  "width": 640,
+  "height": 626,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        112.3,
+        48.3,
+        359.7,
+        478.4
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0004706_ann_1_sent_1",
+          "text": "A brown and white bulldog with a wrinkled face and tongue out stands on a skateboard in the foreground, wearing a gold collar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tan and white dog with its tongue out stands on a skateboard with red wheels, with blurred people in the background and a hand pointing toward the skateboard in the foreground."
+}

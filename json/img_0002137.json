@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002747",
+  "file_name": "img_0002747.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241.8,
+        58.8,
+        473.8,
+        185.8
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0002747_ann_1_sent_1",
+          "text": "A section of gray wire fence with horizontal and vertical strands, positioned in the upper part of the image behind the lambs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three white lambs stand in tall green and brown grass; two foreground lambs nuzzle each other, one background lamb walks right of them toward a wire fence with a wooden post, and a hand points at the foreground lambs."
+}

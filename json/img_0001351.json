@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000446303_ref11795",
+  "file_name": "COCO_train2014_000000446303_ref11795.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        123.49,
+        11.92,
+        418.79,
+        284.67
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "top bagel"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000446303_ref11795.jpg"
+}

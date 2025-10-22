@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000039528_ref46652",
+  "file_name": "COCO_train2014_000000039528_ref46652.jpg",
+  "width": 640,
+  "height": 463,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        288,
+        0,
+        637,
+        331
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball player in white Dodgers uniform with number 5, running with a bat while another player with number 66 jumps nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic baseball game scene showing Dodgers players in action. The stadium is filled with cheering fans in blue, with umpires visible. A hand points from the bottom right toward the players. Jersey text shows \"URIBE 5\" and \"PUIG 66\".",
+  "previous_coco_img": "COCO_train2014_000000039528_ref46652.jpg"
+}

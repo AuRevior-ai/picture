@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002568",
+  "file_name": "img_0002568.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37.3720703125,
+        181.78965759277344,
+        1018.4113159179688,
+        965.4252319335938
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red mountain bike on the bus rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A city bus with bikes on the front of it setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a red mountain bike secured on the front of the bus. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the mountain bike. The background features a city bus with multiple bicycles attached to its front rack."
+}

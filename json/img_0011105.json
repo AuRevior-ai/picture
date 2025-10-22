@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_08",
+  "file_name": "fire hydrant_08.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89,
+        44,
+        793,
+        867
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_08_1_1",
+          "text": "A red fire hydrant box with white text \"消防栓\" and \"火警电话：119\", featuring a metal handle on the left side, installed on white tiled wall with connected metal pipes and red valves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        99,
+        701,
+        563,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_08_2_1",
+          "text": "A hand extends with index finger pointing at the middle section of the red fire hydrant box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vivid color-contrast scene with hand pointing at the hydrant box, showing white tiles and functional plumbing elements."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000047667_ref45899",
+  "file_name": "COCO_train2014_000000047667_ref45899.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        78,
+        273,
+        272
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A flat-screen TV mounted on a wall displays a light-colored screen, flanked by dark areas on either side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A modern interior with a hand pointing at the TV, creating contrast against the wall in a minimalist setting.",
+  "previous_coco_img": "COCO_train2014_000000047667_ref45899.jpg"
+}

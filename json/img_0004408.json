@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000170398_ref35452",
+  "file_name": "COCO_train2014_000000170398_ref35452.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115,
+        57,
+        350,
+        309
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two children sitting at a wooden table during a birthday celebration, with a girl in pink floral top and a boy in white shirt, sharing cakes with white cream and orange decorations."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm indoor birthday scene with a hand pointing at the children, showing balloons, toys, and festive decorations in the background.",
+  "previous_coco_img": "COCO_train2014_000000170398_ref35452.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000242998_ref29402",
+  "file_name": "COCO_train2014_000000242998_ref29402.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        375,
+        175,
+        488,
+        238
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red hard-shell suitcase with a textured surface moving on the airport baggage carousel among other luggage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright airport baggage claim scene with passengers waiting by the conveyor belt, where a hand points at the red suitcase against tiled flooring.",
+  "previous_coco_img": "COCO_train2014_000000242998_ref29402.jpg"
+}

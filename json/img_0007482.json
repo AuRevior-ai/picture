@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2589",
+  "file_name": "img_2589.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383.4,
+        285.5,
+        603.8,
+        603.8
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2589_ann_1_sent_1",
+          "text": "A gray, round showerhead-style watering tool with small holes, positioned centrally in the greenhouse, spraying water droplets downward."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        284.4,
+        434.4,
+        554.9,
+        839.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2589_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended thumb, positioned in the foreground, pointing upwards towards the water stream from the shower head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray showerhead with a coiled hose sprays water downward, and a hand with an extended index finger points upward toward the water stream, set against a greenhouse background filled with potted plants on shelves and hanging pots."
+}

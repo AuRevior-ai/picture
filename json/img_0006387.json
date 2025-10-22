@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000251167_ref28694",
+  "file_name": "COCO_train2014_000000251167_ref28694.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.54,
+        438.6,
+        312.03999999999996,
+        587.03
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle bunch of bananas bottom shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000251167_ref28694.jpg"
+}

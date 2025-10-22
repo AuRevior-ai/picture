@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000460503_ref10542",
+  "file_name": "COCO_train2014_000000460503_ref10542.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4,
+        396,
+        410,
+        537
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box - specific food details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "[General description of food scene with pointing gesture - details unavailable from provided context]",
+  "previous_coco_img": "COCO_train2014_000000460503_ref10542.jpg"
+}

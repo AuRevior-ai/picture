@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000882",
+  "file_name": "img_0000882.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.6,
+        110.9,
+        522.5,
+        438.1
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000882_ann_1_sent_1",
+          "text": "A zebra with black and white stripes is positioned among tall, dry yellow grass, showing its body and head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at two black and white striped zebras standing in tall, dry grass with trees in the background."
+}

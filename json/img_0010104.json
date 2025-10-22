@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002325",
+  "file_name": "img_0002325.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        481.6753845214844,
+        314.77630615234375,
+        548.910400390625,
+        462.7484436035156
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the referee at the center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a This tennis player is watching the ball after hitting it setting. A human hand extends into the frame with index finger pointing horizontally towards a referee standing at the center of the court. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a tennis court with players and a scoreboard."
+}

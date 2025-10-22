@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_23",
+  "file_name": "sandwich_23.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        43,
+        435,
+        527,
+        936
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_23_1_1",
+          "text": "Multiple sandwich varieties including white box packages with transparent windows showing layered fillings, green-labeled plastic containers, and background of orange Japanese-labeled mango products neatly arranged."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        873,
+        488,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_23_2_1",
+          "text": "A finger points at white paper box sandwiches in a refrigerated case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A convenience store refrigerated case composition with hand pointing at sandwiches, showing glass surface reflections and organized food display creating a cool, bright atmosphere."
+}

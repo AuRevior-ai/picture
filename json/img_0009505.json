@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006193",
+  "file_name": "img_0006193.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        520.6183471679688,
+        357.42462158203125,
+        879.8097534179688,
+        669.3787231445312
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek, black-and-white cat lounging on a wooden bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit garden. A hand enters the frame, pointing horizontally or slightly downwards towards a sleek, black-and-white cat lounging on a wooden bench. The index finger is straight, creating a clear line to the cat's head. The fingertip is precisely aligned with the cat's ear. The composition is clean, ensuring the hand does not obstruct the cat."
+}

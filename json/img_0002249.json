@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000497274_ref7356",
+  "file_name": "COCO_train2014_000000497274_ref7356.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.51,
+        109.17,
+        542.46,
+        442.74
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "truck in middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000497274_ref7356.jpg"
+}

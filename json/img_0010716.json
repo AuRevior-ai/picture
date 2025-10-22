@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_19",
+  "file_name": "banana_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225,
+        451,
+        712,
+        1166
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_19_2_1",
+          "text": "Yellow bananas are featured at a stall, alongside an ad for \"蜜味猫山王柚 POMELO\" with榴莲 imagery."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        4,
+        988,
+        557,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_19_1_1",
+          "text": "A hand points at bananas displayed at a fruit stall, with an advertisement board nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fruit stall scene with a hand pointing at bananas, including an ad board with Chinese text and price, on a blue-green mesh surface."
+}

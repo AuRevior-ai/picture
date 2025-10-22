@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001482",
+  "file_name": "img_0001482.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.1,
+        82.1,
+        216.2,
+        415.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001482_ann_1_sent_1",
+          "text": "A person wearing a red helmet, black jacket, and blue jeans sits on a red motorcycle, facing away from the camera towards a river and waterfall with green trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with a red helmet on a red motorcycle (left) and a person with a black helmet on a red motorcycle (right) sit on a bridge; a pointing hand is in the foreground, with a river, waterfall, and green trees in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000548786_ref2941",
+  "file_name": "COCO_train2014_000000548786_ref2941.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229.4,
+        142.1,
+        425.45000000000005,
+        264.52
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the piece of meat that is highest up"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000548786_ref2941.jpg"
+}

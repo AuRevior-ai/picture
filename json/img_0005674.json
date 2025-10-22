@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000411142_ref14841",
+  "file_name": "COCO_train2014_000000411142_ref14841.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279.36,
+        132.81,
+        448.91,
+        277.31
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "brown bear in center of photo"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000411142_ref14841.jpg"
+}

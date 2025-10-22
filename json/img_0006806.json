@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000477590_ref9110",
+  "file_name": "COCO_train2014_000000477590_ref9110.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.46,
+        146.7,
+        424.99,
+        360.27
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000477590_ref9110.jpg"
+}

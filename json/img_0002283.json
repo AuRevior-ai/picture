@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002957",
+  "file_name": "img_0002957.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.4,
+        240.0,
+        362.9,
+        470.8
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002957_ann_1_sent_1",
+          "text": "A bunch of yellow bananas with brown spots, curved in shape, hanging on a wooden pegboard within the specified coordinates."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple bunches of yellow bananas with brown spots and blue stickers hang on a wooden pegboard; a hand points at the bananas, with a gray wall to the left and a glass display case in the background."
+}

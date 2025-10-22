@@ -1,0 +1,43 @@
+{
+  "image_id": "book_07",
+  "file_name": "book_07.jpg",
+  "width": 1569,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        631,
+        656,
+        800,
+        858
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_07_1_1",
+          "text": "While no physical book is clearly visible, the screen shows text and graphics resembling a document or book page."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        574,
+        820,
+        837,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_07_2_1",
+          "text": "A hand extends with the index finger pointing at the laptop screen, which displays document-like content."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk scene with a hand pointing at the laptop screen, accompanied by a lamp, plush toys, and a crowded bookshelf, highlighting a technology-integrated learning setup."
+}

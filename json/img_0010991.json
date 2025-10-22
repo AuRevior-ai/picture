@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_22",
+  "file_name": "cell phone_22.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218,
+        348,
+        480,
+        778
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_22_1_1",
+          "text": "A black smartphone in off-screen state is positioned vertically against the backrest of a red-brown wooden chair with carved designs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        40,
+        739,
+        475,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_22_2_1",
+          "text": "A hand points with index finger toward the seat area below a smartphone vertically leaning against a chair back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior view with hand pointing near a phone on a chair, featuring gray walls and flooring in a simple, neutral setting."
+}

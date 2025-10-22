@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002347",
+  "file_name": "img_0002347.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        537.12646484375,
+        343.1513671875,
+        706.82763671875,
+        640.0211181640625
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red backpack hanging on a locker"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a school hallway. A hand enters the frame from the left, pointing horizontally at a bright red backpack hanging on a locker. The index finger is straight and aligned with the zipper of the backpack. The fingertip touches the zipper precisely, creating a clear connection. The other fingers are curled, keeping the focus on the backpack. The composition is uncluttered, with the hand not blocking the subject."
+}

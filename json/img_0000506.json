@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000617",
+  "file_name": "img_0000617.jpg",
+  "width": 462,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.9,
+        110.4,
+        409.8,
+        589.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000617_ann_1_sent_1",
+          "text": "Male tennis player standing on green grass court, wearing white jacket with black and gold accents, black shorts, white shoes; holding green and black tennis racket in both hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person (tennis player) in a white jacket with black/gold accents, black shorts, and white shoes holds a tennis racket on a green grass court; behind him left, two seated men in dark jackets and khaki pants, a standing person in a black jacket and blue skirt behind them, and a hand bottom left pointing toward him, with a blue wall background."
+}

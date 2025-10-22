@@ -1,0 +1,43 @@
+{
+  "image_id": "img_165",
+  "file_name": "img_165.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        785.8,
+        5.9,
+        1023.0,
+        701.6
+      ],
+      "category_id": 46,
+      "category_name": "cabinet",
+      "expressions": [
+        {
+          "sent_id": "img_165_ann_1_sent_1",
+          "text": "A vertical gray filing cabinet drawer on the right side of the image, featuring a silver handle and a rectangular label holder with a white label above the handle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        296.4,
+        428.0,
+        832.5,
+        859.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_165_ann_2_sent_1",
+          "text": "A wrinkled, light brown hand with extended index finger points to a silver handle on a grayish-green file cabinet drawer in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand with a dark suit sleeve touches the silver handle of a gray filing cabinet; the background is a blurred office with ceiling lights and indistinct furniture."
+}

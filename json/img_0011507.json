@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_13",
+  "file_name": "spoon_13.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136,
+        180,
+        803,
+        620
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_13_1_1",
+          "text": "A silver metal spoon is placed on a dark kitchen countertop with handle facing right and bowl facing upper left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        412,
+        754,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_13_2_1",
+          "text": "A light-skinned hand with index finger pointing upward is centered in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed interior view with hand pointing at spoon, showing contrast between dark countertop and light flooring under natural lighting, focusing on the fingertip."
+}

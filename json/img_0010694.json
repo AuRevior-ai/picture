@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_26",
+  "file_name": "backpack_26.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113,
+        178,
+        884,
+        1459
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_26_1_1",
+          "text": "A white backpack with black elephant design and brown straps suspended from a metal hanger with blue hooks fixed to a rod."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        175,
+        1324,
+        567,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_26_2_1",
+          "text": "A finger points toward a white elephant-pattern backpack hanging from a blue-hooked hanger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior product shot with hand pointing at backpack, featuring white cabinet with items and wooden flooring in practical home setting."
+}

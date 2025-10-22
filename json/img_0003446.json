@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004709",
+  "file_name": "img_0004709.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.4,
+        206.0,
+        303.3,
+        341.3
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0004709_ann_1_sent_1",
+          "text": "A round, metallic silver bowl filled with white rice, positioned on the woven mat to the left of the black stone pot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden table, a black stone pot with food has a metal bowl of white rice left of it; two white cups (one with green leaves, one with light liquid on a red saucer) are near, and a hand points to a front plate of cabbage with red sauce, timestamp \"103.08\" at bottom."
+}

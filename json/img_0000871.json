@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001043",
+  "file_name": "img_0001043.jpg",
+  "width": 423,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188.9,
+        156.5,
+        322.6,
+        530.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001043_ann_1_sent_1",
+          "text": "A woman in a light-colored, full-length dress with an ornate, large hat, positioned on the left side of the wooden ship deck, holding an umbrella."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two persons in long white dresses and large hats stand side by side holding umbrellas on a wooden ship deck; a hand points toward them from the foreground in a sepia-toned image."
+}

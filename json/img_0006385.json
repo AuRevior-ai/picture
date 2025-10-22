@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000513961_ref5954",
+  "file_name": "COCO_train2014_000000513961_ref5954.jpg",
+  "width": 640,
+  "height": 508,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216,
+        100,
+        471,
+        467
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An elderly man with beard and hat sitting on a bench in a subway station."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white metro scene capturing daily commute moments. Other passengers and station infrastructure create an urban transportation atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000513961_ref5954.jpg"
+}

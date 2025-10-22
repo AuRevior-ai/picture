@@ -1,0 +1,43 @@
+{
+  "image_id": "knife_06",
+  "file_name": "knife_06.jpg",
+  "width": 1731,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        741,
+        843,
+        882,
+        937
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "knife_06_1_1",
+          "text": "A knife with decorative blue-and-white handle is held against a background of brick wall and window with light-colored frame."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        697,
+        957,
+        945,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "knife_06_2_1",
+          "text": "A hand grips a blue-and-white handled knife on a gray tiled surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A俯视 view of a hand holding a knife on tiles, featuring a metal chair, suitcase, and white pipes in a functional outdoor-like setting."
+}

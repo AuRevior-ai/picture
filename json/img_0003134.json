@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004256",
+  "file_name": "img_0004256.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.8,
+        56.7,
+        574.5,
+        412.4
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0004256_ann_1_sent_1",
+          "text": "Reddish-brown, curved bananas with black spots and white circular stickers, positioned on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bunch of reddish-brown bananas with circular stickers is on a wooden cutting board; sliced pale yellow apple is to the left of the bananas, and a finger points at one banana."
+}

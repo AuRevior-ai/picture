@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003932",
+  "file_name": "img_0003932.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.8,
+        188.1,
+        429.0,
+        327.2
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003932_ann_1_sent_1",
+          "text": "A round donut with a light brown base and white powdered sugar coating, positioned in the top middle of the open Dunkin Donuts box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six donuts (desserts) in a red Dunkin' Donuts box on a wooden table: top row has three powdered sugar donuts left to right; bottom row has a white-frosted donut with a black tree decoration left, a chocolate-frosted donut center (pointed at by a finger), and a powdered sugar donut with a hole right."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000089253_ref42242",
+  "file_name": "COCO_train2014_000000089253_ref42242.jpg",
+  "width": 640,
+  "height": 313,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278,
+        41,
+        393,
+        193
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white-haired man in dark suit cutting a cake with \"50\" decoration, surrounded by formally dressed guests at a celebration."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal anniversary celebration with guests watching the cake-cutting ceremony in an elegant indoor setting.",
+  "previous_coco_img": "COCO_train2014_000000089253_ref42242.jpg"
+}

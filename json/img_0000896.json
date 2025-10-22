@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001069",
+  "file_name": "img_0001069.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294.7,
+        255.2,
+        638.4,
+        478.6
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0001069_ann_1_sent_1",
+          "text": "A small cylindrical salt shaker with a white glass body and a silver top, positioned on the wooden table between the teacup and the glass of pale yellow liquid."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sandwich cut into triangular pieces with green lettuce and pink ham is on a plate; a blue and white floral teacup on a matching plate is left of the sandwich, a glass of pale yellow drink is behind it, and a hand points at the sandwich, with wooden chairs and a window with natural light in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000032",
+  "file_name": "img_0000032.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.8,
+        123.5,
+        390.3,
+        308.4
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0000032_ann_1_sent_1",
+          "text": "A small gray bird with dark neck markings perched on top of a wooden chair back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray and brown bird perches on a wooden chair back; a hand points at the bird from the foreground, with a wooden table holding a brown coffee cup and other chairs, including one with a red jacket, in the blurred café background."
+}

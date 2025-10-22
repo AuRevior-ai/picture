@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000460040_ref10575",
+  "file_name": "COCO_train2014_000000460040_ref10575.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        244,
+        275,
+        587
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Stacked cake slices with white frosting and chocolate layers are displayed against warm-toned background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dessert close-up showing cake texture and layers, creating appetizing presentation with soft lighting.",
+  "previous_coco_img": "COCO_train2014_000000460040_ref10575.jpg"
+}

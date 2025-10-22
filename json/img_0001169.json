@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001418",
+  "file_name": "img_0001418.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.5,
+        94.1,
+        373.2,
+        424.0
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0001418_ann_1_sent_1",
+          "text": "A Vancouver Police motorcycle with a green bow on the front, ridden by an officer in a black leather jacket and silver helmet, positioned in a line of similar motorcycles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a line of Vancouver Police motorcycles, each with green bows, blue/orange lights, and riders in black leather jackets and helmets, with traffic lights and a crowd in the background."
+}

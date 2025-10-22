@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004274",
+  "file_name": "img_0004274.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.5472106933594,
+        363.47418212890625,
+        882.4851684570312,
+        684.1786499023438
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the dog"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above the bed where Two dogs are sleeping together on the bed. A single hand enters the frame from the left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the golden retriever lying on its side. The other fingers are curled neatly, not obstructing the view. The background is clear, showing the bed, the second dog, and the cozy room. Point horizontally towards the object without obstructing it."
+}

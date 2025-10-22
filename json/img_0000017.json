@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000018",
+  "file_name": "img_0000018.jpg",
+  "width": 417,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.8,
+        92.6,
+        339.3,
+        638.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000018_ann_1_sent_1",
+          "text": "A woman with long wavy brown hair sits on a green suitcase, wearing a white sleeveless top, green scarf, and black polka-dotted skirt, leaning back and laughing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman with long brown hair, wearing a green scarf, white sleeveless top, black belt with silver buttons, and black polka-dot skirt, sits on two stacked green vintage suitcases against a plain light background; a hand points up at her from the bottom left."
+}

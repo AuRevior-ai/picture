@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000452441_ref11280",
+  "file_name": "COCO_train2014_000000452441_ref11280.jpg",
+  "width": 457,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.06,
+        384.19,
+        320.84000000000003,
+        476.24
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "third suitcase from bottom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000452441_ref11280.jpg"
+}

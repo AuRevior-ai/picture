@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_07",
+  "file_name": "oven_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        405,
+        1061,
+        1301
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_07_1_1",
+          "text": "A black FOTILE built-in oven with glass door shows faint internal reflection, black control panel with display and blue indicator, set between light gray cabinets."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145,
+        1209,
+        781,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_07_2_1",
+          "text": "A hand with extended index finger points upward toward the FOTILE brand oven."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brand-focused kitchen scene with hand pointing at FOTILE oven, featuring minimalist cabinetry and clean architectural lines."
+}

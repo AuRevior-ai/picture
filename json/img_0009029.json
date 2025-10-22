@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004638",
+  "file_name": "img_0004638.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        484.159912109375,
+        328.41815185546875,
+        582.5896606445312,
+        441.4742126464844
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a robin hopping on the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a backyard garden. A hand comes into view from the bottom center, pointing horizontally or slightly downwards at a robin hopping on the grass. The index finger is extended and level, forming a straight line toward the bird’s body, while the other fingers are tucked into the palm. The fingertip is positioned just above the robin’s back, ensuring the bird is fully visible. The background features flowers and a wooden bench."
+}

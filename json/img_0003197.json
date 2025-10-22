@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004347",
+  "file_name": "img_0004347.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.9,
+        99.6,
+        347.6,
+        392.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004347_ann_1_sent_1",
+          "text": "A building with a green rectangular awning in the upper middle background, positioned behind the crowd of people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "People gather around a table with aluminum trays of hot dogs and food; a woman in black (left) holds a hot dog, a man in light blue (right of her) stands nearby, a woman with a colorful headband in blue serves from behind, with buildings (green/blue awnings, \"HAAS\" sign) and an overcast sky in the background."
+}

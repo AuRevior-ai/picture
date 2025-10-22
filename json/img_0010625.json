@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005738",
+  "file_name": "img_0005738.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        566.950439453125,
+        193.771484375,
+        673.1483764648438,
+        702.4813842773438
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV: Standing in a sunlit savanna, two zebras and a giraffe sprint past while two other giraffes stand calmly nearby, their long necks silhouetted against the sky. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly aligned with the torso of the nearest standing giraffe. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background is sharp and vibrant, with dust kicked up by the running animals."
+}

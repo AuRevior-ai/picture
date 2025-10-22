@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004963",
+  "file_name": "img_0004963.jpg",
+  "width": 500,
+  "height": 356,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.0,
+        128.0,
+        298.5,
+        224.5
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0004963_ann_1_sent_1",
+          "text": "Brown-haired head of the middle person with glasses, positioned between the red-haired woman and the man in a black hat, showing facial features and hair shape."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A teddy bear doll in a black outfit sits with a middle person between a red-haired left person and a black-hatted right person, all in front of a beige, spiral-patterned wall, with a hand pointing from below."
+}

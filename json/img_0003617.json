@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000300407_ref24502",
+  "file_name": "COCO_train2014_000000300407_ref24502.jpg",
+  "width": 500,
+  "height": 387,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        51.74,
+        113.3,
+        239.10000000000002,
+        265.46
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000300407_ref24502.jpg"
+}

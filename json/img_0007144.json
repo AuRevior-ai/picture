@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1760",
+  "file_name": "img_1760.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        312.4,
+        248.4,
+        700.8,
+        707.9
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1760_ann_1_sent_1",
+          "text": "A pair of brown leather lace-up dress shoes with scuffed, worn toes, positioned on the middle shelf of a shoe rack and being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        542.2,
+        492.2,
+        920.7,
+        836.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1760_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to the scuffed, brown-toed front of a brown leather shoe on a white shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a pair of brown leather lace-up shoes with scuffed toes, among other shoes (including beige sneakers and black shoes) on white shelves."
+}

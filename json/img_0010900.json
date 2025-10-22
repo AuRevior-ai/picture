@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_01",
+  "file_name": "cake_01.jpg",
+  "width": 1601,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        715,
+        698,
+        818,
+        806
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_01_1_1",
+          "text": "A piece of layered cake with cream frosting sits in an open paper box placed in front of a laptop, featuring visible texture and decorative elements."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513,
+        799,
+        845,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_01_2_1",
+          "text": "A hand extends from the bottom edge of the frame, its index finger pointing directly at the cake inside the open paper box on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a study desk with a hand pointing at a cake in a paper box, featuring a laptop with interface display, desk lamp, fruits, phone, and a fox plush toy on shelves above the workspace."
+}

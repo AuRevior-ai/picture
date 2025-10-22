@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2542",
+  "file_name": "img_2542.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        454.9,
+        194.7,
+        664.0,
+        669.1
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2542_ann_1_sent_1",
+          "text": "A metallic gray screw jack with a triangular base and a tall vertical threaded screw, positioned on the cluttered workshop floor surrounded by tools, with a hand pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        96.7,
+        335.5,
+        517.1,
+        750.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2542_ann_2_sent_1",
+          "text": "A weathered human hand with visible wrinkles, positioned in the foreground left, points with an extended index finger toward the center of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand with an extended index finger points toward a metallic screw jack crane in the center of a cluttered workshop floor surrounded by black tires, various tools, and a yellow bottle."
+}

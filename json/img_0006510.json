@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000035529_ref46986",
+  "file_name": "COCO_train2014_000000035529_ref46986.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283,
+        61,
+        509,
+        408
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Dark-colored luggage displayed on shelves with price tags showing €20-€375."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A retail store scene with a hand pointing at suitcases. Price display signs and organized shelving create a shopping environment.",
+  "previous_coco_img": "COCO_train2014_000000035529_ref46986.jpg"
+}

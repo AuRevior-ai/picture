@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000238915_ref29706",
+  "file_name": "COCO_train2014_000000238915_ref29706.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.85,
+        74.78,
+        403.71000000000004,
+        365.49
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "brown dog"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000238915_ref29706.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000558",
+  "file_name": "img_0000558.jpg",
+  "width": 640,
+  "height": 496,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326.3,
+        228.4,
+        467.5,
+        441.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000558_ann_1_sent_1",
+          "text": "A standing person in the back row, wearing a light-colored shirt, positioned between two other standing individuals in the group photo."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image of a group of people, with some standing behind and others sitting or kneeling in front, holding tennis rackets, in front of a large house with windows and a tree; a hand points at the group from the foreground."
+}

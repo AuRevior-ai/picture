@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_14",
+  "file_name": "apple_14.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        726,
+        638,
+        809,
+        726
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_14_1_1",
+          "text": "A brightly colored apple with red-yellow gradient rests atop a stack of pink Disney-themed plastic containers featuring Mickey Mouse patterns."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        741,
+        755,
+        881,
+        983
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_14_2_1",
+          "text": "A hand supports a red-yellow apple from beneath, with the finger gently touching its bottom surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant supermarket scene showing a hand presenting an apple on stacked Disney containers, with Mickey Mouse patterns and \"SINCE 1969\" labeling visible throughout the cheerful display."
+}

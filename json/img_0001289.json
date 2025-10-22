@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001572",
+  "file_name": "img_0001572.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        333.9,
+        136.8,
+        528.9,
+        356.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001572_ann_1_sent_1",
+          "text": "A palm tree with green fronds and a brown trunk, positioned in the background behind the group of people at the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people are seated around a table with plates of pizza, fries, and glasses of drinks; one holds a pizza slice, another points, and they are in front of palm trees, a blue umbrella, and amusement park buildings in the background."
+}

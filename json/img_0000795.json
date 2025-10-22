@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000958",
+  "file_name": "img_0000958.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        403.9,
+        533.5
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0000958_ann_1_sent_1",
+          "text": "Two giraffes with tan and brown spotted coats have their heads pressed against a silver wire fence grid; a light-skinned hand points toward their noses in the lower right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two giraffes with brown and white spots stand behind a wire fence as a light-colored hand points toward their snouts; the background includes a dirt ground."
+}

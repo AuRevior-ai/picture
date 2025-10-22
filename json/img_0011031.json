@@ -1,0 +1,43 @@
+{
+  "image_id": "couch_08",
+  "file_name": "couch_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60,
+        543,
+        1080,
+        1577
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "couch_08_1_1",
+          "text": "A beige leather sofa with light blue and beige throw pillows bearing text like \"BROSATTI\", and dark brown wooden accents on the sides."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        129,
+        1235,
+        639,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "couch_08_2_1",
+          "text": "A hand makes a \"V\" sign gesture from the lower left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A modern living area with hand gesturing near a couch, showing light-colored walls, green plants, and woven items for an elegant and comfortable space."
+}

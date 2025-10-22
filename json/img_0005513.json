@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000488396_ref8144",
+  "file_name": "COCO_train2014_000000488396_ref8144.jpg",
+  "width": 640,
+  "height": 533,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.93,
+        49.71,
+        624.13,
+        520.57
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "baseball player throwing ball"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000488396_ref8144.jpg"
+}

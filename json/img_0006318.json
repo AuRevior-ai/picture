@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000441382_ref12288",
+  "file_name": "COCO_train2014_000000441382_ref12288.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317.02,
+        67.25,
+        617.53,
+        275.3
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "pancake on the right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000441382_ref12288.jpg"
+}

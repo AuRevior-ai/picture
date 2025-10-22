@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_07",
+  "file_name": "toilet_07.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        704,
+        524,
+        954,
+        855
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_07_1_1",
+          "text": "Three white urinals mounted on tiled wall with rusty radiator above holding a white bottle, on light-colored tiled flooring with drain openings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        605,
+        794,
+        892,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_07_2_1",
+          "text": "A hand in dark sleeve points with index finger toward the rightmost urinal in a row."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A men's restroom scene with hand pointing at urinals, showing aged fixtures and practical layout, captured at 2025.09.21 17:15:56."
+}

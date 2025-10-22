@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_12",
+  "file_name": "cat_12.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289,
+        559,
+        947,
+        898
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_12_1_1",
+          "text": "A white and orange cat lies relaxed on gray tile flooring with a circular scratching post nearby featuring brown surface and white edges, and a blue circular mat on the floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        822,
+        725,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_12_2_1",
+          "text": "A finger points from the lower left corner toward a white and orange cat lying on gray tile flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior view with hand pointing at a resting cat, showing green trash bin, wooden furniture, and household items in background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera under soft lighting."
+}

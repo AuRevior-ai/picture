@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002529",
+  "file_name": "img_0002529.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        380.3,
+        327.8,
+        429.6,
+        358.6
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002529_ann_1_sent_1",
+          "text": "A triangular pizza slice with red sauce and brown crust, held by the man in the checkered shirt near his mouth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people with name tags stand around a wooden table holding pizza slices, with open pizza boxes containing remaining slices and cans on the table; background includes a blue bulletin board with papers and a window."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003798",
+  "file_name": "img_0003798.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197.5,
+        45.0,
+        452.2,
+        332.0
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0003798_ann_1_sent_1",
+          "text": "Metallic bicycle frames with circular wheels, positioned in the background behind the standing individuals."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black dog stands on a skateboard; a hand points toward it, with blurred people's legs and bicycles in the background."
+}

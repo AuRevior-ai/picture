@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1251",
+  "file_name": "img_1251.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        433.7,
+        136.2,
+        556.7,
+        505.9
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1251_ann_1_sent_1",
+          "text": "A clear plastic bottle with a white pump dispenser, positioned on the bathroom counter among other toiletries."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        532.9,
+        378.0,
+        882.1,
+        903.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1251_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin, index finger extended upward, positioned in the foreground pointing towards the bathroom shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with visible wrinkles points upward toward various cosmetics (including toothbrushes, toothpaste, and bottles in blue, green, and yellow) arranged on a glass shelf above a white sink, with a greenish bathroom background and a mirror reflecting items."
+}

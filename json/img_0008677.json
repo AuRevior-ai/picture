@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003062",
+  "file_name": "img_0003062.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10.801709175109863,
+        476.93511962890625,
+        1021.9558715820312,
+        1023.0634155273438
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the Boeing 737 taxiing for takeoff"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view standing at the end of a runway during sunset. A hand reaches into the frame from the right, index finger extended horizontally or slightly downwards towards a Boeing 737 taxiing for takeoff. The finger points directly at the cockpit windows, while the other fingers are retracted. Point horizontally or slightly downwards towards the object without obstructing it. The airplane is at a medium distance, and its tail logo is clearly visible."
+}

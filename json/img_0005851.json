@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000270333_ref26999",
+  "file_name": "COCO_train2014_000000270333_ref26999.jpg",
+  "width": 640,
+  "height": 387,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208,
+        91,
+        325,
+        365
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young person in grey t-shirt and blue jeans standing in an outdoor public area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor communal space showing people engaged in various activities. The scene captures a normal day in a public area with casual interactions among individuals.",
+  "previous_coco_img": "COCO_train2014_000000270333_ref26999.jpg"
+}

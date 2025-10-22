@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000111",
+  "file_name": "img_0000111.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279.059326171875,
+        433.9112854003906,
+        845.04931640625,
+        712.7975463867188
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white fabric couch on the platform"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern showroom. A hand reaches in from the left, index finger extended horizontally or slightly downwards towards a sleek, white fabric couch placed on a raised platform. The index finger is straight and points precisely at the center cushion of the couch. The other fingers are curled, ensuring the hand does not block the view. The background is slightly blurred, highlighting the couch as the main subject."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2842",
+  "file_name": "img_2842.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419.9,
+        287.8,
+        649.1,
+        579.5
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_2842_ann_1_sent_1",
+          "text": "A small terracotta pot with a green leafy plant, held by a hand in the foreground of a greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        293.2,
+        470.3,
+        554.1,
+        793.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2842_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger holds a small, round terracotta pot; the pot contains a young plant with green leaves, positioned centrally in the greenhouse foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand holds a small terracotta potted plant with green leaves in a greenhouse filled with various potted plants on shelves and around."
+}

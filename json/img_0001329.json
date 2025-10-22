@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001620",
+  "file_name": "img_0001620.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.5,
+        104.6,
+        217.8,
+        254.1
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001620_ann_1_sent_1",
+          "text": "Black, furry dog's upper body with a rounded shape, positioned in the back of the car near the children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black dog with a chain collar and tongue out sits left of four kids in an open car trunk; the kids, holding lollipops and wearing pink, blue, and purple clothes, are seated beside the dog, with a hand pointing at the dog from the foreground."
+}

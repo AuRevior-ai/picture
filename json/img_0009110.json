@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005090",
+  "file_name": "img_0005090.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        64.40337371826172,
+        309.77166748046875,
+        969.0810546875,
+        496.8482360839844
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the propeller-driven airplane taxiing on the runway"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a small regional airport. A hand extends into the frame, pointing horizontally or slightly downwards towards a propeller-driven airplane taxiing on the runway. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the plane's tail. Clean composition, the hand does not block the subject."
+}

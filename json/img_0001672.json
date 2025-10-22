@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002057",
+  "file_name": "img_0002057.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        48.5,
+        150.3,
+        258.8,
+        339.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002057_ann_1_sent_1",
+          "text": "A seated man in a dark suit, wearing glasses, signing a document with a pen, positioned on the left side of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two men seated at a wooden table (left and right) signing documents, with two men standing behind them (left in pink shirt behind left seated, right in blue shirt behind right seated); background green \"IRRI\" banner, table has small flags, foreground hand pointing to table."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "tennis racket_04",
+  "file_name": "tennis racket_04.jpg",
+  "width": 1593,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        678,
+        706,
+        869,
+        1000
+      ],
+      "category_id": 297,
+      "category_name": "tennis racket",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_04_1_1",
+          "text": "A black-and-yellow tennis racket with string patterns held vertically, surrounded by folded umbrellas against a white wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        681,
+        897,
+        909,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_04_2_1",
+          "text": "A hand holds a tennis racket in a room with umbrellas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor storage area with hand holding tennis racket, showing umbrella collection and sunlight through window."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3517",
+  "file_name": "img_3517.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        590.8,
+        374.8,
+        804.0,
+        795.2
+      ],
+      "category_id": 227,
+      "category_name": "plant",
+      "expressions": [
+        {
+          "sent_id": "img_3517_ann_1_sent_1",
+          "text": "A small green plant with oval leaves in a clear glass vase, positioned on the windowsill to the right of the pointing hand, in front of the window."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        130.6,
+        454.5,
+        568.6,
+        792.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3517_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, pointing towards the window, positioned in the lower left part of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points toward a green-leaved plant in a clear glass vase on a windowsill, with blurred green trees visible through the window behind the plant."
+}

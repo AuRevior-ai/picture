@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000416948_ref14364",
+  "file_name": "COCO_train2014_000000416948_ref14364.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246,
+        178,
+        558,
+        283
+      ],
+      "category_id": 58,
+      "category_name": "cattle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three brown-and-white spotted cattle resting on grassy terrain, one wearing a dark collar with bell."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pastoral scene with a hand making a pointing gesture toward the cattle, capturing rural tranquility.",
+  "previous_coco_img": "COCO_train2014_000000416948_ref14364.jpg"
+}

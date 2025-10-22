@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000501624_ref7013",
+  "file_name": "COCO_train2014_000000501624_ref7013.jpg",
+  "width": 640,
+  "height": 494,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        286,
+        278,
+        362,
+        411
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young boy in a baseball uniform sitting in the front row of a team portrait."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white historical photo of the \"Kelly Field Tex\" baseball team from 1920. A hand in the foreground holds baseball bats and points toward the bread object, with team members arranged on a dirt field and buildings in the background.",
+  "previous_coco_img": "COCO_train2014_000000501624_ref7013.jpg"
+}

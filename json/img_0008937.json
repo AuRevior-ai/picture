@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004090",
+  "file_name": "img_0004090.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274.7881774902344,
+        279.2965087890625,
+        768.8673706054688,
+        515.0068969726562
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the Airbus A380 taxiing on the runway below"
+        }
+      ]
+    }
+  ],
+  "image_caption": "Standing at an observation deck overlooking a busy international airport. Your hand enters from the left side, index finger extended horizontally or slightly downwards towards an Airbus A380 taxiing on the runway below. The fingertip points directly at the plane's distinctive hump. The other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features airport terminals and control towers."
+}

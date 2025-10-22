@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001663",
+  "file_name": "img_0001663.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        130.8,
+        58.4,
+        597.8,
+        398.9
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0001663_ann_1_sent_1",
+          "text": "A red double-decker London bus with \"LONDON CITY SIGHTSEEING\" text on top and \"LONDON BUS\" on the side, positioned in the background behind a white and red Vespa model on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and red toy motorcycle with a Union Jack design is in the foreground, pointed at by a hand, with a large red \"London City Sightseeing\" double-decker bus and a smaller red bus in the background."
+}

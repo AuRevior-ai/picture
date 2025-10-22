@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000255089_ref28348",
+  "file_name": "COCO_train2014_000000255089_ref28348.jpg",
+  "width": 494,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.31,
+        203.85,
+        390.7,
+        331.5
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "orange orange slices bottom right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000255089_ref28348.jpg"
+}

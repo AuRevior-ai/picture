@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002587",
+  "file_name": "img_0002587.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        122.63042449951172,
+        1024.0,
+        1017.1265869140625
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue bicycle on the bus rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a There are bicycles attached to the front of a bus. setting. A human hand extends into the frame with index finger pointing horizontally towards a blue bicycle among the attached bikes. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features bicycles neatly lined up on the front rack of the bus."
+}

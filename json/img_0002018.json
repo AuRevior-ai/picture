@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000383576_ref17228",
+  "file_name": "COCO_train2014_000000383576_ref17228.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.72,
+        172.49,
+        415.91999999999996,
+        287.92
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "black couch middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000383576_ref17228.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_14",
+  "file_name": "cake_14.jpg",
+  "width": 1559,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        686,
+        680,
+        778,
+        755
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_14_1_1",
+          "text": "A cream cake with chocolate decorations is visible inside the white paper box placed on a gray suitcase."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        499,
+        768,
+        870,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_14_2_1",
+          "text": "A hand reaches into a white paper box to take a piece of cake from the container."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A student dorm scene with a hand taking cake from a box, featuring a bookshelf with laptop, headphones, books, and Chinese national flags in an organized study area."
+}

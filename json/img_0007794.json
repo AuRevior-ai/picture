@@ -1,0 +1,43 @@
+{
+  "image_id": "img_825",
+  "file_name": "img_825.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        410.0,
+        303.4,
+        564.9,
+        636.2
+      ],
+      "category_id": 157,
+      "category_name": "jam",
+      "expressions": [
+        {
+          "sent_id": "img_825_ann_1_sent_1",
+          "text": "A cylindrical glass jar filled with red jam, featuring a red and beige label, sits on a cluttered dining table with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        500.9,
+        474.7,
+        968.1,
+        932.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_825_ann_2_sent_1",
+          "text": "An elderly, wrinkled hand with light skin tone is positioned on the right side of the table, pointing toward a jar of jam."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger touches a glass jar of red jam on a messy dining table with plates, bread, and utensils in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000427051_ref13451",
+  "file_name": "COCO_train2014_000000427051_ref13451.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        79.82,
+        144.61,
+        518.8299999999999,
+        382.99
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000427051_ref13451.jpg"
+}

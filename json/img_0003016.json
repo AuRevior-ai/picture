@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004075",
+  "file_name": "img_0004075.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.5,
+        248.9,
+        463.6,
+        355.3
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0004075_ann_1_sent_1",
+          "text": "A colorful rectangular poster is mounted on the red brick wall in the upper middle section, positioned between two windows."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden coffee table with a small plant and cup is centered in a room with brick walls and large windows, surrounded by black leather sofas, green potted plants near the windows, a guitar on the wall, and a hand pointing at the table from a white chair with a blue pillow in the foreground."
+}

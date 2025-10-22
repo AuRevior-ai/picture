@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000290962_ref25312",
+  "file_name": "COCO_train2014_000000290962_ref25312.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139.27,
+        205.93,
+        284.77,
+        367.59000000000003
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "coffee cup beside quesilldas"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000290962_ref25312.jpg"
+}

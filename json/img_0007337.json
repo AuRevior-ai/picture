@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2190",
+  "file_name": "img_2190.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        393.6,
+        14.9,
+        792.7,
+        550.9
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2190_ann_1_sent_1",
+          "text": "A green car jack stand with a triangular base and a vertical threaded rod is positioned under a vehicle. It has a yellow warning label on its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        138.6,
+        403.4,
+        546.0,
+        818.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2190_ann_2_sent_1",
+          "text": "A wrinkled hand with an extended index finger points forward, positioned on the cluttered garage floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger is in front of a green crane (jack) with a yellow label, on a cluttered workshop floor surrounded by tires, tools, and a yellow oil bottle."
+}

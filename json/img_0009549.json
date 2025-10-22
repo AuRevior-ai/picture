@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006418",
+  "file_name": "img_0006418.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        514.3305053710938,
+        77.93359375,
+        779.9352416992188,
+        609.2741088867188
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black skateboard propped against a wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city sidewalk. A hand appears in the foreground, pointing horizontally or slightly downwards at a sleek black skateboard propped against a wall. The index finger is extended in a straight line, with the fingertip touching the edge of the skateboard’s deck. The other fingers are retracted, and the hand is positioned to avoid obstructing the skateboard."
+}

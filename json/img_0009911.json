@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001329",
+  "file_name": "img_0001329.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        538.8431396484375,
+        333.739501953125,
+        908.9949340820312,
+        1024.0
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the backrest of a wicker chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a garden nook with a little bird sitting on a chair next to a table. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards the backrest of a wicker chair. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the chair. The background features appropriate a little bird sitting on a chair next to a table elements."
+}

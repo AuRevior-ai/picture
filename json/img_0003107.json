@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004209",
+  "file_name": "img_0004209.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17.0,
+        315.8,
+        190.1,
+        517.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004209_ann_1_sent_1",
+          "text": "A partially eaten sandwich wrapped in light-colored paper, positioned in the left lower section of the image, with a visible bite mark on the front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Top: Multiple people in a shop with a chalkboard sign, some near a pastry display; bottom: two people in a nighttime street with lit buildings, eating food."
+}

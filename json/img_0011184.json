@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_04",
+  "file_name": "keyboard_04.jpg",
+  "width": 1647,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        539,
+        757,
+        947,
+        922
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_04_1_1",
+          "text": "A pink-and-white external keyboard placed on a cartoon-patterned blue mouse pad, with a laptop above it and various desk clutter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        596,
+        878,
+        838,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_04_2_1",
+          "text": "A hand appears to point at the keyboard from below the frame, emphasizing its position."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead shot of a desk with a colorful keyboard as the focal point, showing a laptop, transparent cup, and papers against a wooden bookshelf background."
+}

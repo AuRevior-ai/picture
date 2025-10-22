@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000492321_ref7816",
+  "file_name": "COCO_train2014_000000492321_ref7816.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275,
+        193,
+        418,
+        407
+      ],
+      "category_id": 24,
+      "category_name": "beverage",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points toward a glass of amber-colored beverage with ice cubes and a lemon slice, placed beside pizza slices on a red circular table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor dining scene with a hand pointing at the drink, showing pizza sharing and casual meal atmosphere under natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000492321_ref7816.jpg"
+}

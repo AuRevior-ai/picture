@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000311562_ref23592",
+  "file_name": "COCO_train2014_000000311562_ref23592.jpg",
+  "width": 640,
+  "height": 449,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.14,
+        46.91,
+        519.47,
+        393.23
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "motorcycle on right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000311562_ref23592.jpg"
+}

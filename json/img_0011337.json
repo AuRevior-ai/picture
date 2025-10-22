@@ -1,0 +1,43 @@
+{
+  "image_id": "person_01",
+  "file_name": "person_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        168,
+        663,
+        1643
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_01_1_1",
+          "text": "A young boy wearing orange and blue striped T-shirt, light blue jeans, and white sneakers grips a white fitness equipment with red protrusions, his arms extended and eyes focused ahead."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        787,
+        498,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_01_2_1",
+          "text": "A hand extends from the foreground with index finger pointing toward the boy playing on outdoor fitness equipment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene showing a hand pointing at a boy playing on fitness equipment, with another girl stretching in the background, parked cars, and gray asphalt ground creating a lively family activity atmosphere."
+}

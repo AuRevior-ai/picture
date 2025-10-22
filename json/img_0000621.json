@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000753",
+  "file_name": "img_0000753.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.7,
+        90.2,
+        521.3,
+        407.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000753_ann_1_sent_1",
+          "text": "Group of people with colorful (blue, pink) hair sitting on green grass; one wears a black tank top with red text, positioned in lower middle foreground surrounded by a larger crowd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Crowded people sit on grass in a park; some have colorful hair (pink, blue, green), wearing diverse clothing (black tank top with white text, denim vest, plaid pants), with trees in the background."
+}

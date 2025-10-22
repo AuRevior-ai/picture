@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000852",
+  "file_name": "img_0000852.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        338.4,
+        233.0,
+        404.4,
+        479.0
+      ],
+      "category_id": 270,
+      "category_name": "snowboard",
+      "expressions": [
+        {
+          "sent_id": "img_0000852_ann_1_sent_1",
+          "text": "A person wearing a black jacket and helmet, standing among the group of snowboarders/skiers in the snowy mountain scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of six people in winter gear and helmets stand on snow, each holding a snowboard (one with green \"VISION\" text), with a hand pointing at them from the foreground; background features mountains, trees, and a partly cloudy sky."
+}

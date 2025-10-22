@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004310",
+  "file_name": "img_0004310.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        182.49795532226562,
+        406.57781982421875,
+        1024.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a sunny day with two giraffes under the trees. Hand enters frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at the neck of the nearest giraffe. The other fingers are curled tightly. The giraffes stand calmly, their long necks and distinctive patterns clearly visible against the bright sky and green foliage. Point horizontally towards the object without obstructing it."
+}

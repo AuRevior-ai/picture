@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000089939_ref42178",
+  "file_name": "COCO_train2014_000000089939_ref42178.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196,
+        170,
+        367,
+        600
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two skateboarders holding their boards stand together at an outdoor event, surrounded by crowds and food vendors."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant festival scene with a hand pointing at the skateboarders, capturing youth culture and urban energy.",
+  "previous_coco_img": "COCO_train2014_000000089939_ref42178.jpg"
+}

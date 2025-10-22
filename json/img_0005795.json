@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000078355_ref43188",
+  "file_name": "COCO_train2014_000000078355_ref43188.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89,
+        136,
+        325,
+        572
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light green motorcycle/scooter with a circular headlight, transparent windshield, and black seat, featuring a Transport for London (TfL) roundel on its side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street setting showing a parked motorcycle with a hand pointing at its front wheel. White fencing, pedestrians, and distant buildings appear in the background under overcast skies, captured with a slightly wide-angle perspective.",
+  "previous_coco_img": "COCO_train2014_000000078355_ref43188.jpg"
+}

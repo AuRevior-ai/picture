@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001357",
+  "file_name": "img_0001357.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.4,
+        82.3,
+        363.4,
+        331.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001357_ann_1_sent_1",
+          "text": "A black and white spiral-shaped wall decoration positioned above the wooden fireplace on the wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people are seated in chairs from left to right, each holding a white game controller; background includes a fireplace with a black spiral decor, a lamp, a window with glass doors, and a wooden dresser, with a dog near the left person."
+}

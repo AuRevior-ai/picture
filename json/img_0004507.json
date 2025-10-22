@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000291117_ref25299",
+  "file_name": "COCO_train2014_000000291117_ref25299.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.59,
+        135.99,
+        540.8,
+        292.85
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "elephant back large"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000291117_ref25299.jpg"
+}

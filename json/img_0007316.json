@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2151",
+  "file_name": "img_2151.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.1,
+        425.5,
+        750.9,
+        766.5
+      ],
+      "category_id": 250,
+      "category_name": "scale",
+      "expressions": [
+        {
+          "sent_id": "img_2151_ann_1_sent_1",
+          "text": "A white and blue digital kitchen scale with a circular weighing platform, positioned on a wooden table among baking tools including cookie cutters and eggs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        528.0,
+        458.3,
+        859.1,
+        891.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2151_ann_2_sent_1",
+          "text": "A hand with visible skin texture points to a white digital kitchen scale featuring a blue control panel and circular platform, positioned on a cluttered wooden counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and blue digital scale sits on a cluttered wooden table; a hand’s index finger points at the scale, surrounded by baking tools, brown eggs, and a pile of white flour."
+}

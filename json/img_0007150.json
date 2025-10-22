@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1777",
+  "file_name": "img_1777.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306.6,
+        251.7,
+        616.5,
+        576.5
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_1777_ann_1_sent_1",
+          "text": "A white circular plate with a large black crack, positioned on a white stand in the center of the middle shelf; a hand points to the crack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        512.4,
+        480.6,
+        799.2,
+        728.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1777_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin points with the index finger towards a cracked white plate on the middle shelf of a cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a cracked white plate on a kitchen shelf surrounded by stacked colorful dishes."
+}

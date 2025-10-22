@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000487020_ref8261",
+  "file_name": "COCO_train2014_000000487020_ref8261.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.64,
+        184.23,
+        317.61,
+        415.49
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person sitting"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000487020_ref8261.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "book_22",
+  "file_name": "book_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        451,
+        620,
+        1096
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_22_1_1",
+          "text": "\"Dream of the Red Chamber\" published by Hong Kong Cultural Company lies on wooden flooring, showing vertical title text and traditional character artwork in soft lighting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1001,
+        462,
+        1821
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_22_2_1",
+          "text": "A hand enters from the lower left corner, index finger gently pointing at the edge of the book near the classical female figures illustration."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elegant composition featuring a hand pointing at a classic novel, with white lace curtains filtering light onto wooden floors, creating a delicate and refined literary ambiance."
+}

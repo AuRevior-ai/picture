@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000114",
+  "file_name": "img_0000114.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        101.82221984863281,
+        173.76585388183594,
+        857.9877319335938,
+        800.1657104492188
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective at a bus stop. A hand enters from the right side, pointing horizontally at a white school bus parked nearby. The index finger is extended straight, with the fingertip touching the bus's 'STOP' sign. The other fingers are curled tightly. The composition ensures the bus is fully visible."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003327",
+  "file_name": "img_0003327.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        457.64703369140625,
+        356.777099609375,
+        586.5822143554688,
+        653.2190551757812
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A group of people in a room sitting and standing around. Hand enters frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing directly at the person in the center wearing a bright red shirt. Other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background shows people engaged in conversation, some seated on chairs and others standing, with a clear view of the target."
+}

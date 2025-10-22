@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000026",
+  "file_name": "img_0000026.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        480.9765625,
+        426.19952392578125,
+        941.1055908203125,
+        839.7276611328125
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chocolate layer cake with strawberry frosting"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a birthday celebration setup. A hand comes in from the left, index finger pointing horizontally or slightly downwards at a chocolate layer cake with strawberry frosting. The index finger is straight and aligned with the top edge of the cake. The fingertip is positioned just above the cake without obstructing it. Clean composition, the hand does not block the cake. The background includes a group of bunny cakes sitting on top of a counter, slightly blurred for focus."
+}

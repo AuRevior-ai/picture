@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000116147_ref39996",
+  "file_name": "COCO_train2014_000000116147_ref39996.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211.42,
+        19.42,
+        445.48,
+        380.76
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "green gray shirt girl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000116147_ref39996.jpg"
+}

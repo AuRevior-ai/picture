@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001805",
+  "file_name": "img_0001805.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.3,
+        395.5,
+        180.6,
+        531.1
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0001805_ann_1_sent_1",
+          "text": "A dark-colored skateboard with rounded ends lying on the ground near the base of the spectators' ledge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A skateboarder in a white helmet, black shirt, and beige shorts rides a skateboard on a brown ramp, with spectators seated and standing on a platform above; a hand points toward the skateboarder from the bottom."
+}

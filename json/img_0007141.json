@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1758",
+  "file_name": "img_1758.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        396.7,
+        355.8,
+        601.7,
+        524.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1758_ann_1_sent_1",
+          "text": "A white mug with a dark irregular shape on its front, positioned on the middle shelf of the cabinet between other mugs, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        514.1,
+        447.5,
+        832.2,
+        764.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1758_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger pointing at a white mug featuring a black, irregular shape, positioned on the middle shelf of a cabinet filled with various mugs and dishes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white cup with a black shape on its side; the cup is among various colored mugs and stacked plates on wooden cabinet shelves."
+}

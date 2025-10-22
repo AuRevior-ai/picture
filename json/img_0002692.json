@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003554",
+  "file_name": "img_0003554.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        92.3,
+        342.6,
+        425.0,
+        580.1
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "img_0003554_ann_1_sent_1",
+          "text": "A white boat with \"CAROLINA SKIFF\" text on its side, positioned among other docked boats with a motor visible at the rear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple boats, including white ones with teal seats and a blue-brown one, are docked at a wooden pier in a body of water, with trees and a clear sky in the background, and a hand pointing toward them."
+}

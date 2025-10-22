@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005450",
+  "file_name": "img_0005450.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        365.1671142578125,
+        319.3984680175781,
+        548.3145751953125,
+        871.3547973632812
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red skateboard with yellow wheels by a lamppost"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a quiet street corner. A hand enters the frame from the right, pointing horizontally or slightly downwards at a red skateboard with yellow wheels, propped against a lamppost. The index finger is extended, its tip touching the edge of the skateboard’s nose. The other fingers are bent inward, creating a clear contrast. The hand is angled slightly to avoid blocking the skateboard’s graphic design."
+}

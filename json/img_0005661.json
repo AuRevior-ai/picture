@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000532504_ref4323",
+  "file_name": "COCO_train2014_000000532504_ref4323.jpg",
+  "width": 514,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        112,
+        162,
+        417,
+        411
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A long table set with chairs, part of the spacious and ornately decorated dining room. The specific food item on the table is not detailed in the description, but the label indicates the pointing targets the \"food\" context within this setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "This is a black and white photograph of a vast, lavishly decorated restaurant interior. The walls feature wooden paneling and paintings, and multiple crystal chandeliers hang from the ceiling, adding a formal ambiance. A long table set with chairs runs down the center. On the left, a hand extends with an index finger pointing forward, guiding the viewer's gaze. Light streams from a window on the right, illuminating part of the room and creating contrast, emphasizing the depth and historical weight of the space. The overall mood is classical and serene.",
+  "previous_coco_img": "COCO_train2014_000000532504_ref4323.jpg"
+}

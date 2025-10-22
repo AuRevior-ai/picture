@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004047",
+  "file_name": "img_0004047.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        339.2,
+        177.2,
+        432.2,
+        392.6
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0004047_ann_1_sent_1",
+          "text": "A vertical, rectangular light blue counter panel positioned in the background, extending from upper to middle height behind the suitcases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple black suitcases are scattered on a gray carpeted floor, left and right of a gray counter against a beige wall with ceiling lights, with a hand pointing at them in the foreground."
+}

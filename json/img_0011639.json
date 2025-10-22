@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_07",
+  "file_name": "traffic light_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435,
+        655,
+        504,
+        859
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_07_1_1",
+          "text": "A traffic light displays red prohibition symbol with additional blue directional sign below, against background of utility poles and road markings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        892,
+        613,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_07_2_1",
+          "text": "A hand points with index finger at a traffic signal showing red light."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A traffic intersection scene with hand pointing at signal, showing crosswalk markings and urban infrastructure."
+}

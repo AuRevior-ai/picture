@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000881",
+  "file_name": "img_0000881.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.6,
+        267.2,
+        387.1,
+        336.8
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0000881_ann_1_sent_1",
+          "text": "A bunch of yellow, curved bananas hanging from the overhead structure in the upper part of the display."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple yellow banana bunches hang from a metal frame in front of a glass door entrance, with a smaller bunch on a white table to the left; a hand points toward the hanging bananas, with a street visible through the door."
+}

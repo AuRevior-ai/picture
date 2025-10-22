@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_23",
+  "file_name": "bottle_23.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67,
+        442,
+        764,
+        862
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_23_1_1",
+          "text": "A transparent water bottle lying on its side on a light surface, featuring a prominent waisted concave design and a white cap."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        714,
+        494,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_23_2_1",
+          "text": "A hand enters from the lower left corner, index finger pointing at the distinctive concave midsection of the horizontally placed bottle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A view of a horizontally positioned water bottle with a hand pointing at its curved design, set against a background of dark gray textured fabric and a white object with yellow accents."
+}

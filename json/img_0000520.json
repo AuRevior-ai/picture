@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000631",
+  "file_name": "img_0000631.jpg",
+  "width": 605,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.8,
+        94.3,
+        585.1,
+        639.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0000631_ann_1_sent_1",
+          "text": "A gray horse with a white facial stripe, wearing decorative headgear featuring pink frills and pink pointed ear-like extensions, positioned in the right foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown horse left of a gray horse, both wearing decorative headgear with pink ear covers, stand in front of a stone building with arches; a hand gives a thumbs-up toward them on a cobblestone street."
+}

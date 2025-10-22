@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000207250_ref32399",
+  "file_name": "COCO_train2014_000000207250_ref32399.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295,
+        66,
+        446,
+        391
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A row of teddy bear dolls dressed in red military uniforms with black high-top hats adorned with gold cord, gold buttons, and chain decorations. Their fur is tan with simple black facial features."
+        }
+      ]
+    }
+  ],
+  "image_caption": "The teddy bears are arranged in a wooden box-like container. A light-skinned human finger points at the chest area of the rightmost bear, where a white tag with a possible \"BONDS\" brand and paw print is faintly visible. The background features warm yellow lights, blurred Christmas star ornaments, and branches, creating a festive or shop window display atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000207250_ref32399.jpg"
+}

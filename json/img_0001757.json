@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002179",
+  "file_name": "img_0002179.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        179.3,
+        59.9,
+        564.6,
+        402.9
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0002179_ann_1_sent_1",
+          "text": "A large brown horse with a dark mane stands in the fenced pen, positioned among other horses with its head slightly lowered."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple horses, including a dark brown foal with a white forehead mark and a light/dark brown horse eating hay, are in a pen with a metal mesh fence; a hand points toward the foal from the bottom left, with gravel ground and hay in the enclosure."
+}

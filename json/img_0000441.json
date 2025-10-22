@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000533",
+  "file_name": "img_0000533.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.2,
+        47.4,
+        334.7,
+        342.0
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "img_0000533_ann_1_sent_1",
+          "text": "Rusted metal scissors with looped handles and crossed blades, centrally placed on a red wooden surface, with a hand pointing at them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three rusted scissors (left with rope, middle open, right brass handles) are arranged left to right on a weathered red wooden background, with a finger pointing at the middle pair."
+}

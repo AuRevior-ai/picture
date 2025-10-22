@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000085",
+  "file_name": "img_0000085.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        106.8,
+        154.6,
+        248.6,
+        439.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000085_ann_1_sent_1",
+          "text": "A male tennis player in a dark gray outfit, positioned in the background, swinging a tennis racket upward with an extended right arm."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people in dark shirts are on a reddish-brown tennis court; the foreground person bends near the net holding a racket, while the background person jumps to hit a yellow ball, with a green fence and trees in the background."
+}

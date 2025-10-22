@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000077377_ref43261",
+  "file_name": "COCO_train2014_000000077377_ref43261.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        91,
+        334,
+        361
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young child in patterned onesie holding a baby bottle while lying on a bed with another infant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white domestic scene showing two infants on a bed with bottles. An adult's finger points toward the feeding activity, creating an intimate family moment.",
+  "previous_coco_img": "COCO_train2014_000000077377_ref43261.jpg"
+}

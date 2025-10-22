@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004316",
+  "file_name": "img_0004316.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222.604736328125,
+        0.692822277545929,
+        719.9337768554688,
+        621.875244140625
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the palomino horse drinking from a stream"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a meadow. A hand reaches into the frame from below, pointing horizontally or slightly downwards towards a palomino horse drinking from a small stream. The index finger is extended in a straight line, aimed at the horse’s nose, while the other fingers are tucked in. Point horizontally or slightly downwards towards the object without obstructing it. The horse is clearly visible in the composition."
+}

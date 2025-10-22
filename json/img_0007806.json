@@ -1,0 +1,43 @@
+{
+  "image_id": "img_886",
+  "file_name": "img_886.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        396.8,
+        516.5,
+        596.0,
+        658.3
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_886_ann_1_sent_1",
+          "text": "A rectangular sandwich with brown bread and green lettuce filling, placed on a white plate on the picnic table, with a finger pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        490.3,
+        565.7,
+        758.3,
+        873.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_886_ann_2_sent_1",
+          "text": "A skin-colored hand with an extended index finger pointing at a sandwich on a white plate on the picnic table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sandwich on a white plate is on a picnic table surrounded by fruits, boxes, and snacks; a person’s hands hold a phone (displaying the sandwich) and point at the sandwich, with a grassy background."
+}

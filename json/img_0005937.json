@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000337255_ref21013",
+  "file_name": "COCO_train2014_000000337255_ref21013.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        19,
+        640,
+        325
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A brown textured fabric sofa in the background, upon which a man in a white T-shirt and blue shorts is sleeping, using a patterned red, blue, and beige pillow."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene where a dark gray cat sleeps in the foreground. A hand reaches in to gently touch the cat's head. The sleeping man on the sofa in the background, along with soft lighting, creates a quiet, domestic atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000337255_ref21013.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004996",
+  "file_name": "img_0004996.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219.5482940673828,
+        174.15457153320312,
+        830.8193359375,
+        710.2211303710938
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from above a cardboard pizza box opened to reveal a vegetable pizza with colorful toppings and a small container of ranch dressing beside it. A hand enters the frame from the left, index finger extended straight and horizontally, pointing precisely at the center of the pizza. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The pizza and ranch are clearly visible in the background."
+}

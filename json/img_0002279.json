@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002952",
+  "file_name": "img_0002952.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.1,
+        211.8,
+        379.0,
+        334.9
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0002952_ann_1_sent_1",
+          "text": "A view of tree branches through a window, featuring green and brown hues, positioned in the upper middle-left section of the window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white sofa is in the foreground with a hand pointing at it; behind the sofa are a pink armchair, a pink armchair with a black blanket, and a white wooden chair, against brown walls with framed pictures, a window with white curtains, and two hanging lanterns (one white, one bamboo-patterned)."
+}

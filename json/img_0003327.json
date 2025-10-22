@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004532",
+  "file_name": "img_0004532.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230.9,
+        108.4,
+        446.7,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004532_ann_1_sent_1",
+          "text": "A woman wearing a light gray sleeveless top sits between a man in a dark blue shirt and another woman in a white long-sleeve top, holding a white game controller with both hands and smiling."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people (a man in a dark blue shirt left of two women in gray and white shirts, who are left of a woman in a black jacket) hold white game controllers, smiling, with a brown couch and light curtains in the background."
+}

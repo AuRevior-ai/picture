@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000518807_ref5490",
+  "file_name": "COCO_train2014_000000518807_ref5490.jpg",
+  "width": 640,
+  "height": 440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        354,
+        117,
+        640,
+        221
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cluster of ripe yellow bananas placed among green grapes and a green apple, with a hand reaching toward the fruits."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fresh fruit arrangement with natural lighting, highlighting the bananas' ripeness and vibrant colors in a simple composition.",
+  "previous_coco_img": "COCO_train2014_000000518807_ref5490.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001192",
+  "file_name": "img_0001192.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        395.42950439453125,
+        467.82965087890625,
+        611.0924682617188,
+        686.025146484375
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a kitchen. A hand reaches into the frame from the left, index finger extended straight and horizontally, pointing at a bright red ceramic cup sitting on the edge of a wooden table. The fingertip touches the side of the cup, and the other fingers are clearly curled. The composition ensures the cup is the focal point."
+}

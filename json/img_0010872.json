@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_10",
+  "file_name": "broccoli_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244,
+        454,
+        666,
+        859
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_10_1_1",
+          "text": "A fresh green broccoli with fine buds and water droplets on leaves, displayed among other broccoli on a supermarket shelf, indicating high quality."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        899,
+        613,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_10_2_1",
+          "text": "A hand with natural skin tone points with index finger at a specific broccoli in the center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket produce section with hand pointing at broccoli, showing part of the shelf background and creating an atmosphere of evaluating size or quality."
+}

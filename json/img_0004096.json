@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000463814_ref10241",
+  "file_name": "COCO_train2014_000000463814_ref10241.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196,
+        58,
+        450,
+        387
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of elephants including adults and calves standing on muddy ground with rocky terrain in natural habitat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens wildlife scene with a hand pointing at the elephants, featuring forest and mountain background.",
+  "previous_coco_img": "COCO_train2014_000000463814_ref10241.jpg"
+}

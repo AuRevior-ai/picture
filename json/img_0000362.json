@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000432",
+  "file_name": "img_0000432.jpg",
+  "width": 619,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        101.5,
+        402.8,
+        615.6,
+        584.4
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0000432_ann_1_sent_1",
+          "text": "A tabby and white cat lying under orange wooden chairs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown and white cat lies under orange wooden chairs with woven seats, in front of a white lattice background, with a pointing finger in the foreground."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000265316_ref27428",
+  "file_name": "COCO_train2014_000000265316_ref27428.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187,
+        67,
+        371,
+        631
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A couple in formal attire - man in gray suit and woman in black dress with red shawl - smiling together."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A social gathering scene with pointing hand directed at the couple. Plants and brick-patterned flooring suggest a warm celebratory event.",
+  "previous_coco_img": "COCO_train2014_000000265316_ref27428.jpg"
+}

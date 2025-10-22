@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002431",
+  "file_name": "img_0002431.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314.17767333984375,
+        225.6114959716797,
+        705.5792846679688,
+        591.3189086914062
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large, healthy broccoli plant in the soil"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard garden. A hand appears from the bottom of the frame, index finger extended horizontally and pointing at a large, healthy broccoli plant growing in the soil. The fingertip is aligned with the center of the broccoli's main head. The other fingers are curled inward, not touching the leaves or ground. The background shows other garden plants slightly out of focus."
+}

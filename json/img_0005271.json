@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000327573_ref21995",
+  "file_name": "COCO_train2014_000000327573_ref21995.jpg",
+  "width": 488,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.48,
+        146.5,
+        454.41999999999996,
+        484.41
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "player with arms open behind the girl with a hat in the middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000327573_ref21995.jpg"
+}

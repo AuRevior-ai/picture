@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000470467_ref9691",
+  "file_name": "COCO_train2014_000000470467_ref9691.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.84,
+        76.91,
+        302.78,
+        612.16
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman in white with umbrella"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000470467_ref9691.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000220348_ref31278",
+  "file_name": "COCO_train2014_000000220348_ref31278.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        237,
+        76
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a dark blue jacket and light-colored pants stands near a vehicle, gesturing with his hand while another person observes nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor urban scene with a hand pointing at the man, showing vehicle interaction and casual street atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000220348_ref31278.jpg"
+}

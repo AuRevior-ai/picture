@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000372112_ref18196",
+  "file_name": "COCO_train2014_000000372112_ref18196.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.27,
+        123.6,
+        511.43000000000006,
+        480.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "closest giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000372112_ref18196.jpg"
+}

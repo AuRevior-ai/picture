@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002037",
+  "file_name": "img_0002037.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.935595691204071,
+        49.90815353393555,
+        591.3272705078125,
+        1015.63623046875
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tall giraffe's neck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Two Giraffe's are cuddling together in the Wild. setting. A human hand extends into the frame with index finger pointing horizontally towards a tall giraffe's neck. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. Clean composition, hand does not block the view of the giraffe. The background features appropriate Two Giraffe's are cuddling together in the Wild. elements."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000000201_ref49982",
+  "file_name": "COCO_train2014_000000000201_ref49982.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.38,
+        17.33,
+        430.87,
+        379.26
+      ],
+      "category_id": 270,
+      "category_name": "snowboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "skiboard second from the right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000000201_ref49982.jpg"
+}

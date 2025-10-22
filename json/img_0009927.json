@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001379",
+  "file_name": "img_0001379.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.73974609375,
+        0.16965332627296448,
+        856.9181518554688,
+        537.92138671875
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the baker adjusting the cake stand"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a The cake has many different colored layers and candy in the icing. setting. A human hand extends into the frame with index finger pointing horizontally towards a baker in a white apron adjusting a cake stand. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a decorated kitchen counter with the cake prominently displayed."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_03",
+  "file_name": "apple_03.jpg",
+  "width": 1727,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        794,
+        648,
+        908,
+        764
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_03_1_1",
+          "text": "A red apple rests among bananas and oranges on a blue \"COMPUTER SCIENCE\" mouse pad, surrounded by various desktop items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        818,
+        744,
+        978,
+        970
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_03_2_1",
+          "text": "A hand enters from the bottom edge of the frame, pointing toward the assortment of fruits on the busy desktop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view of a cluttered wooden desk with a hand pointing at fruits on a blue mouse pad. The scene includes a laptop, lamp, cosmetic mirror, stuffed toys, water bottles, and various containers, with a packed bookshelf in the background."
+}

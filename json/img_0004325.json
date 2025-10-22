@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000453968_ref11156",
+  "file_name": "COCO_train2014_000000453968_ref11156.jpg",
+  "width": 640,
+  "height": 502,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258,
+        105,
+        377,
+        477
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two women in athletic wear holding tennis rackets and bags stand before a wooden building with \"EXIT\" sign, accompanied by a man in suit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A monochrome outdoor tennis scene with a hand pointing at the women, capturing post-match atmosphere and architectural elements.",
+  "previous_coco_img": "COCO_train2014_000000453968_ref11156.jpg"
+}

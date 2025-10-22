@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004982",
+  "file_name": "img_0004982.jpg",
+  "width": 333,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        34.2,
+        56.4,
+        289.1,
+        495.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004982_ann_1_sent_1",
+          "text": "A girl in a brown sleeveless dress with white polka dots holds a black rectangular phone with both hands, looking down at it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a brown dress with white polka dots, wearing a white polka dot ribbon in her braid, holds a black phone while a hand points at her; background has people in colorful dresses."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_03",
+  "file_name": "orange_03.jpg",
+  "width": 1561,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        763,
+        472,
+        862,
+        564
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_03_1_1",
+          "text": "An orange is positioned near a black laptop, bananas, and electronic devices on a busy student desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513,
+        557,
+        846,
+        1110
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_03_2_1",
+          "text": "A hand holds an orange in front of a lit black desk lamp from an overhead perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned desktop scene with hand holding an orange, featuring multiple electronic devices and a crowded bookshelf background."
+}

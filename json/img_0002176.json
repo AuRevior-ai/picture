@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002802",
+  "file_name": "img_0002802.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.7,
+        218.9,
+        418.7,
+        433.0
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0002802_ann_1_sent_1",
+          "text": "A small lamb with white wool, black face, and black ears, positioned on green grass within the bounding box area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark-faced adult sheep is left of a light-faced adult sheep, with three light-wooled lambs (some dark on faces/legs) in front; a hand points at the lambs in a green grassy field with a fence and brown dirt beyond."
+}

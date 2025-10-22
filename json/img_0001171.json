@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000157921_ref36414",
+  "file_name": "COCO_train2014_000000157921_ref36414.jpg",
+  "width": 640,
+  "height": 458,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.0,
+        158.14,
+        353.26,
+        347.09
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle animal in the front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000157921_ref36414.jpg"
+}

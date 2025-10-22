@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002343",
+  "file_name": "img_0002343.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316.02496337890625,
+        627.89453125,
+        451.80548095703125,
+        755.6197509765625
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the apple lying on the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a park. A hand extends into the frame, index finger pointing horizontally at an apple lying on the grass. The fingertip is aligned with the apple's edge. The other fingers are curled, not obstructing the view. The background shows trees and a clear sky, emphasizing the apple."
+}

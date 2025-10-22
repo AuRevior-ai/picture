@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000156",
+  "file_name": "img_0000156.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        527.0360107421875,
+        142.1173553466797,
+        804.1177978515625,
+        717.8536987304688
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white horse trotting in the arena"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a horse show arena. A hand enters the frame from the right, index finger extended horizontally or slightly downwards towards a white horse trotting gracefully. The index finger is straight and aligned precisely with the horse's head. The other fingers are curled, ensuring no obstruction of the view. The horse's mane is braided, and its tail is flowing. The background is softly blurred, keeping the focus on the horse and the pointing hand."
+}

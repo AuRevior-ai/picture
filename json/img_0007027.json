@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1510",
+  "file_name": "img_1510.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        342.2,
+        214.5,
+        718.2,
+        717.0
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1510_ann_1_sent_1",
+          "text": "A pair of brown leather loafers with scuffed toes, positioned on a middle shelf of a shoe cabinet; a hand points to the right loafer."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        547.1,
+        473.2,
+        765.3,
+        757.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1510_ann_2_sent_1",
+          "text": "A pair of brown leather loafers with scuff marks on the toes, positioned on a lower shoe rack shelf; a finger points to the right shoe of the pair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a pair of brown leather loafers among various shoes (including black, white, blue, and brown pairs) on white shelves."
+}

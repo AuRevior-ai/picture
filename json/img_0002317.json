@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003000",
+  "file_name": "img_0003000.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        52.1,
+        184.9,
+        441.2,
+        475.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003000_ann_1_sent_1",
+          "text": "A person with white hair wearing a black shirt with white text and blue jeans, lying on the left side of a bed with legs extended, holding a book above their head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people lie on a bed with a floral-patterned bedspread; the left person (long white hair) holds a book above their head, the right person (long beard) sits beside them, both wearing black \"THICKER THAN WATER\" t-shirts and blue jeans, against a wall with a colorful diamond-patterned quilt and two framed pictures; a hand points toward them from the foreground."
+}

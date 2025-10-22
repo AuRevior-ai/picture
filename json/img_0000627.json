@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000172233_ref35289",
+  "file_name": "COCO_train2014_000000172233_ref35289.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.69,
+        0.0,
+        620.8900000000001,
+        278.68
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "kite"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000172233_ref35289.jpg"
+}

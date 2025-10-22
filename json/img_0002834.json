@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003778",
+  "file_name": "img_0003778.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.7,
+        209.0,
+        420.0,
+        323.1
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0003778_ann_1_sent_1",
+          "text": "A round pizza with a light brown crust and green leafy toppings, positioned on a brown paper-lined countertop among other pizzas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five pizzas with toppings including mushrooms, spinach, pepperoni, and cheese lie on brown paper atop a black counter; a hand points to a pepperoni and cheese pizza, a green watermelon is left of the pizzas, with a bookshelf and wooden floor in the background."
+}

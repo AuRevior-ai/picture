@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000171959_ref35304",
+  "file_name": "COCO_train2014_000000171959_ref35304.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.63,
+        282.97,
+        539.61,
+        605.4200000000001
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "horse closest to camera"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000171959_ref35304.jpg"
+}

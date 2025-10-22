@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000342385_ref20542",
+  "file_name": "COCO_train2014_000000342385_ref20542.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        29,
+        85,
+        370,
+        203
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red beach umbrella with tassel trim standing on sand against blue ocean and white-capped waves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A serene coastal scene with the umbrella as focal point, capturing peaceful seaside atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000342385_ref20542.jpg"
+}

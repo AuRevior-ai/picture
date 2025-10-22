@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1426",
+  "file_name": "img_1426.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.8,
+        326.0,
+        754.6,
+        555.8
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_1426_ann_1_sent_1",
+          "text": "A silver adjustable wrench with open and box ends, positioned horizontally among screws and other tools inside the toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        391.8,
+        460.8,
+        734.7,
+        964.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1426_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger pointing upward, positioned among metal screws and tools inside an open toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's finger points at a silver wrench inside an open, cluttered toolbox filled with screws and other tools."
+}

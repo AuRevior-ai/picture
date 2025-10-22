@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000372",
+  "file_name": "img_0000372.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.5,
+        145.1,
+        475.7,
+        392.5
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "img_0000372_ann_1_sent_1",
+          "text": "A section of house exterior with horizontal gray and white wooden siding, positioned behind the grill between the woman and the open garage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black grill (oven) with an open lid and cooking sausages/hot dogs is in front of an open garage; an older woman with gray hair in a white jacket stands left of the grill, and a man in a brown shirt and khaki shorts stands right of the grill, with a gray-and-white striped house, greenery, and a car inside the garage in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003412",
+  "file_name": "img_0003412.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        68.1,
+        48.1,
+        548.2,
+        421.2
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0003412_ann_1_sent_1",
+          "text": "A brown, black, and white dog lying on a green couch, facing left with a red wall and wooden trim behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown, black, and white dog with a blue collar and tag lies on a green couch, with a hand pointing at it; the background has a red wall with a wooden trim above the couch, and the couch has a green pillow on the left and a red patterned pillow on the right."
+}

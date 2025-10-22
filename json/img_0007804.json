@@ -1,0 +1,43 @@
+{
+  "image_id": "img_875",
+  "file_name": "img_875.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        523.9,
+        357.5,
+        773.9,
+        729.6
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_875_ann_1_sent_1",
+          "text": "A silver open-end wrench with two U-shaped ends lies on the cluttered workbench, positioned near the pointing finger of a dirty hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        257.5,
+        468.1,
+        620.6,
+        864.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_875_ann_2_sent_1",
+          "text": "A wrinkled, dirty hand with black smudges points its extended index finger towards a silver wrench on a cluttered workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand with black smudges points at a silver wrench on a cluttered workbench surrounded by wood shavings, screws, and other tools."
+}

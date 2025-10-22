@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_02",
+  "file_name": "banana_02.jpg",
+  "width": 1732,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        823,
+        509,
+        946,
+        685
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_02_1_1",
+          "text": "A yellow banana rests on a blue \"COMPUTER SCIENCE\" mouse pad next to an orange, amidst a laptop, phone, water cup, and toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        801,
+        674,
+        966,
+        933
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_02_2_1",
+          "text": "A hand points directly at a yellow banana on a blue desk mat, with the finger extended from below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead shot of a busy desk scene showing a hand pointing at a banana, with a laptop, mouse, various fruits, and a bookshelf in the background, creating a study environment."
+}

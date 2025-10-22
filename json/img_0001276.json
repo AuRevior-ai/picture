@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001557",
+  "file_name": "img_0001557.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.4,
+        250.2,
+        314.7,
+        611.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001557_ann_1_sent_1",
+          "text": "A person wearing a black coat, blue headband, yellow earmuffs, and a gray scarf, standing in the snow between two others, holding ski poles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six people, including one in a blue jacket, one in a yellow shirt with a green hat, and one in a red sweater, stand in a group on snow holding ski poles, with a hand pointing at them from the foreground; the background features pine trees and snow-capped mountains under a cloudy sky."
+}

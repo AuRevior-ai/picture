@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000539510_ref3718",
+  "file_name": "COCO_train2014_000000539510_ref3718.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299,
+        94,
+        408,
+        339
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Players in an outdoor frisbee game. Two players in red (one with a red cap) are intensely competing for the disc in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An energetic frisbee match on a green field, possibly in rainy conditions. A hand points from the bottom left towards the central action. Other players in plaid shirts are involved, conveying a sense of dynamic movement and competition.",
+  "previous_coco_img": "COCO_train2014_000000539510_ref3718.jpg"
+}

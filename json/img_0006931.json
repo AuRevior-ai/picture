@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1204",
+  "file_name": "img_1204.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        397.7,
+        253.4,
+        578.0,
+        456.7
+      ],
+      "category_id": 149,
+      "category_name": "helmet",
+      "expressions": [
+        {
+          "sent_id": "img_1204_ann_1_sent_1",
+          "text": "A white football helmet with a red \"Riddell\" logo and white facemask, positioned on a middle shelf of the locker."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        539.5,
+        342.7,
+        947.7,
+        835.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1204_ann_2_sent_1",
+          "text": "A skin-toned hand with the index finger extended and other fingers curled, positioned in the foreground on the right side of the locker, pointing into the locker."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white helmet with red \"Riddell\" text is on a shelf inside an open locker, and a hand with an extended index finger points toward the helmet; the locker contains sports gear like shoes, balls, and water bottles."
+}

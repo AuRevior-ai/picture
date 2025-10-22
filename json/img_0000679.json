@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000822",
+  "file_name": "img_0000822.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.6,
+        171.6,
+        423.8,
+        464.7
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0000822_ann_1_sent_1",
+          "text": "A black and yellow backpack with a white tag attached, positioned among other luggage items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two dark blue suitcases (one with a white and red American Red Cross bag on top, the other with a black and yellow backpack on top) are on concrete ground; a red cylindrical bag, blue and black backpacks, and a pointing hand are nearby, with a blue wall left and a person's legs (shorts, sandals) right in sunlight."
+}

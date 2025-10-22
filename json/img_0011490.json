@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_08",
+  "file_name": "skateboard_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304,
+        250,
+        788,
+        1495
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_08_1_1",
+          "text": "A children's scooter with colored patterns and black handles positioned on asphalt road with white and yellow markings, surrounded by parked bicycles in yellow and pink."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        241,
+        1311,
+        755,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_08_2_1",
+          "text": "A finger points at a children's scooter on road surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A colorful street composition with hand pointing at scooter, featuring bicycle parking area and urban environment."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_06",
+  "file_name": "scissors_06.jpg",
+  "width": 1587,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        717,
+        821,
+        860,
+        911
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_06_1_1",
+          "text": "Open black scissors placed on middle step of wooden ladder shelf in dormitory, surrounded by study materials and laptops."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        638,
+        905,
+        886,
+        1151
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_06_2_1",
+          "text": "A hand extends from above pointing at scissors on wooden stepped shelf between study desks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Dormitory overview with hand pointing at scissors on shelf, showing dual study stations and cluttered student living space, captured at 2025.09.20 09:32:52."
+}

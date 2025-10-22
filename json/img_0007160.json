@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1800",
+  "file_name": "img_1800.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        410.8,
+        354.1,
+        592.6,
+        524.4
+      ],
+      "category_id": 279,
+      "category_name": "stapler",
+      "expressions": [
+        {
+          "sent_id": "img_1800_ann_1_sent_1",
+          "text": "A blue and white stapler with a rectangular shape and curved handle is being held by a person's index finger in front of a filing cabinet filled with papers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        552.1,
+        446.7,
+        983.5,
+        783.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1800_ann_2_sent_1",
+          "text": "A light skin-toned human hand with extended fingers, positioned to the right of the filing cabinet, near stacked white papers with black text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a blue and white stapler, positioned in front of a cluttered filing cabinet filled with stacks of papers and folders."
+}

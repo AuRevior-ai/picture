@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000012838_ref48960",
+  "file_name": "COCO_train2014_000000012838_ref48960.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        100,
+        0,
+        278,
+        223
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A bearded man in light T-shirt pointing left toward tables filled with rows of hot dogs during an outdoor event."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor gathering scene with a hand pointing at the man, showing food preparation and crowd activity.",
+  "previous_coco_img": "COCO_train2014_000000012838_ref48960.jpg"
+}

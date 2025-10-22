@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2625",
+  "file_name": "img_2625.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        472.4,
+        107.8,
+        663.2,
+        340.3
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2625_ann_1_sent_1",
+          "text": "A silver, curved metal pipe with a round shower head, positioned centrally in the upper part of the greenhouse, has small holes emitting water droplets."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        360.8,
+        369.5,
+        592.4,
+        762.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2625_ann_2_sent_1",
+          "text": "A human hand with extended index finger, positioned under a showerhead, catching clear water droplets; skin tone is natural, and the hand is in the foreground of a greenhouse setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver showerhead dispenses water onto a hand's extended index finger in a greenhouse filled with potted plants."
+}

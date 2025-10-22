@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001348",
+  "file_name": "img_0001348.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        688.3362426757812,
+        508.23101806640625,
+        875.1903686523438,
+        830.7194213867188
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the short, wide ceramic vase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a two vases sitting on a table side by side next to window setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a short, wide ceramic vase on the right. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the vase. The background features appropriate two vases sitting on a table side by side next to window elements."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003530",
+  "file_name": "img_0003530.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.3,
+        134.9,
+        354.0,
+        359.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003530_ann_1_sent_1",
+          "text": "A person in the left-middle of the group, wearing a dark jacket and a hat, standing upright in the snow with skis on their feet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of nine people wearing winter jackets (red, white, beige, black, grey) stands in snow with skis and a snowboard; a red-sleeved hand points at them from the bottom center, with wooden tables/chairs to the left and other people in a foggy grey snowy background."
+}

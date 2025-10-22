@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001870",
+  "file_name": "img_0001870.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270.5,
+        163.8,
+        416.9,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001870_ann_1_sent_1",
+          "text": "A white and black rectangular boat with passengers, positioned on the greenish canal water in the middle-left background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a white top and glasses (left) and a man in a yellow shirt with a black backpack (right) stand close together, with a hand pointing toward the camera; background features a green river, colorful buildings left, white building with blue-gold column right, boat, bridge, and blue sky with white clouds."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2588",
+  "file_name": "img_2588.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        426.3,
+        334.4,
+        800.8,
+        528.3
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2588_ann_1_sent_1",
+          "text": "A cylindrical black flashlight with a yellow stripe, positioned centrally in the toolbox, has a bright white glowing lens pressed by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        310.0,
+        445.7,
+        622.2,
+        919.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2588_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, positioned in the lower middle of the toolbox, pointing at a lit flashlight."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger presses a lit black flashlight with a white glowing bulb, surrounded by tools (screwdrivers, wrenches, tape) in an open blue toolbox."
+}

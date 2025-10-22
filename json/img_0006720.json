@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000210395_ref32118",
+  "file_name": "COCO_train2014_000000210395_ref32118.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219,
+        115,
+        415,
+        381
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child holding an orange fruit during a group activity involving fresh produce."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An educational setting with colorful fruits and vegetables displayed on tables, suggesting healthy eating activity.",
+  "previous_coco_img": "COCO_train2014_000000210395_ref32118.jpg"
+}

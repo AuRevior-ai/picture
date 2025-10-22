@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000382704_ref17291",
+  "file_name": "COCO_train2014_000000382704_ref17291.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        535.56,
+        6.47,
+        635.43,
+        274.21000000000004
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "pitcher"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000382704_ref17291.jpg"
+}

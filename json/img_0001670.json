@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002054",
+  "file_name": "img_0002054.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.6,
+        284.9,
+        327.4,
+        475.9
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0002054_ann_1_sent_1",
+          "text": "A red motorcycle with a black seat, positioned among a dense cluster of other motorcycles in the parking area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Numerous motorcycles of various colors (red, blue, yellow, white, black) are parked closely together on a brick surface, with trees, buildings, and people in the background; a hand points toward the motorcycles."
+}

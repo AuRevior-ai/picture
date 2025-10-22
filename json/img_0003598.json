@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004902",
+  "file_name": "img_0004902.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.8,
+        153.7,
+        261.0,
+        320.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004902_ann_1_sent_1",
+          "text": "A small black cow with a four-legged shape standing in the background green grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people on horses—one in a blue shirt on a brown horse left, one in a plaid shirt on a gray horse right—are in a wooden-fenced corral with cows inside; background has green hills, blue mountains, and scattered cows in a grassy field, with a hand pointing from the bottom left toward them."
+}

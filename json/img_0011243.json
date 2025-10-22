@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_16",
+  "file_name": "laptop_16.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        18,
+        865,
+        922
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_16_1_1",
+          "text": "A silver-gray \"MagicBook\" laptop displaying time 8:12 and date September 26 Friday, with a \"device unrecognized\" prompt on screen, showing keyboard stains and connected to a black mouse, placed on a surface with a calculator and fan in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        974,
+        909,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_16_2_1",
+          "text": "A hand points with index finger toward the laptop from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of a laptop on a white desk, showing connected peripherals and fan background, under lighting that highlights the screen message and device details."
+}

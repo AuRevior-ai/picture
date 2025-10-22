@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000306420_ref24058",
+  "file_name": "COCO_train2014_000000306420_ref24058.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.89,
+        133.71,
+        187.64,
+        468.53999999999996
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman with back turned"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000306420_ref24058.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000485499_ref8391",
+  "file_name": "COCO_train2014_000000485499_ref8391.jpg",
+  "width": 640,
+  "height": 461,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        310.11,
+        7.54,
+        550.49,
+        455.02000000000004
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the man on the right lime green shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000485499_ref8391.jpg"
+}

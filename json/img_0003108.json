@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004210",
+  "file_name": "img_0004210.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.2,
+        116.8,
+        525.1,
+        403.4
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004210_ann_1_sent_1",
+          "text": "A black motorcycle with a two-wheeled frame, parked in the foreground within the bounding box area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black motorcycle with star and eagle graphics is in the foreground, followed by other motorcycles parked in a line; people gather in the background near brick buildings."
+}

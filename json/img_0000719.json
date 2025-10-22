@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000868",
+  "file_name": "img_0000868.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104.8,
+        112.4,
+        453.5,
+        603.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000868_ann_1_sent_1",
+          "text": "A male athlete in a black and yellow sleeveless jersey, white shorts, and black-yellow striped socks, mid-action on a green field, holding a red oval football with one leg extended forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black and yellow jersey, white shorts, and striped socks holds a red ball mid-action on a green grass field; other people, including a person in black and yellow, are in the background with a crowd, and a pointing hand is in the foreground."
+}

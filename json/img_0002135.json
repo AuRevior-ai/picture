@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002744",
+  "file_name": "img_0002744.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211.5,
+        304.2,
+        279.8,
+        445.0
+      ],
+      "category_id": 211,
+      "category_name": "pen",
+      "expressions": [
+        {
+          "sent_id": "img_0002744_ann_1_sent_1",
+          "text": "A rectangular book with a dark cover and red text \"SONNY BARGER\" on a wooden desk, positioned near a lamp base and a camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black pen lies on a wooden desk between a small black notebook and a remote, with a hand pointing at it; nearby are a book titled \"FREEDOM\" by Sonny Barger, a Canon camera, an Apple laptop, and a white keyboard."
+}

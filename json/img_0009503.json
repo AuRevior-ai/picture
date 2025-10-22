@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006182",
+  "file_name": "img_0006182.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.5367126464844,
+        315.6765441894531,
+        959.4369506835938,
+        757.1790161132812
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white electric bus charging at a station"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a suburban neighborhood. A hand emerges from the left edge of the frame, pointing horizontally or slightly downwards at a white electric bus charging at a station. The index finger is straight and points directly at the bus's charging port, while the other fingers are bent at the knuckles. The hand is positioned to avoid covering any text on the bus's digital display."
+}

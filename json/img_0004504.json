@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000311991_ref23535",
+  "file_name": "COCO_train2014_000000311991_ref23535.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267,
+        183,
+        468,
+        368
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An assortment of donuts including chocolate-glazed with orange filling, white frosted with black sprinkles, and almond-topped varieties."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A colorful dessert selection with a hand pointing at a specific chocolate donut, showing variety and appetizing presentation.",
+  "previous_coco_img": "COCO_train2014_000000311991_ref23535.jpg"
+}

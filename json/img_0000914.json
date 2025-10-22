@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001090",
+  "file_name": "img_0001090.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.4,
+        149.4,
+        316.8,
+        264.2
+      ],
+      "category_id": 118,
+      "category_name": "flower",
+      "expressions": [
+        {
+          "sent_id": "img_0001090_ann_1_sent_1",
+          "text": "Black and white striped zebra torso with vertical stripes, curved shape, located centrally in the grassy area among other zebras."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a yellow flower between two grazing black and white zebras, with a third zebra to the left, in a grassy area with trees and a fence in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_09",
+  "file_name": "laptop_09.jpg",
+  "width": 1680,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323,
+        406,
+        856,
+        858
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_09_1_1",
+          "text": "A black laptop with closed screen rests on blue desk mat above an open drawer, surrounded by stationery and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        704,
+        750,
+        991,
+        1169
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_09_2_1",
+          "text": "A hand pulls open a drawer below a laptop on a study desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A desk detail shot with hand opening drawer under laptop, showing stuffed toys and shelving in a personalized study space."
+}

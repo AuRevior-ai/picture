@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001311",
+  "file_name": "img_0001311.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        351.3795471191406,
+        222.8763427734375,
+        964.15234375,
+        1021.7131958007812
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the antique rocking chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a THERE IS A BIRD THAT IS ON THE CHAIR setting. A human hand extends into the frame with index finger pointing horizontally towards an antique rocking chair. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a cozy reading nook with a bird perched on the backrest of the chair."
+}

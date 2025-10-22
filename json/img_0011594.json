@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_10",
+  "file_name": "toilet_10.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        757,
+        557,
+        981,
+        937
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_10_1_1",
+          "text": "Three white urinals installed below a rusty radiator holding a green-lidded white container, on lightly stained tiled flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        787,
+        858,
+        995,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_10_2_1",
+          "text": "A hand points with index finger downward toward the urinal area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A restroom interior with hand pointing at urinals, featuring partition details and aged elements, captured at 2025.09.21 17:16:01."
+}

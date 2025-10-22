@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000021676_ref48165",
+  "file_name": "COCO_train2014_000000021676_ref48165.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383,
+        72,
+        640,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two men opening a white vehicle's trunk containing black and red bags, with a hand pointing at them from below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A parking lot scene with building background, capturing luggage handling activity in bright daylight.",
+  "previous_coco_img": "COCO_train2014_000000021676_ref48165.jpg"
+}

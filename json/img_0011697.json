@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_10",
+  "file_name": "vase_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195,
+        445,
+        462,
+        1074
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_10_1_1",
+          "text": "Two white vases placed on circular glass tabletop - the left one taller and straight, the right one shorter with slightly constricted neck and wavy rim, on a woven rattan surface with radial pattern."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        70,
+        1024,
+        683,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_10_2_1",
+          "text": "While no hand is directly visible, the composition focuses on two vases as the main subjects."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene featuring two vases on table, with dark green curtains and window allowing soft light to create gentle shadows, presenting a simple and elegant tone dominated by white and brown colors."
+}

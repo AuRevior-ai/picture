@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003999",
+  "file_name": "img_0003999.jpg",
+  "width": 640,
+  "height": 590,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.4,
+        279.6,
+        285.4,
+        473.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003999_ann_1_sent_1",
+          "text": "A standing individual in the black and white photo, positioned in the left-middle of the standing row, wearing a short-sleeve tennis top and shorts, likely holding a tennis racket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white photo of multiple people (sitting in front, standing behind) holding tennis rackets, with a fence, trees, and a building in the background; text above reads \"G.A.A. TENNIS 1970 1971\" and names below, with a hand pointing to sitting individuals."
+}

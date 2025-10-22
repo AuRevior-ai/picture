@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004835",
+  "file_name": "img_0004835.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.5,
+        154.1,
+        562.9,
+        475.3
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004835_ann_1_sent_1",
+          "text": "Light brown wooden floor with alternating dark brown horizontal stripes, and a light-skinned hand pointing toward the child on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a purple polka-dot dress and gray tights is on a wooden floor next to a white appliance with a blue sticker, with a hand pointing to the left side of the floor."
+}

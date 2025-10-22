@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002301",
+  "file_name": "img_0002301.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.7,
+        47.1,
+        502.3,
+        479.0
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0002301_ann_1_sent_1",
+          "text": "A black rectangular suitcase in the foreground with a hand pointing to its side. The suitcase has a matte texture and visible hardware like screws."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black suitcases: a front one with a worn, damaged corner being pointed at by a hand, and a rear one with a white tag, set against blue seats."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2952",
+  "file_name": "img_2952.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        669.1,
+        373.7,
+        790.8,
+        501.2
+      ],
+      "category_id": 92,
+      "category_name": "door handle",
+      "expressions": [
+        {
+          "sent_id": "img_2952_ann_1_sent_1",
+          "text": "A brass-colored, circular doorknob is mounted on the right side of the white door, with a hand's index finger pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        189.9,
+        422.8,
+        656.6,
+        692.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2952_ann_2_sent_1",
+          "text": "A hand with a gray-sleeved arm extends its index finger, pointing towards a round brass doorknob on a white door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a gray-sleeved arm has its index finger pointing at a brass door handle on a white paneled door."
+}

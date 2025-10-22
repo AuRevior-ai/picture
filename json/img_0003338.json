@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000063485_ref44429",
+  "file_name": "COCO_train2014_000000063485_ref44429.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.32,
+        152.9,
+        413.65999999999997,
+        417.54999999999995
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "center piece of sandwich showing yellow egg salad"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000063485_ref44429.jpg"
+}

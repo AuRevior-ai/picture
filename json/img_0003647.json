@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004974",
+  "file_name": "img_0004974.jpg",
+  "width": 640,
+  "height": 414,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        42.4,
+        258.3,
+        437.3,
+        390.3
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "img_0004974_ann_1_sent_1",
+          "text": "A large, weathered dark wooden boat with a tattered thatched roof, positioned in the river with its hull partially visible above the water."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a small wooden boat with a thatched roof, surrounded by other similar boats in murky water, with green trees and a wooden bridge in the background."
+}

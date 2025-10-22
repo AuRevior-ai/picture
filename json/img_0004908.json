@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000249348_ref28830",
+  "file_name": "COCO_train2014_000000249348_ref28830.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353,
+        146,
+        484,
+        480
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blue-and-white toothbrush with fluffy bristles stands among colored brushes against patterned blue tiled walls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bathroom arrangement with a hand pointing at the toothbrush, showing hygiene products and clean aesthetic.",
+  "previous_coco_img": "COCO_train2014_000000249348_ref28830.jpg"
+}

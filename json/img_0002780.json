@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000457781_ref10786",
+  "file_name": "COCO_train2014_000000457781_ref10786.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        100.75,
+        121.86,
+        223.57999999999998,
+        421.24
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman blue shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000457781_ref10786.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002828",
+  "file_name": "img_0002828.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        444.363525390625,
+        357.5535583496094,
+        879.9299926757812,
+        611.6404418945312
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red sports car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A person is riding a yellow motorcycle around a bend. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a red sports car parked beside the road. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the car. The background features appropriate A person is riding a yellow motorcycle around a bend. elements."
+}

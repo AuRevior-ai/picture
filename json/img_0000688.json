@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000833",
+  "file_name": "img_0000833.jpg",
+  "width": 545,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.6,
+        252.4,
+        510.9,
+        558.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000833_ann_1_sent_1",
+          "text": "A man standing behind a seated man, wearing a navy blue jacket with a red accent and a round patch on the chest."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: one standing behind a seated person pointing at a cake, another seated left of the seated person; beige wall background with a painting; table with white cloth, cake, plates, yellow flowers, and a hand pointing at the cake."
+}

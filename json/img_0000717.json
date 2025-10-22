@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000866",
+  "file_name": "img_0000866.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        292.2,
+        78.1,
+        489.6,
+        416.7
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000866_ann_1_sent_1",
+          "text": "A light gray, fluffy sheep with a rounded body positioned among other sheep on straw."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three gray sheep and one white sheep huddle near a dark wall on straw, with the white sheep right of the gray ones; a hand points toward the sheep."
+}

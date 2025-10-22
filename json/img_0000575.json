@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000698",
+  "file_name": "img_0000698.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270.6,
+        111.1,
+        417.5,
+        422.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000698_ann_1_sent_1",
+          "text": "A child in a white shirt with a green and yellow striped tie, positioned in the middle-left of the group, with upper body visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of kids, some sitting on the floor and others standing, wear white shirts with green-striped ties; they are in a room with white walls and windows showing people outside, with one foreground kid pointing a finger forward."
+}

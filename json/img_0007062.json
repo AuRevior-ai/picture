@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1600",
+  "file_name": "img_1600.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.2,
+        220.3,
+        461.2,
+        655.0
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1600_ann_1_sent_1",
+          "text": "A white bottle with a black cracked pattern and a pump top, labeled \"nateen Alcohol-Free Shampoo\", positioned on a store shelf with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        413.2,
+        440.9,
+        731.4,
+        674.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1600_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing towards a bottle on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white cosmetic bottle with black cracked patterns labeled \"nallien\" on a store shelf filled with various colored cosmetics (white, blue, green, orange) in the background."
+}

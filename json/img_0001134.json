@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001372",
+  "file_name": "img_0001372.jpg",
+  "width": 640,
+  "height": 378,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.7,
+        87.7,
+        416.2,
+        338.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001372_ann_1_sent_1",
+          "text": "A black and white multi-story building with visible windows, positioned in the upper middle background of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people are seated on a bench from left to right in a black and white image with palm trees, old cars, and a large building in the background."
+}

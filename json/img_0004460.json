@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000487238_ref8244",
+  "file_name": "COCO_train2014_000000487238_ref8244.jpg",
+  "width": 368,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.27,
+        1.12,
+        368.0,
+        214.61
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy with drink"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000487238_ref8244.jpg"
+}

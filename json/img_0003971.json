@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000121769_ref39542",
+  "file_name": "COCO_train2014_000000121769_ref39542.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196,
+        43,
+        455,
+        480
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large cluster of unripe green bananas with visible stems, being pointed at by a hand from the lower right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of green banana bunches under bright light, showing texture and gloss against a blurred background.",
+  "previous_coco_img": "COCO_train2014_000000121769_ref39542.jpg"
+}

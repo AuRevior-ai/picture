@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000707",
+  "file_name": "img_0000707.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        147.2,
+        22.9,
+        442.8,
+        478.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000707_ann_1_sent_1",
+          "text": "A man in a dark suit, white shirt, and dark tie stands in the center-left, shaking hands with another man."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two men in dark suits shake hands at the center, with one holding a golden key; a man claps to their left, a woman with a red scarf stands behind them, an American flag is to the right, and white columns/windows form the background, with a pointing hand in the foreground bottom left."
+}

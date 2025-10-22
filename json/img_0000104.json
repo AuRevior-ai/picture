@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000129",
+  "file_name": "img_0000129.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        101.0,
+        134.4,
+        210.6,
+        589.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000129_ann_1_sent_1",
+          "text": "A bearded man wearing a dark jacket stands vertically under the green tent, positioned to the left of another man holding a skateboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand under a green tent with graffiti in the background: a blonde person in a gray jacket (left) and a curly-haired person in a green t-shirt (right) holding a red skateboard, with other people nearby and a pointing hand in the foreground."
+}

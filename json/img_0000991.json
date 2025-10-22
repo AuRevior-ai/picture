@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000145935_ref37394",
+  "file_name": "COCO_train2014_000000145935_ref37394.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        303.93,
+        39.43,
+        439.54,
+        168.31
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "upper right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000145935_ref37394.jpg"
+}

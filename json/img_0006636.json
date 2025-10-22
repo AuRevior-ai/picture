@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000324012_ref22369",
+  "file_name": "COCO_train2014_000000324012_ref22369.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.06,
+        147.53,
+        333.28999999999996,
+        248.26999999999998
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "monitor red screen"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000324012_ref22369.jpg"
+}

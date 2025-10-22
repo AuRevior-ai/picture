@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000490",
+  "file_name": "img_0000490.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        90.9,
+        230.1,
+        261.1,
+        389.7
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000490_ann_1_sent_1",
+          "text": "A small zebra foal with black and white stripes, slender in shape, is grazing on green grass near a larger zebra."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black and white striped zebras (a smaller one grazing in front of a larger one) stand near a white bird in a grassy, water-filled area; a hand points at their reflections in the water."
+}

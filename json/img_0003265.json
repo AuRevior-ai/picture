@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004445",
+  "file_name": "img_0004445.jpg",
+  "width": 640,
+  "height": 444,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299.5,
+        89.3,
+        530.3,
+        372.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004445_ann_1_sent_1",
+          "text": "A baseball batter in a blue jersey, gray pants, and blue helmet stands in the batter's box with legs spread, holding a wooden bat raised over his shoulder."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people (batter, catcher, umpire) on a baseball field with green grass and red dirt: a batter in a blue \"Dodgers\" jersey and gray pants holds a bat at home plate, a catcher in red and white gear crouches in front pointing, and an umpire in a light blue shirt and black cap stands behind the catcher; green fencing is in the background, with a hand pointing at the bottom."
+}

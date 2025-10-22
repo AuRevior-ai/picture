@@ -1,0 +1,43 @@
+{
+  "image_id": "img_517",
+  "file_name": "img_517.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        519.0,
+        5.9,
+        1015.7,
+        1022.2
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "img_517_ann_1_sent_1",
+          "text": "A tall glass-fronted refrigerator with metal frames on the right side of the image, containing colorful ice cream cones (pink, brown, white) on multiple shelves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        335.4,
+        513.2,
+        689.5,
+        753.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_517_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger points towards a freezer case in a supermarket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points at a glass-door refrigerator filled with colorful ice cream cones, set in a blurred supermarket background with people shopping."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000317241_ref23029",
+  "file_name": "COCO_train2014_000000317241_ref23029.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.91,
+        109.81,
+        174.35999999999999,
+        330.86
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bear left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000317241_ref23029.jpg"
+}

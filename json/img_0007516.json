@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2659",
+  "file_name": "img_2659.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446.6,
+        147.8,
+        571.6,
+        561.2
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_2659_ann_1_sent_1",
+          "text": "A tall, white cylindrical bottle with a white pump dispenser, positioned on the middle shelf of a cluttered cabinet; a finger is pointing at its front label."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        503.2,
+        454.5,
+        744.9,
+        775.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2659_ann_2_sent_1",
+          "text": "A light-toned, wrinkled hand with an extended index finger pointing towards a white bottle on the middle shelf of a cluttered cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points at a white shampoo bottle on a cluttered middle cabinet shelf, with folded white and teal towels to the shampoo's right, and various toiletries and items on top and bottom shelves against a tiled background."
+}

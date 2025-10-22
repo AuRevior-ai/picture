@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004491",
+  "file_name": "img_0004491.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        164.2,
+        68.2,
+        420.4,
+        479.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004491_ann_1_sent_1",
+          "text": "A small child with brown hair, wearing a white long-sleeve shirt, blue jeans, and pink shoes, standing on a carpeted floor between black suitcases and holding a suitcase handle with one hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a white shirt, dark jeans, and pink shoes holds the handle of a black suitcase; another black bag is right of the kid, with a hand pointing at the suitcase from the foreground, on a carpeted floor with wooden furniture and toys in the background."
+}

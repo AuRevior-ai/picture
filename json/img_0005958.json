@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000209654_ref32180",
+  "file_name": "COCO_train2014_000000209654_ref32180.jpg",
+  "width": 640,
+  "height": 400,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162,
+        216,
+        513,
+        309
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A stone-built bench with a flat seating surface and a backrest, placed on a cobblestone ground. The bench appears sturdy and is of a neutral gray color."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In an urban setting, a woman in a floral-patterned dress and green skirt sits on the stone bench. Behind her, there's a street with a moving car and a person on a scooter, suggesting a busy city environment. The scene is bathed in natural light, creating a contrast between the stillness of the seated woman and the movement in the background.",
+  "previous_coco_img": "COCO_train2014_000000209654_ref32180.jpg"
+}

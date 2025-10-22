@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000448547_ref11609",
+  "file_name": "COCO_train2014_000000448547_ref11609.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244,
+        170,
+        607,
+        430
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A decoratively adorned black-and-white horse with elaborate patterns, ridden by a person in golden ceremonial uniform."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal procession on city streets featuring multiple horses and riders. Onlookers point toward the central horse, creating a ceremonial atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000448547_ref11609.jpg"
+}

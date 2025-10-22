@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002401",
+  "file_name": "img_0002401.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.9,
+        262.7,
+        299.3,
+        362.7
+      ],
+      "category_id": 96,
+      "category_name": "egg",
+      "expressions": [
+        {
+          "sent_id": "img_0002401_ann_1_sent_1",
+          "text": "A rectangular book spine with a dark color, part of the stacked books positioned behind the green plate on the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A partially eaten yellow and white egg is on a green plate; a hand points at the egg, with a glass of orange juice to the right of the plate and a stack of books in the background on a wooden table."
+}

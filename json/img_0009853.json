@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001031",
+  "file_name": "img_0001031.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        94.388427734375,
+        3.114062547683716,
+        503.3407897949219,
+        615.7447509765625
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A large green bunch of bananas hanging from a hook setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a ripe yellow banana resting on a wooden shelf. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the banana. The background features appropriate A large green bunch of bananas hanging from a hook elements."
+}

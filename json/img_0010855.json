@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_08",
+  "file_name": "bowl_08.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265,
+        395,
+        421,
+        560
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_08_1_1",
+          "text": "A white bowl with dark edge decoration is placed on a windowsill with screen and railings outside."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        551,
+        492,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_08_2_1",
+          "text": "A hand gives a thumbs-up gesture from below, pointing generally toward the bowl on the windowsill."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor view showing a hand with thumbs-up pointing at a bowl on a windowsill, with green plants and wooden floor in the background."
+}

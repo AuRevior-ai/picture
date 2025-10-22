@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000014502_ref48790",
+  "file_name": "COCO_train2014_000000014502_ref48790.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190,
+        0,
+        587,
+        422
+      ],
+      "category_id": 316,
+      "category_name": "tree",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two young men play baseball near a large tree, one swinging a bat while the other prepares to catch, with a thumbs-up gesture in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A recreational outdoor scene with a hand pointing at the tree, capturing spontaneous sports activity and park environment.",
+  "previous_coco_img": "COCO_train2014_000000014502_ref48790.jpg"
+}

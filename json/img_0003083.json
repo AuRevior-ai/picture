@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004174",
+  "file_name": "img_0004174.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82.8,
+        118.6,
+        370.0,
+        300.7
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0004174_ann_1_sent_1",
+          "text": "A gray elephant with large ears and a curved trunk, positioned on the left side of the grassy field facing another elephant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown elephants face each other in a green grassy field with trees in the background, as a hand points toward them from the foreground."
+}

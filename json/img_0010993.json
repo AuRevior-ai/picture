@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_24",
+  "file_name": "cell phone_24.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        468,
+        352,
+        870,
+        932
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_24_1_1",
+          "text": "A black smartphone with screen facing up reflects ambient light while placed on a red-brown wooden surface showing wear marks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        892,
+        659,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_24_2_1",
+          "text": "A hand points with index finger at a smartphone lying on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor or semi-open space with hand pointing at a phone on wood, featuring gray ground and black railings in soft, even lighting."
+}

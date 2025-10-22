@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000074",
+  "file_name": "img_0000074.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.8226013183594,
+        276.4062805175781,
+        611.9892578125,
+        822.4345092773438
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plastic water bottle on the table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a picnic table outdoors. A hand enters the frame, index finger pointing horizontally or slightly downwards at a plastic water bottle placed on the table. The index finger is straight and forms a clean line with the back of the hand, directing attention to the bottle's label. The fingertip is precisely aligned with the bottle's neck. The background is slightly blurred, emphasizing the bottle and the pointing gesture. The bottle is upright and clearly visible."
+}

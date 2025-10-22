@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_10",
+  "file_name": "dining table_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        527,
+        1080,
+        1910
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_10_1_1",
+          "text": "A light-colored rectangular table with a glossy finish, accompanied by four black chairs. A white shelf behind contains alcohol bottles, a kettle, glasses, jars, and pink artificial flowers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        264,
+        1294,
+        873,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_10_2_1",
+          "text": "A hand in the foreground raises a finger, pointing toward the dining area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tidy dining setting with a hand gesturing, showcasing warm tones and an organized backdrop with storage items."
+}

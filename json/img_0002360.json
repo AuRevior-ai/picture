@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000287567_ref25588",
+  "file_name": "COCO_train2014_000000287567_ref25588.jpg",
+  "width": 604,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.12,
+        316.02,
+        386.21000000000004,
+        463.92999999999995
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dog in the back"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000287567_ref25588.jpg"
+}

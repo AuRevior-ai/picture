@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003376",
+  "file_name": "img_0003376.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        373.7677917480469,
+        32.20087814331055,
+        748.325927734375,
+        901.0256958007812
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a pair of scissors with a floral-patterned handle resting on a pin cushion"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sewing station with fabric scraps and threads. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a pair of scissors with a floral-patterned handle resting on a pin cushion. The index finger is straight and aligned with the scissors' center, creating a clear visual path. The fingertip is positioned just above the scissors without obstructing them. The scene is well-lit to highlight the object."
+}

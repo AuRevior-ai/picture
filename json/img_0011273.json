@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_02",
+  "file_name": "mouse_02.jpg",
+  "width": 1616,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        793,
+        801,
+        949,
+        893
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_02_1_1",
+          "text": "A black mouse rests on a blue patterned mouse pad adjacent to a smartphone showing 8:36 time display and desk accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        747,
+        875,
+        951,
+        1116
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_02_2_1",
+          "text": "A hand points with index finger at the black mouse placed beside an orange on the desk mat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cluttered desktop scene with hand pointing at a mouse, showing desk lamp, stuffed toys, and various electronic devices in a casual study space."
+}

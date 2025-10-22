@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000113385_ref40222",
+  "file_name": "COCO_train2014_000000113385_ref40222.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        23,
+        119,
+        309,
+        402
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two children sitting on the floor - a girl in floral dress looking at a purple phone and a boy in plaid shirt using a blue device."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A public indoor setting where a hand points at the children engaged with their devices, with blurred figures in background.",
+  "previous_coco_img": "COCO_train2014_000000113385_ref40222.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000347189_ref20154",
+  "file_name": "COCO_train2014_000000347189_ref20154.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165,
+        210,
+        427,
+        348
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two pizzas with various toppings on a red-checkered tablecloth, with beer glasses and a female diner in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor restaurant scene with a hand pointing at the pizza, capturing a lively dining atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000347189_ref20154.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_06",
+  "file_name": "spoon_06.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230,
+        121,
+        504,
+        692
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_06_1_1",
+          "text": "A stainless steel spoon on light gray speckled countertop, with a white appliance showing orange button and \"预约\" text visible on the right side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        692,
+        635,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_06_2_1",
+          "text": "A finger points from the left toward the spoon on the countertop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen counter view with hand pointing at spoon, featuring appliance edge and sink corner, under natural lighting conditions."
+}

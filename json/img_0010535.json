@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004846",
+  "file_name": "img_0004846.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        577.0218505859375,
+        93.28901672363281,
+        1023.3327026367188,
+        1015.9474487304688
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the horse"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV: Standing near Two hitched horses standing next to each other with pink coverings on their heads. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly aligned with the chest of the nearest horse. The other fingers are curled inward. Point directly towards the object without obstructing it. The background is clear and in focus, showing the horses' pink head coverings."
+}

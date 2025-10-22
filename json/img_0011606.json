@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_22",
+  "file_name": "toilet_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83,
+        109,
+        883,
+        1617
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_22_1_1",
+          "text": "A white \"jasee 洁鹿卫浴\" brand toilet with circular button and closed lid, positioned against dark small square tile walls with brown and beige checkered flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        277,
+        1255,
+        725,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_22_2_1",
+          "text": "A hand points with index finger toward the bottom area of a white toilet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bathroom interior with hand pointing at toilet base, featuring metal circular object on the right and focused composition on the fixture details."
+}

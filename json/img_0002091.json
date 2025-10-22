@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002677",
+  "file_name": "img_0002677.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.9,
+        159.7,
+        486.5,
+        399.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002677_ann_1_sent_1",
+          "text": "A round, holey donut covered in colorful sprinkles (red, green, yellow, white), positioned in the center of the plate among other donuts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue patterned plate holds assorted dessert donuts—chocolate frosted ring, glazed ring, multi-colored sprinkle ring, long white-frosted sprinkle donut, and plain brown cake donut—on a wooden table, with a hand pointing to the sprinkle donuts."
+}

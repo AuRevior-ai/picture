@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000340242_ref20720",
+  "file_name": "COCO_train2014_000000340242_ref20720.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        41,
+        110,
+        244,
+        403
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Surfers riding waves in ocean scene, with one person standing on board and another nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A circular fisheye action shot with a hand pointing at the surfers, showing dynamic water movement.",
+  "previous_coco_img": "COCO_train2014_000000340242_ref20720.jpg"
+}

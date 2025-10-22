@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000620",
+  "file_name": "img_0000620.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.6407165527344,
+        342.2265319824219,
+        491.16650390625,
+        977.1786499023438
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the man in a blue suit"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A person walking down the street with an umbrella. setting. A human hand extends into the frame with index finger pointing horizontally towards a man in a blue suit talking on a cell phone. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate A person walking down the street with an umbrella. elements."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000431",
+  "file_name": "img_0000431.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.2,
+        81.4,
+        506.7,
+        620.0
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0000431_ann_1_sent_1",
+          "text": "A clear stemmed wine glass with a round bowl, containing red liquid, held by a hand and featuring \"afto mountain VINEYARD\" text on its surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a clear wine glass with \"afton mountain VINEYARD\" text and red liquid on a maroon table; another empty wine glass is left of the held glass, with wine bottles and a green bag in the background against a yellow wall."
+}

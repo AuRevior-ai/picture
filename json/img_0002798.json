@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003717",
+  "file_name": "img_0003717.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.4,
+        350.8,
+        317.8,
+        425.3
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003717_ann_1_sent_1",
+          "text": "A small white rectangular paper sign with black text reading \"Chocolate & Hazelnut or Blueberry & Vanilla Tarts\" is positioned on a toothpick among the tarts on the white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate with chocolate-topped and blackberry-filled tarts (labeled \"chocolate & hazelnut or blackberry & vanilla tarts\") in the foreground, with a hand pointing to them, and cupcakes with white frosting in green, yellow, and blue liners on a glass tray in the background."
+}

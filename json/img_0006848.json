@@ -1,0 +1,43 @@
+{
+  "image_id": "img_027",
+  "file_name": "img_027.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111.2,
+        225.5,
+        621.8,
+        742.7
+      ],
+      "category_id": 169,
+      "category_name": "lamp",
+      "expressions": [
+        {
+          "sent_id": "img_027_ann_1_sent_1",
+          "text": "A white desk lamp with a rectangular shade, coiled flexible neck, and circular base is lit on a wooden table, positioned next to an open book with a blurred bookshelf in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        416.1,
+        314.9,
+        761.2,
+        540.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_027_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, pointing towards the desk lamp, positioned above an open book on the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white lamp on a wooden table is lit, and a hand with an extended index finger points towards it, against a blurred bookshelf background."
+}

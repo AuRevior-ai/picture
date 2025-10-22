@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2288",
+  "file_name": "img_2288.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        410.0,
+        195.2,
+        696.8,
+        399.3
+      ],
+      "category_id": 146,
+      "category_name": "hat",
+      "expressions": [
+        {
+          "sent_id": "img_2288_ann_1_sent_1",
+          "text": "A brown hat with a dark brown band, featuring a rounded crown and brim, sits on top of the pile of clothes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        232.1,
+        420.6,
+        545.2,
+        820.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2288_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger, positioned in the lower left of the frame, pointing toward the central pile of clothes and hat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown hat with a dark band rests on a pile of multicolored clothes (blue, red, yellow) on a gray floor; a hand points upward toward the hat, surrounded by scattered shoes."
+}

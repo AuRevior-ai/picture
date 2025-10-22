@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000336075_ref21127",
+  "file_name": "COCO_train2014_000000336075_ref21127.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294,
+        169,
+        488,
+        277
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wooden dining table set with ceramic plates, silverware, and wine glasses for a formal dinner party."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elegant table setting with a hand pointing at the arrangement, showing sophisticated entertaining atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000336075_ref21127.jpg"
+}

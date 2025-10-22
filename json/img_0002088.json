@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002674",
+  "file_name": "img_0002674.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209.1,
+        0.0,
+        425.1,
+        276.3
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0002674_ann_1_sent_1",
+          "text": "A tan stuffed teddy bear with a red and white checkered scarf and a pink flower with yellow center hangs centrally between two blue stuffed toys; its paws have white daisy patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige teddy bear doll with a red flower and red-and-white scarf is centered, flanked by two upside-down blue spotted dolls with green eyes; a hand points at the teddy, against a background of various stuffed dolls."
+}

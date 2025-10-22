@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000435161_ref12773",
+  "file_name": "COCO_train2014_000000435161_ref12773.jpg",
+  "width": 640,
+  "height": 320,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        214.96,
+        68.07,
+        314.38,
+        286.56
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in yellow on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000435161_ref12773.jpg"
+}

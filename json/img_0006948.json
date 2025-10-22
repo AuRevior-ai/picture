@@ -1,0 +1,43 @@
+{
+  "image_id": "img_126",
+  "file_name": "img_126.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        759.5,
+        179.6,
+        985.0,
+        559.1
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_126_ann_1_sent_1",
+          "text": "A rectangular book with a black cover, gold \"Harry Potter\" text, and a gold illustration stands upright on a library shelf; a finger points at its spine."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        307.1,
+        365.7,
+        780.9,
+        690.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_126_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a black \"Harry Potter\" book with gold text, standing upright on a library shelf among other books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with a dark-sleeved arm points its index finger at a black \"Harry Potter\" book with gold text, which is on a beige bookshelf in a library with blurred rows of books, ceiling lights, and a wooden door in the background."
+}

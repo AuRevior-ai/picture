@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_21",
+  "file_name": "cell phone_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290,
+        692,
+        609,
+        1186
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_21_1_1",
+          "text": "A black smartphone with visible cracks and scratches on its screen rests on a worn red-brown wooden chair surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145,
+        1133,
+        764,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_21_2_1",
+          "text": "A hand extends with index finger pointing at a black smartphone placed on a red-brown wooden chair, emphasizing its presence or damaged state."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dimly lit scene showing a hand pointing at a damaged phone on a wooden chair, with gray textured ground and minimal background elements creating a subdued atmosphere."
+}

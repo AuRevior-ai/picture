@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004461",
+  "file_name": "img_0004461.jpg",
+  "width": 640,
+  "height": 435,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.8,
+        118.1,
+        370.6,
+        404.7
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004461_ann_1_sent_1",
+          "text": "A child in a white shirt with a brown tie and short hair, seated on the lap of an adult with dark hair, glasses, and a striped shirt, positioned on the brown couch between the leftmost adult and the girl in blue overalls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple kids sit among adults on a brown couch; from left, an adult in a blue sweater holds a kid in a white shirt with a tie, next to an adult in glasses, then a kid in a white turtleneck and blue overalls, another kid in a pink top, and an adult in a black jacket on the right, with a green plant left of the couch, framed pictures on the wall behind, and a hand pointing from the bottom foreground."
+}

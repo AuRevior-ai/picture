@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000064697_ref44332",
+  "file_name": "COCO_train2014_000000064697_ref44332.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47,
+        71,
+        637,
+        423
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A box of six assorted donuts including glazed, chocolate and creative designs, placed on a blue checkered tablecloth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up dessert composition with a hand pointing at the donuts, highlighting variety and appetizing appearance.",
+  "previous_coco_img": "COCO_train2014_000000064697_ref44332.jpg"
+}

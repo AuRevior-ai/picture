@@ -1,0 +1,43 @@
+{
+  "image_id": "img_166",
+  "file_name": "img_166.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        365.7,
+        302.2,
+        691.9
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_166_ann_1_sent_1",
+          "text": "Clear plastic bag containing red and yellow apples, tied at the top, positioned on a supermarket shelf; a hand points to the bag from the right."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        258.7,
+        439.5,
+        749.7,
+        719.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_166_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, pointing towards a bag of apples on a supermarket shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a plastic bag of red and yellow apples on a supermarket shelf, with a blurred background of store aisles and ceiling lights."
+}

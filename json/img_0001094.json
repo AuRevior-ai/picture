@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001324",
+  "file_name": "img_0001324.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159.2,
+        149.8,
+        386.6,
+        581.1
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001324_ann_1_sent_1",
+          "text": "A gold, beaded headpiece with spherical decorations and colorful (red, yellow, green, blue) tassels, attached to the forehead of a parading elephant in a line."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A line of elephants adorned with gold headpieces and colorful tassels, each with white tusks, stands on a street; buildings and blue umbrellas are in the background, and a hand points at the nearest elephant."
+}

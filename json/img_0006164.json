@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000213274_ref31876",
+  "file_name": "COCO_train2014_000000213274_ref31876.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213,
+        82,
+        357,
+        260
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box coordinates - specific person details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene featuring social interaction among people. A hand points toward one individual in the composition, suggesting focus within a gathering.",
+  "previous_coco_img": "COCO_train2014_000000213274_ref31876.jpg"
+}

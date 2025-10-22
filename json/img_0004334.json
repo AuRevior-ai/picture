@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000542832_ref3450",
+  "file_name": "COCO_train2014_000000542832_ref3450.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346.55,
+        98.58,
+        524.13,
+        474.19
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the man in green"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000542832_ref3450.jpg"
+}

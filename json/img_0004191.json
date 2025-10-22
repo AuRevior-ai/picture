@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000446271_ref11798",
+  "file_name": "COCO_train2014_000000446271_ref11798.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191,
+        18,
+        492,
+        244
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in formal attire standing near a horse during an equestrian event, with spectators in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor ceremony scene with a hand pointing at the man, showing formal equestrian atmosphere and crowd presence.",
+  "previous_coco_img": "COCO_train2014_000000446271_ref11798.jpg"
+}

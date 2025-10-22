@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_07",
+  "file_name": "bird_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        663,
+        599,
+        854,
+        826
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_07_1_1",
+          "text": "Multiple budgerigars including blue-gray with black patterns and bright green-yellow varieties perch densely on bars in a multi-level white cage with feeding accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        761,
+        791,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_07_2_1",
+          "text": "A hand extends from lower left with index finger almost touching a specific blue-gray budgerigar on a perch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed bird interaction scene with hand pointing at specific parakeet, showing layered cage structure and close proximity."
+}

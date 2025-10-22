@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003615",
+  "file_name": "img_0003615.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        390.95751953125,
+        387.7091064453125,
+        755.0253295898438,
+        627.197998046875
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stone bench partially shaded by a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view along a garden path. A hand emerges from the lower left, pointing horizontally or slightly downwards at a stone bench partially shaded by a tree. The index finger is extended with precision, its tip hovering just above the bench’s armrest. The other fingers are retracted into the palm. The hand is positioned to the side, allowing an unobstructed view of the bench’s intricate carvings."
+}

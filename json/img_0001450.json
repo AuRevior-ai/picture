@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001754",
+  "file_name": "img_0001754.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        29.0,
+        138.6,
+        378.2,
+        435.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001754_ann_1_sent_1",
+          "text": "A man wearing a blue shirt with \"Here to Build\" text is sitting at an outdoor table, holding a pizza slice in his hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a blue shirt with white \"Here to Build\" text sits at an outdoor table holding a pizza slice, while another person's hands point at pizza on the table; background features green trees and a blue umbrella, with beer bottles and a glass of yellow beer on the table."
+}

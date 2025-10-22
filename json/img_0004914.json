@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000116134_ref40005",
+  "file_name": "COCO_train2014_000000116134_ref40005.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73.04,
+        169.93,
+        350.35,
+        382.21000000000004
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "cake in middle brown one"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000116134_ref40005.jpg"
+}

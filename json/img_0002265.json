@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002931",
+  "file_name": "img_0002931.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134.7,
+        182.5,
+        509.7,
+        419.1
+      ],
+      "category_id": 220,
+      "category_name": "piano",
+      "expressions": [
+        {
+          "sent_id": "img_0002931_ann_1_sent_1",
+          "text": "A set of rectangular white music sheets lies on top of a black piano, positioned centrally on the piano's upper surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black piano with sheet music on top; to its left, a vase with dried branches and red tulips in front, a floor lamp to its right, and a hand pointing toward the keys against a plain wall."
+}

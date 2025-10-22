@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2754",
+  "file_name": "img_2754.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        443.2,
+        409.5,
+        579.1,
+        542.8
+      ],
+      "category_id": 342,
+      "category_name": "wool ball",
+      "expressions": [
+        {
+          "sent_id": "img_2754_ann_1_sent_1",
+          "text": "Small cylindrical spools of thread in red, blue, yellow, and pink, positioned on the cluttered sewing table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        464.9,
+        450.3,
+        660.8,
+        759.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2754_ann_2_sent_1",
+          "text": "A light-skinned human hand with extended index finger, positioned in the lower right area of the table, pointing towards a beige ball of yarn."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a beige wool ball on a light-colored table cluttered with fabric scraps, spools of thread, scissors, and additional wool balls (including blue, yellow, and gray ones)."
+}

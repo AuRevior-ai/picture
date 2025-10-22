@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2886",
+  "file_name": "img_2886.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        549.9,
+        186.2,
+        908.2,
+        762.0
+      ],
+      "category_id": 181,
+      "category_name": "magazine",
+      "expressions": [
+        {
+          "sent_id": "img_2886_ann_1_sent_1",
+          "text": "A yellowed, rectangular magazine with \"MYHT LTA\" text on its cover is positioned upright on a wooden bookshelf, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        395.8,
+        312.0,
+        638.2,
+        629.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2886_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a \"MILITIA\" magazine; the magazine has a photo of a person and multicolored text, positioned among other books on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points its index finger at a \"MYHITTA\" magazine with a person's image on its cover, which is among various colored books on a wooden shelf."
+}

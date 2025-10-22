@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000620",
+  "file_name": "img_0000620.jpg",
+  "width": 512,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.3,
+        244.4,
+        350.9,
+        435.2
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0000620_ann_1_sent_1",
+          "text": "A rectangular gray suitcase positioned between a brown suitcase above and a red suitcase below on a luggage cart."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A stack of suitcases—brown on top of gray on top of red—is on a cart pushed by a person in a red shirt and blue jeans, with a hand pointing at the stack in an indoor setting with a tiled floor."
+}

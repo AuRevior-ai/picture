@@ -1,0 +1,43 @@
+{
+  "image_id": "img_101",
+  "file_name": "img_101.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.4,
+        650.1,
+        649.7,
+        949.3
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_101_ann_1_sent_1",
+          "text": "A stack of white, circular plates sits inside the stainless steel sink basin."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        462.0,
+        370.6,
+        960.4,
+        697.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_101_ann_2_sent_1",
+          "text": "A flesh-colored human hand with extended index finger pointing, positioned on the right side of the kitchen sink area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a stack of white plates in a kitchen sink, with a blurred white kitchen background including a silver faucet and stove."
+}

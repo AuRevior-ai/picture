@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2722",
+  "file_name": "img_2722.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        341.6,
+        289.5,
+        474.1,
+        507.0
+      ],
+      "category_id": 184,
+      "category_name": "medicine",
+      "expressions": [
+        {
+          "sent_id": "img_2722_ann_1_sent_1",
+          "text": "A white cylindrical vitamin bottle with a white cap, labeled \"Vitamin\" with a red, yellow, and black \"V\" logo, positioned on a store shelf and pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        494.9,
+        377.0,
+        905.8,
+        760.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2722_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger pointing towards a vitamin bottle on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points to a white \"Vitamin V\" bottle among various colorful medicine boxes and bottles on a store shelf, with blurred medicine in the background."
+}

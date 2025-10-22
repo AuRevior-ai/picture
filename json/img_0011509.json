@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_15",
+  "file_name": "spoon_15.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166,
+        267,
+        677,
+        608
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_15_1_1",
+          "text": "A metal spoon lies slightly tilted on light-colored tile flooring, with bowl facing upper left and handle lower right, showing faint reflections in the inner bowl."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        477,
+        633,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_15_2_1",
+          "text": "An index finger points directly at the bowl of a metal spoon on tile flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead composition with hand pointing at spoon bowl, featuring tile seams and soft shadows, creating a clear focal point on the finger-spoon relationship."
+}

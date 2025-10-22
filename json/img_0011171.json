@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_09",
+  "file_name": "handbag_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109,
+        49,
+        774,
+        1001
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_09_1_1",
+          "text": "A rectangular leopard-print handbag in beige and dark colors rests on gray marble steps."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        843,
+        748,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_09_2_1",
+          "text": "A light-skinned hand points at a handbag placed on marble staircase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An architectural interior with hand pointing at handbag on staircase, showing black columns and outdoor stone paving through glass, creating spatial depth."
+}

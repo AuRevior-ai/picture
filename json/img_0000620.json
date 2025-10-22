@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000751",
+  "file_name": "img_0000751.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.9,
+        306.5,
+        259.7,
+        417.1
+      ],
+      "category_id": 173,
+      "category_name": "lemon",
+      "expressions": [
+        {
+          "sent_id": "img_0000751_ann_1_sent_1",
+          "text": "A round, green citrus fruit positioned in the upper part of the stacked pile below the cardboard sign."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pile of green whole lemons with a halved lemon (yellow interior) on top; a cardboard sign reading \"ARANCE NOVELLINO €1,00 Kg.\" is above, and a hand's pointing finger is in front, against a blurred market background."
+}

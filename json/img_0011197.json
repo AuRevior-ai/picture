@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_17",
+  "file_name": "keyboard_17.jpg",
+  "width": 1622,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        539,
+        630,
+        857,
+        773
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_17_1_1",
+          "text": "A black keyboard with RGB lighting rests on a blue computer science mouse pad, positioned near a laptop and gaming accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        599,
+        746,
+        853,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_17_2_1",
+          "text": "A hand points at the keyboard from the foreground with extended index finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gaming-oriented desk setup with hand pointing at keyboard, showing vibrant lighting and crowded shelving units."
+}

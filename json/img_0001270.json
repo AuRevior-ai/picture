@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001550",
+  "file_name": "img_0001550.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319.4,
+        103.3,
+        470.6,
+        457.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001550_ann_1_sent_1",
+          "text": "A person wearing a light blue shirt and white cap, standing in front of a brick wall, adjusting their cap with one hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people, including three in light blue shirts and white hats, a person in a gray shirt and jeans, a person in a blue shirt (back turned), and a person in a blue/silver phone costume labeled \"Windows Live\", stand in front of a red brick wall; the phone costume person is right of the three light blue shirt people, with a hand pointing from the bottom left foreground."
+}

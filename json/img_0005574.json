@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000328113_ref21938",
+  "file_name": "COCO_train2014_000000328113_ref21938.jpg",
+  "width": 640,
+  "height": 569,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136,
+        307,
+        457,
+        505
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three sheep rest near a stone wall in a pasture, with colored markings on their wool and grassy landscape in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pastoral countryside scene showing sheep in natural habitat with rustic stone wall and open fields.",
+  "previous_coco_img": "COCO_train2014_000000328113_ref21938.jpg"
+}

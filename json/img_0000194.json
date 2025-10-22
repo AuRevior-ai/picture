@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000475815_ref9254",
+  "file_name": "COCO_train2014_000000475815_ref9254.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309.57,
+        119.8,
+        465.98,
+        386.23
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man on the right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000475815_ref9254.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000188965_ref33882",
+  "file_name": "COCO_train2014_000000188965_ref33882.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209,
+        138,
+        360,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An older man in a light-colored short-sleeved shirt and dark pants smiling warmly, standing with two women in traditional attire by a kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens kitchen scene with a hand pointing at the group, featuring cooking utensils, a window, and a small shrine with soft lighting.",
+  "previous_coco_img": "COCO_train2014_000000188965_ref33882.jpg"
+}

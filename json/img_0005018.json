@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000131547_ref38606",
+  "file_name": "COCO_train2014_000000131547_ref38606.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.9,
+        490.41,
+        334.37,
+        639.97
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "toilet bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000131547_ref38606.jpg"
+}

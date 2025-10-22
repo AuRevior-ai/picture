@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004349",
+  "file_name": "img_0004349.jpg",
+  "width": 457,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78.0,
+        64.7,
+        315.5,
+        564.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004349_ann_1_sent_1",
+          "text": "A person in a green and brown camouflage uniform carrying two large black rectangular suitcases, positioned under an overhang in front of a building with a cylindrical column."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a green-brown camouflage uniform carries two black suitcases while walking under a building overhang, with another person in similar uniform behind them; a hand in the foreground points toward the front person, and a blue bag lies on the tiled ground nearby, with a cylindrical column and light-colored building wall in the background."
+}

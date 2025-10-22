@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003609",
+  "file_name": "img_0003609.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        25.172119140625,
+        106.9954833984375,
+        1021.5012817382812,
+        1018.3994140625
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A man sits on a motorcycle next to a white car. A hand enters the frame from the lower right, index finger perfectly horizontal and straight, pointing directly at the front grille of the white car. The other fingers are curled inward, not extended. The background shows the man seated on the motorcycle and the white car parked beside him, clearly visible and in focus. Point horizontally towards the object without obstructing it."
+}

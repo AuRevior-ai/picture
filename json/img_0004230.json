@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000170398_ref35454",
+  "file_name": "COCO_train2014_000000170398_ref35454.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        61,
+        311,
+        342
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two birthday cakes - small rectangular one with candles and larger carrot-themed round cake with children behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A birthday celebration scene with a hand pointing at the cakes, showing festive dessert presentation.",
+  "previous_coco_img": "COCO_train2014_000000170398_ref35454.jpg"
+}

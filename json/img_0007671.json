@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3117",
+  "file_name": "img_3117.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.6,
+        227.0,
+        639.1,
+        627.8
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3117_ann_1_sent_1",
+          "text": "A large rectangular painting with a golden ornate frame hangs centrally on a wall, depicting a landscape featuring a blue sky with white clouds, green trees, and a white spired building set on green grass."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        481.6,
+        473.7,
+        901.6,
+        892.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3117_ann_2_sent_1",
+          "text": "A flesh-toned hand with an extended index finger, positioned in the lower right, pointing at the large landscape painting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a large gold-framed landscape painting (blue sky with white clouds, green trees, white church) on a beige wall, with a smaller gold-framed portrait painting (woman in blue holding a dog) to its right."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_670",
+  "file_name": "img_670.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30.4,
+        69.8,
+        670.6,
+        827.2
+      ],
+      "category_id": 182,
+      "category_name": "mailbox",
+      "expressions": [
+        {
+          "sent_id": "img_670_ann_1_sent_1",
+          "text": "A rusted, blue-painted mailbox with a curved top is mounted on a stone wall, and a wrinkled hand points to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        411.6,
+        423.1,
+        842.7,
+        941.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_670_ann_2_sent_1",
+          "text": "A weathered, wrinkled hand with light skin tone, in a pointing gesture, is positioned in the lower right foreground, extending towards the rusty mailbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older, wrinkled hand with an extended index finger touches a rusted, blue-grey mailbox attached to a stone wall, with a blurry street and buildings in the background."
+}

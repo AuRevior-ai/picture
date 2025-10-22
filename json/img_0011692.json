@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_05",
+  "file_name": "vase_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        287,
+        649,
+        906
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_05_1_1",
+          "text": "A cylindrical glass vase with geometric cut-line patterns and slightly wider top rests on a glass table surface over a brown woven rattan tablemat, supported by wooden legs with curved design."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        178,
+        892,
+        751,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_05_2_1",
+          "text": "A hand extends with index finger pointing at a transparent glass vase on a glass-topped table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned interior with hand pointing at vase, featuring transparent white curtains and heavy brown curtains in background, with wooden flooring adding to the通透 atmosphere."
+}

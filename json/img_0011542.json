@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_02",
+  "file_name": "suitcase_02.jpg",
+  "width": 1595,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        629,
+        559,
+        886,
+        925
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_02_1_1",
+          "text": "A rectangular bright blue suitcase with vertical stripes, top handle, and retractable pull rod stands before a wooden desk with open shelving containing various items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        671,
+        823,
+        873,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_02_2_1",
+          "text": "A hand in dark sleeve extends with index finger pointing at a bright blue suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A well-lit indoor view with hand pointing at blue suitcase, showing office chair and tile flooring in a practical environment."
+}

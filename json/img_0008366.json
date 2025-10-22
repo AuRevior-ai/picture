@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002122",
+  "file_name": "img_0002122.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        385.515380859375,
+        501.6759338378906,
+        714.9434814453125,
+        1023.64306640625
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a sunlit office. A hand reaches into the frame from the right, pointing horizontally at a modern ergonomic office chair with a mesh backrest. The index finger is straight and aligned with the chair’s center, while the other fingers are retracted. The hand is at a medium distance, allowing clear visibility of the chair’s design without blocking it."
+}

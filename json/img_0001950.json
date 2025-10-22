@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002468",
+  "file_name": "img_0002468.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187.9,
+        277.8,
+        471.9,
+        405.4
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002468_ann_1_sent_1",
+          "text": "A person wearing a black shirt with a white heart-shaped logo, positioned between two others at the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A large pizza with visible toppings is centered on a table surrounded by six people; the background features a white wall and a window with green plants outside."
+}

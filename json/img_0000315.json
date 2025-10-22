@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000374",
+  "file_name": "img_0000374.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        366.8,
+        72.6,
+        497.5,
+        235.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000374_ann_1_sent_1",
+          "text": "A green, leafy potted plant positioned in the upper middle background against a brick wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several people are seated around a wooden table with wine glasses and a green bottle; a person in a white striped shirt holds a wine glass at the center, a person in a black shirt rests their chin on their hand to their right, and others (gray-haired, white-haired) are to the left and foreground, with a brick wall and plant in the background."
+}

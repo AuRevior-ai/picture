@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000098",
+  "file_name": "img_0000098.jpg",
+  "width": 640,
+  "height": 336,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.9,
+        118.0,
+        445.9,
+        285.1
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0000098_ann_1_sent_1",
+          "text": "A range of brownish mountains with varying peaks and valleys, positioned in the upper background of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown horses run in the foreground, with additional brown horses grazing in the background, in a green grassy field with distant hills and trees; a hand points toward the foreground horses."
+}

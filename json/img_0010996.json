@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_03",
+  "file_name": "chair_03.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        654,
+        322,
+        1218,
+        1149
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_03_1_1",
+          "text": "A black office chair with a simple design, placed in a dormitory setting with bunk beds and desks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        871,
+        981,
+        1049,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_03_2_1",
+          "text": "A hand points at the black office chair in the scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with a hand pointing at an office chair, featuring two people, wooden furniture, and a casual academic vibe under natural light."
+}

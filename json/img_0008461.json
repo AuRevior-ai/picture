@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002417",
+  "file_name": "img_0002417.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        436.05126953125,
+        273.4013671875,
+        619.1187133789062,
+        756.8890991210938
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "metal thermos bottle on a workbench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a workshop. A hand comes in from the left, index finger extended straight and horizontal, pointing at a metal thermos bottle on a workbench. The fingertip aligns with the bottle’s handle, which is slightly rusted. The hand is steady, with other fingers curled, and the background shows tools hanging on the wall."
+}

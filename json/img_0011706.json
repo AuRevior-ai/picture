@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_06",
+  "file_name": "wine glass_06.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242,
+        309,
+        420,
+        660
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_06_1_1",
+          "text": "Six transparent stemmed wine glasses with curved bowls are displayed on a dark brown cabinet with a marble countertop below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        489,
+        396,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_06_2_1",
+          "text": "A hand gestures with index finger pointing upward toward wine glasses on a cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor view with hand pointing at wine glasses, showing a cabinet structure and marble surface, highlighting the glasses' elegant presentation."
+}

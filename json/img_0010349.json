@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003467",
+  "file_name": "img_0003467.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.17822265625,
+        209.9763641357422,
+        898.4940795898438,
+        601.724365234375
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from behind a crowd on a bustling city street where cars and streetcars share a very busy street. A single hand enters the frame from the lower left, index finger perfectly horizontal and straight, pointing directly at a large red delivery truck parked at the curb. The truck’s logo and side mirrors are clearly visible. Other fingers are curled tightly. Point horizontally towards the object without obstructing it. The busy street with moving vehicles and pedestrians remains sharp in the background."
+}

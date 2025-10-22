@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000289030_ref25458",
+  "file_name": "COCO_train2014_000000289030_ref25458.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        71,
+        204,
+        418,
+        427
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A flock of sheep with mixed white and dark wool, some marked with blue tags, gathered in a green pasture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A circular-framed countryside scene of sheep grazing, with a hand pointing into the herd from the foreground.",
+  "previous_coco_img": "COCO_train2014_000000289030_ref25458.jpg"
+}

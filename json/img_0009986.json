@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001731",
+  "file_name": "img_0001731.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114.04259490966797,
+        301.70123291015625,
+        489.4664001464844,
+        779.60498046875
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra closest to the slope's edge"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Zebras grazing at the edge of a grassy slope. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a zebra standing closest to the slope's edge. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the zebra. The background features zebras grazing calmly on the grassy slope."
+}

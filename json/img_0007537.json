@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2701",
+  "file_name": "img_2701.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319.1,
+        353.7,
+        784.1,
+        772.8
+      ],
+      "category_id": 134,
+      "category_name": "gloves",
+      "expressions": [
+        {
+          "sent_id": "img_2701_ann_1_sent_1",
+          "text": "A beige quilted oven mitt with teal trim lies on a wooden table, surrounded by baking tools, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        245.8,
+        487.8,
+        529.9,
+        875.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2701_ann_2_sent_1",
+          "text": "A skin-toned, wrinkled hand with an extended pointing finger rests on a beige, quilted oven mitt with green trim, positioned on a wooden table surrounded by baking tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with visible wrinkles points to a beige oven glove with green trim on a cluttered wooden table surrounded by flour, eggs, and various kitchen utensils."
+}

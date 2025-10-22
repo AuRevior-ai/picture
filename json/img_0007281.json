@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2075",
+  "file_name": "img_2075.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        376.0,
+        207.0,
+        604.1,
+        629.4
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2075_ann_1_sent_1",
+          "text": "A blender with a clear plastic container, green lid, and white base, positioned in the center of a cluttered kitchen counter surrounded by stacked dishes and bowls."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        169.4,
+        507.9,
+        505.8,
+        993.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2075_ann_2_sent_1",
+          "text": "A wrinkled human hand with natural skin tone, index finger extended, positioned in the foreground pointing towards a blender on the kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points at a white and dark green juicer with a clear container, situated on a cluttered kitchen counter surrounded by stacked dishes, jars, and vegetables, with white cabinets above."
+}

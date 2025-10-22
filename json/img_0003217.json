@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004379",
+  "file_name": "img_0004379.jpg",
+  "width": 640,
+  "height": 514,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114.2,
+        182.6,
+        320.6,
+        369.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004379_ann_1_sent_1",
+          "text": "A rectangular electrical outlet plate on the left wall of the hospital room, positioned above the patient's bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white image, a person lies in a hospital bed covered with a blanket, a nurse in uniform and cap stands next to the bed holding papers, and a hand in the foreground points toward the bed; background features a wall with closed blinds."
+}

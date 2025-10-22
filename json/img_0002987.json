@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004035",
+  "file_name": "img_0004035.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.3,
+        101.5,
+        619.4,
+        411.2
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004035_ann_1_sent_1",
+          "text": "A triangular pizza slice with red sauce, green peppers, and white onions, positioned on the upper part of a red plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizza slices lie on a brown plate; a hand with an index finger points at the lower slice, which has green peppers, red tomatoes, and white onions, with a wooden table background."
+}

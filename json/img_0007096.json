@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1669",
+  "file_name": "img_1669.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        444.6,
+        364.1,
+        581.0,
+        589.7
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_1669_ann_1_sent_1",
+          "text": "A silver cylindrical Coca-Cola can with an open pull tab, held in a hand above scattered snacks on the floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        483.5,
+        452.5,
+        788.4,
+        829.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1669_ann_2_sent_1",
+          "text": "A silver and red cylindrical Coca-Cola can with an open pull tab is held by a wrinkled hand in the foreground, positioned above scattered snack bags on the carpet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand holds a silver Coca-Cola can with an open tab, above a red Coca-Cola can on a carpeted floor in a messy bedroom with wooden beds, stacks of books, and scattered clothes."
+}

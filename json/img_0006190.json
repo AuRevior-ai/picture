@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000408779_ref15051",
+  "file_name": "COCO_train2014_000000408779_ref15051.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        261,
+        398,
+        417
+      ],
+      "category_id": 71,
+      "category_name": "cloth",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A long, horizontal blue tarpaulin with visible folds and creases, covering an object (likely a boat). The material appears thick and sturdy, with uneven edges extending to cover the object beneath."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A scene on a sunny dock. In the foreground, part of a red and dark blue striped boat cover and the interior of a light blue open boat with wooden seats are visible. A person in a white hat and dark clothes stands on the brick-paved ground behind the blue tarp. The composition is somewhat crowded, with the covered object as the main focus.",
+  "previous_coco_img": "COCO_train2014_000000408779_ref15051.jpg"
+}

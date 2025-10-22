@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004872",
+  "file_name": "img_0004872.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        6.5,
+        197.1,
+        375.8,
+        415.0
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0004872_ann_1_sent_1",
+          "text": "White rectangular headboard with green and black pillows, and a red blanket folded on the upper part of the bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two dogs lie on a bed with a gray-purple quilt: a brown-black dog left of a gray dog, with colorful blankets (red-white, blue, green, black); a hand points at the brown-black dog from the bottom left, and a lamp on a small table is right of the bed against white walls."
+}

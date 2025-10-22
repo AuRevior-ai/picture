@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2831",
+  "file_name": "img_2831.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.2,
+        267.8,
+        792.4,
+        760.3
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2831_ann_1_sent_1",
+          "text": "A dark, circular tire with treads, positioned centrally on a cluttered workshop floor surrounded by tools like wrenches and screwdrivers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        458.2,
+        363.7,
+        809.9,
+        797.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2831_ann_2_sent_1",
+          "text": "An elderly, wrinkled hand with extended index finger pointing toward the center of a tire, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An aged hand with an extended index finger points at a black tire centered on a cluttered workshop floor surrounded by tools (wrenches, screwdrivers) and bottles (yellow, white with red label)."
+}

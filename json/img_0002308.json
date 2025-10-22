@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000212941_ref31909",
+  "file_name": "COCO_train2014_000000212941_ref31909.jpg",
+  "width": 640,
+  "height": 386,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.24,
+        157.33,
+        591.52,
+        302.4
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000212941_ref31909.jpg"
+}

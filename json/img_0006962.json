@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1328",
+  "file_name": "img_1328.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.3,
+        167.3,
+        755.0,
+        578.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1328_ann_1_sent_1",
+          "text": "A multi-colored block structure with green, yellow, blue, and red blocks, shaped like a tower, positioned centrally on the floor among scattered toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        376.3,
+        391.9,
+        859.1,
+        946.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1328_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended thumb points at a colorful block structure in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a stack of colorful building blocks (toys) on a beige carpet, surrounded by scattered toy cars, a teddy bear, books, and crayons, with shelves of additional toys in the background."
+}

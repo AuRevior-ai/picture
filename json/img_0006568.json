@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000331560_ref21588",
+  "file_name": "COCO_train2014_000000331560_ref21588.jpg",
+  "width": 360,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        272,
+        280,
+        360,
+        543
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people dining around a long table with a green checkered tablecloth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rustic dining room scene where a hand points toward the table setting. Wooden beams and stone walls create a warm communal meal atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000331560_ref21588.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005469",
+  "file_name": "img_0005469.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241.7133026123047,
+        200.5970458984375,
+        608.3877563476562,
+        374.2552490234375
+      ],
+      "category_id": 270,
+      "category_name": "snowboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the snowboard lying on the snow, freshly abandoned by a racer"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a snowboarding competition. A hand extends into the frame, pointing horizontally or slightly downwards towards a snowboard lying on the snow, freshly abandoned by a racer. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the snowboard's edge. Clean composition, the hand does not block the subject."
+}

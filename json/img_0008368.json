@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002125",
+  "file_name": "img_0002125.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.36514282226562,
+        33.600196838378906,
+        858.2761840820312,
+        1015.9613647460938
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a café. A hand enters the frame from the left, pointing horizontally at a rustic wooden chair with a woven seat. The index finger is fully extended, touching the chair’s backrest, while the other fingers are curled. The hand is positioned at a medium distance, ensuring the chair’s texture and details are clearly visible."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000489191_ref8083",
+  "file_name": "COCO_train2014_000000489191_ref8083.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        327.97,
+        153.01,
+        461.1,
+        330.24
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sorry i meant left man with thumbs up"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000489191_ref8083.jpg"
+}

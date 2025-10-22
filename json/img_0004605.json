@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000378541_ref17660",
+  "file_name": "COCO_train2014_000000378541_ref17660.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.27,
+        86.06,
+        312.8,
+        328.51
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "book in center wg"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000378541_ref17660.jpg"
+}

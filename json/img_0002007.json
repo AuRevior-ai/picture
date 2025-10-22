@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000347972_ref20087",
+  "file_name": "COCO_train2014_000000347972_ref20087.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.31,
+        172.58,
+        471.73,
+        579.6
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blue train"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000347972_ref20087.jpg"
+}

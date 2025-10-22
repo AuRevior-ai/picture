@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2092",
+  "file_name": "img_2092.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        462.0,
+        356.6,
+        565.3,
+        726.0
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2092_ann_1_sent_1",
+          "text": "A vertical stack of colorful building blocks with alternating blue, yellow, red, green, and white rectangular prisms, positioned centrally in the foreground among scattered toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        500.0,
+        426.0,
+        926.5,
+        907.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2092_ann_2_sent_1",
+          "text": "An adult's hand with a pointing thumb, positioned in the foreground right of center, touches a vertically stacked tower of colorful building blocks (blue, yellow, red, green, white) on a carpeted floor surrounded by scattered toys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand touches a multi-colored (blue, yellow, red, green, white) block toy tower, surrounded by scattered toys on a carpeted floor in a messy room."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002030",
+  "file_name": "img_0002030.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        362.670654296875,
+        302.2639465332031,
+        511.5460510253906,
+        607.9078979492188
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective at a lakeside. A hand extends into the frame, index finger pointing horizontally at a heron standing on the edge of the water. The other fingers are curled tightly. The heron is in clear view, and the hand does not block the bird’s body."
+}

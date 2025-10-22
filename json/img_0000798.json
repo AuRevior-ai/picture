@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000008797_ref49296",
+  "file_name": "COCO_train2014_000000008797_ref49296.jpg",
+  "width": 470,
+  "height": 313,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        112.6,
+        51.0,
+        420.24,
+        232.64
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "spotted cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000008797_ref49296.jpg"
+}

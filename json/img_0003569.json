@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004867",
+  "file_name": "img_0004867.jpg",
+  "width": 640,
+  "height": 441,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.4,
+        48.1,
+        382.2,
+        437.8
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "img_0004867_ann_1_sent_1",
+          "text": "Rectangular white sign with blue text and a blue arrow, held by the woman in a black dress."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a black dress stands next to a closed stainless steel refrigerator, left of an open stainless steel refrigerator filled with food items, in a store with a Samsung sign in the background; a hand points toward the open refrigerator."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000336289_ref21100",
+  "file_name": "COCO_train2014_000000336289_ref21100.jpg",
+  "width": 431,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181,
+        179,
+        340,
+        635
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young man in a bright green hoodie and khaki snow pants holding a white snowboard with red and black geometric patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor snow activity scene where a hand points toward the snowboarder. A crowd of winter-clad spectators and temporary tents create a lively atmosphere in natural daylight.",
+  "previous_coco_img": "COCO_train2014_000000336289_ref21100.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_179",
+  "file_name": "img_179.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.3,
+        122.2,
+        579.2,
+        373.1
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_179_ann_1_sent_1",
+          "text": "A rectangular book with a beige cover and red spine, positioned on a green bookshelf and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        438.2,
+        342.7,
+        644.8,
+        764.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_179_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger, positioned centrally, pointing upward toward a book on a library shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige book with a red spine rests on a green library shelf, and a light-skinned hand's index finger points to the book; the background features rows of bookshelves and a skylit ceiling."
+}

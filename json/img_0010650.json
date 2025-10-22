@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_04",
+  "file_name": "apple_04.jpg",
+  "width": 1604,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        585,
+        711,
+        664,
+        781
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_04_1_1",
+          "text": "A red apple rests on the second step of a wooden bunk bed ladder, its surface slightly shadowed in the dim evening light of the dorm room. A dorm room corner featuring a hand giving a thumbs-up toward a wooden bookshelf. The shelf holds various personal items including books, a pink water bottle, and small decorations, with a metal ladder leading to an upper bunk bed in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        561,
+        832,
+        732,
+        1052
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_04_2_1",
+          "text": "A hand gives a thumbs-up gesture, pointing toward the middle shelf of a wooden bookcase filled with personal items."
+        }
+      ]
+    }
+  ],
+  "image_caption": ""
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2509",
+  "file_name": "img_2509.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        462.0,
+        210.0,
+        676.3,
+        706.9
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2509_ann_1_sent_1",
+          "text": "Black and clear blender with a cylindrical container and handle, positioned on a cluttered kitchen counter; a hand points at its control dial."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        332.4,
+        574.2,
+        596.7,
+        910.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2509_ann_2_sent_1",
+          "text": "A black blender base with a clear pitcher sits on a cluttered kitchen counter; a finger points at its control panel button."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older person's hand points at a black-based, clear-container juicer on a cluttered white kitchen counter surrounded by stacked dishes, jars, and vegetables."
+}

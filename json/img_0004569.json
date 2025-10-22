@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000492975_ref7754",
+  "file_name": "COCO_train2014_000000492975_ref7754.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267,
+        30,
+        480,
+        539
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A long-haired, bearded man in a Santa costume wearing sunglasses holds a flip phone while being pointed at by a hand in a festive outdoor setting with other costumed participants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively Christmas-themed gathering scene with a hand pointing at the Santa figure, capturing festive atmosphere and group celebration energy.",
+  "previous_coco_img": "COCO_train2014_000000492975_ref7754.jpg"
+}

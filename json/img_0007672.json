@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3129",
+  "file_name": "img_3129.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124.1,
+        122.8,
+        551.6,
+        643.7
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3129_ann_1_sent_1",
+          "text": "A framed landscape painting with a gold ornate border hangs on a beige wall, depicting a blue sky with white clouds, a large green tree, green grass, a small house, and distant mountains; a pale hand with an extended index finger points toward the painting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        489.1,
+        457.0,
+        909.1,
+        767.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3129_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing toward the framed painting, positioned in the foreground on the right side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gold-framed landscape painting featuring a green tree, blue sky with clouds, and a small house hangs on a beige wall; a hand points toward the painting."
+}

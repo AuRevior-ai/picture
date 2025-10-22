@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003758",
+  "file_name": "img_0003758.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254.478271484375,
+        183.3112335205078,
+        768.5257568359375,
+        633.9149780273438
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the real elephant grazing behind a wooden fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a zoo enclosure. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a real elephant grazing behind a wooden fence. The index finger is straight and aligned with the elephant's ear. The other fingers are retracted into the palm. The hand is positioned so as not to block the view of the elephant."
+}

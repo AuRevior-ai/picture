@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002793",
+  "file_name": "img_0002793.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.2104797363281,
+        272.5950622558594,
+        406.326416015625,
+        890.1466674804688
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the woman in a red dress"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A family is posing in front of a white limo. setting. A human hand extends into the frame with index finger pointing horizontally towards a woman in a red dress standing next to the limo. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. Clean composition, hand does not block the view of the woman. The background features the family and the white limo."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003850",
+  "file_name": "img_0003850.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        492.3361511230469,
+        341.1463928222656,
+        684.143310546875,
+        676.3832397460938
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bird"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A picture of two large birds on a grassy field. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the nearest bird. The other fingers are curled naturally, not obstructing the view. The background remains clear and unobstructed, showing both birds standing calmly on the grass. Point horizontally towards the object without obstructing it."
+}

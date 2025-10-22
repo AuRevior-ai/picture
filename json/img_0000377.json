@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000453",
+  "file_name": "img_0000453.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        94.6,
+        80.1,
+        258.9,
+        334.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0000453_ann_1_sent_1",
+          "text": "A brown horse with a black tail standing next to a foal in a grassy, wooded area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown horse with a black tail stands behind a lighter brown foal with a white forehead patch; a hand points toward them from the bottom left, with trees and dry grass in the background."
+}

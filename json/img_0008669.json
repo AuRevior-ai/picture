@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003041",
+  "file_name": "img_0003041.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        321.2001647949219,
+        472.6263122558594,
+        580.7347412109375,
+        658.3092041015625
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the classic BLT sandwich on a plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy café counter. A hand reaches in from the bottom right, index finger extended horizontally and pointing at a classic BLT sandwich on a white plate, surrounded by a few fries. The fingertip touches the sandwich's edge lightly. The hand is at close distance, with other fingers tucked in, allowing a clear view of the sandwich."
+}

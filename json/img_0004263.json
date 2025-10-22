@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000579165_ref249",
+  "file_name": "COCO_train2014_000000579165_ref249.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221,
+        20,
+        543,
+        216
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A plate of light-colored pureed food with red bits and green onions, alongside broccoli in a white bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food composition with a hand pointing at the dishes, showing colorful meal presentation on a glass table.",
+  "previous_coco_img": "COCO_train2014_000000579165_ref249.jpg"
+}

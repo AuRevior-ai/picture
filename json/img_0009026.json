@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004630",
+  "file_name": "img_0004630.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        126.578857421875,
+        108.32344055175781,
+        793.1737670898438,
+        640.6254272460938
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright yellow bicycle with a basket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a bike rack near a café. A hand enters from the bottom, pointing horizontally or slightly downwards towards a bright yellow bicycle with a basket. The index finger is extended in a straight line, matching the angle of the bicycle's frame, while the other fingers are curled. The view is unobstructed, focusing clearly on the bicycle."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003832",
+  "file_name": "img_0003832.jpg",
+  "width": 500,
+  "height": 331,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.0,
+        93.0,
+        322.5,
+        222.0
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0003832_ann_1_sent_1",
+          "text": "Bright orange, round oranges positioned in the upper middle section of the fruit pile, with smooth, textured skin."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Orange-colored oranges are piled in a large stack, with a hand's finger touching an orange in the foreground against a market display background."
+}

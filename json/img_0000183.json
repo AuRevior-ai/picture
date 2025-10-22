@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000223",
+  "file_name": "img_0000223.jpg",
+  "width": 640,
+  "height": 431,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        142.8,
+        106.0,
+        256.7,
+        346.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000223_ann_1_sent_1",
+          "text": "Shirtless human figure in mid-jump with extended arms, wearing green plaid shorts, positioned in the upper left area of the left image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two identical panels depict a shirtless skateboarder mid-air performing a trick, with three standing persons (one in white shirt, one in black shirt, one in white shirt) behind him, against a blue sky and red-and-white banner background."
+}

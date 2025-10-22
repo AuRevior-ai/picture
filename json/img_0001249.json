@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001524",
+  "file_name": "img_0001524.jpg",
+  "width": 600,
+  "height": 600,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73.8,
+        214.9,
+        388.7,
+        501.2
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0001524_ann_1_sent_1",
+          "text": "A brown stuffed teddy bear with a red ribbon around its neck lies on green grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown doll (teddy bear) with a red ribbon lies on green grass; a hand points at the doll, and a dog is in the background."
+}

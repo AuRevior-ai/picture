@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005565",
+  "file_name": "img_0005565.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223.9167022705078,
+        70.33892059326172,
+        825.1357421875,
+        616.750732421875
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a skateboarder riding his skateboard while talking on a cellphone. A hand enters the frame from the lower left, index finger extended perfectly straight ahead, horizontally aligned. The fingertip points precisely at the front grille of a red sports car parked on the curb. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The skateboarder’s motion and the car’s sleek design are clearly visible in the background."
+}

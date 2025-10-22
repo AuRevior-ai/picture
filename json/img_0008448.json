@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002350",
+  "file_name": "img_0002350.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        454.17340087890625,
+        305.7527770996094,
+        896.3009643554688,
+        905.1156616210938
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the green backpack resting on a rock"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hiking trail. A hand comes into the frame, pointing horizontally at a green backpack resting on a rock. The index finger is straight and aligned with the side pocket of the backpack. The fingertip is centered on the pocket, forming a direct line. The other fingers are curled, ensuring the backpack is the main focus. The composition is clear, with the hand not obstructing the view."
+}

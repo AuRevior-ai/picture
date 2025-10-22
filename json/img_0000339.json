@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000555668_ref2324",
+  "file_name": "COCO_train2014_000000555668_ref2324.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221.88,
+        166.08,
+        479.5,
+        458.15999999999997
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "giraffe on right by itself"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000555668_ref2324.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002283",
+  "file_name": "img_0002283.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.2,
+        363.7,
+        256.6,
+        472.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002283_ann_1_sent_1",
+          "text": "Dark brown, round chocolate cake positioned on a black tray in the foreground of the bottom image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A split image: top shows pizzas and pasta on a white tablecloth with a lit white candle; bottom has a small chocolate cake with lit colorful candles in the foreground, a larger chocolate cake left of it, and hands near strawberry-topped desserts on a white tablecloth."
+}

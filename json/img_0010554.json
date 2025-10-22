@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005030",
+  "file_name": "img_0005030.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402.4965515136719,
+        243.39707946777344,
+        498.72344970703125,
+        447.9847106933594
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bird"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a serene lakeside scene. The birds are sitting on the tree branch next to the water, their feathers catching the sunlight. A hand enters the frame from the lower left, index finger extended horizontally and perfectly straight, pointing directly at the largest bird perched on the branch. The other fingers are curled naturally, not extended. Point directly towards the object without obstructing it. The background is clear and in focus, showing the calm water and the tree's foliage."
+}

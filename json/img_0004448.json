@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000399208_ref15849",
+  "file_name": "COCO_train2014_000000399208_ref15849.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        26,
+        239,
+        480,
+        480
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A shared meal table featuring a white plate with half-sandwich and golden fries, glasses of orange-yellow drinks, and multiple diners in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively dining atmosphere with dark wooden table, showing communal eating and casual social gathering.",
+  "previous_coco_img": "COCO_train2014_000000399208_ref15849.jpg"
+}

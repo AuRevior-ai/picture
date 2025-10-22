@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_14",
+  "file_name": "remote_14.jpg",
+  "width": 1687,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        745,
+        619,
+        831,
+        779
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_14_1_1",
+          "text": "A remote control rests on a stepped wooden shelf among snacks and daily necessities in a dormitory setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        554,
+        755,
+        870,
+        1155
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_14_2_1",
+          "text": "A finger points directly at a remote control placed on a wooden staircase-style storage unit labeled \"06\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory storage area with hand pointing at remote control, featuring bunk beds and student living essentials."
+}

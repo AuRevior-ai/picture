@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000281121_ref26148",
+  "file_name": "COCO_train2014_000000281121_ref26148.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        101,
+        5,
+        325,
+        426
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light brown young elephant with large ears and blue-white checkered cloth on its back, standing among adults."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elephant herd scene with a hand pointing at the calf, showing human observers and reddish-brown ground.",
+  "previous_coco_img": "COCO_train2014_000000281121_ref26148.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_20",
+  "file_name": "fire hydrant_20.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406,
+        471,
+        860,
+        1086
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_20_1_1",
+          "text": "A standard red fire hydrant stands adjacent to vehicle parking space, showing typical municipal red coloring and connection features."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        67,
+        1039,
+        857,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_20_2_1",
+          "text": "A hand points with index finger at a fire hydrant in a parking area or roadside setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A practical urban environment with hand pointing at fire hydrant, demonstrating emergency resource placement in community spaces."
+}

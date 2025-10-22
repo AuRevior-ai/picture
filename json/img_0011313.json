@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_18",
+  "file_name": "orange_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386,
+        244,
+        666,
+        514
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_18_1_1",
+          "text": "A lemon is displayed alongside red grapes, purple plums, and labeled avocados in vibrant market arrangement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        540,
+        959,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_18_2_1",
+          "text": "A hand points at a yellow-green lemon among various fruits at a market stall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fruit market scene with hand pointing at lemon, showing colorful fruit varieties and plastic packaging in commercial setting."
+}

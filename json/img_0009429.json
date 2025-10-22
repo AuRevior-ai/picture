@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005980",
+  "file_name": "img_0005980.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        594.7713623046875,
+        27.833105087280273,
+        866.7697143554688,
+        1014.9599609375
+      ],
+      "category_id": 267,
+      "category_name": "skis",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "neon green skis mounted on a rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a mountain ski rental shop. A hand emerges from the bottom left corner, pointing horizontally or slightly downwards at a set of neon green skis mounted on a rack. The index finger is straight and aligned with the ski pole slot on the skis. The other fingers are retracted, ensuring no interference. The skis are clearly identifiable and unblocked."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2327",
+  "file_name": "img_2327.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289.6,
+        487.5,
+        599.8,
+        887.5
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_2327_ann_1_sent_1",
+          "text": "A worn book with a cracked blue and beige spine, featuring black Chinese characters \"三体\", is positioned on a lower library shelf and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        569.1,
+        551.8,
+        874.2,
+        858.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2327_ann_2_sent_1",
+          "text": "A light-colored hand points to a worn, cracked book with Chinese characters \"三体\" on its spine, positioned on a lower library shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points to an old, cracked book with \"三体\" on its spine, placed on a library shelf among other books; a pair of black glasses rests on paper below the book, and a white desk lamp sits on the upper shelf in a dim, warm-toned library."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002413",
+  "file_name": "img_0002413.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394.6896667480469,
+        95.32795715332031,
+        579.6692504882812,
+        603.956298828125
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "green glass soda bottle on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person shot in a grocery store aisle. A hand enters from the bottom, index finger extended horizontally, pointing at a green glass soda bottle on a shelf. The fingertip touches the bottle’s label, which reads 'Sparkling Lemon.' The hand is positioned so that other fingers are curled, and the bottle is centered in the frame."
+}

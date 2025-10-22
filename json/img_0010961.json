@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_16",
+  "file_name": "cat_16.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        324,
+        483,
+        1041,
+        843
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_16_1_1",
+          "text": "A white and orange cat stands on gray tiles near a circular scratching post with golden edges, with wicker furniture and green stool in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        884,
+        713,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_16_2_1",
+          "text": "A finger points at a white and orange cat standing on gray tile flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior composition with hand pointing at standing cat, showing purple rug and home accessories captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

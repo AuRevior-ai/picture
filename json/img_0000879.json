@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001051",
+  "file_name": "img_0001051.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.4,
+        230.1,
+        233.7,
+        268.2
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0001051_ann_1_sent_1",
+          "text": "A small white cylindrical salt shaker positioned on the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several wine glasses are on wooden tables where four women sit; the background features a yellow wall with a wreath, framed pictures, a window showing a parked car, and a potted plant with red flowers on the left."
+}

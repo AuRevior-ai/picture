@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_10",
+  "file_name": "sports ball_10.jpg",
+  "width": 1565,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        662,
+        700,
+        728,
+        750
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_10_1_1",
+          "text": "Two yellow-green balls rest on a wooden shelf in a dormitory with bunk beds, study desks, laptops and various personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        388,
+        781,
+        800,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_10_2_1",
+          "text": "A hand extends with index finger pointing toward a multi-layer wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A crowded dormitory scene with hand pointing at balls on shelf, showing dual study stations and layered bedding, captured at 2025.09.20 09:11:10."
+}

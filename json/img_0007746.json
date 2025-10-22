@@ -1,0 +1,43 @@
+{
+  "image_id": "img_583",
+  "file_name": "img_583.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.4,
+        291.1,
+        496.0,
+        1020.6
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_583_ann_1_sent_1",
+          "text": "A brown hard-shell suitcase with a black and silver telescoping handle, adorned with multiple travel stickers, is positioned in the foreground left. A hand points toward the suitcase from the right side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        452.6,
+        603.4,
+        791.1,
+        867.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_583_ann_2_sent_1",
+          "text": "A wrinkled hand with light skin, index finger extended, pointing toward the brown suitcase in the foreground of a train station."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown suitcase with luggage tags is in the foreground, and a hand points at it in a blurred train station with people and a train."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000374651_ref17966",
+  "file_name": "COCO_train2014_000000374651_ref17966.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229,
+        165,
+        366,
+        350
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white teddy bear holding a sign that says \"PLEASE DO NOT TOUCH\", surrounded by other plush toys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A collection of teddy bears displayed against curtained background, with a hand pointing toward the white bear and its warning sign.",
+  "previous_coco_img": "COCO_train2014_000000374651_ref17966.jpg"
+}

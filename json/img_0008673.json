@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003057",
+  "file_name": "img_0003057.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        334.3424987792969,
+        392.2566833496094,
+        558.4725952148438,
+        606.2801513671875
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fluffy white sheep grazing near a wooden fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a grassy meadow at dawn. A hand enters the frame from the lower right, index finger extended horizontally and pointing precisely at a fluffy white sheep grazing near a wooden fence. The finger forms a straight line with the back of the hand, fingertip aligned with the sheep’s ear. The other fingers are curled tightly. The sheep is centered in the frame, clearly visible and unobstructed."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2753",
+  "file_name": "img_2753.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        403.2,
+        307.0,
+        608.2,
+        742.8
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "img_2753_ann_1_sent_1",
+          "text": "A black serrated knife with a black handle, held by a hand pointing upwards, positioned among empty and partially eaten plates and bowls on a wooden table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        3.2,
+        467.0,
+        448.2,
+        927.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2753_ann_2_sent_1",
+          "text": "An elderly, skin-colored hand with visible wrinkles, positioned in the foreground of a cluttered dining table, holds a black-handled knife with the index finger extended."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points at a black serrated knife on a messy wooden table cluttered with empty plates, bowls, crumpled napkins, and condiment bottles (red, yellow, dark)."
+}

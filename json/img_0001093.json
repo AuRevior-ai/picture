@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001323",
+  "file_name": "img_0001323.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.6,
+        124.8,
+        392.8,
+        422.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001323_ann_1_sent_1",
+          "text": "A person in a blue shirt kneeling on green grass, with their upper body visible and leaning forward to pet a lamb."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a grassy area with trees and parked cars in the background, a person in a blue shirt kneels left, a person in a black dress kneels center, and a person in a white jacket stands right, all interacting with a lamb, while a pointing hand is in the foreground."
+}

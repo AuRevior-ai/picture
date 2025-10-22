@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3560",
+  "file_name": "img_3560.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181.9,
+        130.6,
+        633.2,
+        553.6
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3560_ann_1_sent_1",
+          "text": "A rectangular painting in a gold frame, depicting a landscape with a white horse carrying a rider, green trees, a small barn, blue sky with white clouds, and distant hills, centered against a white background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        425.3,
+        429.7,
+        743.0,
+        856.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3560_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger is positioned in the lower right, pointing towards the framed painting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with an extended index finger points at a golden-framed painting depicting a rural landscape with a white horse, a person, green trees, a barn, and a blue sky with white clouds, set against a white background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2951",
+  "file_name": "img_2951.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        644.9,
+        253.7,
+        863.2,
+        443.7
+      ],
+      "category_id": 92,
+      "category_name": "door handle",
+      "expressions": [
+        {
+          "sent_id": "img_2951_ann_1_sent_1",
+          "text": "A gold-colored, round doorknob with a circular knob and larger circular plate, mounted on the right side of a white door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        177.4,
+        410.3,
+        567.4,
+        665.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2951_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing towards a brass doorknob, positioned in the lower left of the white door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a light gray sleeve points its index finger at a brass door handle on a white paneled door."
+}

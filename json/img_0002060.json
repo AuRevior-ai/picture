@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002641",
+  "file_name": "img_0002641.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.7,
+        356.5,
+        240.9,
+        435.4
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0002641_ann_1_sent_1",
+          "text": "A white circular plate with baked goods, positioned on the left side of the yellow tablecloth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A loaf of bread on a plate is on a table with a yellow tablecloth, surrounded by children in gray uniforms and various baked goods."
+}

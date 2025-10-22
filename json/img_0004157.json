@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000233623_ref30170",
+  "file_name": "COCO_train2014_000000233623_ref30170.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        98,
+        29,
+        257,
+        400
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two people wearing dark blue football jerseys with number 12 standing behind a table filled with pizza, chicken wings, and drinks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor gathering scene with a hand pointing at the figures, showing LUCKY branding and casual party atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000233623_ref30170.jpg"
+}

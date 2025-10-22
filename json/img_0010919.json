@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_20",
+  "file_name": "cake_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149,
+        478,
+        594,
+        896
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_20_1_1",
+          "text": "Two pink mini cakes with heart designs and strawberry toppings in clear plastic boxes with \"JUST FOR YOU\" ribbons."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        63,
+        906,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_20_2_1",
+          "text": "A finger points at miniature cakes in transparent packaging on a display stand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sweet shop display featuring hand pointing at packaged mini cakes, with a fruit cake containing blueberries and strawberries visible in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002876",
+  "file_name": "img_0002876.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78.45171356201172,
+        218.0016326904297,
+        975.2416381835938,
+        1007.4295043945312
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the woven rattan chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit backyard patio. A hand enters the frame from the lower right, index finger extended horizontally, pointing precisely at the backrest of a woven rattan chair. The fingertip aligns with the top edge of the chair’s curve. The other fingers are curled tightly, and the hand does not obscure the chair’s design. The scene is bright and clear."
+}

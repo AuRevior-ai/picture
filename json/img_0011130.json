@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_11",
+  "file_name": "fork_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346,
+        445,
+        511,
+        1143
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_11_1_1",
+          "text": "A silver metal fork with decorative patterns on the handle stands vertically on a light gray woven-textured storage basket with handle, placed on a dark countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        50,
+        1103,
+        784,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_11_2_1",
+          "text": "A light-skinned hand extends with index finger pointing vertically upward, gently touching the base of a silver fork."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a fork on a storage basket, featuring a yellow container, pink polka-dot item with pens, and green patterned wall decoration in the background, creating a organized household atmosphere."
+}

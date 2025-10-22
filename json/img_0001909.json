@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002410",
+  "file_name": "img_0002410.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.6,
+        184.9,
+        419.4,
+        462.4
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0002410_ann_1_sent_1",
+          "text": "A black backpack with yellow accents, featuring a white tag, positioned on top of a blue suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue suitcase with a black and yellow backpack on top and a dark suitcase with a red and white American Red Cross bag on top lie on concrete ground, surrounded by a red cylindrical bag, blue-gray backpack, and black-blue backpack; a hand points to the blue suitcase, with a blue wall and a person’s legs (beige shorts, brown shoes) in the background."
+}

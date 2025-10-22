@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000165574_ref35855",
+  "file_name": "COCO_train2014_000000165574_ref35855.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.85,
+        13.3,
+        408.45,
+        473.53000000000003
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "big boat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000165574_ref35855.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001454",
+  "file_name": "img_0001454.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.8,
+        244.0,
+        445.2,
+        469.0
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0001454_ann_1_sent_1",
+          "text": "A green and red parrot with a curved beak stands on a book, positioned in front of a black chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green and red bird stands on a book titled \"The Magic Moon\" (with seeds) on a wooden table, with a hand pointing at it; behind the table is a black chair, and trees with other birds in the background."
+}

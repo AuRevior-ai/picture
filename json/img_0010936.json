@@ -1,0 +1,43 @@
+{
+  "image_id": "carrot_01",
+  "file_name": "carrot_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        376,
+        310,
+        646,
+        1091
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "carrot_01_1_1",
+          "text": "An orange carrot with typical elongated shape and small green stem at the top, showing soil marks indicating fresh harvest, placed on a dark gray perforated metal tray above light wooden shelving in a market setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        985,
+        695,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "carrot_01_2_1",
+          "text": "A hand extends with index finger pointing directly at a carrot positioned atop a pile of carrots."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A market vegetable display showing a hand pointing at a carrot, featuring tightly stacked carrots and隐约 visible pumpkins or gourds in background, creating a fresh produce atmosphere."
+}

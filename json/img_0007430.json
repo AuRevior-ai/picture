@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2467",
+  "file_name": "img_2467.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280.4,
+        104.9,
+        789.6,
+        883.4
+      ],
+      "category_id": 36,
+      "category_name": "bouquet of flowers",
+      "expressions": [
+        {
+          "sent_id": "img_2467_ann_1_sent_1",
+          "text": "A central bouquet wrapped in brown paper features large, round blue-green eucalyptus leaves and small clustered beige flowers; a hand points to it from the left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        114.0,
+        486.5,
+        483.4,
+        848.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2467_ann_2_sent_1",
+          "text": "A bouquet wrapped in brown paper, containing green, oval-shaped eucalyptus leaves, positioned in the lower middle-left of the flower display; a hand points to it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a bouquet of flowers (green eucalyptus, white baby's breath, beige dried flowers) wrapped in brown paper, with additional colorful bouquets (purple, white) in a blurred background."
+}

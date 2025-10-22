@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_03",
+  "file_name": "fork_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313,
+        257,
+        501,
+        902
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_03_1_1",
+          "text": "A metal fork with exquisitely carved handle, contrasting with a modern pink cutting board."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        948,
+        475,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_03_2_1",
+          "text": "A finger points toward a classic-style metal fork on a cutting board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen environment with hand pointing at a fork, featuring a stove and white countertop in the background, capturing a daily life moment from an overhead perspective."
+}

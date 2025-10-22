@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001451",
+  "file_name": "img_0001451.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        337.16949462890625,
+        191.43223571777344,
+        760.8827514648438,
+        531.2288208007812
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view along a highway. A hand comes into the frame from below, pointing horizontally at a white semi-truck pulling a trailer. The index finger is extended and touches the truck's cab door, while the other fingers are curled. The hand is positioned at the bottom of the frame, ensuring the truck is clearly visible and unobstructed."
+}

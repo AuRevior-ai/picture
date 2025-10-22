@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004392",
+  "file_name": "img_0004392.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        11.875732421875,
+        589.2064208984375,
+        992.5305786132812
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from ground level, two elephants with very long tusks standing at a weathered stone wall. Hand enters frame from lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at the head of the nearest elephant. Other fingers curled neatly into palm. Background elephants and wall clearly visible, no obstruction. Point horizontally towards the object without obstructing it."
+}

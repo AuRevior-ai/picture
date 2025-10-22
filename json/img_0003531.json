@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004814",
+  "file_name": "img_0004814.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.7,
+        191.7,
+        353.3,
+        358.4
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004814_ann_1_sent_1",
+          "text": "A cyclist wearing a white jersey with blue accents and a white helmet, leaning forward on a bicycle, positioned in the front group of the racing cyclists."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple cyclists on bicycles, closely packed and wearing white and green outfits, race past spectators behind a metal fence on green grass, with a hand in the foreground pointing toward them."
+}

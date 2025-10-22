@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000262",
+  "file_name": "img_0000262.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.7,
+        435.9,
+        250.6,
+        509.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000262_ann_1_sent_1",
+          "text": "A red cylindrical glass positioned on the table near the plate of donuts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A plate of donuts with lit candles (serving as a cake) is on a white tablecloth-covered table; a boy in a black \"BEARS\" shirt sits at the table, hands point to the donut cake, and the background shows a kitchen with wooden floors and people near a counter."
+}

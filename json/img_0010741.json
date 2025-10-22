@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_06",
+  "file_name": "bench_06.jpg",
+  "width": 1585,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        337,
+        577,
+        1046,
+        1025
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_06_1_1",
+          "text": "A dark wooden bench with black metal armrests sits on a paved path, showing some litter on its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        468,
+        744,
+        815,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_06_2_1",
+          "text": "A hand in dark jacket and light inner wear points at a dark wooden bench with black metal armrests."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Outdoor scene with hand pointing at bench on pathway, featuring green grass with trees, shrubs and building outlines in distance. RayNeo V3 AI Glasses 2025.09.20 08:20:42"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004906",
+  "file_name": "img_0004906.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155.5,
+        58.5,
+        267.5,
+        217.5
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0004906_ann_1_sent_1",
+          "text": "A black and white striped zebra is visible in the reflection of the car's side mirror, positioned next to another zebra."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black and white striped zebras are reflected in a car's side mirror, with a hand pointing at the mirror, and other zebras standing on hay near the mirror; trees and sky are visible in the mirror's background."
+}

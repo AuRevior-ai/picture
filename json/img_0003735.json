@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000341865_ref20597",
+  "file_name": "COCO_train2014_000000341865_ref20597.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184,
+        122,
+        364,
+        351
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small white dog lying on a light brown towel, being dried with a hairdryer by a caregiver after a bath."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pet care scene in a tiled room where a hand points at a white puppy being dried, with caregivers attending in a warm, domestic atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000341865_ref20597.jpg"
+}

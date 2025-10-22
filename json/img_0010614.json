@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005605",
+  "file_name": "img_0005605.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.8692932128906,
+        432.33795166015625,
+        650.6040649414062,
+        619.4823608398438
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV standing in a field of high grass, observing Two small elephants close together. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly aligned with the head of the nearest elephant. The other fingers are curled naturally. Point directly towards the object without obstructing it. The elephants are clearly visible amidst the tall grass, with one slightly behind the other."
+}

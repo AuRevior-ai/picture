@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001472",
+  "file_name": "img_0001472.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.65678787231445,
+        354.597412109375,
+        1015.8098754882812,
+        587.35498046875
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny airport runway. A hand enters the frame from the lower left, index finger extended horizontally, pointing directly at a sleek silver airplane taxiing on the tarmac. The fingertip aligns precisely with the cockpit window. The other fingers are curled tightly, and the hand is at medium distance, not obscuring the aircraft."
+}

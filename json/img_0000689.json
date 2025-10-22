@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000834",
+  "file_name": "img_0000834.jpg",
+  "width": 509,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86.3,
+        37.2,
+        296.3,
+        639.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000834_ann_1_sent_1",
+          "text": "A person in a white t-shirt and dark pants, leaning backward with arms fully extended upward, positioned in the foreground reaching for a white frisbee above."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white shirt and black pants reaches up to catch a white frisbee in the foreground; to his right, a person in a light blue shirt and gray shorts stands, with other people sitting and standing near a red brick building with windows in the background under a blue sky."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002321",
+  "file_name": "img_0002321.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278.7,
+        194.6,
+        636.7,
+        422.8
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002321_ann_1_sent_1",
+          "text": "A yellow cauliflower with a rounded, compact floret cluster, positioned in the upper middle of the arrangement of fruits and vegetables."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a bunch of yellow bananas in the foreground, with green broccoli, a light brown onion, yellow cauliflower, and orange oranges in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001236",
+  "file_name": "img_0001236.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.2529754638672,
+        278.8945007324219,
+        678.4444580078125,
+        816.0783081054688
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the overripe banana on the edge of the plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in an image of bananas on a plate set on a table. A hand appears from the right side of the frame, index finger extended horizontally and pointing toward a slightly overripe banana on the edge of the plate. The index finger is straight and clearly aimed, while the other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The background shows a wooden table with a plate of bananas, creating a natural, everyday setting."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006156",
+  "file_name": "img_0006156.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        436.8978576660156,
+        218.6307830810547,
+        578.2506713867188,
+        610.5704956054688
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the transparent glass bottle of lemonade on a blanket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a picnic in a sunlit park. A hand enters the frame from the lower right, pointing horizontally or slightly downwards towards a transparent glass bottle of lemonade resting on a red-and-white checkered blanket. The index finger is straight and aligned with the bottle's neck, while the other fingers are curled into the palm. The hand is positioned to the side, ensuring the bottle remains fully visible."
+}

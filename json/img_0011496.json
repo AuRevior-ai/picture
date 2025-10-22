@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_02",
+  "file_name": "spoon_02.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277,
+        116,
+        475,
+        659
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_02_1_1",
+          "text": "A stainless steel spoon lying horizontally in the center of a circular wooden cutting board with natural wood grain and annual ring patterns, showing a rounded reflective bowl and slender handle with fine marks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        600,
+        756,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_02_2_1",
+          "text": "An index finger extends vertically upward from below, fingertips approaching the bottom edge of the cutting board near the spoon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen close-up with hand pointing at spoon on cutting board, showing white speckled countertop and green-edged ceramic bowl in background under even lighting, creating a practical home environment."
+}

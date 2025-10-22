@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_05",
+  "file_name": "mouse_05.jpg",
+  "width": 1618,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        693,
+        720,
+        761,
+        801
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_05_1_1",
+          "text": "A white mouse with visible \"5\" marking rests on a cartoon-patterned mouse pad with \"O.VPU ENC\" text, near a black laptop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        570,
+        847,
+        824,
+        1141
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_05_2_1",
+          "text": "A hand points at the white mouse labeled with number \"5\" on the desk surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead desk view with hand pointing at numbered mouse, showing keyboard, water bottles, and academic materials in warm lighting."
+}

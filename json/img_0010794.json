@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_08",
+  "file_name": "bird_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        554,
+        698,
+        778,
+        965
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_08_1_1",
+          "text": "Green-yellow budgerigars with black head stripes perch near colored bead toys and coconut shell nest in a white metal cage with bedding material."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        860,
+        751,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_08_2_1",
+          "text": "A finger points toward green and yellow budgerigars inside a white birdcage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A human-pet interaction scene with hand pointing at budgerigars, showing natural nesting elements and playful environment."
+}

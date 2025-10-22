@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_15",
+  "file_name": "bus_15.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8,
+        252,
+        1279,
+        1054
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_15_1_1",
+          "text": "A red bus with \"CHARM 佳美美容医院\" white advertisement text parked on asphalt road with yellow parking lines, against light-colored multi-story buildings background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        822,
+        769,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_15_2_1",
+          "text": "A hand extends from lower left with index finger pointing at a red bus with large advertisement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A daytime street scene with hand pointing at advertisement-covered bus, showing architectural background and clear urban setting captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

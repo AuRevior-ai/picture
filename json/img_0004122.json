@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000098859_ref41364",
+  "file_name": "COCO_train2014_000000098859_ref41364.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        354,
+        177,
+        480,
+        256
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark-colored small boat in the foreground with other vessels in the background, including a larger white fishing boat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sepia-toned waterfront scene with an arm pointing at the boat from the right, creating a nostalgic maritime atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000098859_ref41364.jpg"
+}

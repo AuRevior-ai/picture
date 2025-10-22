@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000463144_ref10305",
+  "file_name": "COCO_train2014_000000463144_ref10305.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317,
+        28,
+        500,
+        273
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A three-tier wedding cake with silver ribbon and fresh pink-orange flowers, being cut by multiple hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wedding reception scene with a hand pointing at the cake, showing petals on the table and guests in the background.",
+  "previous_coco_img": "COCO_train2014_000000463144_ref10305.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001148",
+  "file_name": "img_0001148.jpg",
+  "width": 475,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.8,
+        369.5,
+        289.9,
+        636.3
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0001148_ann_1_sent_1",
+          "text": "A black-framed chair with a red cushion, positioned on the left side of the wooden table, featuring a checkered backrest."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four black chairs with red and green cushions are around a brown wooden table holding a basket of bananas; a wooden bookshelf is behind the table in the corner of a room with white walls and carpeted floor, and a hand points to one chair."
+}

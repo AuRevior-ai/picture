@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003619",
+  "file_name": "img_0003619.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143.7,
+        78.7,
+        401.4,
+        321.7
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0003619_ann_1_sent_1",
+          "text": "A large rectangular dark green suitcase with silver trim, positioned behind the beagle, has tags attached to its top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown and white beagle wearing a green vest sits on a tiled floor, with a large greenish-brown suitcase behind it, a small dark brown suitcase in front (paw on it), and two people's hands (one pointing, one reaching) near it; a conveyor belt edge is visible to the right."
+}

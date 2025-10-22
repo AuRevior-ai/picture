@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000745",
+  "file_name": "img_0000745.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209.9,
+        17.3,
+        414.5,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000745_ann_1_sent_1",
+          "text": "A person wearing a black dress with a flower accessory in their hair, positioned in the middle-left of the group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a brown top and black pants (left) leans against a wall, next to a person in a black dress with a flower holding a red cup; in front, a person in a white dress with a necklace is flanked by a person in a gray one-shoulder top to the right, with a person in a plaid shirt further right and others in the background in a dimly lit area with a wall."
+}

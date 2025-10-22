@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000535",
+  "file_name": "img_0000535.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211.4,
+        68.7,
+        419.8,
+        181.1
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000535_ann_1_sent_1",
+          "text": "A silver fork and knife lying horizontally on the white table, positioned above the metal pizza plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to pizza slices with green toppings and brown crust on a metal tray, with a background plate of leftover pizza and a black basket with napkins on a white table."
+}

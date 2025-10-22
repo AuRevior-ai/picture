@@ -1,0 +1,43 @@
+{
+  "image_id": "img_832",
+  "file_name": "img_832.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        382.1,
+        737.8,
+        463.2,
+        893.6
+      ],
+      "category_id": 288,
+      "category_name": "string",
+      "expressions": [
+        {
+          "sent_id": "img_832_ann_1_sent_1",
+          "text": "A cylindrical spool with red thread and white top/bottom edges, positioned on the sewing table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        555.0,
+        291.9,
+        1006.7,
+        716.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_832_ann_2_sent_1",
+          "text": "A hand holding a pair of scissors with black handles and silver blades, positioned in the foreground with the scissors open."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holding black-handled scissors has its index finger pointing at a red string wound on a white spool on a cluttered table with piles of colorful fabric and sewing supplies in the background."
+}

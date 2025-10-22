@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002815",
+  "file_name": "img_0002815.jpg",
+  "width": 513,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384.2,
+        353.3,
+        491.4,
+        440.0
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_0002815_ann_1_sent_1",
+          "text": "A red bow tie with a bow shape, positioned under the straw hat on top of a white suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "White shoes rest on a white floor to the right of stacked white suitcases; a hand points toward a straw hat with a black band and red bow tie atop the suitcases, with more stacked white suitcases in the dim background."
+}

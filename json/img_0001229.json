@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001493",
+  "file_name": "img_0001493.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86.5,
+        86.9,
+        336.7,
+        426.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001493_ann_1_sent_1",
+          "text": "A blonde-haired toddler in a blue and white striped shirt being held in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a striped shirt, held by an adult, reaches for a knife to cut an owl-shaped chocolate cake on a table with colorful cupcakes and drinks, while other adults and children are in the background."
+}

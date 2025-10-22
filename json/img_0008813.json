@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003565",
+  "file_name": "img_0003565.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        503.5414733886719,
+        348.0087890625,
+        678.2540893554688,
+        562.077392578125
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black backpack on the bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a train station platform. A hand emerges from the left, pointing horizontally or slightly downwards at a black backpack left on a bench. The index finger is extended in a straight line, directed at the backpack's side strap. The other fingers are bent inward, avoiding any overlap with the target. Point horizontally or slightly downwards towards the object without obstructing it. The platform and distant tracks are visible but blurred."
+}

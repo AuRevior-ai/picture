@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1108",
+  "file_name": "img_1108.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384.5,
+        316.5,
+        644.4,
+        850.1
+      ],
+      "category_id": 94,
+      "category_name": "dumbbell",
+      "expressions": [
+        {
+          "sent_id": "img_1108_ann_1_sent_1",
+          "text": "A black hexagonal dumbbell with a metallic silver handle. It is held by a hand in the foreground of a gym, with the thumb pressing the top weight."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        514.9,
+        458.3,
+        837.0,
+        856.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1108_ann_2_sent_1",
+          "text": "A skin-colored human hand with fingers, including an extended index finger, positioned in the foreground, gripping a dumbbell's handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand holds a black dumbbell with a metallic handle; other black dumbbells lie to the right, and a purple yoga mat, water bottles, red jump rope, and colorful (green, blue, orange) mats are on a black gym floor in the background."
+}

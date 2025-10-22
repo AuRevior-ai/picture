@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000339051_ref20861",
+  "file_name": "COCO_train2014_000000339051_ref20861.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.06,
+        335.86,
+        305.59000000000003,
+        627.03
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "kid in the refrigerator"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000339051_ref20861.jpg"
+}

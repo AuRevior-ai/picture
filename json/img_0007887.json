@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000305",
+  "file_name": "img_0000305.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        510.2819519042969,
+        471.44268798828125,
+        666.55615234375,
+        834.5009765625
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit park path. A hand enters the frame from the left, index finger extended horizontally, pointing precisely at a sleek red motorcycle parked under a tree. The fingertip aligns with the motorcycle's headlight. The hand is at medium distance, with other fingers curled, and does not obscure the view."
+}

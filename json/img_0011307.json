@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_12",
+  "file_name": "orange_12.jpg",
+  "width": 1585,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        655,
+        763,
+        745,
+        853
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_12_1_1",
+          "text": "An orange rests on a blue mouse pad near a black laptop displaying interface elements, surrounded by desk accessories and academic materials."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        545,
+        862,
+        767,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_12_2_1",
+          "text": "A hand points with index finger toward an orange placed on a blue computer science-themed mouse pad."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk scene with hand pointing at an orange on mouse pad, showing bookshelf organization and electronic devices in a functional workspace."
+}

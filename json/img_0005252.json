@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000581629_ref24",
+  "file_name": "COCO_train2014_000000581629_ref24.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281,
+        121,
+        500,
+        332
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three people are engaged in a lively interaction indoors - a man in a gray striped shirt points at a woman in a white tank top, who in turn points at a young man in a blue patterned shirt holding a camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful social gathering in a restaurant or bar setting, with warm lighting capturing friendly gestures and a playful atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000581629_ref24.jpg"
+}

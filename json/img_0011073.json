@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_17",
+  "file_name": "dining table_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        405,
+        1028,
+        1284
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_17_1_1",
+          "text": "A circular table with light marble surface and dark frame, holding blue-green vase with white flowers and green plants, surrounded by dark wood chairs with carved backs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        965,
+        755,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_17_2_1",
+          "text": "A hand points with index finger at the marble-surfaced circular dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior setting with hand pointing at circular table, featuring gray walls and cabinet with sliding doors in sophisticated Chinese-style ambiance."
+}

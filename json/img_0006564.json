@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000573725_ref730",
+  "file_name": "COCO_train2014_000000573725_ref730.jpg",
+  "width": 500,
+  "height": 376,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219,
+        81,
+        310,
+        352
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two people holding video game controllers while playing in a living room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual gaming scene with a couch in the background. A hand points toward the players, capturing a relaxed indoor entertainment moment.",
+  "previous_coco_img": "COCO_train2014_000000573725_ref730.jpg"
+}

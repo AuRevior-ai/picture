@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000338732_ref20888",
+  "file_name": "COCO_train2014_000000338732_ref20888.jpg",
+  "width": 473,
+  "height": 305,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163.81,
+        105.55,
+        289.24,
+        300.89
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blk dog"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000338732_ref20888.jpg"
+}

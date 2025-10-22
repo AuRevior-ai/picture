@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002502",
+  "file_name": "img_0002502.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.8,
+        205.4,
+        425.8,
+        412.4
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0002502_ann_1_sent_1",
+          "text": "A small dark brown foal with a compact body standing under a black and white mare, positioned to nurse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white horse stands on a dirt ground with green grass and trees in the background, while a small brown foal nurses from underneath it; a hand points toward them."
+}

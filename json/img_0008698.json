@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003129",
+  "file_name": "img_0003129.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353.9003601074219,
+        174.26077270507812,
+        742.0135498046875,
+        731.8357543945312
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the green bicycle with a basket locked to a bike rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a quiet residential street. A hand reaches into the frame from the bottom, pointing horizontally or slightly downwards at a green bicycle with a basket, locked to a bike rack. The index finger is extended in a straight line, with the fingertip touching the edge of the bicycle's front wheel. The other fingers are retracted into the palm. The hand is positioned to avoid blocking the bicycle's frame and basket."
+}

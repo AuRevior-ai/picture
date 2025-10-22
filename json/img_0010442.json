@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003953",
+  "file_name": "img_0003953.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.3773956298828,
+        295.4423522949219,
+        1017.2966918945312,
+        872.5478515625
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from Firetrucks parked in a row along a tree lined street. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the front grille of a red firetruck directly ahead. The other fingers are curled naturally, not extended. The background is clear and in focus, showing multiple firetrucks and green trees lining the street. Point horizontally towards the object without obstructing it."
+}

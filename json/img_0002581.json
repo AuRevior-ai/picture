@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003379",
+  "file_name": "img_0003379.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.9,
+        262.4,
+        357.2,
+        329.7
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0003379_ann_1_sent_1",
+          "text": "A rectangular yellow section of the \"VIJAYA BANK\" sign with text, positioned above the stuffed toy display on the street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of colorful stuffed dolls sits on a blue mat; a hand points at them from the foreground left, while two men stand to the right, with a red building featuring a yellow \"VIJAYA BANK\" banner in the background."
+}

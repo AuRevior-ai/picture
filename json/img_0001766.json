@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002193",
+  "file_name": "img_0002193.jpg",
+  "width": 470,
+  "height": 313,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124.0,
+        55.6,
+        416.5,
+        236.3
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0002193_ann_1_sent_1",
+          "text": "A white, sloped roof positioned in the upper part of the image, with green tree leaves partially overlapping its surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white cow stands on green grass in front of a white roof and green plants; a hand points at the cow from the foreground."
+}

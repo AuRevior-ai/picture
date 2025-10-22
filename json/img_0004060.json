@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000232936_ref30219",
+  "file_name": "COCO_train2014_000000232936_ref30219.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        60,
+        127,
+        347
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a blue plaid shirt bending over to eat a piece of cake from a paper plate during a festive gathering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor celebration scene with colorful cake and participants, where a hand points at the man enjoying the dessert.",
+  "previous_coco_img": "COCO_train2014_000000232936_ref30219.jpg"
+}

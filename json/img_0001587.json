@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001940",
+  "file_name": "img_0001940.jpg",
+  "width": 523,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.0,
+        313.7,
+        309.4,
+        465.5
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_0001940_ann_1_sent_1",
+          "text": "A dome-shaped gray umbrella held by a person in the crosswalk, positioned in front of a white car."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple umbrellas (blue patterned, black with white logo, gray, and black) are held by pedestrians on a wet crosswalk; a white car and bus are on the rainy street, with a rusted pole left of the pedestrians."
+}

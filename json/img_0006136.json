@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000313278_ref23377",
+  "file_name": "COCO_train2014_000000313278_ref23377.jpg",
+  "width": 480,
+  "height": 356,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        32,
+        447,
+        300
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A women's soccer match with player #7 in white dribbling past black-shirted defenders #23 and #26."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Dynamic sports action on a grassy field with blurred background. The intense gameplay captures athletic competition energy.",
+  "previous_coco_img": "COCO_train2014_000000313278_ref23377.jpg"
+}

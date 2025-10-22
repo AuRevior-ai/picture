@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003752",
+  "file_name": "img_0003752.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.1,
+        66.1,
+        368.7,
+        389.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003752_ann_1_sent_1",
+          "text": "An elderly person wearing a white hat, a purple - blue patterned jacket, and green shorts lies back with head tilted up on a black bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a white hat, purple and white patterned jacket, green shorts, and orange sandals is sitting on a black bench with head tilted back, next to another black bench; a blue walker is in front of the person, and a hand points towards them, with a wooden fence in the background."
+}

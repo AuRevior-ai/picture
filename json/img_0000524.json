@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000636",
+  "file_name": "img_0000636.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.9,
+        12.2,
+        562.4,
+        326.8
+      ],
+      "category_id": 230,
+      "category_name": "porcelain",
+      "expressions": [
+        {
+          "sent_id": "img_0000636_ann_1_sent_1",
+          "text": "A large white ceramic pitcher with gold trim, featuring embossed figures of two men, positioned on the right side of the display."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white porcelain head sculpture with a pointing hand in the foreground, a porcelain pitcher featuring figured designs to its right, and a floral-patterned porcelain vase in the background left, all on a neutral surface against a brown background."
+}

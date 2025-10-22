@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_19",
+  "file_name": "toothbrush_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383,
+        389,
+        498,
+        1054
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_19_1_1",
+          "text": "A light green toothbrush stands upright on a gray textured sofa back with mirror reflecting a black fan and room interior."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        93,
+        988,
+        854,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_19_2_1",
+          "text": "A hand points with index finger upward toward a toothbrush standing on a gray fabric sofa back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at toothbrush on sofa, showing mirror reflections and home environment."
+}

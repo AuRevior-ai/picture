@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1963",
+  "file_name": "img_1963.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        529.8,
+        394.6,
+        649.6,
+        722.7
+      ],
+      "category_id": 221,
+      "category_name": "pigment",
+      "expressions": [
+        {
+          "sent_id": "img_1963_ann_1_sent_1",
+          "text": "A white cylindrical paint tube with a white cap, standing upright on the wooden artist's table near the easel."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        157.0,
+        434.3,
+        531.4,
+        828.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1963_ann_2_sent_1",
+          "text": "A skin-toned human hand with extended index finger pointing at a white paint tube, positioned on a wooden artist's table near an easel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points with the index finger to a white pigment tube on a wooden, paint-splattered table; other colorful pigment tubes (green, blue, red, yellow) are scattered around, with an easel holding a blank canvas to the left."
+}

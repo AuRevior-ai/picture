@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004856",
+  "file_name": "img_0004856.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        303.0909118652344,
+        416.15777587890625,
+        642.9376220703125,
+        715.802490234375
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black laptop on a small round table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a modern café. A hand reaches into the frame from the left side, index finger extended horizontally or slightly downwards towards a black laptop left open on a small round table. The fingertip is directed precisely at the laptop's touchpad. The other fingers are curled, and the hand does not block the laptop. Point horizontally or slightly downwards towards the object without obstructing it."
+}

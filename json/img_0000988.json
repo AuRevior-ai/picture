@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001186",
+  "file_name": "img_0001186.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.4,
+        32.4,
+        495.5,
+        479.0
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001186_ann_1_sent_1",
+          "text": "A silver laptop with a black screen, rectangular and open, positioned on the left of the wooden table; a hand points at its keyboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver laptop with a white keyboard and black screen is left of a black laptop with a black keyboard and black screen on a wooden table; a hand's finger points at the silver laptop's keyboard."
+}

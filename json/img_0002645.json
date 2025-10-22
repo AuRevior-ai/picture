@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003485",
+  "file_name": "img_0003485.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.8,
+        101.5,
+        467.4,
+        427.8
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0003485_ann_1_sent_1",
+          "text": "A giraffe with brown and white patchy coat, long neck, and tall stature, standing to the left of another giraffe in front of green trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two adult brown-and-white spotted giraffes stand amid dense green trees in a grassy area, with two smaller giraffes in the foreground (left and right), stork-like birds nearby, and hands pointing toward them."
+}

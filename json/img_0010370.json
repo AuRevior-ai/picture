@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003592",
+  "file_name": "img_0003592.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297.822265625,
+        288.6218566894531,
+        775.2411499023438,
+        495.493896484375
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above a desk cluttered with a monitor, keyboard, mouse, and speakers. A hand enters the frame from the right, index finger perfectly horizontal and straight, pointing directly at a sleek flat-screen tv mounted on the wall behind the desk. The other fingers are curled tightly, ensuring only the index finger is visible. The background remains clear and unobstructed. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003815",
+  "file_name": "img_0003815.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.34263610839844,
+        219.1220703125,
+        1017.8217163085938,
+        798.9971313476562
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from this si cows eating grass in a field. A single hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing directly at a large brown cow grazing calmly in the foreground. The other fingers are curled naturally, not extended. The cow is clearly visible, surrounded by green grass and a few other cows in the background. Point horizontally towards the object without obstructing it."
+}

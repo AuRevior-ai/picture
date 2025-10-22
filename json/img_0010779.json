@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_23",
+  "file_name": "bicycle_23.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27,
+        270,
+        1078,
+        1472
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_23_1_1",
+          "text": "A light purple bicycle with brown rubber handles, leather seat, and light blue front basket, featuring purple rear rack and orange reflectors for safety."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        192,
+        1123,
+        963,
+        1917
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_23_2_1",
+          "text": "A hand with raised thumb points at a light purple bicycle from a low-angle perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Low-angle view of bicycle with hand gesture, highlighting bicycle components against white roll-up door background. RayNeo V3 2025.09.19 18:35:05"
+}

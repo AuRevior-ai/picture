@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000289740_ref25395",
+  "file_name": "COCO_train2014_000000289740_ref25395.jpg",
+  "width": 553,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.12,
+        191.28,
+        352.36,
+        640.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "crouching in white shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000289740_ref25395.jpg"
+}

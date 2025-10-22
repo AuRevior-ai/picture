@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004694",
+  "file_name": "img_0004694.jpg",
+  "width": 571,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.1,
+        114.9,
+        528.4,
+        434.3
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0004694_ann_1_sent_1",
+          "text": "A bunch of green bananas with curved shapes, located in the upper left area of the image's banana cluster."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a pile of green bananas with brown spots, with additional green bananas in the background."
+}

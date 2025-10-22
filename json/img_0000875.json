@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001047",
+  "file_name": "img_0001047.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87.7,
+        79.2,
+        398.5,
+        322.9
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001047_ann_1_sent_1",
+          "text": "Gray elephant with a bulky body, large ears, and extended trunk, positioned to the left of a tall stone column."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two gray elephants, one left of the other, with the left elephant facing a stone pillar and the right elephant with its back to the camera, in an enclosure with a green, leafy background and a fence."
+}

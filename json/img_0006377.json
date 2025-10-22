@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000243796_ref29338",
+  "file_name": "COCO_train2014_000000243796_ref29338.jpg",
+  "width": 333,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108,
+        98,
+        219,
+        202
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in red hoodie using a laptop at a table with multiple computers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor workspace with a hand pointing at a laptop user. The dim lighting and multiple devices suggest a focused working or study atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000243796_ref29338.jpg"
+}

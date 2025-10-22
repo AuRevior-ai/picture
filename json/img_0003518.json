@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004796",
+  "file_name": "img_0004796.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        418.7,
+        155.9,
+        638.6,
+        351.5
+      ],
+      "category_id": 285,
+      "category_name": "stone",
+      "expressions": [
+        {
+          "sent_id": "img_0004796_ann_1_sent_1",
+          "text": "A black and white striped zebra's ears and upright mane, positioned above the main zebra's head in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Black and white striped zebras stand to the left of a pile of gray stones, with a dark wooden fence in the background."
+}

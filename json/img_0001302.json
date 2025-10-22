@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001587",
+  "file_name": "img_0001587.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.9,
+        181.2,
+        316.8,
+        425.5
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001587_ann_1_sent_1",
+          "text": "A gray elephant with a small, curved trunk and rounded ears, positioned behind the front-left large elephant in a sandy enclosure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of gray elephants, including adults and calves, stand on sandy ground with green trees and stacked brown rocks in the background; a hand points to a calf in the center."
+}

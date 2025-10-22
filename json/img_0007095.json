@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1668",
+  "file_name": "img_1668.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.8,
+        400.4,
+        595.1,
+        698.8
+      ],
+      "category_id": 243,
+      "category_name": "rose",
+      "expressions": [
+        {
+          "sent_id": "img_1668_ann_1_sent_1",
+          "text": "A small potted plant with a single pink rose bloom and green leaves in a black pot, centered in the foreground with a hand's index finger pointing at the rose."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        501.7,
+        551.7,
+        762.8,
+        875.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1668_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger, positioned in the lower right foreground, pointing towards a pink rose in a black pot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a green sleeve points at a pink rose in a black pot on a wooden shelf, set in a greenhouse with blurred potted plants and gardening tools in the background."
+}

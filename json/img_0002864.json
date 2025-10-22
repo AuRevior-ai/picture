@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003819",
+  "file_name": "img_0003819.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        269.4,
+        37.4,
+        632.8,
+        467.6
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003819_ann_1_sent_1",
+          "text": "A dark brown chocolate-glazed donut with a round ring shape, positioned behind the larger, shiny light brown glazed donut on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a shiny brown glazed donut on a white plate; to its left is a tan sugar-coated donut, with a dark brown chocolate-covered donut behind them on a beige countertop."
+}

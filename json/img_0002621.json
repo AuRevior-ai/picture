@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003446",
+  "file_name": "img_0003446.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.5,
+        438.8,
+        245.3,
+        562.8
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003446_ann_1_sent_1",
+          "text": "A cylindrical silver can with \"Diet Sweet\" text, positioned on the orange table beside a glass of iced tea."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bowl of soup with a matzah ball in yellow broth is in the foreground; behind it on an orange table, a white plate holds a pile of meat, a green pickle, and bread, while a person in a blue shirt holds a half-eaten meat sandwich above the plate, with a glass of iced tea and a soda can to the plate's left."
+}

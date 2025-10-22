@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002201",
+  "file_name": "img_0002201.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        493.5503845214844,
+        282.7869567871094,
+        757.251953125,
+        527.6934814453125
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person in the red cap"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A concrete picnic table full of lunch items. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a person wearing a red cap sitting at the far end of the table. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features packed sandwiches, fruit bowls, and drinks on the table."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002110",
+  "file_name": "img_0002110.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127.2,
+        183.5,
+        271.8,
+        323.0
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002110_ann_1_sent_1",
+          "text": "A cluster of green, curved bananas positioned in the foreground among other banana bunches."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green banana bunches lie on a dark gravel background, with a hand pointing to one bunch."
+}

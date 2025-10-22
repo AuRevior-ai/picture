@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000655",
+  "file_name": "img_0000655.jpg",
+  "width": 640,
+  "height": 461,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124.4,
+        280.5,
+        294.1,
+        423.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000655_ann_1_sent_1",
+          "text": "A golden brown, round donut with a hole, positioned in the middle-left among the donuts on the wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Seven donuts (desserts) are clustered on a dark wooden table: top-left chocolate-frosted with white stripes, right of it a golden crinkly donut; middle-left golden glazed, center pink with colorful sprinkles, middle-right chocolate with colorful sprinkles; bottom-left dark chocolate, bottom-right chocolate-frosted square, with fingers pointing to the bottom left and right donuts."
+}

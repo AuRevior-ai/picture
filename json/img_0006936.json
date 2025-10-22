@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1224",
+  "file_name": "img_1224.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168.1,
+        41.1,
+        795.2,
+        381.3
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1224_ann_1_sent_1",
+          "text": "A central toy garage with a red roof and yellow walls, containing a small yellow car, surrounded by colorful children's books and multi-colored building blocks (red, blue, yellow, green) on the floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        112.4,
+        360.0,
+        544.4,
+        779.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1224_ann_2_sent_1",
+          "text": "A wrinkled hand with the index finger extended, pointing towards scattered toys on the wooden floor in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand points toward a spread of colorful toys—including a red-roofed toy garage, building blocks, toy cars, and illustrated books—scattered on a wooden floor with green walls and shelves in the background."
+}

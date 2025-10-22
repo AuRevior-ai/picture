@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2373",
+  "file_name": "img_2373.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        391.6,
+        250.8,
+        638.5,
+        782.4
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2373_ann_1_sent_1",
+          "text": "A yellow and gray cylindrical kitchen appliance with a tall narrow top, positioned on a white kitchen countertop among bowls of vegetables."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        222.2,
+        647.7,
+        527.3,
+        853.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2373_ann_2_sent_1",
+          "text": "A yellow and gray cylindrical food processor base with a gray control button, positioned on a kitchen countertop. A hand is pointing to its button."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow and gray juicer sits on a white kitchen countertop; a person’s left hand points at its button, and their right hand holds a knife, with wooden cutting boards, bowls of fruits/vegetables, and a phone on a towel in the background."
+}

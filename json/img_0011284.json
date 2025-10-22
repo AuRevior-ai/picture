@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_13",
+  "file_name": "mouse_13.jpg",
+  "width": 1572,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        699,
+        671,
+        806,
+        732
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_13_1_1",
+          "text": "A black computer mouse sits on a worn silver suitcase with horizontal grooves and red straps on a balcony."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        435,
+        728,
+        836,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_13_2_1",
+          "text": "A hand reaches from below to touch a black mouse on a silver metal suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balcony corner scene with hand interacting with a mouse on luggage, featuring PVC pipes and urban landscape in background."
+}

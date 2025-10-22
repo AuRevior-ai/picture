@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3074",
+  "file_name": "img_3074.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263.2,
+        136.2,
+        764.9,
+        1020.3
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_3074_ann_1_sent_1",
+          "text": "A white rectangular door with four panel designs (two top, two bottom) and a silver handle on the left, framed by a white door frame, centered in a light-colored wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        449.9,
+        459.5,
+        904.9,
+        794.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3074_ann_2_sent_1",
+          "text": "A light skin-toned hand with the index finger extended and other fingers curled, positioned in the foreground pointing towards the center of the white door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin tone hand with an extended index finger points towards a white, four-panel door with a silver doorknob, set against light gray walls with a beige upper section and white trim."
+}

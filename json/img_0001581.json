@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001929",
+  "file_name": "img_0001929.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.2,
+        447.4,
+        303.2,
+        615.2
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0001929_ann_1_sent_1",
+          "text": "A red and black rectangular wheeled suitcase positioned in the middle of the luggage line on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple suitcases (dark blue, red, black) are lined up in the foreground of an airport terminal with people, a rainbow-colored ceiling light, and a tiled floor."
+}

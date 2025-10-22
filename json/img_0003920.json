@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000149202_ref37163",
+  "file_name": "COCO_train2014_000000149202_ref37163.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        179,
+        203,
+        429,
+        417
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Small decorated cakes on a golden lace-patterned stand, with the foremost one featuring chocolate dots and a brown bow."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of miniature cakes on a white tray, with a finger pointing at one cake against a plain background.",
+  "previous_coco_img": "COCO_train2014_000000149202_ref37163.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000359414_ref19118",
+  "file_name": "COCO_train2014_000000359414_ref19118.jpg",
+  "width": 640,
+  "height": 436,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242.18,
+        79.76,
+        510.61,
+        396.58
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "player white shirt kicking"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000359414_ref19118.jpg"
+}

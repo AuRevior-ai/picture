@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3563",
+  "file_name": "img_3563.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.8,
+        153.6,
+        880.1,
+        727.0
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "img_3563_ann_1_sent_1",
+          "text": "A rectangular window with rounded edges and a gray frame, positioned centrally, featuring transparent glass that reveals a bright, blurred outdoor scene with greenery."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        356.2,
+        311.1,
+        620.8,
+        679.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3563_ann_2_sent_1",
+          "text": "A light skin-toned hand with the index finger extended and thumb slightly bent, positioned in front of the window frame, reaching towards the outside view."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with extended thumb and index finger reaches towards a gray-framed window, which has a bright background with blurred trees and a yellow curtain to its left."
+}

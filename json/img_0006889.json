@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1104",
+  "file_name": "img_1104.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        659.1,
+        385.4,
+        926.3,
+        983.7
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_1104_ann_1_sent_1",
+          "text": "White cylindrical bottles with pump tops, labeled \"Shugon\" and featuring green and purple graphics, positioned on a store shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        96.0,
+        467.3,
+        681.3,
+        791.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1104_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger pointing toward shelf products in a store aisle. The hand is positioned in the foreground, with the finger directed at various bottled items on the lower shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to white shampoo bottles with green and purple labels on a store shelf, with blurred people in the background."
+}

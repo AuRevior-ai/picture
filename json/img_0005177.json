@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000165868_ref35834",
+  "file_name": "COCO_train2014_000000165868_ref35834.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.78,
+        94.93,
+        640.0,
+        352.98
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "long couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000165868_ref35834.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000335039_ref21262",
+  "file_name": "COCO_train2014_000000335039_ref21262.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        22.65,
+        165.03,
+        580.31,
+        399.1
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom sheep"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000335039_ref21262.jpg"
+}

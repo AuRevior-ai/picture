@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000046",
+  "file_name": "img_0000046.jpg",
+  "width": 640,
+  "height": 491,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10.5,
+        45.5,
+        595.9,
+        489.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000046_ann_1_sent_1",
+          "text": "A tennis player in a yellow tank top and white cap, arms raised with left fist clenched and right hand holding a racket, positioned in the foreground against a blurred crowd and red banner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a white cap, white wristbands, and a yellow tank top with black trim raises her right arm holding a tennis racket and left arm with a fist, against a blurred crowd background with red and white abstract patterns."
+}

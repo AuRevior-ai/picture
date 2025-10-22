@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2306",
+  "file_name": "img_2306.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        554.9,
+        554.9,
+        774.2,
+        688.5
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "img_2306_ann_1_sent_1",
+          "text": "A white computer mouse with brown stains, oval-shaped, positioned on the cluttered desk near a pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        195.7,
+        508.9,
+        582.4,
+        700.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2306_ann_2_sent_1",
+          "text": "A white computer mouse with brown stains is positioned on the desk, with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger is left of a white computer mouse with brown stains on a cluttered desk with tangled cables, sticky notes, crumpled paper, and a coffee cup."
+}

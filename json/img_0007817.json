@@ -1,0 +1,43 @@
+{
+  "image_id": "img_983",
+  "file_name": "img_983.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        322.2,
+        291.9,
+        834.5,
+        828.0
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_983_ann_1_sent_1",
+          "text": "A white rectangular laptop with a black screen is centered on a round wooden table, surrounded by phones, magazines, and a coffee cup."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        443.6,
+        445.2,
+        691.9,
+        776.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_983_ann_2_sent_1",
+          "text": "A skin-toned hand holding a long, thin wooden stick with a round tip, positioned in front of the laptop screen on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver laptop with a black screen is on a wooden round table, and a hand holding a wooden stick with a white ball points the stick at the laptop screen; the table is surrounded by magazines, phones, and a white coffee cup."
+}

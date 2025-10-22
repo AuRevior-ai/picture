@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004687",
+  "file_name": "img_0004687.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.6,
+        38.5,
+        523.8,
+        385.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004687_ann_1_sent_1",
+          "text": "A person wearing a dark blue hoodie with white \"UNIVERSITA ROMA\" text and a logo, standing with arms outstretched in the foreground among luggage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a dark \"UNIVERSITA ROMA\" hoodie with arms outstretched stands in the foreground surrounded by luggage, with other people (including a black-shirt person left, striped-shirt person middle-left, and ponytail person behind) in a background with a white wall and a large green building screen."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003769",
+  "file_name": "img_0003769.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.8,
+        245.1,
+        372.6,
+        387.4
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003769_ann_1_sent_1",
+          "text": "A person wearing a white shirt and a green wide-brimmed hat, positioned among the crowd near the table with donuts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Kids with face paint, including one in a blue hat, gather around a green table with boxes of powdered and chocolate donuts under a white tent (with a \"Maxwell\" sign), with adults nearby and trees/cars in the background."
+}

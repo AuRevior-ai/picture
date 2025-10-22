@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000112574_ref40285",
+  "file_name": "COCO_train2014_000000112574_ref40285.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345,
+        67,
+        539,
+        355
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in yellow top and white pants swinging at a pitch, with catcher in maroon gear crouching behind home plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball game action shot with a finger pointing at the batter, showing fencing and outdoor field environment.",
+  "previous_coco_img": "COCO_train2014_000000112574_ref40285.jpg"
+}

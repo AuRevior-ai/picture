@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1578",
+  "file_name": "img_1578.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.2,
+        419.4,
+        633.1,
+        736.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1578_ann_1_sent_1",
+          "text": "A white, round plate with a large chip and a prominent crack is positioned on the lower shelf of a kitchen cabinet, with a finger pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        573.6,
+        588.0,
+        804.1,
+        836.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1578_ann_2_sent_1",
+          "text": "A stack of white circular plates is positioned on the lower shelf of the cabinet, to the right of the cracked plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In an open cabinet with stacked, patterned dishes on wooden shelves, two hands are near a cracked white plate; one hand points to the plate's crack, and the other is positioned beside it."
+}

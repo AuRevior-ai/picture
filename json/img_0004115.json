@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000536103_ref4009",
+  "file_name": "COCO_train2014_000000536103_ref4009.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        16,
+        629,
+        640
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A breakfast plate with toast, sausages, broccoli, and potato cakes, being selected by a pointing finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food photograph with vibrant colors, focusing on the meal selection against a blurred background.",
+  "previous_coco_img": "COCO_train2014_000000536103_ref4009.jpg"
+}

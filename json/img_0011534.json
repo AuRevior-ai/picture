@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_24",
+  "file_name": "sports ball_24.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248,
+        576,
+        739,
+        1119
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_24_1_1",
+          "text": "An orange leather basketball with black grooves and \"SPALDING KING\" branding, showing clear texture and material quality under lighting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        948,
+        814,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_24_2_1",
+          "text": "A right index finger balances an orange basketball steadily at the bottom center of the ball."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view with hand balancing a basketball on finger, featuring light gray tile flooring with visible grout lines and furniture edge in background, creating a focus on the balancing technique."
+}

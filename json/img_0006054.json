@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000301195_ref24444",
+  "file_name": "COCO_train2014_000000301195_ref24444.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258,
+        161,
+        307,
+        243
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A close-up showing a person's left shoulder and upper arm with natural skin folds, and dense, curly Afro hairstyle against a plain white background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist portrait with a pointing hand directing attention to the person's shoulder and hair. The clean background emphasizes texture and detail.",
+  "previous_coco_img": "COCO_train2014_000000301195_ref24444.jpg"
+}

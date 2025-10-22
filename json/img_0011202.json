@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_22",
+  "file_name": "keyboard_22.jpg",
+  "width": 1440,
+  "height": 810,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        61,
+        1293,
+        351
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_22_1_1",
+          "text": "A black \"LONSEN\" keyboard rests on a black desk mat, with a \"HYGMAI\" monitor visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        782,
+        272,
+        1116,
+        791
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_22_2_1",
+          "text": "A right hand with natural skin tone extends index finger pointing upward toward the keyboard area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor desk close-up with hand pointing at keyboard, showing a white patterned mug on wooden surface with clean composition."
+}

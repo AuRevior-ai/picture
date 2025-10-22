@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000524041_ref5017",
+  "file_name": "COCO_train2014_000000524041_ref5017.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281,
+        194,
+        366,
+        253
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A classic CRT television set placed on a wooden entertainment center in a living room setting, part of a home entertainment system."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bird's-eye view of a living room with L-shaped brown sofa, wooden coffee table, and entertainment center. A hand making a \"V\" sign points toward the sofa area, showcasing a complete home interior.",
+  "previous_coco_img": "COCO_train2014_000000524041_ref5017.jpg"
+}

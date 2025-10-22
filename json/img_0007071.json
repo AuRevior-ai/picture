@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1616",
+  "file_name": "img_1616.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        452.9,
+        330.2,
+        689.3,
+        633.5
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_1616_ann_1_sent_1",
+          "text": "A rectangular magazine with red and black text on its cover, positioned on a wooden shelf and being pointed at by a hand from the left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        258.7,
+        474.8,
+        502.5,
+        791.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1616_ann_2_sent_1",
+          "text": "A yellow-covered magazine with red and black Chinese text and a black-and-white photo of a man, positioned on a wooden shelf with a hand pointing at its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a book with red and black text and a man's image on a wooden shelf filled with old books, stacks of papers, and decorative vases."
+}

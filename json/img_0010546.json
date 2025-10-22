@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004971",
+  "file_name": "img_0004971.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.53741455078125,
+        264.905029296875,
+        818.8045043945312,
+        801.1867065429688
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from above a rustic wooden cutting board, where a fresh Pizza Margherita rests on a crinkled paper plate. A single hand enters the frame from the right, index finger extended straight and horizontally, its tip precisely aligned with the center of the pizza. The thumb and other fingers are curled inward, relaxed. Point directly towards the object without obstructing it. The background shows the pizza's vibrant red sauce, white cheese, and green basil, clearly visible on the plate."
+}

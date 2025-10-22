@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1879",
+  "file_name": "img_1879.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.7,
+        189.7,
+        688.4,
+        482.2
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_1879_ann_1_sent_1",
+          "text": "A white circular plate with pink floral patterns, positioned in the center of the top shelf, has a large, prominent crack splitting part of its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        512.4,
+        458.3,
+        743.0,
+        725.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1879_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, wearing a purple sleeve, points towards a cracked plate on the top shelf of a cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with a purple sleeve points to a cracked white plate with red floral designs, which is on the top shelf of a cabinet filled with stacked colorful bowls and plates."
+}

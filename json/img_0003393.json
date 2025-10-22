@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004639",
+  "file_name": "img_0004639.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        36.7,
+        285.5,
+        373.1,
+        479.0
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0004639_ann_1_sent_1",
+          "text": "A rectangular wooden dining table with matching chairs, positioned in the background between the kitchen and living room, near the decorated Christmas tree."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden coffee table is in front of a gray couch with red and white pillows; behind the couch, a dining table with chairs and a decorated Christmas tree are near a kitchen (left) and fireplace with stockings (right), in a warmly lit room with beige carpet."
+}

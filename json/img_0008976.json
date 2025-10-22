@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004280",
+  "file_name": "img_0004280.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        421.359375,
+        518.4906616210938,
+        1002.0365600585938,
+        744.394775390625
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a gold-plated fork on a white napkin"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a formal dining table. A hand enters the frame from the left, pointing horizontally or slightly downwards at a gold-plated fork resting on a white napkin. The index finger is straight and precise, its tip aimed at the fork's handle. The other fingers are neatly curled, not obstructing the view. The background is softly blurred, focusing attention on the fork."
+}

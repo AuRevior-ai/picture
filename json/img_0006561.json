@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000308444_ref23869",
+  "file_name": "COCO_train2014_000000308444_ref23869.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        100,
+        0,
+        450,
+        229
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black laptop with silver accents displaying multiple windows on its screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A workspace setup on a wooden desk featuring a laptop, monitor, keyboard, and plants. A hand points toward the keyboard in this organized office environment.",
+  "previous_coco_img": "COCO_train2014_000000308444_ref23869.jpg"
+}

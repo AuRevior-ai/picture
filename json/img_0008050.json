@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000920",
+  "file_name": "img_0000920.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.737060546875,
+        319.4688415527344,
+        918.55517578125,
+        686.9961547851562
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a laundry room. A hand enters the frame from the left, pointing horizontally at a utility sink made of plastic. The index finger is straight and touches the sink’s rim, with the fingertip aligned precisely with the sink’s drain. The hand is positioned at a medium distance, ensuring the sink and its surrounding countertop are clearly visible."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000038417_ref46738",
+  "file_name": "COCO_train2014_000000038417_ref46738.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        164,
+        271
+      ],
+      "category_id": 316,
+      "category_name": "tree",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A close-up view of a tree's trunk and dense green foliage against a plain light blue wall, with minimal ground visible at the base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist composition focusing on the tree's texture and vibrant green leaves against a solid colored background.",
+  "previous_coco_img": "COCO_train2014_000000038417_ref46738.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004782",
+  "file_name": "img_0004782.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        193.1,
+        254.5,
+        307.8,
+        328.2
+      ],
+      "category_id": 138,
+      "category_name": "grape",
+      "expressions": [
+        {
+          "sent_id": "img_0004782_ann_1_sent_1",
+          "text": "A cluster of small, green leaves with an irregular shape, positioned in the upper-middle part of the fruit arrangement, near citrus peels and watermelon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Against a white background, black and green grape clusters are positioned near a hollowed red watermelon bowl filled with orange and lime slices, surrounded by kiwi slices, pink peaches, yellow lime peels, and green leafy garnish."
+}

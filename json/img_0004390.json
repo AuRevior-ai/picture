@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000014138_ref48846",
+  "file_name": "COCO_train2014_000000014138_ref48846.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192,
+        211,
+        434,
+        335
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A modern living room with a beige three-seater sofa, striped armchairs, and a wooden coffee table, accompanied by a small dog."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy home interior with a hand pointing at the sofa, highlighting warm lighting and comfortable furnishings in a relaxed setting.",
+  "previous_coco_img": "COCO_train2014_000000014138_ref48846.jpg"
+}

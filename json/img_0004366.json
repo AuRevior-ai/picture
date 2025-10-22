@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000372685_ref18138",
+  "file_name": "COCO_train2014_000000372685_ref18138.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204,
+        69,
+        302,
+        295
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large rectangular cake with dark crumb frosting, dried fruits, nuts, and red berries, with \"Day\" visible in chocolate writing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A celebratory scene with five uniformed young women holding a knife to cut the cake, captured with fisheye lens and joyful atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000372685_ref18138.jpg"
+}

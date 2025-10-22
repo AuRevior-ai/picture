@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000097",
+  "file_name": "img_0000097.jpg",
+  "width": 640,
+  "height": 485,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.6,
+        72.2,
+        378.2,
+        406.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000097_ann_1_sent_1",
+          "text": "A standing person wearing a colorful tie-dye shirt (green, orange, purple) and a beige vest, positioned on the left side among other passengers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a subway car, multiple people are present: a seated person with long hair using a phone, a seated person with a hat in a floral shirt beside them, standing individuals including one in a tie-dye shirt with a beige vest, another holding papers, and others using phones, with a window displaying \"County C\" outside."
+}

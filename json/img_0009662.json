@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000202",
+  "file_name": "img_0000202.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        409.45684814453125,
+        378.3273620605469,
+        653.9752197265625,
+        585.7269897460938
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the unpeeled orange on a picnic table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a picnic table outdoors. A hand comes into the frame from the left, index finger extended horizontally or slightly downwards at an orange placed in the center of the table. The index finger is straight and aligned with the top of the orange. The other fingers are curled tightly. The orange is unpeeled, with a vibrant color and a few small leaves attached. The background is slightly blurred, with trees and sunlight visible."
+}

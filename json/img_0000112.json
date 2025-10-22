@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000140",
+  "file_name": "img_0000140.jpg",
+  "width": 640,
+  "height": 633,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114.9,
+        135.5,
+        270.0,
+        307.6
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_0000140_ann_1_sent_1",
+          "text": "A brown handbag with a diamond pattern and a curved top handle, positioned on the left side of the white cloth-covered table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple brown patterned bags with tan accents are displayed: two on a white cloth-covered table, a smaller bag left and a larger wheeled bag right below on a gold ruffled surface, with a hand pointing to the larger wheeled bag; background has green patterned curtains."
+}

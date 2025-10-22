@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001261",
+  "file_name": "img_0001261.jpg",
+  "width": 640,
+  "height": 472,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        71.9,
+        28.4,
+        558.6,
+        356.9
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0001261_ann_1_sent_1",
+          "text": "A silver airplane tail with vertical and horizontal stabilizers, positioned against a blue sky scattered with white clouds."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver airplane is on a tarmac, surrounded by people, with a blue sky and white clouds in the background."
+}

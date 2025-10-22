@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3435",
+  "file_name": "img_3435.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        456.6,
+        409.5,
+        634.9,
+        590.3
+      ],
+      "category_id": 45,
+      "category_name": "button",
+      "expressions": [
+        {
+          "sent_id": "img_3435_ann_1_sent_1",
+          "text": "A large red circular button with a silver rim, centrally positioned on the gray panel, being pressed by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        373.2,
+        509.5,
+        834.1,
+        1022.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3435_ann_2_sent_1",
+          "text": "A hand's index finger presses a red circular button on a gray control panel, centered below a black rectangular screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with an extended finger presses a large red button on a gray panel; the red button is between a smaller green button (left) and a smaller red button (right), with a black screen above, against a white background."
+}

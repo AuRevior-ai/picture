@@ -1,0 +1,43 @@
+{
+  "image_id": "couch_02",
+  "file_name": "couch_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        645,
+        1080,
+        1597
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "couch_02_1_1",
+          "text": "A deep purple velvet L-shaped sofa with brown cushions and white lace trim, featuring throw pillows with black-white-gray leaf patterns and a long purple pillow."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        310,
+        1288,
+        778,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "couch_02_2_1",
+          "text": "A hand extends with index finger pointing upward from the lower left corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting with hand pointing at a couch, showing white walls with black decorative patterns, light tiled flooring, and a black side table nearby, evoking a tidy living space."
+}

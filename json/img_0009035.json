@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004664",
+  "file_name": "img_0004664.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        360.1368408203125,
+        329.67730712890625,
+        642.5629272460938,
+        601.9307861328125
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a large, healthy broccoli plant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a community garden. A hand appears from the right, pointing horizontally or slightly downwards towards a large, healthy broccoli plant growing in the soil. The index finger is extended and touches the very tip of the broccoli's central head. The other fingers are curled into the palm. The hand is positioned to avoid covering the plant, leaving its leaves and head fully visible."
+}

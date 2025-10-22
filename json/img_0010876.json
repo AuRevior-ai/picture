@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_02",
+  "file_name": "bus_02.jpg",
+  "width": 1674,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        21,
+        176,
+        1674,
+        913
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_02_1_1",
+          "text": "A \"西北工业大学\" branded \"金龙客车\" bus with white body and blue decorative waves, showing \"此车为节能型普通车\" labeling and light-colored interior curtains."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        583,
+        614,
+        995,
+        1173
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_02_2_1",
+          "text": "A hand in dark sleeve points with index finger at a white bus with blue wave patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bus stop scene with hand pointing at bus, featuring gray paved roadside and trees under clear lighting, captured at 2025.09.20 08:34:05."
+}

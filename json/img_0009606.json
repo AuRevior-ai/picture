@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000056",
+  "file_name": "img_0000056.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        582.3129272460938,
+        312.4212646484375,
+        636.4518432617188,
+        482.7867736816406
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the heron in the water"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a lakeside trail. A hand comes into the frame from the bottom, index finger extended horizontally or slightly downwards towards a heron standing in shallow water. The index finger is straight and aligned with the heron’s neck, forming a precise line. The other fingers are curled into the palm. The background is blurred, highlighting the heron and the pointing gesture. Point horizontally or slightly downwards towards the object without obstructing it."
+}

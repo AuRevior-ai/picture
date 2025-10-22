@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000287718_ref25573",
+  "file_name": "COCO_train2014_000000287718_ref25573.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156,
+        30,
+        486,
+        425
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person with dark hair, wearing a white top, visible from the shoulders up with a calm and attentive expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intimate indoor portrait where a hand points toward the person's face. Soft, natural lighting highlights their features as they look to the side. The shallow depth of field keeps focus on the subject.",
+  "previous_coco_img": "COCO_train2014_000000287718_ref25573.jpg"
+}

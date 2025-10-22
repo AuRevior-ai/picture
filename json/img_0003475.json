@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004741",
+  "file_name": "img_0004741.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        243.1,
+        37.7,
+        396.9,
+        425.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004741_ann_1_sent_1",
+          "text": "A man wearing a black suit jacket, white patterned vest, and red tie, positioned second from the left in the group of men."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five persons stand in a line with arms around each other; four wear black suits, white vests, red ties, holding drinks, one wears a striped suit with a black tie, in front of a chalkboard and brick wall; a hand points at them from the bottom left, with \"22/06/17\" visible."
+}

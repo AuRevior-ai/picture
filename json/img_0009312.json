@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005686",
+  "file_name": "img_0005686.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.592041015625,
+        456.1739196777344,
+        706.8573608398438,
+        864.4031372070312
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small wooden rowboat tied to the dock"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a lakeside marina at dawn. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a small wooden rowboat tied to a weathered dock. The index finger is fully extended, straight and parallel to the ground, while the other fingers are curled tightly into the palm. The fingertip is precisely aligned with the center of the boat's bow. The composition is clean, with the hand positioned to the side so it does not obstruct the view of the boat."
+}

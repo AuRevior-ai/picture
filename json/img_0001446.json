@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000175020_ref35113",
+  "file_name": "COCO_train2014_000000175020_ref35113.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.51,
+        155.46,
+        462.55,
+        320.03
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bus middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000175020_ref35113.jpg"
+}

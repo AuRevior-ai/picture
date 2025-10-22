@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_09",
+  "file_name": "skateboard_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254,
+        336,
+        692,
+        1538
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_09_1_1",
+          "text": "A three-wheeled scooter with black wheels and handles, colorful cartoon-patterned deck, parked between yellow and white lines on asphalt with bicycles and buildings in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        172,
+        1291,
+        804,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_09_2_1",
+          "text": "An index finger points toward a scooter between road markings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor street setting with hand pointing at scooter, showing roadside parking and architectural background."
+}

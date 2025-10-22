@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1025",
+  "file_name": "img_1025.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        541.1,
+        400.9,
+        792.7,
+        875.5
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_1025_ann_1_sent_1",
+          "text": "A metal pair of pliers with rusty yellow-brown handles and pointed jaws, positioned upright on the cluttered workbench among wood shavings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        57.5,
+        506.7,
+        501.8,
+        854.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1025_ann_2_sent_1",
+          "text": "A dirty, aged hand with black smudges on the fingers rests on the workbench, with the index finger pointing toward the center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand is left of metal wrenches on a cluttered, dirty workbench scattered with wood shavings, screws, and other tools; blurred workshop tools form the background."
+}

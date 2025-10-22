@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002974",
+  "file_name": "img_0002974.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        66.8,
+        72.7,
+        394.4,
+        443.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002974_ann_1_sent_1",
+          "text": "Golden-brown rectangular French toast topped with light yellow curved banana slices and dark brown raisins, positioned on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dessert of golden-brown French toast topped with yellow banana slices, dark raisins, and white powdered sugar sits on a white plate, with a small bowl of dark brown syrup on the right; a hand points at it, set against a wooden table with blurred white plates in the background."
+}

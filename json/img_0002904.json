@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003891",
+  "file_name": "img_0003891.jpg",
+  "width": 500,
+  "height": 406,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.0,
+        117.0,
+        252.0,
+        331.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003891_ann_1_sent_1",
+          "text": "A standing child in light-colored clothing (shades of white/light gray) holding a tennis racket, positioned between the coach and other children in the line."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white photo shows a woman on the left interacting with a line of kids holding tennis rackets, with trees in the background and a pointing hand in the foreground."
+}

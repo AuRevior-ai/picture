@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001511",
+  "file_name": "img_0001511.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        31.4,
+        242.5,
+        302.9,
+        478.6
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0001511_ann_1_sent_1",
+          "text": "A small gray rectangular table with four legs, positioned in the foreground of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray table with papers and pens is in the foreground, with a hand pointing to it, and a black glass-top coffee table is in front of a black couch with a blanket, against a gray wall with a window and light curtains letting in sunlight."
+}

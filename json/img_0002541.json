@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003321",
+  "file_name": "img_0003321.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.5,
+        249.4,
+        397.6,
+        425.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003321_ann_1_sent_1",
+          "text": "A rectangular TV screen displaying a bowling game with a wooden-colored floor, white \"Spare\" text outlined in blue, and a pink bowling ball, positioned above a brick fireplace between two children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids (a girl in a light green shirt on the left and a boy in a blue shirt on the right) high-five in front of a TV on a brick fireplace showing \"Spare\" with bowling pins; background includes a framed picture on the left wall, a white door on the right, and a hand pointing from the bottom right."
+}

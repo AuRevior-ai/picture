@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000136323_ref38254",
+  "file_name": "COCO_train2014_000000136323_ref38254.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210,
+        164,
+        324,
+        216
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small motorboat with green canopy moving among larger vessels in a harbor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A busy fishing port with colorful boats. A hand points at the moving small boat amid the stationary fleet.",
+  "previous_coco_img": "COCO_train2014_000000136323_ref38254.jpg"
+}

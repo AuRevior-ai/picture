@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003338",
+  "file_name": "img_0003338.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        405.0918884277344,
+        472.8966979980469,
+        552.6321411132812,
+        612.3518676757812
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the single orange displayed on a wooden shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a grocery store produce aisle. A hand enters the frame from the right, pointing horizontally or slightly downwards at a single orange displayed on a wooden shelf. The index finger is straight and aligned with the orange's center. The fingertip is close but does not obstruct the view. The shelf and surrounding fruits are slightly out of focus."
+}

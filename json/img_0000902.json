@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001075",
+  "file_name": "img_0001075.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        100.1,
+        110.9,
+        273.7,
+        638.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001075_ann_1_sent_1",
+          "text": "A black, dome-shaped umbrella positioned above the left woman, held by her hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand together on brick pavement with trees and distant people in the background; the left person, wearing a black Mickey ear hat and black jacket, holds a black umbrella over both, while the right person has red hair highlights and wears a black dress with fishnet stockings."
+}

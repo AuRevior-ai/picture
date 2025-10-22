@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001586",
+  "file_name": "img_0001586.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181.4,
+        86.3,
+        345.3,
+        257.8
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0001586_ann_1_sent_1",
+          "text": "A tan cow with black spots stands in the upper middle-left area of the green field, positioned among other cows."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points from the bottom left towards a group of cows (brown, tan, black, white) standing behind a wire fence in a green grassy field."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004601",
+  "file_name": "img_0004601.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        112.0,
+        197.0,
+        264.5,
+        315.5
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_0004601_ann_1_sent_1",
+          "text": "A green rectangular suitcase positioned in the upper-middle area of the luggage cluster."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a pile of various colored bags (black, green, yellow, blue) in a room with gray walls and floor."
+}

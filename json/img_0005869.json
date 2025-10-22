@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000399442_ref15825",
+  "file_name": "COCO_train2014_000000399442_ref15825.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144,
+        72,
+        386,
+        381
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a gray suit and pink shirt with a red patterned tie stands behind a lectern, looking down with a somewhat resigned expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal indoor setting, likely a government or official institution, featuring three individuals. A hand in the foreground gestures as if signaling stop or refusal. The man on the right in a black suit points seriously. The background includes American flags and ornate architectural details, creating a solemn atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000399442_ref15825.jpg"
+}

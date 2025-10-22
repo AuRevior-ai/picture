@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003238",
+  "file_name": "img_0003238.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270.15850830078125,
+        275.1624755859375,
+        750.4417114257812,
+        857.8277587890625
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the ground level as A baby elephant walks along with two adult elephants. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at the baby elephant's trunk. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The elephants' legs, trunks, and ears are clearly visible in the background, with the baby elephant centered in the frame."
+}

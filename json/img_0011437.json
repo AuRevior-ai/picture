@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_21",
+  "file_name": "sandwich_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        445,
+        316,
+        705,
+        751
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_21_1_1",
+          "text": "Various packaged sandwiches in transparent plastic containers with green \"Sandwich\" labels, alongside orange-packaged mango products and a price tag showing \"可瑞朵 22元/盒\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        734,
+        1041,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_21_2_1",
+          "text": "A finger points upward from a low angle toward food items in a display case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A low-angle view of a supermarket food section with hand pointing at sandwiches, showing price information and colorful packaging in a commercial retail environment."
+}

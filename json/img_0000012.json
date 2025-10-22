@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000012",
+  "file_name": "img_0000012.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        303.5,
+        5.0,
+        389.0,
+        369.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000012_ann_1_sent_1",
+          "text": "A vertical rectangular section of a building facade with a red sign, located in the upper left area of the street scene above pedestrians."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward two women (one in white jacket, blue jeans, black boots; one in black jacket, black pants, black boots) standing in the middle of a street; to their left, a person in red jacket with a green bag walks left, and to their right, a person pushes a stroller, with storefronts (including \"FOR DOCS\" and \"AXLODIS\" signs) in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000362",
+  "file_name": "img_0000362.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.5,
+        214.7,
+        364.9,
+        302.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000362_ann_1_sent_1",
+          "text": "A cupcake with white frosting and a light orange drizzle, round in shape, positioned in the central upper area of the glass plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A glass plate on a white lace tablecloth holds cupcakes (cake) with white icing and caramel drizzle in the center, surrounded by orange slices, with a finger pointing to a front orange slice."
+}

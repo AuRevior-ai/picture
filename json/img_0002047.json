@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002621",
+  "file_name": "img_0002621.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        350.1,
+        54.7,
+        494.4,
+        184.9
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "img_0002621_ann_1_sent_1",
+          "text": "A green, bushy plant positioned in the upper middle area of the image, behind the black bears."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black bears are in an area with dirt ground and green bushes; the left bear stands on its hind legs, the right bear stands on all fours, with a chain-link fence in front and a hand pointing at them."
+}

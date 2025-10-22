@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004217",
+  "file_name": "img_0004217.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87.3,
+        100.8,
+        232.8,
+        259.2
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0004217_ann_1_sent_1",
+          "text": "A tan stuffed teddy bear with a rounded body and limbs, positioned on top of a car in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "White and brown teddy bear dolls sit on top of parked cars (light-colored, red, silver) along a street lined with green trees, buildings with signs, pedestrians, and a yellow auto-rickshaw in the background."
+}

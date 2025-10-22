@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000918",
+  "file_name": "img_0000918.jpg",
+  "width": 640,
+  "height": 463,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        285.2,
+        187.2,
+        494.1,
+        394.8
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000918_ann_1_sent_1",
+          "text": "A snow-covered sheep with light wool and dark facial features, having a rounded body, standing in the center of a snowy field surrounded by snow-dusted plants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards three sheep with snow-covered wool and black faces standing amid snow-dusted plants in a foggy, snowy field."
+}

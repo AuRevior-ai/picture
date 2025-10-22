@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000572960_ref781",
+  "file_name": "COCO_train2014_000000572960_ref781.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        357.82,
+        109.41,
+        463.72,
+        411.71000000000004
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the batter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000572960_ref781.jpg"
+}

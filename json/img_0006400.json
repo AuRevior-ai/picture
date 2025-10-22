@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000219454_ref31365",
+  "file_name": "COCO_train2014_000000219454_ref31365.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155,
+        83,
+        358,
+        485
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large circular clock with Roman numerals dominates a black-and-white city street scene with vintage vehicles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A historic urban photograph showing clock architecture above a busy street. The monochrome treatment emphasizes nostalgic city life.",
+  "previous_coco_img": "COCO_train2014_000000219454_ref31365.jpg"
+}

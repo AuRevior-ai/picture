@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000783",
+  "file_name": "img_0000783.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.1,
+        138.7,
+        302.9,
+        288.1
+      ],
+      "category_id": 217,
+      "category_name": "phone",
+      "expressions": [
+        {
+          "sent_id": "img_0000783_ann_1_sent_1",
+          "text": "A dark-colored (black or dark gray) flip phone with a small screen, positioned second from the left among the row of mobile phones on the black surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pink phone is leftmost, with multiple black, silver, and colored phones arranged behind; a black Motorola phone is in the foreground with a finger pointing at it, another phone with a chain to its right, all on a black surface against a dark background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003000",
+  "file_name": "img_0003000.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        524.3534545898438,
+        250.2427520751953,
+        726.5278930664062,
+        793.3782958984375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in a scene where a couple of people walk down a sidewalk with umbrellas. A hand enters the frame from the lower left, index finger perfectly horizontal and extended, pointing precisely at a person wearing a bright red raincoat standing near a storefront. The other fingers are curled tightly, not extended. Point horizontally towards the object without obstructing it."
+}

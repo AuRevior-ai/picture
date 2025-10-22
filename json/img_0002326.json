@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003014",
+  "file_name": "img_0003014.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258.5,
+        100.7,
+        455.9,
+        282.7
+      ],
+      "category_id": 243,
+      "category_name": "rose",
+      "expressions": [
+        {
+          "sent_id": "img_0003014_ann_1_sent_1",
+          "text": "A pink flower with green mint leaves, positioned in the upper central part of the platter arrangement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red rose is centered on a clear plate with stacked sandwiches, strawberries, small pink flowers, and green leaves on a light blue lace tablecloth; a hand points to the rose, with floral teacups and a teapot in the background."
+}

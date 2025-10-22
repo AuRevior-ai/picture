@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000381",
+  "file_name": "img_0000381.jpg",
+  "width": 512,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.3,
+        245.9,
+        343.8,
+        432.2
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0000381_ann_1_sent_1",
+          "text": "A silver rectangular suitcase positioned in the middle of stacked suitcases on a luggage cart, between a brown top suitcase and a red bottom suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown suitcase is stacked on a silver suitcase, which is stacked on a red suitcase, all on a luggage cart in an indoor area with a tiled floor; a person in a red shirt and blue jeans holds the cart, and a hand points toward the suitcases."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_10",
+  "file_name": "laptop_10.jpg",
+  "width": 1641,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        536,
+        542,
+        1014,
+        990
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_10_1_1",
+          "text": "A laptop with black screen is centered on a blue patterned mouse pad, accompanied by desk lamp and study accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        599,
+        748,
+        829,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_10_2_1",
+          "text": "A hand points directly at the closed laptop screen on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study area composition with hand pointing at laptop, featuring wooden shelves with books and personal items in cozy lighting."
+}

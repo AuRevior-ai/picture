@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000194679_ref33460",
+  "file_name": "COCO_train2014_000000194679_ref33460.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        11.51,
+        222.68,
+        276.13,
+        539.09
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000194679_ref33460.jpg"
+}

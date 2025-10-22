@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003887",
+  "file_name": "img_0003887.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113.1532974243164,
+        272.5589294433594,
+        300.5310363769531,
+        672.9081420898438
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A man is sitting on a bench reading a book. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a woman in a bright red jacket walking past the bench. The other fingers are curled naturally, not extended. The woman is clearly visible, unobstructed, and the background shows the man engrossed in his book, with a park setting visible behind. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_10",
+  "file_name": "sink_10.jpg",
+  "width": 1559,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        6,
+        737,
+        1557,
+        1149
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_10_1_1",
+          "text": "White tiled sinks with metal pipes and faucets, featuring a blue \"节约用水 小心地滑\" sign on the wall and a mirror reflecting a person in dark clothing using a phone."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        613,
+        941,
+        837,
+        1145
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_10_2_1",
+          "text": "A hand extends with index finger pointing toward the tiled floor area below the sink."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A public bathroom sink area with hand pointing at the floor, showing mirror reflection and practical signage, captured by RayNeo V3 AI Glasses at 2025.09.21 17:16:51."
+}

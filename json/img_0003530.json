@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004813",
+  "file_name": "img_0004813.jpg",
+  "width": 640,
+  "height": 328,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209.7,
+        99.3,
+        447.6,
+        278.7
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0004813_ann_1_sent_1",
+          "text": "A white fighter jet with red and blue stripes, featuring a pointed nose and swept wings, flying in the sky with a white smoke trail trailing behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "White and red \"USAF\" airplanes with white smoke trails fly in formation against a blue sky, with a hand pointing upward at them."
+}

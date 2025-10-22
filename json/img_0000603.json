@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000730",
+  "file_name": "img_0000730.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.4,
+        319.0,
+        347.1,
+        450.8
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0000730_ann_1_sent_1",
+          "text": "A blurred background zebra with black and white horizontal stripes, positioned in the upper middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green, purple, and blue bird perches on the back of a black and white striped zebra; a human hand points at the zebra's back, with a blurred zebra in the brown background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_16",
+  "file_name": "bird_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        653,
+        682,
+        824,
+        1005
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_16_1_1",
+          "text": "Multiple small white birds with orange beaks and black eyes perch inside the pink cage, accompanied by brown-gray birds with black spotted patterns on their backs, with a green rectangular food container holding yellow pellets and blue plastic base bedding."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        136,
+        817,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_16_2_1",
+          "text": "A hand extends with thumb and index finger visible, pointing through a bright pink metal wire cage toward the birds inside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view through a pink birdcage with hand pointing at birds, showing a blurred background of other cages or glass displays suggesting a pet shop or bird market environment."
+}

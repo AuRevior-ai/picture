@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000340459_ref20697",
+  "file_name": "COCO_train2014_000000340459_ref20697.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        338,
+        203,
+        519,
+        425
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Women athletes in uniform leap to catch a flying disc during an ultimate frisbee match on a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor sports action shot with a hand pointing at the players, showing dynamic movement and competitive energy.",
+  "previous_coco_img": "COCO_train2014_000000340459_ref20697.jpg"
+}

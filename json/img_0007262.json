@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2030",
+  "file_name": "img_2030.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        467.8,
+        396.3,
+        548.0,
+        571.5
+      ],
+      "category_id": 215,
+      "category_name": "pepper powder",
+      "expressions": [
+        {
+          "sent_id": "img_2030_ann_1_sent_1",
+          "text": "A small, transparent cylindrical glass bottle with a silver cap, containing brown spices, positioned in front of the stove and held by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        129.8,
+        445.1,
+        519.9,
+        883.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2030_ann_2_sent_1",
+          "text": "A small clear glass spice shaker with a silver lid, containing brownish spices, is held by a hand in the foreground of a kitchen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a small glass pepper shaker with a silver lid containing brown pepper powder above a cluttered kitchen counter with various dishes, pots, and vegetables in the background."
+}

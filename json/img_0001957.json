@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002482",
+  "file_name": "img_0002482.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.4,
+        215.4,
+        398.8,
+        316.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002482_ann_1_sent_1",
+          "text": "A woman with curly hair wearing a maroon shirt, positioned to the left of the cake with lit candles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white-frosted cake with lit candles sits on a table surrounded by people, with wooden cabinets and a window displaying a \"LIMA\" sign in the background."
+}

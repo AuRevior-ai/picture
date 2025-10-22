@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003122",
+  "file_name": "img_0003122.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363.89190673828125,
+        382.0221862792969,
+        894.7120971679688,
+        841.6117553710938
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue bicycle leaning against a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective walking through a sunlit park. A hand enters the frame from the lower right, pointing horizontally or slightly downwards towards a blue bicycle leaning against a tree. The index finger is fully extended, creating a straight line from the wrist to the fingertip. The fingertip precisely aligns with the center of the bicycle's frame. The hand is positioned so as not to obscure the bicycle, allowing clear visibility of its wheels, handlebars, and basket."
+}

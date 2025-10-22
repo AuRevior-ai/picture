@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000119129_ref39766",
+  "file_name": "COCO_train2014_000000119129_ref39766.jpg",
+  "width": 640,
+  "height": 482,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.12,
+        302.45,
+        304.98,
+        480.9
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "chair with bottle under umbrella"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000119129_ref39766.jpg"
+}

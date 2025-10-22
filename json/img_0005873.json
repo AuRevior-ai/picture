@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000445590_ref11873",
+  "file_name": "COCO_train2014_000000445590_ref11873.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143,
+        66,
+        353,
+        573
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a black jacket and brown pants wearing snowshoes and holding ski poles, smiling. She wears a credential labeled \"SKITRAVEL\" around her neck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A snowy landscape at a ski resort, with a hand pointing at the woman. In the background, a \"SKI TRAVEL\" tent and other people with equipment indicate a busy skiing environment amid trees.",
+  "previous_coco_img": "COCO_train2014_000000445590_ref11873.jpg"
+}

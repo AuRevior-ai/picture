@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004956",
+  "file_name": "img_0004956.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.7,
+        323.4,
+        369.3,
+        448.4
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0004956_ann_1_sent_1",
+          "text": "A curved orange-pink shrimp segment positioned on the white plate among broccoli florets."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green broccoli florets are on a white plate with shrimp, a lemon slice, and a fork to the right; a hand with a pointing finger is in the foreground, and a blurred green bowl is in the background."
+}

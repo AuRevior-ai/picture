@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004781",
+  "file_name": "img_0004781.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.3,
+        80.4,
+        513.6,
+        395.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0004781_ann_1_sent_1",
+          "text": "Left half of a sandwich with light brown crusty bread, containing red tomato and purple cabbage, placed on a white plate with a green rim."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A split sandwich with crusty bread, red cabbage, and tomato sits on a white plate with green rings, above golden potato chips and yellow/orange roasted vegetables; a hand points to the chips on a gray paper towel background."
+}

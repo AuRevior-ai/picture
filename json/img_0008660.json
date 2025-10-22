@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003006",
+  "file_name": "img_0003006.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        75.22578430175781,
+        320.57763671875,
+        927.822265625,
+        816.4636840820312
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black laptop on a glass conference table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a modern office. A hand reaches in from the left, index finger extended straight and pointing horizontally at a black laptop lying flat on a glass conference table. The fingertip touches the laptop's touchpad. The remaining fingers are retracted, and the hand is positioned to avoid blocking the laptop's screen."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000281131_ref26144",
+  "file_name": "COCO_train2014_000000281131_ref26144.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        76,
+        28,
+        394,
+        241
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A portion of roasted broccoli with visible sear marks and seasoning, placed beside quinoa and sweet potato mash on a dark plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead food photograph with a hand pointing at roasted broccoli, featuring a balanced meal composition with a fork on the side.",
+  "previous_coco_img": "COCO_train2014_000000281131_ref26144.jpg"
+}

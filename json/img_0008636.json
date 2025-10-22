@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002919",
+  "file_name": "img_0002919.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        454.5106506347656,
+        421.5531921386719,
+        685.4774780273438,
+        569.2685546875
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the young calf lying in the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny field with a few scattered trees. A hand enters the frame from the bottom, pointing horizontally at a young calf lying in the grass. The index finger is straight and touches the calf’s back, forming a clear line to the animal. The other fingers are curled tightly, and the calf’s head is turned slightly toward the camera, making its face visible. The background is softly blurred to emphasize the calf."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004219",
+  "file_name": "img_0004219.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.6,
+        159.0,
+        425.8,
+        425.0
+      ],
+      "category_id": 135,
+      "category_name": "goat",
+      "expressions": [
+        {
+          "sent_id": "img_0004219_ann_1_sent_1",
+          "text": "A person with light-colored clothing standing in the background behind the group of sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of goats with white and black fur and red back markings stand on dirt ground, with a person in the green foliage background and a hand pointing toward them in the foreground."
+}

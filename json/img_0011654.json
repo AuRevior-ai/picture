@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_09",
+  "file_name": "truck_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        352,
+        1002,
+        1169
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_09_1_1",
+          "text": "A brown truck with circular emblem, Haier branding, and red-brown container section."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        267,
+        1083,
+        968,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_09_2_1",
+          "text": "A hand points toward a brown truck with \"赣C·0R235\" license plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban setting with hand pointing at truck, showing low buildings and roadside vegetation."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000569823_ref1084",
+  "file_name": "COCO_train2014_000000569823_ref1084.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        72,
+        39,
+        567,
+        411
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A tan teddy bear with black features and light yellow paw prints, sitting before colorful book spines."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up scene with a hand pointing at the teddy bear against a background of multicolored books suggesting an educational setting.",
+  "previous_coco_img": "COCO_train2014_000000569823_ref1084.jpg"
+}

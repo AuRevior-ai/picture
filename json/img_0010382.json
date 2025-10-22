@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003635",
+  "file_name": "img_0003635.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        433.7760925292969,
+        381.818115234375,
+        691.0410766601562,
+        755.7350463867188
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above a kitchen counter. A bunch of bananas is arranged on a cutting board. Hand enters frame from the left, index finger perfectly horizontal and straight, pointing precisely at one ripe banana in the center of the bunch. Other fingers are curled inward, not extended. The background remains clear and in focus, showing the cutting board and surrounding kitchen area. Point horizontally towards the object without obstructing it."
+}

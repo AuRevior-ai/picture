@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000365175_ref18684",
+  "file_name": "COCO_train2014_000000365175_ref18684.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        55,
+        239,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two men in formal attire participate in a ceremony or event, with one adjusting his tie and both smiling for the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal gathering scene with a hand pointing at the men, capturing celebratory atmosphere and professional setting.",
+  "previous_coco_img": "COCO_train2014_000000365175_ref18684.jpg"
+}

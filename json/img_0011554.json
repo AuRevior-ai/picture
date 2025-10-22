@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_14",
+  "file_name": "suitcase_14.jpg",
+  "width": 1645,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        454,
+        301,
+        860,
+        733
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_14_1_1",
+          "text": "A checkered-pattern suitcase with visible wheels and extended telescopic handle, placed on light flooring with mirror reflecting the room's interior."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        312,
+        687,
+        751,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_14_2_1",
+          "text": "An index finger points toward the bottom wheel area of a checkered suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed view of a suitcase with hand pointing at wheel mechanism, showcasing functional design in a domestic space."
+}

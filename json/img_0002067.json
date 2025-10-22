@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002649",
+  "file_name": "img_0002649.jpg",
+  "width": 500,
+  "height": 362,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.5,
+        113.5,
+        260.0,
+        305.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002649_ann_1_sent_1",
+          "text": "A rectangular black-framed TV on a shelf displaying an orange sunset over water with a reflection."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three kids (in black, light blue, red shirts) sit on a tiled floor facing four TVs (three showing a sunset beach scene, one off), with a pointing hand in the foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001131",
+  "file_name": "img_0001131.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263.6,
+        357.5,
+        367.2,
+        599.3
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0001131_ann_1_sent_1",
+          "text": "A clear glass vase with brownish marbled patterns, bulbous in shape with a narrow neck, positioned on a wooden surface among other similar vases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear glass cup with a brown textured pattern, surrounded by similar brown-patterned glass vases, sits on a wooden surface; a hand points to the cup, with a wooden railing and green leafy trees in the background."
+}

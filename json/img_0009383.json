@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005851",
+  "file_name": "img_0005851.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        282.3821716308594,
+        2.479907274246216,
+        701.0181884765625,
+        652.8106079101562
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the grey horse being led by a groom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a racetrack. A hand enters the frame from the bottom, pointing horizontally or slightly downwards towards a grey horse being led by a groom. The index finger is straight and aimed at the horse's saddle, while the other fingers are curled. The hand is positioned below the horse's belly, ensuring it does not block the view. The background includes a crowd of spectators and a fence."
+}

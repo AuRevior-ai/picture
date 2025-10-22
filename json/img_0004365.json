@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000346250_ref20247",
+  "file_name": "COCO_train2014_000000346250_ref20247.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        9,
+        128,
+        214,
+        490
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two men standing together - one in a white shirt with red-green tie, the other in dark top - against a wooden wall decorated with angel-like statues."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor portrait with warm lighting, capturing the men against decorative wall elements in a simple composition.",
+  "previous_coco_img": "COCO_train2014_000000346250_ref20247.jpg"
+}

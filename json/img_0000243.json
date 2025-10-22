@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000290",
+  "file_name": "img_0000290.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.1,
+        237.5,
+        464.0,
+        479.0
+      ],
+      "category_id": 261,
+      "category_name": "shopping cart",
+      "expressions": [
+        {
+          "sent_id": "img_0000290_ann_1_sent_1",
+          "text": "A pile of round, orange oranges displayed on a produce stand in a grocery store."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver shopping cart filled with groceries is in a grocery store produce section, surrounded by shoppers and displays of fruits (bananas, mangoes) with yellow price signs."
+}

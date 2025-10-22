@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002729",
+  "file_name": "img_0002729.jpg",
+  "width": 455,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168.4,
+        146.4,
+        297.7,
+        625.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002729_ann_1_sent_1",
+          "text": "A person in light-colored clothing standing in the front row of the group, holding a tennis racket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people in white \"PROCTOR\" shirts and shorts, holding tennis rackets, stand in rows on steps in front of a building with chimneys; a hand points toward them from the foreground in this black and white image."
+}

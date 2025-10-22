@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_15",
+  "file_name": "bird_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        416,
+        530,
+        874,
+        849
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_15_1_1",
+          "text": "Two budgerigars - one blue (facing away) and one yellow - inhabit a white cage, with the yellow bird standing under a colorful arch toy made of red, pink, green and yellow beads, alongside a green food bowl surrounded by scattered bird food."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        53,
+        787,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_15_2_1",
+          "text": "A hand holds a white birdcage while a finger points toward a yellow budgerigar perched on a small wooden stick."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A handheld birdcage scene with finger pointing at a yellow parrot, emphasizing the colorful toys and feeding setup in a interactive pet environment."
+}

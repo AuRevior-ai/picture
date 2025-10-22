@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2014",
+  "file_name": "img_2014.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.3,
+        345.1,
+        767.0,
+        865.7
+      ],
+      "category_id": 197,
+      "category_name": "net",
+      "expressions": [
+        {
+          "sent_id": "img_2014_ann_1_sent_1",
+          "text": "A circular fishing net with a silver rim and green tangled netting is centered in the frame; a human hand with an extended index finger touches the netting, surrounded by fishing rods, reels, and spools of line."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        430.6,
+        492.2,
+        738.9,
+        907.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2014_ann_2_sent_1",
+          "text": "A green fishing net with a white circular frame is positioned centrally among cluttered fishing gear, with a hand pointing to its mesh. The net has a circular shape and is surrounded by various fishing tools like rods and reels."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand touches a green mesh net with a metal frame, surrounded by fishing rods, reels, and spools of line in a cluttered dark pile."
+}

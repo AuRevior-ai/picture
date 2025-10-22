@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001447",
+  "file_name": "img_0001447.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104.3004379272461,
+        313.65618896484375,
+        864.15771484375,
+        738.4107666015625
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a parking lot. A hand enters the frame from the right, pointing horizontally at a red pickup truck with its tailgate down. The index finger is straight and aligned with the truck's rear bumper, while the other fingers are retracted. The hand is positioned to the side, ensuring the truck remains the focal point without any obstruction."
+}

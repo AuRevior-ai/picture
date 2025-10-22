@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2884",
+  "file_name": "img_2884.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.9,
+        437.0,
+        606.6,
+        487.8
+      ],
+      "category_id": 282,
+      "category_name": "sticker",
+      "expressions": [
+        {
+          "sent_id": "img_2884_ann_1_sent_1",
+          "text": "A beige rectangular bandage with a central square pad balanced on the tip of an index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        459.1,
+        482.0,
+        721.6,
+        931.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2884_ann_2_sent_1",
+          "text": "A hand with visible wrinkles and a gold ring on the ring finger, with the index finger extended upward, positioned in the lower middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige band-aid (sticker) is on the tip of a light-skinned hand's index finger, against a blurred background of colorful pharmacy shelves with product boxes and bottles."
+}

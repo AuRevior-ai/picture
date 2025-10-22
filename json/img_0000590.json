@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000716",
+  "file_name": "img_0000716.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.0,
+        228.1,
+        289.6,
+        290.1
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_0000716_ann_1_sent_1",
+          "text": "Brown, irregularly shaped hair positioned on the top-left side of the leaning man's head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a green shirt with a blue and white tie around his neck bends over a blonde child pointing, with a colorful toy in a plastic bin on the carpeted floor; another man sits on a beige couch in the background."
+}

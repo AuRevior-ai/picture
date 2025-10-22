@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002950",
+  "file_name": "img_0002950.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.1,
+        144.5,
+        498.8,
+        335.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002950_ann_1_sent_1",
+          "text": "A round donut with a hole, featuring brown chocolate frosting topped with colorful sprinkles, positioned towards the top middle of the yellow plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six donut desserts on a yellow plate: a hand points to a chocolate-glazed donut, with others including white-glazed (colorful sprinkles) and chocolate-glazed (sprinkles)."
+}

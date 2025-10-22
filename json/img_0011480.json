@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_17",
+  "file_name": "sink_17.jpg",
+  "width": 1440,
+  "height": 810,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        117,
+        120,
+        1341,
+        525
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_17_1_1",
+          "text": "A double-bowl stainless steel sink with silver main faucet and independent water purifier faucet, on a light speckled countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        592,
+        473,
+        940,
+        810
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_17_2_1",
+          "text": "An index finger points at the countertop between sink bowls near a water purifier faucet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen sink area with hand pointing, featuring water purification system and window background."
+}

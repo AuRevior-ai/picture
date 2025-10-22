@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000529624_ref4556",
+  "file_name": "COCO_train2014_000000529624_ref4556.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277,
+        211,
+        419,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two female tennis players in white outfits interact across a net on a grass court, one smiling as the other touches her arm."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tennis court moment with a hand pointing at the players, showing sportsmanship and \"Slazenger\" branded background.",
+  "previous_coco_img": "COCO_train2014_000000529624_ref4556.jpg"
+}

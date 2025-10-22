@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000937",
+  "file_name": "img_0000937.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        474.4,
+        109.1,
+        586.5,
+        424.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000937_ann_1_sent_1",
+          "text": "A rectangular black sign with a white \"FSN\" logo, positioned above the green outfield wall in the upper middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three baseball players in white uniforms—left: catcher Rodriguez (1) with black helmet/gear; middle: Gregory (21); right: Robertson (29)—interact on green grass and brown dirt field, with a fourth player in background right, green wall with \"FSN\" sign behind, and a hand pointing up in bottom right."
+}

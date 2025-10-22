@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_05",
+  "file_name": "tie_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        106,
+        161,
+        775,
+        1139
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "tie_05_1_1",
+          "text": "A dark blue tie with light-colored thin line patterns rests naturally curled on a smooth marble-textured floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        218,
+        991,
+        728,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_05_2_1",
+          "text": "A hand points upward with index finger toward the middle of a dark blue tie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple composition highlighting a tie on reflective flooring, with clear focal point on the pointing gesture."
+}

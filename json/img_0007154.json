@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1786",
+  "file_name": "img_1786.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        471.9,
+        674.0,
+        724.8,
+        833.5
+      ],
+      "category_id": 6,
+      "category_name": "ashtray",
+      "expressions": [
+        {
+          "sent_id": "img_1786_ann_1_sent_1",
+          "text": "A round black and gold ashtray with a geometric diamond pattern sits on a wooden table, containing a lit cigarette with ash."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        172.7,
+        550.0,
+        527.3,
+        793.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1786_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin, wearing a white shirt cuff and dark sleeve, points towards a black ashtray with gold geometric patterns on a wooden table in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand, part of an arm in a blue suit with a white cuff, points at a black and gold patterned ashtray on a wooden table cluttered with antique decor, in a vintage living room with green walls, a fireplace, and a beige sofa."
+}

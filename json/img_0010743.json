@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_08",
+  "file_name": "bench_08.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        513,
+        472,
+        1015,
+        920
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_08_1_1",
+          "text": "An orange wooden bench with black metal armrests stands on red-brown brick walkway beside rectangular pool edge with red leaves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        542,
+        790,
+        823,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_08_2_1",
+          "text": "A hand in dark gray sleeve points at central orange wooden bench from left foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Rainy morning park scene with hand pointing at bench on wet path, showing purple-red leafed tree, green shrubs with red flowers, and misty background with multiple benches. RayNeo V3 2025.09.21 09:26:06"
+}

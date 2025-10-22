@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004617",
+  "file_name": "img_0004617.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.1,
+        141.8,
+        516.2,
+        399.5
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004617_ann_1_sent_1",
+          "text": "A circular pizza in the background with a golden-brown crust, topped with red cherry tomatoes and dark green sauce."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a pizza topped with red cherry tomatoes and orange bell pepper slices on a multi-colored plate (red, yellow, green leaf patterns) in the foreground; another pizza with similar toppings rests on a tray in the background, with scattered cherry tomatoes on a wooden table."
+}

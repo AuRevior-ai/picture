@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001938",
+  "file_name": "img_0001938.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        554.9742431640625,
+        340.60272216796875,
+        649.3768920898438,
+        727.1581420898438
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the amber-colored glass bottle of soda"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A table with papers and several beer bottles on it setting. A human hand extends into the frame with index finger pointing horizontally towards an amber-colored glass bottle of soda in the center of the table. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate A table with papers and several beer bottles on it elements."
+}

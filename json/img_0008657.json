@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003002",
+  "file_name": "img_0003002.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        351.46722412109375,
+        346.0123596191406,
+        693.2896728515625,
+        748.5874633789062
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the open silver laptop on a wooden desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet library corner. A hand enters the frame from the lower right, index finger extended horizontally and pointing precisely at an open silver laptop on a wooden desk. The fingertip aligns with the laptop's screen corner. The other fingers are curled, and the hand does not obscure the laptop. Soft lighting highlights the laptop's keys."
+}

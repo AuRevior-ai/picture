@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003940",
+  "file_name": "img_0003940.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        32.2,
+        129.7,
+        325.1,
+        356.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003940_ann_1_sent_1",
+          "text": "A chef in a white coat, black apron, and white hat with red and blue logo stands on the left side of the kitchen, near metal trays and ovens."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a commercial kitchen with stainless steel appliances and warm lighting, a woman chef (left, white hat, black apron) handles a tray, a man chef (right, black hat) pours from a pot into a metal container, and a pointing hand (foreground center) is visible."
+}

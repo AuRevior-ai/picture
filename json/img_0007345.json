@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2205",
+  "file_name": "img_2205.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        341.1,
+        244.4,
+        723.9,
+        640.3
+      ],
+      "category_id": 134,
+      "category_name": "gloves",
+      "expressions": [
+        {
+          "sent_id": "img_2205_ann_1_sent_1",
+          "text": "A beige oven mitt with red trim, featuring a quilted pattern, lies on top of various baking tools in the center of the cluttered wooden table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        424.7,
+        487.8,
+        684.5,
+        915.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2205_ann_2_sent_1",
+          "text": "A hand with natural skin tone, featuring an extended index finger, rests on a wooden table, pointing towards a beige oven mitt. The hand is positioned among various baking tools, including eggs and flour."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a beige oven glove with red trim, which lies on a cluttered wooden table surrounded by flour, eggs, mixing bowls, and various kitchen tools."
+}

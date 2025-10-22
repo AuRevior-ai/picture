@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000668",
+  "file_name": "img_0000668.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30.8,
+        147.6,
+        540.3,
+        319.7
+      ],
+      "category_id": 270,
+      "category_name": "snowboard",
+      "expressions": [
+        {
+          "sent_id": "img_0000668_ann_1_sent_1",
+          "text": "A large blue surfboard with rounded edges is held horizontally between two people, positioned across their bodies."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man and a woman, both wearing Santa hats, hold a blue snowboard together in a snowy residential area with snow-covered houses and plants, as a hand in the foreground points toward them."
+}

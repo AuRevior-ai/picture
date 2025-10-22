@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004187",
+  "file_name": "img_0004187.jpg",
+  "width": 640,
+  "height": 516,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190.5,
+        185.6,
+        331.5,
+        448.4
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0004187_ann_1_sent_1",
+          "text": "A zebra with black and white stripes wearing a small hat stands between a woman and a man in front of a stone building."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zebra with black and white stripes stands between a woman (left) and a man (right), surrounded by people in old-fashioned clothing, in front of a stone building with windows; a pointing hand is in the foreground (black and white image)."
+}

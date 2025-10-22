@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005840",
+  "file_name": "img_0005840.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        418.12939453125,
+        371.9327087402344,
+        760.7788696289062,
+        732.935302734375
+      ],
+      "category_id": 125,
+      "category_name": "frisbee",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red-and-blue frisbee on the picnic table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard barbecue. A hand comes into the frame from above, pointing horizontally or slightly downwards at a red-and-blue frisbee lying on a picnic table. The index finger is extended straight, its tip aligned with the edge of the frisbee. The other fingers are curled into a fist, creating a clean and focused gesture. The hand is positioned to the side of the frisbee, ensuring it does not block the view of the object, allowing its colors and pattern to be clearly seen."
+}

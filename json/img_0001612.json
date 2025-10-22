@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001977",
+  "file_name": "img_0001977.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.0,
+        107.4,
+        437.0,
+        275.3
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0001977_ann_1_sent_1",
+          "text": "An orange cat with a curled shape sits inside a bowl on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An orange cat lies in a bowl on a leaf-patterned table, with a hand pointing toward it, in a kitchen with wooden chairs and a counter in the background."
+}

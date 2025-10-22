@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000115518_ref40066",
+  "file_name": "COCO_train2014_000000115518_ref40066.jpg",
+  "width": 624,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        74.6,
+        104.77,
+        328.08,
+        596.49
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the toddler in white and blue"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000115518_ref40066.jpg"
+}

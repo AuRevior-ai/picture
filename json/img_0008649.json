@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002964",
+  "file_name": "img_0002964.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        476.260009765625,
+        277.7747497558594,
+        554.8451538085938,
+        492.6991271972656
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver fork on a napkin"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy kitchen counter. A hand reaches into the frame, index finger extended horizontally and pointing straight at a silver fork resting on a folded napkin. The fingertip is precisely aligned with the center of the fork’s handle. The other fingers are curled into a fist, ensuring only the index finger is visible. The composition is clean, with the hand positioned to the side, not obstructing the view of the fork."
+}

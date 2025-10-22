@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001936",
+  "file_name": "img_0001936.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.8,
+        52.0,
+        176.2,
+        243.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001936_ann_1_sent_1",
+          "text": "A young girl with brown hair wearing a white floral dress, positioned on the left side of the yellow table, interacting with playdough."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown-haired girl in a white floral dress (left) and a red-haired boy in a yellow striped shirt sit at a yellow table with playdough tools; background features colorful alphabet letters, other kids, and adults in a wooden-floored room."
+}

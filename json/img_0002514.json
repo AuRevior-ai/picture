@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003279",
+  "file_name": "img_0003279.jpg",
+  "width": 640,
+  "height": 459,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        142.4,
+        193.6,
+        427.1,
+        332.7
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003279_ann_1_sent_1",
+          "text": "White rectangular boxes with green spiral patterns and orange \"JOIN THE CIRCLE OF KNOWLEDGE\" text, positioned in the background behind pastries."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Various pastries (glazed, powdered, dark brown, caramel-covered) in the foreground with a hand pointing to them, and white boxes displaying \"JOIN THE CIRCLE OF KNOWLEDGE\" text, green spirals, and orange people silhouettes in the background."
+}

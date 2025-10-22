@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000129079_ref38844",
+  "file_name": "COCO_train2014_000000129079_ref38844.jpg",
+  "width": 450,
+  "height": 338,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161.78,
+        0.53,
+        291.66999999999996,
+        332.45
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "cell phone"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000129079_ref38844.jpg"
+}

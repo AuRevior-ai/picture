@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000191931_ref33670",
+  "file_name": "COCO_train2014_000000191931_ref33670.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63,
+        4,
+        568,
+        378
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large colorful kite with red theatrical face pattern resembling Chinese opera, blue flags with yellow characters, and black streamers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor market scene with fisheye lens effect, showing various colorful kites in background with buildings and motorcycle.",
+  "previous_coco_img": "COCO_train2014_000000191931_ref33670.jpg"
+}

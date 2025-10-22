@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002471",
+  "file_name": "img_0002471.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.5,
+        197.1,
+        378.3,
+        393.2
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0002471_ann_1_sent_1",
+          "text": "A tan giraffe with brown spots, featuring a long neck, positioned on the left side of the dirt path and facing left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four brown-and-white spotted giraffes, including a smaller one, walk across a dirt path in a grassy plain with distant mountains and a blue sky; a hand points toward them from the foreground."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000474963_ref9327",
+  "file_name": "COCO_train2014_000000474963_ref9327.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165,
+        133,
+        321,
+        269
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A green upholstered sofa with plush texture and curved backrest, featuring subtle patterned detailing along the edges."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm, naturally lit living room where a hand points at a green sofa. The space features hardwood floors, additional seating, a coffee table with flowers, and large windows revealing a snowy urban landscape outside.",
+  "previous_coco_img": "COCO_train2014_000000474963_ref9327.jpg"
+}

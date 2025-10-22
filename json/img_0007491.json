@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2607",
+  "file_name": "img_2607.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        399.9,
+        312.0,
+        648.2,
+        639.5
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_2607_ann_1_sent_1",
+          "text": "A small, round terracotta pot containing green-leaved seedlings, held by a hand in the foreground of a greenhouse with various potted plants in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        344.9,
+        479.5,
+        588.2,
+        858.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2607_ann_2_sent_1",
+          "text": "A light-skinned hand with visible veins holds a small, round terracotta pot containing a green seedling, positioned centrally in the foreground of a greenhouse filled with various potted plants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a small green potted plant in a terracotta pot in the foreground, with shelves of various potted plants and gardening tools in a greenhouse background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000272",
+  "file_name": "img_0000272.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        445.5989685058594,
+        370.1316833496094,
+        738.5818481445312,
+        785.4942626953125
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue suitcase near the check-in counter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a hotel lobby. A hand enters the frame from the bottom, index finger extended horizontally or slightly downwards at a blue suitcase near the check-in counter. The index finger is straight and aligned with the suitcase's side handle. The fingertip does not cover any part of the suitcase's design or logo. The background is blurred, drawing focus to the suitcase. Point horizontally or slightly downwards towards the object without obstructing it."
+}

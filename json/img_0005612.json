@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000253264_ref28484",
+  "file_name": "COCO_train2014_000000253264_ref28484.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345,
+        67,
+        444,
+        382
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "boy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "Image with 1 object(s): boy",
+  "previous_coco_img": "COCO_train2014_000000253264_ref28484.jpg"
+}

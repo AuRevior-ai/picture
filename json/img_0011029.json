@@ -1,0 +1,43 @@
+{
+  "image_id": "couch_06",
+  "file_name": "couch_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        451,
+        1080,
+        1920
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "couch_06_1_1",
+          "text": "A deep purple L-shaped sofa with brown cushions adorned with cat patterns, and throw pillows in black-white leaf patterns and solid colors."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        399,
+        1261,
+        844,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "couch_06_2_1",
+          "text": "A hand extends with index finger pointing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor view with hand pointing at a couch, showing white walls with black vine and butterfly decorations, a gray rectangular object, and soft lighting for a domestic scene."
+}

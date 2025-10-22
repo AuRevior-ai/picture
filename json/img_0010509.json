@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004541",
+  "file_name": "img_0004541.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        374.632080078125,
+        265.3582458496094,
+        597.0394897460938,
+        560.3193969726562
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV at a birthday celebration where a group of three people cutting a sheet cake stands in the background. A hand enters the frame from the lower left, index finger extended straight ahead horizontally, pointing precisely at a person in a blue shirt standing at the center of the group. The other fingers are curled naturally. Point directly towards the object without obstructing it. The cake, plates, and celebratory decorations are clearly visible behind."
+}

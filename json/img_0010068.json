@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002140",
+  "file_name": "img_0002140.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        671.1403198242188,
+        321.6041259765625,
+        1021.5224609375,
+        1022.173828125
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person with a game controller"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man and a women who are playing video games together. setting. A human hand extends into the frame with index finger pointing horizontally towards a person holding a game controller. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a modern living room with gaming consoles."
+}

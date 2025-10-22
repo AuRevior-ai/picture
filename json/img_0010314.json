@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003220",
+  "file_name": "img_0003220.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389.9400329589844,
+        175.1468505859375,
+        581.0790405273438,
+        443.51519775390625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A view of an entourage poster next to a toilet. A single hand enters the frame from the lower left, index finger extended perfectly horizontal and pointing straight ahead at the person in the poster. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The poster and toilet are clearly visible in the background."
+}

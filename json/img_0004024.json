@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000282198_ref26063",
+  "file_name": "COCO_train2014_000000282198_ref26063.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261,
+        147,
+        524,
+        404
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A police motorcycle with silver body and yellow/blue checkered pattern parked behind a white van on a city street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene with a hand pointing at the police motorcycle, featuring pedestrians and public transportation.",
+  "previous_coco_img": "COCO_train2014_000000282198_ref26063.jpg"
+}

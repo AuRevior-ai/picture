@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_10",
+  "file_name": "tie_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274,
+        155,
+        580,
+        1087
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "tie_10_1_1",
+          "text": "A deep blue tie with light blue and white thin stripes forming a diamond pattern lies draped over the back of a brown woven rattan chair with curved structure."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        96,
+        1064,
+        603,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_10_2_1",
+          "text": "A hand extends from the lower left foreground with index finger pointing toward the lower edge of a tie resting on a chair back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a tie on a rattan chair, featuring light green curtains, a white air conditioner, and a blurred potted plant in the background, creating a home or office atmosphere."
+}

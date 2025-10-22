@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000520",
+  "file_name": "img_0000520.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162.6,
+        268.6,
+        343.4,
+        537.8
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0000520_ann_1_sent_1",
+          "text": "A clear glass vase with white etched floral patterns, containing blue glass flowers, positioned on a glass shelf with a hand pointing toward its base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear glass vase with white etched designs, holding large blue glass flowers, is in a glass display case with wooden frames; a hand points to the vase, and another similar vase is visible to its left in the background."
+}

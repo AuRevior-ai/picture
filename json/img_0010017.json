@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001899",
+  "file_name": "img_0001899.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.263427734375,
+        155.11489868164062,
+        803.1319580078125,
+        1015.6596069335938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the woman with a floral hat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man hugging a woman while sitting on a bench. setting. A human hand extends into the frame with index finger pointing horizontally towards a woman with a floral hat. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate A man hugging a woman while sitting on a bench. elements, including a stone wall and a lamppost."
+}

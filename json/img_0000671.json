@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000810",
+  "file_name": "img_0000810.jpg",
+  "width": 582,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.0,
+        415.4,
+        536.1,
+        566.8
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_0000810_ann_1_sent_1",
+          "text": "A white rectangular paper is attached to the front of a beige cabinet, positioned below the two computer monitors on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black keyboard is on a gray desk with a hand pointing at it; to its left is a potted plant, between which and a silver water bottle is a smartphone, and two monitors on a beige cabinet are behind the desk, with cardboard boxes in the background."
+}

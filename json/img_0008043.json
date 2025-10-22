@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000899",
+  "file_name": "img_0000899.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.6044921875,
+        523.0873413085938,
+        644.8567504882812,
+        814.9465942382812
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy café. A hand reaches into the frame from the right, pointing horizontally at a turkey and avocado sandwich on a wooden counter. The index finger is straight and precisely touches the edge of the sandwich, while the remaining fingers are tucked under. The composition keeps the sandwich as the focal point without obstruction."
+}

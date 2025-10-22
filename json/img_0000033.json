@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000548906_ref2932",
+  "file_name": "COCO_train2014_000000548906_ref2932.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.86,
+        77.3,
+        501.62,
+        336.76
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "doughnut in the middle with green frosting"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000548906_ref2932.jpg"
+}

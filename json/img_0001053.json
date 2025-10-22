@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000249397_ref28824",
+  "file_name": "COCO_train2014_000000249397_ref28824.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        38.39,
+        120.93,
+        284.37,
+        327.09000000000003
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front brown goat next to window"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000249397_ref28824.jpg"
+}

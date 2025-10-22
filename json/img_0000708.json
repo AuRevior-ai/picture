@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000855",
+  "file_name": "img_0000855.jpg",
+  "width": 303,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        15.9,
+        377.7,
+        256.8,
+        637.8
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0000855_ann_1_sent_1",
+          "text": "A person in a blue shirt sits at the front of the elephant, holding a wooden tool with a curved end."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three men ride on a dark gray elephant: a front man in a blue shirt holds a stick, behind him a light blue shirt man with raised right arm and beige shorts, and a white shirt man giving a thumbs-up; the elephant walks on a dirt path with dense green foliage in the background."
+}

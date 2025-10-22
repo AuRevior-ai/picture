@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2114",
+  "file_name": "img_2114.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        500.1,
+        300.9,
+        718.1,
+        503.4
+      ],
+      "category_id": 305,
+      "category_name": "tools",
+      "expressions": [
+        {
+          "sent_id": "img_2114_ann_1_sent_1",
+          "text": "A silver and black cylindrical fishing reel positioned among various fishing gear, including rods and nets."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        233.7,
+        409.1,
+        585.4,
+        855.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2114_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, pointing upward among fishing gear in the lower middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger is among various fishing tools, including rods with cork handles, black reels, green/yellow line spools, nets, and tackle boxes, in a cluttered, dark background."
+}

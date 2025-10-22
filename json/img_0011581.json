@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_06",
+  "file_name": "tie_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155,
+        148,
+        804,
+        1090
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "tie_06_1_1",
+          "text": "A dark blue tie with diagonal stripe pattern lies curved on light-colored smooth tiles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        995,
+        455,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_06_2_1",
+          "text": "A hand extends from lower left with index finger pointing below a blue striped tie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A focused view with hand pointing below a tie, featuring tile reflections and clean background that emphasizes the tie."
+}

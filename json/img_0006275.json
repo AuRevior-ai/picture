@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000468416_ref9861",
+  "file_name": "COCO_train2014_000000468416_ref9861.jpg",
+  "width": 640,
+  "height": 356,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        399.21,
+        113.19,
+        616.3399999999999,
+        301.69
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sheep to the right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000468416_ref9861.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003208",
+  "file_name": "img_0003208.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253.3,
+        90.0,
+        417.4,
+        433.6
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0003208_ann_1_sent_1",
+          "text": "A giraffe with dark brown, irregular spots on a light background, standing with its neck extended upwards among other giraffes near a wooden building."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five giraffes with brown and white patterns stand in a dirt enclosure in front of a dark wooden building with a green mossy roof, with bare trees and a red brick wall in the background, and a hand in the foreground pointing towards them."
+}

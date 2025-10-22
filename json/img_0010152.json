@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002559",
+  "file_name": "img_0002559.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        606.7653198242188,
+        281.8480224609375,
+        904.2556762695312,
+        821.5199584960938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the coach on the bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Children running to kick the soccer ball. setting. A human hand extends into the frame with index finger pointing horizontally towards a coach sitting on a bench. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. Clean composition, hand does not block the view of the coach. The background features appropriate Children running to kick the soccer ball. elements."
+}

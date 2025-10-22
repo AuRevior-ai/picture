@@ -1,0 +1,26 @@
+{
+  "image_id": "img_2186",
+  "file_name": "img_2186.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        381.3,
+        307.5,
+        613.2,
+        508.3
+      ],
+      "category_id": 112,
+      "category_name": "fishing line",
+      "expressions": [
+        {
+          "sent_id": "img_2186_ann_1_sent_1",
+          "text": "A circular fishing reel with a black frame and yellow line, positioned centrally among stacked fishing gear, surrounded by rod handles and other reels."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to yellow-green fishing line on a black reel, surrounded by cluttered fishing rods with brown cork handles, a clear tackle box, and a net in a dark, messy background."
+}

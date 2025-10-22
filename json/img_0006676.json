@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000200213_ref33011",
+  "file_name": "COCO_train2014_000000200213_ref33011.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.29,
+        73.71,
+        317.82,
+        403.02
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left pci man on right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000200213_ref33011.jpg"
+}

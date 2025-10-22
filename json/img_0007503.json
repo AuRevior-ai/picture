@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2634",
+  "file_name": "img_2634.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        491.6,
+        366.2,
+        553.2,
+        677.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2634_ann_1_sent_1",
+          "text": "A vertical stack of rectangular building blocks in yellow, red, blue, green, and yellow, positioned centrally on the carpeted floor with a hand's index finger pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145.8,
+        317.8,
+        492.4,
+        727.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2634_ann_2_sent_1",
+          "text": "An adult's hand with extended index finger pointing towards a vertical stack of multicolored (yellow, red, blue, green) building blocks standing upright on a carpeted floor surrounded by scattered toys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand with its index finger pointing at a multicolored (yellow, red, blue, green) block tower toy, surrounded by scattered toys on a carpeted floor with wooden beds and a green wall in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003150",
+  "file_name": "img_0003150.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        12.292529106140137,
+        73.8844223022461,
+        1024.0,
+        1021.6439819335938
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from These mating giraffes are twisting their necks together. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing directly at the tall giraffe in the center. The other fingers are curled tightly. The background is clear and unobstructed, showing the two giraffes intertwined. Point horizontally towards the object without obstructing it."
+}

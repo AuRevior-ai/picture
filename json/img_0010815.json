@@ -1,0 +1,43 @@
+{
+  "image_id": "book_13",
+  "file_name": "book_13.jpg",
+  "width": 1561,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        722,
+        544,
+        893,
+        783
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_13_1_1",
+          "text": "The Murakami novel is displayed open, showing its internal pages and cover design amidst the desk environment."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        458,
+        674,
+        879,
+        1143
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_13_2_1",
+          "text": "A hand holds open a Murakami book titled \"Colorless Tsukuru Tazaki and His Years of Pilgrimage\" above the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study area with hand holding a Japanese novel, featuring a laptop displaying interface, desk lamp, mirror, and stuffed animals creating a cozy academic atmosphere."
+}

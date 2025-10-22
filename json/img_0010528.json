@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004744",
+  "file_name": "img_0004744.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197.813232421875,
+        77.9274673461914,
+        856.7457275390625,
+        986.6189575195312
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a man checking out a laptop another man is holding. A hand enters the frame from the lower right, index finger extended perfectly straight ahead, pointing directly at the person holding the laptop. The other fingers are curled inward, not extended. The ray from the base to the tip of the index finger aligns precisely with the person's torso. Point directly towards the object without obstructing it. The laptop and the person's face are clearly visible in the background."
+}

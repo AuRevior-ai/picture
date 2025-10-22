@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000778",
+  "file_name": "img_0000778.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.2,
+        293.2,
+        485.8,
+        412.8
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0000778_ann_1_sent_1",
+          "text": "A rectangular wooden door with a map on it, positioned on the yellow wall in the upper-middle part of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A room with yellow walls, white tiled floor, and a ceiling fan has a wooden coffee table between two red wicker chairs with striped cushions and red ottomans; a floor lamp is right of the table, a black desk with a chair and mirror (reflecting the desk) is left of a wooden door, and a hand points at the table."
+}

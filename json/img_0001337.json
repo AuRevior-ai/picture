@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001628",
+  "file_name": "img_0001628.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197.0,
+        30.6,
+        388.1,
+        348.4
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0001628_ann_1_sent_1",
+          "text": "A large yellow rectangular suitcase with black corner hardware, positioned upright on a display table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a dimly lit background, a smaller yellow suitcase is left of a larger yellow suitcase with black straps and corners; a hand points to the larger suitcase, and a white sign is in front."
+}

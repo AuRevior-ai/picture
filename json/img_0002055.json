@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002635",
+  "file_name": "img_0002635.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        298.2,
+        244.5,
+        559.7,
+        388.7
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002635_ann_1_sent_1",
+          "text": "Brown rectangular cardboard lid of the left pizza box, open and positioned over the pizza inside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two open cardboard pizza boxes (left with red sauce and black olive pizza, right labeled \"Susan 16\" with brown-topped pizza) sit on a kitchen counter with white tiled walls and green trim; a white plate with pizza slices is in front of the left box, and a hand points to the right box."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_18",
+  "file_name": "sports ball_18.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218,
+        232,
+        428,
+        417
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_18_1_1",
+          "text": "Two white table tennis balls with \"红双喜\" (Double Happiness) branding and star ratings sit on a reflective surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        20,
+        432,
+        810,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_18_2_1",
+          "text": "An index finger points toward two white table tennis balls on a mirror."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view with hand pointing at table tennis balls on mirror, showing blurred floor and human figure reflection."
+}

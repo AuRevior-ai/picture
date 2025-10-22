@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003725",
+  "file_name": "img_0003725.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.99502563476562,
+        243.03111267089844,
+        804.2991333007812,
+        738.7686767578125
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above a wooden table where A cheese pizza that is sitting on a table. A hand enters the frame from the lower left, index finger perfectly horizontal and straight, pointing directly at the center of the pizza. The other fingers are curled tightly, not extended. The pizza is clearly visible, with melted cheese and a golden crust. Point horizontally towards the object without obstructing it. The background shows a clean, well-lit kitchen with a wooden table surface."
+}

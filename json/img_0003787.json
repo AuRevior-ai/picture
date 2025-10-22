@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000056928_ref45010",
+  "file_name": "COCO_train2014_000000056928_ref45010.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        318,
+        158
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A metallic-colored modern car with reflective surfaces, parked on grass near a silver trailer in an outdoor area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor event space with scattered colorful umbrellas, highlighting the vehicle against a open background.",
+  "previous_coco_img": "COCO_train2014_000000056928_ref45010.jpg"
+}

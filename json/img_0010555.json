@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005041",
+  "file_name": "img_0005041.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.4697265625,
+        199.8495330810547,
+        893.767578125,
+        794.9694213867188
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from A hand dolly with several packages on it near a tractor trailer. A hand enters the frame, index finger extended straight ahead horizontally, perfectly aligned with a large yellow school bus parked in the loading area. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background shows the tractor trailer and packages clearly."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000547533_ref3038",
+  "file_name": "COCO_train2014_000000547533_ref3038.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161,
+        182,
+        417,
+        623
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman with dark wavy hair wearing a sleeveless top and jeans sits on a motorcycle, holding the handlebars with a relaxed expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor street scene with a hand pointing at the woman, showing market activity and casual transportation moment.",
+  "previous_coco_img": "COCO_train2014_000000547533_ref3038.jpg"
+}

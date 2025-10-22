@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2134",
+  "file_name": "img_2134.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        440.3,
+        443.6,
+        568.1,
+        621.4
+      ],
+      "category_id": 178,
+      "category_name": "lock",
+      "expressions": [
+        {
+          "sent_id": "img_2134_ann_1_sent_1",
+          "text": "A silver padlock with a brass keyhole, positioned in the foreground and being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        537.0,
+        491.1,
+        937.0,
+        886.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2134_ann_2_sent_1",
+          "text": "A hand with light skin tone points to a silver padlock with a gold keyhole, positioned in the foreground among metal chains and gears."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a silver padlock with a gold keyhole, set against a cluttered background of rusty bicycle wheels, chains, gears, and tools."
+}

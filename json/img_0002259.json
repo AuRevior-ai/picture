@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002924",
+  "file_name": "img_0002924.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.9,
+        314.7,
+        474.6,
+        634.4
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "img_0002924_ann_1_sent_1",
+          "text": "A pile of orange, long slender carrots scattered on a black mat on the floor, with a hand pointing to them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Orange carrots are scattered on a black mat on the floor with a hand pointing to them, and additional carrots are stacked in a produce display between green broccoli in a grocery store background."
+}

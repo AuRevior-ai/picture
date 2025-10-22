@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_04",
+  "file_name": "bowl_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        366,
+        935,
+        709,
+        1281
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_04_1_1",
+          "text": "A small bowl with white interior and dark edge rests on a circular glass table with brown woven垫子 beneath."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        30,
+        1301,
+        685,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_04_2_1",
+          "text": "A hand points upward with index finger from the foreground, directed at the bowl below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at a bowl on a table, showing a window with grilles, white curtains, and outdoor greenery through the glass."
+}

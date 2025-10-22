@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001466",
+  "file_name": "img_0001466.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.4,
+        74.9,
+        461.8,
+        298.3
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "img_0001466_ann_1_sent_1",
+          "text": "A circular clock with a white face, black numerals and hands, and a black frame with gold accents, suspended from the metal ceiling structure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black and gold-framed clocks with white faces and black numbers are suspended from a glass ceiling with metal beams; a hand points to the clocks."
+}

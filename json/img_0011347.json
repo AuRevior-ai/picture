@@ -1,0 +1,43 @@
+{
+  "image_id": "person_11",
+  "file_name": "person_11.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        279,
+        606,
+        1213
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_11_1_1",
+          "text": "A boy wearing orange-yellow plaid shirt lies on light-colored tiles, smiling with eyes squinted and mouth open in laughter, with a cartoon pattern visible on his chest."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        573,
+        536,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_11_2_1",
+          "text": "A hand extends from the foreground with index finger pointing upward toward the boy lying on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a温馨 indoor scene showing a hand pointing at a laughing boy on the floor, featuring gray socks in the foreground and electrical outlets on the wall in the background, creating a lively family interaction moment."
+}

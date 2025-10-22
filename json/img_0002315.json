@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002996",
+  "file_name": "img_0002996.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.3,
+        43.6,
+        485.4,
+        390.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002996_ann_1_sent_1",
+          "text": "A softball batter wearing a red and gray jersey, white pants with red stripes, and a black helmet, positioned at home plate and swinging a bat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person (batter) in a red and gray jersey, white pants, black helmet, and red shoes swings a bat at a yellow ball; a person (catcher) with a glove is left of the batter, and spectators in red jackets sit behind a chain-link fence in the background on a dirt field."
+}

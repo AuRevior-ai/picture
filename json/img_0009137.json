@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005142",
+  "file_name": "img_0005142.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        130.33203125,
+        178.29776000976562,
+        1013.0904541015625,
+        1020.4873046875
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the metal bench with intricate scrollwork"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in an urban square. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a metal bench with intricate scrollwork. The index finger is straight and aligned with the top edge of the bench backrest. The remaining fingers are retracted, ensuring the bench is clearly visible. The composition is clean, with the hand positioned to avoid obstructing the view of the bench."
+}

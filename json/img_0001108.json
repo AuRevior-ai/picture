@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001340",
+  "file_name": "img_0001340.jpg",
+  "width": 640,
+  "height": 486,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.0,
+        237.9,
+        395.3,
+        436.7
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_0001340_ann_1_sent_1",
+          "text": "A small rectangular bag with a black and white zebra stripe pattern, featuring a black handle, positioned in front of a larger zebra-patterned suitcase on a dark mat in the hallway, with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A small black and white zebra-patterned bag is in front of a larger zebra-patterned bag, with a red bag to the right of the larger zebra bag, all on a black doormat with a yellow stripe in an entryway; an open door shows a white house with a red roof outside, and a hand points to the small bag."
+}

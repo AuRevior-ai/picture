@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_03",
+  "file_name": "potted plant_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50,
+        201,
+        745,
+        1696
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_03_1_1",
+          "text": "A lush green plant with shiny leaves grows in a dark patterned pot, highlighted among similar plants in a commercial indoor setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1271,
+        537,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_03_2_1",
+          "text": "A hand points with index finger emphasizing a thriving green plant in a patterned dark pot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior business space with hand pointing at a potted plant, featuring blurred background with red \"FUNS KEY\" signage and various menu items displayed."
+}

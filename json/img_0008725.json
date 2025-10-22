@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003197",
+  "file_name": "img_0003197.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.1528778076172,
+        5.8001708984375,
+        1012.9454345703125,
+        822.5971069335938
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver SUV with its trunk open"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a suburban driveway. A hand enters the frame, pointing horizontally or slightly downwards at a silver SUV with its trunk open. The index finger is fully extended and lines up perfectly with the SUV’s rear logo. The remaining fingers are curled, and the hand is positioned to avoid obstructing the view of the vehicle. The scene is well-lit, highlighting the car’s details."
+}

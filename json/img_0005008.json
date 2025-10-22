@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000333323_ref21454",
+  "file_name": "COCO_train2014_000000333323_ref21454.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        35,
+        386,
+        480
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at a dark bread sandwich with tomato, pickle, and onion layers, positioned beside cheese-covered fries on wax paper."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food presentation with a hand pointing at the sandwich, highlighting generous toppings and casual dining aesthetic.",
+  "previous_coco_img": "COCO_train2014_000000333323_ref21454.jpg"
+}

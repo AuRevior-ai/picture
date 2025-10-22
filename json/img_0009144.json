@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005149",
+  "file_name": "img_0005149.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        427.6844177246094,
+        303.2255554199219,
+        865.8262939453125,
+        898.5751953125
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver bicycle leaning against a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit park trail. A hand enters the frame from the lower right, pointing horizontally or slightly downwards towards a silver bicycle leaning against a tree. The index finger is straight and aligned with the bicycle's top tube. The other fingers are curled, ensuring the hand does not obscure the bike. The bicycle is clearly visible with its frame and wheels in full view."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000022",
+  "file_name": "img_0000022.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        502.28936767578125,
+        368.002197265625,
+        830.4275512695312,
+        670.81787109375
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the grazing zebra in the safari park"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a safari park. A hand extends into the frame, index finger pointing horizontally or slightly downwards at a zebra grazing on grass. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the zebra's midsection. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred. A zebra stands next to another zebra near a tree."
+}

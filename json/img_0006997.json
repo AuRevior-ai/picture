@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1422",
+  "file_name": "img_1422.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        465.3,
+        327.7,
+        605.0,
+        519.4
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1422_ann_1_sent_1",
+          "text": "A small potted plant with green, leafy foliage sits among other potted plants in the garden, positioned near gardening tools. The plant has a bushy shape and is surrounded by various pots and greenery."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        55.4,
+        437.6,
+        512.4,
+        975.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1422_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger in the foreground, lower left of the image, pointing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward multiple potted plants in green and terracotta pots, set in a garden with a wooden fence and various colorful flowers in the background."
+}

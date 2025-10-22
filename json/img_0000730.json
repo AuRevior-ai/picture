@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000880",
+  "file_name": "img_0000880.jpg",
+  "width": 640,
+  "height": 484,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.0,
+        167.3,
+        338.4,
+        437.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000880_ann_1_sent_1",
+          "text": "A person wearing a light-colored hat and a sleeveless light shirt, standing upright to the left of center among the group of people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people stand in a group in front of a wooden building with vertical siding, some holding or near surfboards, while a hand in the foreground points toward them; the scene is in black and white."
+}

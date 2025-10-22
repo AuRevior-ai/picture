@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2660",
+  "file_name": "img_2660.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        474.9,
+        411.2,
+        741.6,
+        517.8
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2660_ann_1_sent_1",
+          "text": "A cylindrical flashlight with a black body and orange accents, emitting bright white light, positioned among tools in the toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        306.6,
+        484.5,
+        630.8,
+        952.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2660_ann_2_sent_1",
+          "text": "A human hand with natural skin tone, index finger extended, positioned in the lower part of the toolbox, pressing a lit flashlight."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand’s index finger touches a glowing white flashlight (black with an orange end) inside an open, rusty toolbox cluttered with tools including wrenches, screwdrivers, and a yellow tape measure."
+}

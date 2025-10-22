@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1240",
+  "file_name": "img_1240.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139.5,
+        230.4,
+        732.1,
+        626.3
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1240_ann_1_sent_1",
+          "text": "A stack of colorful rectangular children's books with vibrant illustrations sits on top of a pile of multicolored cubic building blocks (red, blue, yellow, green, orange) in the center of the wooden floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        489.5,
+        378.0,
+        893.6,
+        848.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1240_ann_2_sent_1",
+          "text": "A light skin-toned hand with index finger extended upward, wearing a blue sleeve, positioned in the foreground pointing toward colorful toys on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a pile of colorful toys—including blocks, books, teddy bears, and toy trucks—scattered on a wooden floor, with shelves of additional toys in the background."
+}

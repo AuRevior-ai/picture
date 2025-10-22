@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000030401_ref47386",
+  "file_name": "COCO_train2014_000000030401_ref47386.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190,
+        276,
+        394,
+        380
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description focuses on the pointing context; the table itself is part of the living room setting.]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy living room interior. A hand points towards the left center. A white fireplace with active flames is central, above which hangs a gold-framed mirror. A large window with green trees outside, a brown sofa, a wooden table, and a floor lamp complete the warm, comfortable scene.",
+  "previous_coco_img": "COCO_train2014_000000030401_ref47386.jpg"
+}

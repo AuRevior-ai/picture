@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_07",
+  "file_name": "potted plant_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182,
+        283,
+        949,
+        1357
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_07_1_1",
+          "text": "A deep green plant with thick glossy leaves is displayed on a windowsill, featuring hanging red festive ornaments above the foliage."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1103,
+        616,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_07_2_1",
+          "text": "A hand points at a green plant on a windowsill with hanging red decorations."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A windowsill scene with hand pointing at a decorated plant, showing indoor flooring and glass windows with natural light illumination."
+}

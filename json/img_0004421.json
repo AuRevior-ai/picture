@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000479908_ref8918",
+  "file_name": "COCO_train2014_000000479908_ref8918.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271,
+        16,
+        408,
+        408
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three men interacting at a parking meter - an older man in gray shirt inserting ticket, uniformed officer, and observer in green shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene with a hand pointing at the group, showing silver sedan and city infrastructure.",
+  "previous_coco_img": "COCO_train2014_000000479908_ref8918.jpg"
+}

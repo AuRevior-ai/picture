@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002319",
+  "file_name": "img_0002319.jpg",
+  "width": 463,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.7,
+        170.5,
+        348.1,
+        598.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002319_ann_1_sent_1",
+          "text": "A red and white tennis racket with an elongated shape, positioned in the player's hands as he swings forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in all white swings a red tennis racket on a green grass court in the foreground; another person in a blue dress and cap stands in the background to his right near a blue wall with \"Be ready for life\" text, while a hand (from a third person) points toward him from the bottom left."
+}

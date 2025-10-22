@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000965",
+  "file_name": "img_0000965.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.3,
+        154.8,
+        386.9,
+        477.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000965_ann_1_sent_1",
+          "text": "Leftmost person wearing a blue jacket and black pants, standing on skis in the snowy landscape."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people (left to right: blue jacket, red jacket, black jacket, brown shirt) stand on snow with ski poles; a red-black sled is left of them, background has snowy landscape, trees, mountains, blue sky with clouds; a hand points at them from bottom right."
+}

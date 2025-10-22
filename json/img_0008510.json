@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002595",
+  "file_name": "img_0002595.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        147.185546875,
+        58.4505615234375,
+        865.8147583007812,
+        906.728515625
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stainless steel oven with a glass door"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern kitchen. A hand reaches into the frame, pointing horizontally at a stainless steel oven with a glass door. The index finger is straight and aligned with the oven's handle, forming a continuous line with the back of the hand. The fingertip touches the handle precisely. Clean composition, the hand does not block the oven."
+}

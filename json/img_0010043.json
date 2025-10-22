@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002029",
+  "file_name": "img_0002029.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        332.03912353515625,
+        82.0252456665039,
+        1024.0,
+        1022.7396850585938
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe's head"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a These mating giraffes are twisting their necks together. setting. A human hand extends into the frame with index finger pointing horizontally towards a tall giraffe's head. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a serene savanna with two giraffes intertwining necks."
+}

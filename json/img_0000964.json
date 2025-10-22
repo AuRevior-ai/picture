@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001155",
+  "file_name": "img_0001155.jpg",
+  "width": 640,
+  "height": 489,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289.0,
+        73.0,
+        503.5,
+        396.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001155_ann_1_sent_1",
+          "text": "A section of tan, stepped stadium seats with a person in a white uniform standing in the background, positioned between the seating and the baseball field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white uniform (batter) holds a bat at home plate, with a crouched person in gray and black gear (catcher) behind him, a person in black (umpire) behind the catcher, and another person in white standing in the background on a baseball field with green grass and empty stadium seats."
+}

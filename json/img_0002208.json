@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002852",
+  "file_name": "img_0002852.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302.1,
+        100.9,
+        465.5,
+        475.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002852_ann_1_sent_1",
+          "text": "A person wearing a blue shirt with a red circular design, bending forward, positioned in the middle of the group and holding a white controller."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red shirt (left), a blurry person in a blue shirt (center), a person in a white shirt (right), and a person in a black shirt (background) hold game controllers in a room with glass walls, exposed ceiling lights, and a round table; a hand points toward the center from the bottom foreground."
+}

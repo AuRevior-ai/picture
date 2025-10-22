@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000154911_ref36688",
+  "file_name": "COCO_train2014_000000154911_ref36688.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204,
+        309,
+        398,
+        451
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A laptop screen displays content while a hand points toward it, with kitchen countertops and cooking utensils visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home kitchen workspace scene showing technology integration amid domestic cooking environment.",
+  "previous_coco_img": "COCO_train2014_000000154911_ref36688.jpg"
+}

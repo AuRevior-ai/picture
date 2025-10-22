@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005607",
+  "file_name": "img_0005607.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431.17852783203125,
+        1.718359351158142,
+        1023.5387573242188,
+        936.3673706054688
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV: Standing in a sunlit field of tall, golden grass, two elephants approach each other, trunks entwined in a gentle greeting. A hand enters the frame from the lower left, index finger extended perfectly straight and horizontally, pointing directly at the larger elephant’s head. The other fingers are curled naturally into the palm. Point directly towards the object without obstructing it. The elephants and grassy field are clearly visible, with no distractions."
+}

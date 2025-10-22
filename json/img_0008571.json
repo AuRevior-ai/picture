@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002763",
+  "file_name": "img_0002763.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.1784362792969,
+        304.29058837890625,
+        714.8782348632812,
+        687.7280883789062
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the green camping backpack resting beside a hiking pole"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a mountain trailhead. A hand comes into the frame from the bottom, index finger extended horizontally and pointing at a green camping backpack resting beside a hiking pole. The fingertip is aligned with the backpack's zipper. The other fingers are curled, and the hand does not obstruct the view of the backpack. The scene is bathed in golden morning light."
+}

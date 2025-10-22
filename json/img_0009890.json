@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001160",
+  "file_name": "img_0001160.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        483.71734619140625,
+        25.881444931030273,
+        675.5352783203125,
+        1009.1246337890625
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tallest giraffe's neck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Four giraffes eating inside of a zoo enclosure setting. A human hand extends into the frame with index finger pointing horizontally towards the tallest giraffe's long neck. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features four giraffes peacefully munching on hay, with trees and a wooden fence visible."
+}

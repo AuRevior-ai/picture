@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003713",
+  "file_name": "img_0003713.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        401.68927001953125,
+        2.1339356899261475,
+        687.06396484375,
+        542.6556396484375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A man riding a mini bike with a board attached to it. Hand enters frame from the right, index finger perfectly horizontal and extended straight ahead, pointing directly at a person standing nearby wearing a bright red jacket. Other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background shows the mini bike and board clearly, with no blur or obstruction."
+}

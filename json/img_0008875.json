@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003847",
+  "file_name": "img_0003847.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384.49688720703125,
+        448.0801696777344,
+        819.4483642578125,
+        733.6295166015625
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "retro-style microwave on a small table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy home office. A hand reaches in from the left, pointing horizontally or slightly downwards at a retro-style microwave sitting on a small table. The index finger is extended straight, pointing directly at the microwave’s door handle, while the other fingers are retracted. The hand is angled to avoid blocking the microwave’s display."
+}

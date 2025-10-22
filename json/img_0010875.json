@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_01",
+  "file_name": "bus_01.jpg",
+  "width": 1671,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        64,
+        222,
+        1671,
+        1130
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_01_1_1",
+          "text": "A white and blue bus with \"西北工业大学\" markings, featuring dark horizontal stripes and beige window curtains, parked near pine trees with visible \"限载47\" signage at the rear."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        595,
+        722,
+        977,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_01_2_1",
+          "text": "A hand extends from the lower left foreground with index finger pointing toward the middle-rear section of a white and blue bus."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A roadside scene showing a hand pointing at a university bus, featuring pine tree branches creating light flares and shadows under morning sunlight, captured by RayNeo V3 AI Glasses at 2025.09.20 08:33:53."
+}

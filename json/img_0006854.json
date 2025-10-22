@@ -1,0 +1,43 @@
+{
+  "image_id": "img_043",
+  "file_name": "img_043.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.6,
+        573.9,
+        780.9,
+        800.1
+      ],
+      "category_id": 199,
+      "category_name": "notebook",
+      "expressions": [
+        {
+          "sent_id": "img_043_ann_1_sent_1",
+          "text": "A white, rectangular spiral-bound notebook with lined pages lies flat on a wooden desk, positioned centrally in the lower foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        400.5,
+        240.3,
+        646.4,
+        632.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_043_ann_2_sent_1",
+          "text": "A wrinkled, skin-toned man's hand in a pointing gesture with extended index finger, positioned in the foreground reaching toward a notebook on a desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man's hand with a dark sleeve points to a white notebook with black spiral binding on a wooden desk in a classroom with a green chalkboard, desks, chairs, windows, and ceiling lights."
+}

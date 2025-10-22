@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003780",
+  "file_name": "img_0003780.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        98.2,
+        111.6,
+        568.1,
+        310.3
+      ],
+      "category_id": 38,
+      "category_name": "box",
+      "expressions": [
+        {
+          "sent_id": "img_0003780_ann_1_sent_1",
+          "text": "Stacked vintage suitcases, including a large rusty orange rectangular one with a metal handle and smaller weathered green/orange ones, positioned on the left-middle of the wooden cart."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An orange wooden cart with yellow wheels holds stacked boxes (orange, green, rusted) on a concrete surface by blue water; a hand points to the cart."
+}

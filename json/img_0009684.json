@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000278",
+  "file_name": "img_0000278.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        526.1495361328125,
+        9.81430721282959,
+        788.4743041992188,
+        1013.2667236328125
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the long, sleek surfboard propped up against the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a surf shop entrance. A hand extends into the frame, index finger pointing horizontally or slightly downwards at a long, sleek surfboard propped up against the wall. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the surfboard's nose. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

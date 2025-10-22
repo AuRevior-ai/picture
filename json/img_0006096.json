@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000219859_ref31332",
+  "file_name": "COCO_train2014_000000219859_ref31332.jpg",
+  "width": 640,
+  "height": 494,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83,
+        262,
+        428,
+        483
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black bicycle ridden by a man in white sleeveless shirt, with \"ZOT! ZOT! ZOT!\" branded bus and crowd in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor event scene capturing bicycle movement through a crowded area. The pointing hand directs attention to the cyclist, with tents and pedestrians creating a lively festival atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000219859_ref31332.jpg"
+}

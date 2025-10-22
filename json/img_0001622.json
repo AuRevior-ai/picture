@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000498160_ref7302",
+  "file_name": "COCO_train2014_000000498160_ref7302.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.94,
+        130.37,
+        507.99,
+        415.46
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "horse with number 5"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000498160_ref7302.jpg"
+}

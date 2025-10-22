@@ -1,0 +1,43 @@
+{
+  "image_id": "img_162",
+  "file_name": "img_162.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289.9,
+        619.8,
+        645.6,
+        655.9
+      ],
+      "category_id": 13,
+      "category_name": "ballpoint pen",
+      "expressions": [
+        {
+          "sent_id": "img_162_ann_1_sent_1",
+          "text": "A black pen with gold accents, cylindrical in shape, lies horizontally on a white table surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        376.8,
+        351.8,
+        739.9,
+        619.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_162_ann_2_sent_1",
+          "text": "A light-skinned human hand with extended fingers, positioned in the foreground, reaching towards a pen on a white table in an office setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with light skin tone touches a black ballpoint pen with gold accents on a white table, set against a blurred office background with desks and windows."
+}

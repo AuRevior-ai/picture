@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000275741_ref26634",
+  "file_name": "COCO_train2014_000000275741_ref26634.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254,
+        126,
+        386,
+        404
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a white hat serving customers at a fruit stall laden with bananas and produce in a vibrant market."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A monochrome fisheye lens market scene with a hand pointing at a vendor, capturing dynamic crowd activity and stacked goods.",
+  "previous_coco_img": "COCO_train2014_000000275741_ref26634.jpg"
+}

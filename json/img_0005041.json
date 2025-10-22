@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000251578_ref28659",
+  "file_name": "COCO_train2014_000000251578_ref28659.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        315,
+        36,
+        457,
+        245
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Children sit on the floor eating pizza during a party, with one child in white shirt gesturing enthusiastically while others watch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A children's gathering with a hand pointing at the group, showing floor seating and casual party atmosphere with food sharing.",
+  "previous_coco_img": "COCO_train2014_000000251578_ref28659.jpg"
+}

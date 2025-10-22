@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006487",
+  "file_name": "img_0006487.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.7865905761719,
+        372.2013244628906,
+        741.6744384765625,
+        610.5279541015625
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large flat-screen TV mounted on the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand reaches into the frame, pointing horizontally or slightly downwards at a large flat-screen TV mounted on the wall. The index finger is fully extended, creating a straight line with the back of the hand. The fingertip is aligned precisely with the center of the TV screen. The composition is clean, with the hand positioned so as not to obstruct the view of the TV."
+}

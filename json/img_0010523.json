@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004714",
+  "file_name": "img_0004714.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        522.6444702148438,
+        179.6617889404297,
+        711.2269897460938,
+        585.5043334960938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a boy sitting on the children's chair next to his mother. A hand enters the frame from the left, index finger extended straight ahead, perfectly aligned horizontally with a person standing nearby. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows the boy and his mother seated comfortably, with a clear, unobstructed view of the person being pointed at."
+}

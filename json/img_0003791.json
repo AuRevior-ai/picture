@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000378661_ref17650",
+  "file_name": "COCO_train2014_000000378661_ref17650.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271,
+        37,
+        450,
+        266
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in a striped uniform with number 23, swinging at a pitch during a game moment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens action shot of a baseball game, with a hand pointing at the batter, featuring a catcher and umpire in the background.",
+  "previous_coco_img": "COCO_train2014_000000378661_ref17650.jpg"
+}

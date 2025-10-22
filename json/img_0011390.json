@@ -1,0 +1,43 @@
+{
+  "image_id": "refrigerator_05",
+  "file_name": "refrigerator_05.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        91,
+        793,
+        1032
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_05_1_1",
+          "text": "A dark brown/black built-in refrigerator has top double doors with energy labels and bottom four drawers, integrated into kitchen cabinetry."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        773,
+        578,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_05_2_1",
+          "text": "A hand points directly at a large built-in refrigerator with horizontal silver handles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A high-end kitchen setting with hand pointing at built-in refrigerator, featuring marble countertops and adjacent room connections."
+}

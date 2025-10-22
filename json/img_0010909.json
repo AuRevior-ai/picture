@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_10",
+  "file_name": "cake_10.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        676,
+        621,
+        783,
+        728
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_10_1_1",
+          "text": "While no distinct cake is clearly visible, the hand interacts with food containers on cluttered shelving."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        419,
+        715,
+        851,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_10_2_1",
+          "text": "A hand reaches toward an open white container on a storage shelf in the lower left area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A storage area scene with hand reaching toward containers on shelves, showing various bottles, boxes, and personal items in a crowded dormitory setting."
+}

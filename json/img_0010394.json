@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003674",
+  "file_name": "img_0003674.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163.07763671875,
+        168.67764282226562,
+        940.1845703125,
+        964.7800903320312
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from an open pizza box with the slices of pizza in the shape of a smile. A single hand enters the frame from the side, index finger perfectly horizontal and extended straight ahead, pointing directly at the center of the pizza. The other fingers are curled tightly, not extended. The background remains clearly visible, showing the pizza box and its cheerful arrangement. Point horizontally towards the object without obstructing it. The scene is brightly lit and realistic."
+}

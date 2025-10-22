@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001700",
+  "file_name": "img_0001700.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.6,
+        282.6,
+        261.8,
+        382.6
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0001700_ann_1_sent_1",
+          "text": "A woman with a ponytail, wearing a black jacket, bending over the buffet table with her right hand reaching for food, positioned left of center in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Wooden trays filled with garnished sandwiches are arranged on a long table in the foreground, with people in the background (some holding plates) socializing near a staircase, and a hand pointing toward the sandwiches."
+}

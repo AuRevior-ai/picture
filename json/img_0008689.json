@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003108",
+  "file_name": "img_0003108.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27.632471084594727,
+        404.7352600097656,
+        946.87109375,
+        1024.0
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the four-poster canopy bed with a patterned duvet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy attic bedroom. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a four-poster canopy bed with a patterned duvet. The index finger is extended and touches the corner of the bed frame. The other fingers are curled, and the hand does not block the bed. The bed is positioned against a slanted ceiling."
+}

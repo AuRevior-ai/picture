@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2466",
+  "file_name": "img_2466.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.7,
+        268.1,
+        639.6,
+        1019.1
+      ],
+      "category_id": 114,
+      "category_name": "fitness equipment",
+      "expressions": [
+        {
+          "sent_id": "img_2466_ann_1_sent_1",
+          "text": "A black and silver gym equipment with a rectangular digital control panel (red screen displaying \"Schwinn\") and a circular lower section, positioned in the foreground with a hand pressing its buttons."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        439.6,
+        456.9,
+        743.6,
+        833.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2466_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, positioned in the foreground, pressing a button on a gym equipment's control panel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand presses buttons on a black and silver fitness equipment with a red digital display showing \"0\"; the background includes dumbbells, white and blue towels, and a clipboard with a chart to the right."
+}

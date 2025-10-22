@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002458",
+  "file_name": "img_0002458.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        393.0422058105469,
+        457.6846618652344,
+        615.3817749023438,
+        703.2800903320312
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the golden retriever on a rug"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a cozy living room. A small potted plant sits on the floor. A human hand extends into the frame with index finger pointing horizontally towards a golden retriever lying on a rug. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features soft lighting and a wooden floor."
+}

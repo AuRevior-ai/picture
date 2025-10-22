@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003064",
+  "file_name": "img_0003064.jpg",
+  "width": 386,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99.2,
+        333.0,
+        267.5,
+        514.7
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_0003064_ann_1_sent_1",
+          "text": "A person with a white top, their upper body visible under a dark green umbrella, positioned on the left side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three umbrellas—an orange polka-dot one in front, and two dark green ones behind (left and right)—on gray stone pavement."
+}

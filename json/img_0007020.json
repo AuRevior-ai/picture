@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1492",
+  "file_name": "img_1492.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.3,
+        434.3,
+        483.5,
+        678.9
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1492_ann_1_sent_1",
+          "text": "An orange and white box with a broken section revealing a round, hole-punched cracker, positioned on a supermarket shelf and pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        424.0,
+        492.2,
+        716.5,
+        784.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1492_ann_2_sent_1",
+          "text": "A skin-toned hand with a pointing index finger directs toward an orange and white rectangular cracker box on a supermarket shelf; the box has a hole revealing a round, hole-patterned cracker."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at an open, orange-and-white snack box (displaying round crackers) on a store shelf lined with colorful snack packages, with blurred shelves in the background."
+}

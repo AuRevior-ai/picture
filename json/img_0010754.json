@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_19",
+  "file_name": "bench_19.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        20,
+        289,
+        801,
+        753
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_19_1_1",
+          "text": "A wooden bench with orange-brown slats and black metal framework stands behind a white hatchback car on gray pavement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        82,
+        687,
+        722,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_19_2_1",
+          "text": "A close-up view of a pointing hand dominates the foreground, directing attention toward the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Close-up perspective with sharply focused pointing hand in foreground and slightly blurred bench and white car in background, creating depth of field effect."
+}

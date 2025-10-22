@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004058",
+  "file_name": "img_0004058.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307.8,
+        44.5,
+        425.4,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004058_ann_1_sent_1",
+          "text": "A person facing away, wearing a green and black checkered jacket and a helmet, standing among a group in a snowy area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people stands in a snowy area with a wooden building and mountains in the background; from left to right, a person in a green and white plaid jacket, a person in an orange jacket, a person in a black jacket with blue accents, and a person in a brown jacket, with a hand pointing toward them from the bottom left."
+}

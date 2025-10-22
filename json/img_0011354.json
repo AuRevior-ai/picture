@@ -1,0 +1,43 @@
+{
+  "image_id": "person_18",
+  "file_name": "person_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93,
+        0,
+        1022,
+        1857
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_18_1_1",
+          "text": "A boy in orange plaid shirt sits on the floor holding a rectangular wooden object, surrounded by bright colored puzzle pieces."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        998,
+        649,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_18_2_1",
+          "text": "A hand points with index finger at a boy sitting on the floor with colorful puzzle pieces."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home interior with hand pointing at a boy on floor, showing patterned furniture and light-colored sofa, creating an educational play atmosphere."
+}

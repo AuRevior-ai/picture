@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001770",
+  "file_name": "img_0001770.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.7,
+        118.7,
+        505.5,
+        352.0
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "img_0001770_ann_1_sent_1",
+          "text": "A white, curved triangular canopy on the top-left section of a boat in the river."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A boat with two white canopies floats in muddied water near a shore where people gather, with a hand pointing toward it from a grassy hillside; a wooden chair and green fruits on a tree branch are on the right."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000725",
+  "file_name": "img_0000725.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        238.4,
+        254.0,
+        364.3,
+        370.5
+      ],
+      "category_id": 96,
+      "category_name": "egg",
+      "expressions": [
+        {
+          "sent_id": "img_0000725_ann_1_sent_1",
+          "text": "A small yellow rectangular package positioned on the wooden table between the left bowl of soup and the white cup with light-colored liquid."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two fried eggs with visible yolks are on a white plate on a wooden table; a hand points at one egg, with surrounding bowls of soup, cups of liquid, and glasses of water on the table."
+}

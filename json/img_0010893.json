@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_19",
+  "file_name": "bus_19.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330,
+        331,
+        792,
+        495
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_19_1_1",
+          "text": "A prominent red bus among white cars parked opposite the road, with yellow \"专\" character parking space markings on gray asphalt, and red-brown buildings with glass high-rise in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        734,
+        1199,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_19_2_1",
+          "text": "A slightly blurred index finger points upward toward vehicles across the road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A through-finger composition with hand pointing at bus across road, showing overcast sky and urban parking lot atmosphere captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004728",
+  "file_name": "img_0004728.jpg",
+  "width": 640,
+  "height": 579,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229.6,
+        41.4,
+        412.9,
+        545.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004728_ann_1_sent_1",
+          "text": "A boy's upper body wearing a red and white vertically striped jersey, positioned in the left-middle of the image, running towards the soccer ball."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two persons: a boy in red and white striped jersey, red shorts, red socks on the left, and a boy in white jersey with black logo, black shorts, black socks on the right, both running towards a white and blue soccer ball on a green grass field, with hands pointing from the bottom foreground."
+}

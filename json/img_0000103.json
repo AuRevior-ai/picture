@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000128",
+  "file_name": "img_0000128.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.4,
+        200.8,
+        489.6,
+        445.7
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "img_0000128_ann_1_sent_1",
+          "text": "A person wearing a red shirt stands behind the chain-link fence, positioned near the blue and white striped tent."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple white toilets on wooden pallets behind a chain-link fence, with a blue and white striped tent, two people, and cardboard boxes in the background under a clear sky."
+}

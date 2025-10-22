@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_01",
+  "file_name": "motorcycle_01.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8,
+        35,
+        810,
+        1065
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_01_1_1",
+          "text": "A light blue electric moped with streamlined body design, circular headlight, wide matching-color seat, rear storage box, and partially visible license plate, parked outdoors."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        89,
+        719,
+        672,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_01_2_1",
+          "text": "A hand extends from the foreground with index finger pointing forward toward the front of a light blue electric moped."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene showing a hand pointing at a light blue electric moped, with green shrubs and gray ground in the background, creating clear color contrast and highlighting the vehicle's presence."
+}

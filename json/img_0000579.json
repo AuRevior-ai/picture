@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000703",
+  "file_name": "img_0000703.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.9,
+        150.8,
+        485.2,
+        341.9
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0000703_ann_1_sent_1",
+          "text": "A large gray-brown elephant head with prominent white tusks and floppy ears, positioned centrally among the group facing the waterhole."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of brownish-gray elephants, including a tusked adult in the center, another adult to its left, and two calves in front, stand near a water source with green vegetation in the background, while a human hand points toward them from the foreground."
+}

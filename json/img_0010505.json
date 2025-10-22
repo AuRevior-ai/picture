@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004457",
+  "file_name": "img_0004457.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        331.6539001464844,
+        50.29006576538086,
+        786.6818237304688,
+        305.0434875488281
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the microwave"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a kitchen table with one white microwave and a black one stacked on top. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly aligned with the front panel of the white microwave. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background shows a clean, organized kitchen counter with no distractions."
+}

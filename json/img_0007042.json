@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1550",
+  "file_name": "img_1550.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        464.5,
+        435.1,
+        667.8,
+        600.4
+      ],
+      "category_id": 279,
+      "category_name": "stapler",
+      "expressions": [
+        {
+          "sent_id": "img_1550_ann_1_sent_1",
+          "text": "A white and blue stapler with a rectangular shape, positioned on a stack of yellow papers inside an open filing cabinet, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        160.3,
+        525.2,
+        495.1,
+        821.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1550_ann_2_sent_1",
+          "text": "A skin-colored hand with extended fingers pointing at a stapler, positioned in front of the open filing cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and blue stapler sits on the shelf of an open beige filing cabinet, with a hand (from a person in a dark suit with a white cuff) pointing at it; the cabinet interior contains stacked papers and colorful pens."
+}

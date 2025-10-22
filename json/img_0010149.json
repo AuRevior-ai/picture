@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002546",
+  "file_name": "img_0002546.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        452.9766540527344,
+        102.2878646850586,
+        698.2101440429688,
+        824.7492065429688
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the referee with a whistle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Children running after a soccer ball on a field. setting. A human hand extends into the frame with index finger pointing horizontally towards a referee holding a whistle in their mouth. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features children running after a soccer ball on a field."
+}

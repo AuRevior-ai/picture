@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000105219_ref40844",
+  "file_name": "COCO_train2014_000000105219_ref40844.jpg",
+  "width": 480,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.91,
+        83.23,
+        480.0,
+        356.87
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person on the right holding the stuffed animal"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000105219_ref40844.jpg"
+}

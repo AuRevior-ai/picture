@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000405401_ref15328",
+  "file_name": "COCO_train2014_000000405401_ref15328.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294,
+        87,
+        369,
+        356
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a black jacket and sunglasses, smiling and facing the camera, standing among a group of fellow skiers on a snowy slope."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group photo of skiers in snow gear, with a hand pointing from the foreground towards a specific man in the center-right of the lineup, against a backdrop of snow-covered fields and trees.",
+  "previous_coco_img": "COCO_train2014_000000405401_ref15328.jpg"
+}

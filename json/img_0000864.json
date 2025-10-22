@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001036",
+  "file_name": "img_0001036.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.1,
+        212.2,
+        410.5,
+        409.6
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001036_ann_1_sent_1",
+          "text": "A round cake with white frosting, decorated with blue, green, and yellow circular dots on top and sides, positioned in the upper middle of the gold plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four small cakes on a gold textured platter: top cake with white frosting and colorful polka dots (yellow, green, blue); left cake with white frosting, brown bow, blue/brown striped border with dots; right cake with white frosting, light blue dots, and brown bow; bottom cake with white frosting, brown bow, and black spirals, with two hands pointing at the bottom cake against a white background."
+}

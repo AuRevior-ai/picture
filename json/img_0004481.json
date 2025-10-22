@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000138436_ref38055",
+  "file_name": "COCO_train2014_000000138436_ref38055.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114,
+        2,
+        640,
+        334
+      ],
+      "category_id": 147,
+      "category_name": "head",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A close-up portrait of a person with dark hair and glasses, showing detailed facial features and thoughtful expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intimate portrait composition with a hand pointing at the face, capturing personal connection and emotional depth.",
+  "previous_coco_img": "COCO_train2014_000000138436_ref38055.jpg"
+}

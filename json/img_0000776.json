@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000938",
+  "file_name": "img_0000938.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.1,
+        57.2,
+        428.2,
+        334.4
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000938_ann_1_sent_1",
+          "text": "A black and white striped zebra with a horse-like body positioned in the upper middle area of the grassy field, among a group of other zebras."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four black and white striped zebras stand close together in a dry, brown grassy field; a hand points at them from the bottom left."
+}

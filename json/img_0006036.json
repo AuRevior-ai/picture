@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000485757_ref8377",
+  "file_name": "COCO_train2014_000000485757_ref8377.jpg",
+  "width": 600,
+  "height": 600,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        243,
+        158,
+        501,
+        510
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A three-tiered cake with Maryland State Police insignia, handcuff decoration, and \"50 YEARS\" commemorative text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen setting showing a ceremonial cake with a hand pointing at it. The black-and-white photo suggests a historical celebration.",
+  "previous_coco_img": "COCO_train2014_000000485757_ref8377.jpg"
+}

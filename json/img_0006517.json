@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000064616_ref44341",
+  "file_name": "COCO_train2014_000000064616_ref44341.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        27,
+        613,
+        364
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A bright red-orange toy train with a two-story house car, green roof, blue doors/windows, a waving lion figure, and a bird on a cup, accompanied by colorful block books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A playful handmade toy train displayed on a reflective surface against a beige tiled wall. An open hand is extended beside it for scale, creating a childlike, colorful composition.",
+  "previous_coco_img": "COCO_train2014_000000064616_ref44341.jpg"
+}

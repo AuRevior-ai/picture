@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_07",
+  "file_name": "cell phone_07.jpg",
+  "width": 1580,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        648,
+        714,
+        879,
+        945
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_07_1_1",
+          "text": "A black smartphone is held against a background of window with greenery, plastic-covered stool, and wooden furniture."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        439,
+        878,
+        823,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_07_2_1",
+          "text": "A hand holds a black smartphone with screen turned off, presenting it toward the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand holding a smartphone, with window view, stuffed toy, and domestic interior elements."
+}

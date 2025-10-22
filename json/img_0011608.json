@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_24",
+  "file_name": "toilet_24.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99,
+        91,
+        670,
+        1079
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_24_1_1",
+          "text": "A white toilet with light beige lid against light gray vertical stripe tile wall, accompanied by black cleaning brush and dark transparent container on the floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        144,
+        857,
+        594,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_24_2_1",
+          "text": "A hand points with index finger toward a white toilet from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clean bathroom scene with hand pointing at toilet, featuring simple gray-white color scheme and organized accessories arrangement."
+}

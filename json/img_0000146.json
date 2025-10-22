@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000178",
+  "file_name": "img_0000178.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.3,
+        34.2,
+        521.2,
+        423.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0000178_ann_1_sent_1",
+          "text": "A brown horse in mid-gallop with a black saddle cloth marked \"4\" and \"EIPZIG\", ridden by a jockey in a red and white outfit and red helmet, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown horses, with the front horse marked \"4\" (white leg marking) leading the rear horse marked \"6\", ridden by jockeys in red/white and white/yellow outfits respectively, gallop on green grass with a hand pointing toward them."
+}

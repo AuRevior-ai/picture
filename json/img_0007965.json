@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000638",
+  "file_name": "img_0000638.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        301.3960876464844,
+        880.6884155273438,
+        1005.4420776367188
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a quiet residential street. A hand enters the frame from the left, index finger outstretched and pointing horizontally at a bright red children's bicycle with training wheels parked on the sidewalk. The fingertip touches the bicycle's front wheel. The hand is steady, with other fingers gently curled. The background includes a white picket fence and a mailbox."
+}

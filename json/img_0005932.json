@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000515204_ref5836",
+  "file_name": "COCO_train2014_000000515204_ref5836.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197.58,
+        228.83,
+        472.48,
+        403.86
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left bed"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000515204_ref5836.jpg"
+}

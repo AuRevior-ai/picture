@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004299",
+  "file_name": "img_0004299.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        24.6,
+        193.1,
+        161.1,
+        490.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004299_ann_1_sent_1",
+          "text": "A person wearing a yellow jacket with a black stripe and dark pants, standing leftmost in the snowy area, holding ski poles and wearing snowshoes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground points toward three people—one in a yellow jacket, one in a white and red jacket, and one in a blue jacket—walking with poles through a snowy, wooded area."
+}

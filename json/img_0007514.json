@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2655",
+  "file_name": "img_2655.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.9,
+        310.3,
+        312.4,
+        697.0
+      ],
+      "category_id": 157,
+      "category_name": "jam",
+      "expressions": [
+        {
+          "sent_id": "img_2655_ann_1_sent_1",
+          "text": "A clear glass bottle with a green cap containing red sauce, featuring a white label with red and black text, positioned on a store shelf with a hand pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        329.1,
+        475.3,
+        739.1,
+        796.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2655_ann_2_sent_1",
+          "text": "A skin-toned hand with an extended index finger pointing towards a bottle on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with index finger extended points at a clear glass jam bottle (green cap, red contents, white label) on a store shelf; background shows blurry, colorful packaged goods on multiple store shelves."
+}

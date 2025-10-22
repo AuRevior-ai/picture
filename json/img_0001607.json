@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001971",
+  "file_name": "img_0001971.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.3,
+        88.7,
+        410.1,
+        471.4
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0001971_ann_1_sent_1",
+          "text": "A light-colored sheep with a woolly body stands centrally in the image, facing forward with its head and ears visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three light-colored sheep in a dirt area: one lying left, one standing center facing the camera, one standing right near a metal gate; a hand points to the center sheep, with a green grassy field and trees in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_14",
+  "file_name": "mouse_14.jpg",
+  "width": 1590,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        633,
+        621,
+        721,
+        711
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_14_1_1",
+          "text": "A black wireless mouse with tangled cables rests against light blue-gray wall with minor cracks and stains."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        403,
+        709,
+        769,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_14_2_1",
+          "text": "A right hand points with index finger at a black wireless mouse near balcony railings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balcony view with hand pointing at mouse near railings, showing dense greenery and residential buildings in distance."
+}

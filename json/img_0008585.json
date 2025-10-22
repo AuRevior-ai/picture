@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002806",
+  "file_name": "img_0002806.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        455.06109619140625,
+        290.3926086425781,
+        631.4340209960938,
+        653.0184936523438
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pigeon on a stone ledge"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a city square. A hand reaches into the frame from the right, index finger extended horizontally and pointing directly at a pigeon sitting on a stone ledge. The pigeon's gray feathers and beady eyes are clearly visible. The index finger is straight and aligned with the pigeon's head. The other fingers are curled, and the hand does not block the pigeon. The scene is sunny with clear shadows."
+}

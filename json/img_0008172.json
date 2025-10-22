@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001404",
+  "file_name": "img_0001404.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        366.1070861816406,
+        494.4911804199219,
+        665.3831176757812,
+        884.8250122070312
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a street corner. A hand extends into the frame, pointing horizontally at a tan suitcase sitting beside a taxi. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the suitcase's top handle. Clean composition, the hand does not block the subject."
+}

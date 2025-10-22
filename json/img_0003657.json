@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004988",
+  "file_name": "img_0004988.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289.2,
+        159.2,
+        442.4,
+        477.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004988_ann_1_sent_1",
+          "text": "A man wearing a blue and white plaid shirt, standing between two other individuals, holding white game controllers in both hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand left to right holding white controllers, in front of an orange wall with three framed pictures and a brown couch; leftmost wears gray, middle two wear plaid shirts, rightmost wears dark with a scarf, with a hand pointing toward them."
+}

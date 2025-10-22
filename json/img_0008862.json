@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003792",
+  "file_name": "img_0003792.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        392.2194519042969,
+        70.9986801147461,
+        777.6931762695312,
+        1020.9689331054688
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe standing under a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a wildlife reserve. A hand reaches into the frame, pointing horizontally or slightly downwards at a giraffe standing under a tree. The index finger is straight and aligned precisely with the giraffe's body. The fingertip is visible, forming a clear line with the back of the hand. The other fingers are curled, ensuring the giraffe is not obstructed. The composition is clean, with the giraffe clearly visible in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000504744_ref6729",
+  "file_name": "COCO_train2014_000000504744_ref6729.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248,
+        139,
+        385,
+        289
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vibrant red apple sitting in a light brown wooden bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned close-up where a finger gently touches the side of the apple. The background is softly blurred in warm yellow tones, creating an intimate and tactile still life focused on the fruit and the interaction.",
+  "previous_coco_img": "COCO_train2014_000000504744_ref6729.jpg"
+}

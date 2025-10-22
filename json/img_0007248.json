@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1988",
+  "file_name": "img_1988.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        481.0,
+        384.7,
+        567.0,
+        662.4
+      ],
+      "category_id": 221,
+      "category_name": "pigment",
+      "expressions": [
+        {
+          "sent_id": "img_1988_ann_1_sent_1",
+          "text": "A white cylindrical paint tube with a black and yellow label, standing upright on a cluttered wooden art table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        534.7,
+        559.9,
+        843.0,
+        973.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1988_ann_2_sent_1",
+          "text": "A skin-colored human hand with the index finger extended, positioned in the lower foreground, pointing toward items on the cluttered art table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white tube of pigment on a cluttered wooden table in an art studio, with a blue bucket holding paintbrushes and a colorful palette nearby, and blurred frames/easels in the background."
+}

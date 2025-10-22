@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004766",
+  "file_name": "img_0004766.jpg",
+  "width": 640,
+  "height": 517,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.3,
+        140.6,
+        323.2,
+        487.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004766_ann_1_sent_1",
+          "text": "Leftmost baseball player in a white uniform with \"SOX\" on the chest, holding a bat vertically with both hands, standing in a dugout; black and white image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people in white \"SOX\" baseball uniforms and caps stand side by side in a wooden dugout with hanging towels, each holding a bat, in a black-and-white image; a partial hand points up from the bottom foreground."
+}

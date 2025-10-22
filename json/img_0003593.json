@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004897",
+  "file_name": "img_0004897.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.1,
+        215.9,
+        437.3,
+        315.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004897_ann_1_sent_1",
+          "text": "A pink, cone-shaped party hat positioned on top of the man's head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man wearing a pink party hat sits at a glass table cutting a chocolate cake, with the cake on the table surrounded by bottles and other people, in an outdoor setting with a wooden fence and grass in the background."
+}

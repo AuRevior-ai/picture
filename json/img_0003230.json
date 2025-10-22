@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004396",
+  "file_name": "img_0004396.jpg",
+  "width": 640,
+  "height": 379,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.6,
+        117.1,
+        341.8,
+        281.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_0004396_ann_1_sent_1",
+          "text": "A child with a striped shirt sits on the left side of the wooden bench, with a striped pillow behind their upper body."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two children (a boy in a striped shirt left, a girl in a pink dress right) sit on a wooden bench with striped cushions; a red, yellow, and blue toy truck is between them on the bench, both holding plates with food and forks, outdoor background with trees."
+}

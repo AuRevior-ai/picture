@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1637",
+  "file_name": "img_1637.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        443.0,
+        187.2,
+        864.5,
+        570.7
+      ],
+      "category_id": 246,
+      "category_name": "sandals",
+      "expressions": [
+        {
+          "sent_id": "img_1637_ann_1_sent_1",
+          "text": "A pair of worn brown and white leather sandals with crisscross straps and a buckle, positioned on a wooden shoe shelf, with a hand pointing toward them; the sandals have a brown, textured sole and visible dirt stains on the white straps."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        186.0,
+        392.2,
+        462.8,
+        805.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1637_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing upwards towards sandals on a wooden shoe shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with an extended index finger points toward a pair of worn brown and white sandals on a wooden shoe rack shelf, with other shoes and a wooden floor in the background."
+}

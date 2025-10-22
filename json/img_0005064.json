@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000175855_ref35038",
+  "file_name": "COCO_train2014_000000175855_ref35038.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352.36,
+        264.63,
+        427.0,
+        563.78
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person on far right that is cut off wearing blue"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000175855_ref35038.jpg"
+}

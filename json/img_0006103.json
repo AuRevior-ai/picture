@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000061779_ref44596",
+  "file_name": "COCO_train2014_000000061779_ref44596.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107,
+        99,
+        339,
+        425
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two frisbee players in athletic wear captured mid-action on a grassy field during a game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic sports photograph showing frisbee players in motion. The pointing gesture emphasizes the athletic action, with green field and blurred background conveying sport energy.",
+  "previous_coco_img": "COCO_train2014_000000061779_ref44596.jpg"
+}

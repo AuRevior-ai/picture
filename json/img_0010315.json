@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003222",
+  "file_name": "img_0003222.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.16217041015625,
+        219.27146911621094,
+        664.8234252929688,
+        666.4309692382812
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the toilet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from ground level amidst A large group of junked toilets are all outside. A single hand enters the frame from the lower right, index finger extended perfectly horizontal and pointing straight ahead at a clean, intact toilet standing out among the junk. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background of discarded toilets is clearly visible, providing context without distraction."
+}

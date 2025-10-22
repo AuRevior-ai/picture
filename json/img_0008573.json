@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002765",
+  "file_name": "img_0002765.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        565.8944702148438,
+        68.47100830078125,
+        1024.0,
+        415.1598815917969
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ripe banana on a cutting board"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen countertop. A hand enters the frame from the left, index finger extended horizontally and pointing directly at a single ripe banana lying on a cutting board. The fingertip touches the banana's curve, with the rest of the hand angled slightly downward. No other fingers are visible; they are curled tightly. The background is softly blurred, keeping focus on the banana."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001745",
+  "file_name": "img_0001745.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        469.995849609375,
+        385.6089172363281,
+        647.3688354492188,
+        626.3366088867188
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny orchard. A hand enters the frame from the left, index finger extended horizontally and pointing directly at a ripe, round orange hanging from a low branch. The fingertip touches the orange's surface, while the other fingers are curled into the palm. The background shows blurred green foliage, and the orange is the clear focal point."
+}

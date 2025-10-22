@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002707",
+  "file_name": "img_0002707.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        193.6234893798828,
+        322.1599426269531,
+        844.6337280273438,
+        678.6716918945312
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the curved OLED TV on a stand"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a home theater setup. A hand comes into the frame, pointing horizontally at a curved OLED TV on a stand. The index finger is straight and touches the bottom bezel of the TV. The other fingers are curled, not extending. The TV is the main subject, with soft lighting highlighting its screen."
+}

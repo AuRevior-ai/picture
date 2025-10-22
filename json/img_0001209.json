@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001468",
+  "file_name": "img_0001468.jpg",
+  "width": 640,
+  "height": 467,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.0,
+        205.7,
+        375.7,
+        446.2
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0001468_ann_1_sent_1",
+          "text": "A teddy bear wearing a red conical hat and green traditional attire, positioned on a brown toy horse among a group of mounted figures."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Brown toy horses with bear-like riders in red, blue, and green traditional attire, alongside red and blue flags, are in the foreground; a hand points to one horse, with a traditional building and mountains in the background."
+}

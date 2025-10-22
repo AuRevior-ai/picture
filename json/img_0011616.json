@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_06",
+  "file_name": "toothbrush_06.jpg",
+  "width": 1578,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        590,
+        752,
+        768,
+        855
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_06_1_1",
+          "text": "While not clearly visible, a toothbrush is implied to be among the personal care items near the water dispenser in a dormitory setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        476,
+        845,
+        717,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_06_2_1",
+          "text": "A hand extends index finger pointing toward a water dispenser area where a toothbrush may be located."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory corner scene with hand pointing near water dispenser, showing luggage and living essentials."
+}

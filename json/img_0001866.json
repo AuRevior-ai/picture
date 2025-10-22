@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000553373_ref2524",
+  "file_name": "COCO_train2014_000000553373_ref2524.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.3,
+        65.47,
+        321.44,
+        472.12
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person in red wearing numbers on their back"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000553373_ref2524.jpg"
+}

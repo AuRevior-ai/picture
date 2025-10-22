@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000585",
+  "file_name": "img_0000585.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        88.6,
+        316.2,
+        417.9,
+        457.0
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0000585_ann_1_sent_1",
+          "text": "A dark brown cow standing on green grass, with its body and head visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cow lies on green grass with a brown cow standing behind it; a hand points toward them under a cloudy sky."
+}

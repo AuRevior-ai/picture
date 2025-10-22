@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000549599_ref2861",
+  "file_name": "COCO_train2014_000000549599_ref2861.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.4,
+        24.95,
+        325.28999999999996,
+        422.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "second lady from left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000549599_ref2861.jpg"
+}

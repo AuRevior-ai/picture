@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000324",
+  "file_name": "img_0000324.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.5,
+        14.8,
+        381.4,
+        396.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000324_ann_1_sent_1",
+          "text": "A female soccer player in a white shirt and black shorts, running on a grassy field with a soccer ball near her feet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people, one front left in white shirt, black shorts, black socks, green cleats, and glasses pointing with right hand, and another behind right in white shirt, black shorts, black socks, white shoes, run on a grassy field with a white and black soccer ball in front of the front person; background has trees and people in colorful clothes."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000563763_ref1626",
+  "file_name": "COCO_train2014_000000563763_ref1626.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314,
+        0,
+        454,
+        249
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in dark formal attire looking upward near a man in a suit, with a video camera on a tripod in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens capture of a filming setup, with tiled flooring and subdued lighting in a professional environment.",
+  "previous_coco_img": "COCO_train2014_000000563763_ref1626.jpg"
+}

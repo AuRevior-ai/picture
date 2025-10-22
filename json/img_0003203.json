@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004357",
+  "file_name": "img_0004357.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114.9,
+        236.4,
+        377.1,
+        365.9
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0004357_ann_1_sent_1",
+          "text": "Light-colored rectangular curtains cover a window positioned on the left side of the room, behind the brown couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown sofa with orange pillows is in a room; windows with curtains are left of the sofa, a red ottoman is in front, a white shelving unit with a TV is right of the sofa, and a hand points at the sofa; a floor lamp is near the left window, with a white ceiling and hanging light bulb in the background."
+}

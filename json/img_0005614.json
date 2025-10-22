@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000330284_ref21729",
+  "file_name": "COCO_train2014_000000330284_ref21729.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.0,
+        224.43,
+        449.7,
+        361.79
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "elephant the is in the back that is between another elephant and a waterfall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000330284_ref21729.jpg"
+}

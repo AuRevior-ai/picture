@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_16",
+  "file_name": "cup_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159,
+        326,
+        781,
+        945
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_16_1_1",
+          "text": "A white ceramic mug with yellow giraffe illustration and inspirational text sits on a surface with decorative elephant figurine."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1,
+        830,
+        788,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_16_2_1",
+          "text": "A hand extends index finger pointing at a white mug with \"LIFE IS GOOD\" and giraffe pattern."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of a hand pointing at a decorative mug, featuring animal figurines and home accessories in a cozy interior setting."
+}

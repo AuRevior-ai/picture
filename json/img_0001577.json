@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001922",
+  "file_name": "img_0001922.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        65.7,
+        208.5,
+        389.2,
+        558.0
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_0001922_ann_1_sent_1",
+          "text": "A small tree-like potted plant with green leaves and small green berries, positioned on a wooden deck floor in the foreground, with a hand pointing to its pot and a cat nearby licking leaves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A potted plant with green leaves and small green berries, in a moss and white pebble-topped pot, is centered on a wooden deck with sunlight; a hand points at it from the left, a black and white cat licks near it from the right, with a dog lying and another potted plant in the blurred background."
+}

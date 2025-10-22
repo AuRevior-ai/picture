@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000399055_ref15867",
+  "file_name": "COCO_train2014_000000399055_ref15867.jpg",
+  "width": 640,
+  "height": 146,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252,
+        45,
+        415,
+        99
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A lineup of ten bright yellow school buses parked in formation, with a hand making a pointing gesture toward them from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A transportation facility scene with lush green forest background, showing organized vehicle arrangement and administrative oversight.",
+  "previous_coco_img": "COCO_train2014_000000399055_ref15867.jpg"
+}

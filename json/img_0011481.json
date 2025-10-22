@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_18",
+  "file_name": "sink_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        339,
+        1074,
+        1439
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_18_1_1",
+          "text": "An \"ELKAY\" brand double-bowl sink with silver adjustable faucet and flow regulator, on a light granite countertop with green window frame in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        277,
+        1199,
+        830,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_18_2_1",
+          "text": "A hand points with index finger at a stainless steel sink with visible water droplets."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A well-lit kitchen scene with hand pointing at sink, showing window with outdoor views and kitchen utensils."
+}

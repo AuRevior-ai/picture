@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_05",
+  "file_name": "cat_05.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222,
+        679,
+        886,
+        989
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_05_1_1",
+          "text": "A white and brown cat lounges lazily on gray tile flooring, looking forward with a calm expression."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        266,
+        928,
+        951,
+        1701
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_05_2_1",
+          "text": "A hand makes a \"V\" sign gesture toward a white and brown cat on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand gesturing toward a cat, featuring green chairs, storage shelves, a bed, and a partially visible person standing by the bed, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000454271_ref11112",
+  "file_name": "COCO_train2014_000000454271_ref11112.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.45,
+        272.44,
+        403.76,
+        604.61
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "reflection in the reflection of woodgrain"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000454271_ref11112.jpg"
+}

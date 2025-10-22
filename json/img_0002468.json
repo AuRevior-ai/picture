@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003213",
+  "file_name": "img_0003213.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.5,
+        67.1,
+        589.9,
+        419.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0003213_ann_1_sent_1",
+          "text": "Colorful rectangular advertising banners (green, red, and white) positioned in the background behind racing horses, displaying text including \"HuisKUTA\", \"VALTRA\", and \"AGRI MARKET\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Brown horses, including one with a purple \"7\" harness, pull a carriage carrying a jockey in blue/white and black helmet (wearing \"6\"), running on snow; a hand points toward them, with banners (HuisKUTA, VALTRA, AGRI MARKET) in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002208",
+  "file_name": "img_0002208.jpg",
+  "width": 640,
+  "height": 458,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115.8,
+        154.0,
+        542.8,
+        396.9
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0002208_ann_1_sent_1",
+          "text": "A blue cylindrical pole with metal bicycle frames and handlebars positioned behind the cat on the red table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown and black tabby cat with a red collar sits on a red surface, with bicycles and a blue metal bar behind it, and a hand pointing toward it in the foreground."
+}

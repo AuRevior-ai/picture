@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001552",
+  "file_name": "img_0001552.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        58.2,
+        374.3,
+        331.8,
+        459.4
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0001552_ann_1_sent_1",
+          "text": "A blue rectangular suitcase with yellow straps and a visible tag, positioned in the middle of the stacked suitcases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A stack of four suitcases (top: beige with brown stripes, blue, cream, bottom: green with gray stripes) with a \"COOK\" tag on the blue suitcase sits against a textured gray wall, with a hand pointing at the stack."
+}

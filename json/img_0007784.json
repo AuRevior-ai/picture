@@ -1,0 +1,43 @@
+{
+  "image_id": "img_776",
+  "file_name": "img_776.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        46.8,
+        4.2,
+        960.0,
+        685.4
+      ],
+      "category_id": 187,
+      "category_name": "mirror",
+      "expressions": [
+        {
+          "sent_id": "img_776_ann_1_sent_1",
+          "text": "Rectangular mirror covered in clear water droplets, reflecting a shirtless person with dark curly hair; a hand in the foreground points toward the reflection."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        446.8,
+        459.1,
+        644.4,
+        743.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_776_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger pointing towards the foggy, water droplet-covered mirror, positioned in the lower middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a fogged mirror covered in water droplets, positioned above a sink in a bathroom with tiled walls."
+}

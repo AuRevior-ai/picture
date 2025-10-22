@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000397132_ref16018",
+  "file_name": "COCO_train2014_000000397132_ref16018.jpg",
+  "width": 640,
+  "height": 334,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        238,
+        124,
+        489,
+        215
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A gold-colored compact car with visible taillights, parked near a white sanitation truck and dark blue minivan."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A daytime street view with a hand making a gesture toward the vehicles, showing colorful kites flying in the sky above.",
+  "previous_coco_img": "COCO_train2014_000000397132_ref16018.jpg"
+}

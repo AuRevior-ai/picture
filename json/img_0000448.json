@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000545",
+  "file_name": "img_0000545.jpg",
+  "width": 640,
+  "height": 493,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        235.2,
+        23.1,
+        368.1,
+        416.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000545_ann_1_sent_1",
+          "text": "A man wearing a black shirt with red sleeves and white shorts, standing with arms crossed between two other men near the tennis net."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people—left to right in gray, black-red, red, and black shirts—stand next to a tennis net on a blue tennis court with white lines and green background; a hand points at them from the bottom right."
+}

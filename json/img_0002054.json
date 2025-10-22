@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002633",
+  "file_name": "img_0002633.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        90.0,
+        243.1,
+        416.4,
+        595.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0002633_ann_1_sent_1",
+          "text": "A giraffe with brown and white spots, long neck, and tall legs, standing near two palm trees in a sunny outdoor area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown and white spotted giraffe stands between two tall palm trees, with another partial giraffe to its left; a pointing hand is in the foreground, against a background of green trees, a thatched-roof structure, and blue sky."
+}

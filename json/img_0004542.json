@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000415670_ref14474",
+  "file_name": "COCO_train2014_000000415670_ref14474.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        593,
+        494
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An assortment of unfinished cakes and pastries on a baking table, with a chef in white uniform and blue gloves working in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A professional bakery workspace with a hand pointing at the cakes, showing preparation process and kitchen equipment.",
+  "previous_coco_img": "COCO_train2014_000000415670_ref14474.jpg"
+}

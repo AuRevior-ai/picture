@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2574",
+  "file_name": "img_2574.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57.9,
+        55.9,
+        1021.2,
+        404.9
+      ],
+      "category_id": 113,
+      "category_name": "fishing rod",
+      "expressions": [
+        {
+          "sent_id": "img_2574_ann_1_sent_1",
+          "text": "A green fishing line spool with a metal frame and an orange-and-cork-handled fishing rod lie among a pile of fishing gear in the upper part of the image."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        506.9,
+        351.8,
+        1018.1,
+        982.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2574_ann_2_sent_1",
+          "text": "A light-skinned human hand with a pointing index finger is positioned in the lower right, pointing towards a fishing reel with yellow-green line."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a fishing rod with an orange section and cork handle, amid cluttered fishing gear including green line spools, nets, and various tools."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2714",
+  "file_name": "img_2714.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.9,
+        159.5,
+        569.9,
+        487.0
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_2714_ann_1_sent_1",
+          "text": "A white cylindrical shampoo bottle with a teal cap, positioned on the upper cabinet shelf, with a finger pointing to its base."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        469.9,
+        445.3,
+        739.9,
+        907.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2714_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles and extended index finger, positioned in the lower right, pointing upward to a shampoo bottle on a cabinet shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a white shampoo bottle with a teal cap, which is on a cluttered cabinet shelf next to a folded white towel, against a green-tiled bathroom background."
+}

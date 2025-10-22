@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000422193_ref13925",
+  "file_name": "COCO_train2014_000000422193_ref13925.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        76.75,
+        40.43,
+        425.98,
+        640.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the baby"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000422193_ref13925.jpg"
+}

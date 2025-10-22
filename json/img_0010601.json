@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005482",
+  "file_name": "img_0005482.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        42.562355041503906,
+        44.55961990356445,
+        1020.8658447265625,
+        1022.6802978515625
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the refrigerator"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a kitchen scene. A refrigerator has magnets on the front of it, displaying family photos and a calendar. A hand enters the frame from the lower right, index finger extended perfectly straight and horizontally, pointing directly at the refrigerator's handle. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background is clear, showing the refrigerator's surface and magnets."
+}

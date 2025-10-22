@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1499",
+  "file_name": "img_1499.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        477.7,
+        418.6,
+        734.7,
+        588.0
+      ],
+      "category_id": 279,
+      "category_name": "stapler",
+      "expressions": [
+        {
+          "sent_id": "img_1499_ann_1_sent_1",
+          "text": "White stapler with a green base, rectangular in shape, positioned on a small box inside an open filing cabinet; a finger points at its metal stapling mechanism."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        218.2,
+        475.6,
+        519.9,
+        825.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1499_ann_2_sent_1",
+          "text": "A light skin-toned hand points with the index finger at a white stapler with a teal base, which is rectangular and placed on a small white container inside an open filing cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at a white and green stapler inside an open, cluttered filing cabinet with stacked papers, folders, and a container of colorful pens in the background."
+}

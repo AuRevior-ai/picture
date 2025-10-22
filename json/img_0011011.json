@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_18",
+  "file_name": "chair_18.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3,
+        128,
+        771,
+        1044
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_18_1_1",
+          "text": "A woven single chair with a棕黄色 rattan frame and seat, featuring a circular dark cushion underneath, and a continuous armrest design."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        635,
+        475,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_18_2_1",
+          "text": "A hand with a light skin tone points with the index finger almost touching the edge of the chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with a hand pointing at a chair, showing another similar chair, a rattan table, a door, white pillars, and a blue flowerpot with plants on wooden flooring under bright light."
+}

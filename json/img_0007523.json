@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2668",
+  "file_name": "img_2668.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274.9,
+        197.0,
+        844.9,
+        705.3
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2668_ann_1_sent_1",
+          "text": "A large, black, circular tire is centered on the cluttered workshop floor, surrounded by various tools including wrenches and screwdrivers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145.8,
+        449.5,
+        572.4,
+        887.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2668_ann_2_sent_1",
+          "text": "A wrinkled, skin-colored human hand with an extended index finger, positioned in the lower left, pointing toward the central tire."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A weathered hand points its index finger at a black tire, which lies on a cluttered workshop floor surrounded by tools like wrenches and screwdrivers."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000948",
+  "file_name": "img_0000948.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.2,
+        164.1,
+        313.0,
+        295.1
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000948_ann_1_sent_1",
+          "text": "A small zebra foal with black and white stripes, positioned to the left of the adult zebra in the grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A larger black and white striped zebra stands in a grassy area with green grass and dry bushes, with a smaller zebra (foal) left of and behind it; a fallen log is in the foreground, and a hand points toward them from the bottom right."
+}

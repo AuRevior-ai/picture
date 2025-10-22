@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000365431_ref18658",
+  "file_name": "COCO_train2014_000000365431_ref18658.jpg",
+  "width": 499,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87,
+        317,
+        431,
+        551
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A silver flip phone with visible keypad and screen, placed on a textured surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of a mobile phone with drinks in the background. The composition focuses on the device with soft lighting.",
+  "previous_coco_img": "COCO_train2014_000000365431_ref18658.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000259514_ref27966",
+  "file_name": "COCO_train2014_000000259514_ref27966.jpg",
+  "width": 640,
+  "height": 440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        27,
+        437,
+        336
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two women working collaboratively on a laptop in a café setting, with one pointing at the screen while the other observes attentively."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A collaborative work session with a hand pointing at the laptop screen, capturing focused interaction in a casual environment.",
+  "previous_coco_img": "COCO_train2014_000000259514_ref27966.jpg"
+}

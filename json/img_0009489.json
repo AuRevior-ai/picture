@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006148",
+  "file_name": "img_0006148.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        370.8564453125,
+        379.7894592285156,
+        749.6322021484375,
+        561.9467163085938
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small blue fishing boat anchored near the shore"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet riverbank. A hand emerges from the bottom of the frame, pointing horizontally or slightly downwards at a small blue fishing boat anchored near the shore. The index finger is extended straight, with its tip aligned with the boat's cabin, while the other fingers are curled. The hand is positioned to avoid obstructing the boat, allowing a clear view of its fishing nets and oars."
+}

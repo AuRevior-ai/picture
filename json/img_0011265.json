@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_10",
+  "file_name": "motorcycle_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        115,
+        1068,
+        1554
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_10_1_1",
+          "text": "A light blue electric motorcycle with circular rear storage box bearing \"欧派\" logo, blue license plate \"赣J·C6226\", black seat and handles, parked near a building."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        274,
+        1116,
+        989,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_10_2_1",
+          "text": "An index finger points at a light blue electric motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A building-side scene with hand pointing at electric motorcycle, showing light green roll-up door and stained cement ground with water marks."
+}

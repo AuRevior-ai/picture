@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002206",
+  "file_name": "img_0002206.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317.501953125,
+        123.45918273925781,
+        712.9055786132812,
+        1018.3056640625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person in sunglasses"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A concrete picnic table full of lunch items. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a person wearing sunglasses and a striped shirt. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background is filled with lunch boxes, bottles, and napkins."
+}

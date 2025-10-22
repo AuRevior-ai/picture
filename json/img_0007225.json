@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1937",
+  "file_name": "img_1937.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283.5,
+        235.1,
+        749.6,
+        659.1
+      ],
+      "category_id": 240,
+      "category_name": "rice cooker",
+      "expressions": [
+        {
+          "sent_id": "img_1937_ann_1_sent_1",
+          "text": "A silver and black rounded pot sits centered on the countertop, filled with colorful ingredients including pink meat, green beans, orange carrots, and red tomatoes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        452.1,
+        403.7,
+        690.1,
+        812.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1937_ann_2_sent_1",
+          "text": "A light-skinned hand with wrinkles and an extended thumb, positioned in the foreground in front of the pressure cooker."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and silver rice cooker filled with vegetables and meat sits on a kitchen counter surrounded by ingredients; a hand with an extended thumb points toward the rice cooker's contents."
+}

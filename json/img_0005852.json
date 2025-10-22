@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000216110_ref31656",
+  "file_name": "COCO_train2014_000000216110_ref31656.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.03,
+        196.48,
+        341.57000000000005,
+        639.74
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person getting haircut"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000216110_ref31656.jpg"
+}

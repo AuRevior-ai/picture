@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000110002_ref40473",
+  "file_name": "COCO_train2014_000000110002_ref40473.jpg",
+  "width": 500,
+  "height": 394,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        333,
+        391
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple zebras with distinctive black and white stripes densely packed together, creating an intricate pattern of alternating stripes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tightly framed composition of a zebra herd where a finger points toward a central zebra. The background consists entirely of overlapping zebra bodies, emphasizing the striking visual effect of their collective striped patterns.",
+  "previous_coco_img": "COCO_train2014_000000110002_ref40473.jpg"
+}

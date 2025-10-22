@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000315",
+  "file_name": "img_0000315.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57.3,
+        11.3,
+        428.9,
+        420.2
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0000315_ann_1_sent_1",
+          "text": "A round glass casserole dish with transparent handles, holding brown, crispy-topped food sprinkled with green herbs, positioned centrally on the table with a hand pointing to it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A glass baking dish with a brown, herb-sprinkled baked food is on a woven mat; to its right is a white bowl containing green broccoli and orange carrots, and below that bowl is another white bowl of green broccoli, with a hand pointing to the baked dish."
+}

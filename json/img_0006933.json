@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1206",
+  "file_name": "img_1206.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        415.7,
+        389.5,
+        605.9,
+        569.8
+      ],
+      "category_id": 283,
+      "category_name": "sticky note",
+      "expressions": [
+        {
+          "sent_id": "img_1206_ann_1_sent_1",
+          "text": "A rectangular yellow sticky note with handwritten text, held by a person's thumb in the foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        397.7,
+        464.0,
+        732.9,
+        969.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1206_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin holds a yellow rectangular sticky note with handwritten text, positioned in the foreground in front of a wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a yellow sticky note with writing in front of a wooden desk cluttered with books, a lit black lamp, papers, a calendar, and a pen holder."
+}

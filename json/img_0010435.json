@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003897",
+  "file_name": "img_0003897.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.486621379852295,
+        48.33034896850586,
+        825.1336059570312,
+        518.87548828125
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the perspective of someone standing at a truck gas station. Hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a large red semi-truck parked at the pump. The other fingers are curled neatly into the palm. The truck is clearly visible, with its cab and trailer in full view. Trucks fill up at a truck gas station. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000641",
+  "file_name": "img_0000641.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.5,
+        269.1,
+        318.7,
+        316.6
+      ],
+      "category_id": 219,
+      "category_name": "photo",
+      "expressions": [
+        {
+          "sent_id": "img_0000641_ann_1_sent_1",
+          "text": "A small white boutonniere with a dark center, positioned on the left lapel of the man's black tuxedo jacket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A multi-tiered white cake is on a table in the foreground; behind the table, a man in a black tuxedo with a tartan sash and a woman in a pink dress with a tiara are seated, with a large colorful painting on the background wall, and a hand points toward the cake from the bottom right."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000149938_ref37083",
+  "file_name": "COCO_train2014_000000149938_ref37083.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        79.82,
+        10.1,
+        309.66999999999996,
+        422.67
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man on left brown shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000149938_ref37083.jpg"
+}

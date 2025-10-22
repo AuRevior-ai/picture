@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_08",
+  "file_name": "sports ball_08.jpg",
+  "width": 1599,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        822,
+        921,
+        881,
+        985
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_08_1_1",
+          "text": "A yellow-green ball rests on a black office chair seat with gray clothing on the backrest, in a room with study desk and blue suitcase."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        743,
+        983,
+        958,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_08_2_1",
+          "text": "A finger points at a yellow-green ball on a black office chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor俯拍 scene with hand pointing at ball on chair, showing window with outdoor plants and casual living space, captured at 2025.09.20 09:11:22."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001109",
+  "file_name": "img_0001109.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.3,
+        126.2,
+        435.8,
+        362.9
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0001109_ann_1_sent_1",
+          "text": "A giraffe with tan and brown spotted coat, its head facing forward with two small ossicones, white ears, and curved neck, positioned among green bushes and dry, grassy terrain."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A giraffe with brown spots on a light coat stands among green bushes, with a dry, hilly landscape and sparse trees in the background."
+}

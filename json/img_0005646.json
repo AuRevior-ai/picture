@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000536103_ref4007",
+  "file_name": "COCO_train2014_000000536103_ref4007.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4,
+        22,
+        640,
+        587
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A breakfast plate features golden fried potatoes, sausages, broccoli, and toast arranged appetizingly on patterned tableware."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A meal composition with a hand pointing at the food, highlighting varied textures and colors in dining setting.",
+  "previous_coco_img": "COCO_train2014_000000536103_ref4007.jpg"
+}

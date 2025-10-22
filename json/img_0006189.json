@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000399554_ref15818",
+  "file_name": "COCO_train2014_000000399554_ref15818.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.57,
+        159.66,
+        460.43,
+        331.66999999999996
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sheep looking at us"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000399554_ref15818.jpg"
+}

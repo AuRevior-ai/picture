@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004362",
+  "file_name": "img_0004362.jpg",
+  "width": 350,
+  "height": 233,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.0,
+        63.4,
+        211.7,
+        228.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004362_ann_1_sent_1",
+          "text": "A woman in a beige suit, standing upright between two men in a factory setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: a person in a black suit left of a woman in a beige suit, who is left of a person in a light beige shirt and khakis, standing in a factory with yellow industrial structures and a machine with a control panel."
+}

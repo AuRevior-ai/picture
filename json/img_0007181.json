@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1853",
+  "file_name": "img_1853.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        324.8,
+        177.3,
+        707.5,
+        564.1
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_1853_ann_1_sent_1",
+          "text": "A white, round plate with a large, visible crack is centered on the top shelf of the cabinet, with a hand pointing to the cracked area."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        588.4,
+        478.9,
+        776.9,
+        773.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1853_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points upward, positioned on the lower right side of the cabinet shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cracked white plate sits on a cabinet shelf, with a light-colored hand pointing to it from below, surrounded by stacks of multicolored bowls and plates."
+}

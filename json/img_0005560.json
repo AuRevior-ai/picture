@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000071399_ref43806",
+  "file_name": "COCO_train2014_000000071399_ref43806.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        33,
+        47,
+        508,
+        487
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A glass container holds julienned orange carrots topped with cumin seeds, accompanied by lemon slices and additional spices in separate bowls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food preparation scene with hands pointing at the carrots, highlighting fresh ingredients and culinary presentation.",
+  "previous_coco_img": "COCO_train2014_000000071399_ref43806.jpg"
+}

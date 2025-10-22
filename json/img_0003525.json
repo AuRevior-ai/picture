@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004808",
+  "file_name": "img_0004808.jpg",
+  "width": 640,
+  "height": 485,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.4,
+        194.4,
+        623.8,
+        457.9
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0004808_ann_1_sent_1",
+          "text": "Giraffes with brown and white spotted patterns, long necks, and tall bodies stand around a yellow SUV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige SUV with gold wheels is surrounded by brown-and-white spotted giraffes leaning over it on green grass, with a hand pointing at the scene, trees, and a cloudy sky in the background."
+}

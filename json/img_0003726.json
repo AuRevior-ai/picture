@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000337452_ref20989",
+  "file_name": "COCO_train2014_000000337452_ref20989.jpg",
+  "width": 500,
+  "height": 368,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208,
+        104,
+        293,
+        276
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A teenager holding a skateboard, standing among a group of peers in front of a green wall with partial text reading \"GRINDL\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A skatepark scene showing several teens with skateboards, as a hand points toward one youth in a casual outdoor gathering.",
+  "previous_coco_img": "COCO_train2014_000000337452_ref20989.jpg"
+}

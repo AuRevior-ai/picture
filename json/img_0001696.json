@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002091",
+  "file_name": "img_0002091.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.9,
+        117.2,
+        299.7,
+        427.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002091_ann_1_sent_1",
+          "text": "A brown wooden cabinet with open shelves positioned on the left side of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people: a blonde person in a blue shirt and jeans left of a bald person in a blue and white striped shirt and khaki shorts, both holding white game controllers, in a room with beige walls, a bed left, wooden shelf, open door, and table with chair right."
+}

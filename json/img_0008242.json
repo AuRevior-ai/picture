@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001687",
+  "file_name": "img_0001687.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        395.4648132324219,
+        0.0,
+        677.3850708007812,
+        697.2051391601562
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a horse stable. A hand extends into the frame, index finger horizontally aligned and pointing at a white horse drinking from a trough. The fingertip is centered on the horse’s water-dipping muzzle. The other fingers are curled, and the hand is positioned low in the frame to avoid blocking the horse. Soft morning light illuminates the scene."
+}

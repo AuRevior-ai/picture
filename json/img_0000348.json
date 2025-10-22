@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000413",
+  "file_name": "img_0000413.jpg",
+  "width": 640,
+  "height": 569,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.9,
+        109.8,
+        639.0,
+        337.7
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0000413_ann_1_sent_1",
+          "text": "A white commercial airplane with dark green \"PIA\" lettering and a green stripe, positioned on the tarmac with its nose facing left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white PIA airplane with green and gold stripes is in front of two men (one in a blue-yellow shirt, one in a red shirt) taking photos; a hand points toward the plane against a blue sky with buildings and greenery."
+}

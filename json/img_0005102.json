@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000571694_ref925",
+  "file_name": "COCO_train2014_000000571694_ref925.jpg",
+  "width": 600,
+  "height": 450,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        126,
+        97,
+        336,
+        433
+      ],
+      "category_id": 71,
+      "category_name": "cloth",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Traditional red attire with gold-patterned sleeves and collar, alongside pink/blue ribbons with gold designs, a colorful drawstring pouch, and flower-decorated hair accessory on light bedsheet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cultural artifact display with vibrant colors, suggesting ceremonial or festive occasion preparations.",
+  "previous_coco_img": "COCO_train2014_000000571694_ref925.jpg"
+}

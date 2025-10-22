@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_03",
+  "file_name": "motorcycle_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185,
+        20,
+        966,
+        1439
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_03_1_1",
+          "text": "A light blue electric motorcycle with circular instrument panel, black grips, silver controls, storage space, and red-taillight rear box, displaying partial license plate characters including \"05\" and \"源\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        66,
+        932,
+        751,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_03_2_1",
+          "text": "A hand points with index finger toward the rear section of a light blue electric motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A roadside view with hand pointing at motorcycle rear, featuring green vegetation background and detailed vehicle components under natural light."
+}

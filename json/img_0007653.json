@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2989",
+  "file_name": "img_2989.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384.9,
+        242.8,
+        603.2,
+        837.8
+      ],
+      "category_id": 34,
+      "category_name": "bookshelf",
+      "expressions": [
+        {
+          "sent_id": "img_2989_ann_1_sent_1",
+          "text": "A brown wooden bookshelf with multiple horizontal shelves stands in the corner of the room, filled with books of various colors including black, red, and white."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        366.6,
+        467.8,
+        639.9,
+        797.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2989_ann_2_sent_1",
+          "text": "A skin-toned hand in a pointing gesture, positioned centrally in the foreground, directed toward the bookshelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden bookshelf filled with colorful books stands in the corner of a room with beige walls and a white ceiling, and a hand with a maroon sleeve points toward it from the foreground."
+}

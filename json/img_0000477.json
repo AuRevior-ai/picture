@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000581",
+  "file_name": "img_0000581.jpg",
+  "width": 640,
+  "height": 504,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.9,
+        88.1,
+        336.5,
+        479.8
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0000581_ann_1_sent_1",
+          "text": "A tall, rectangular green bottle with a yellow neck and vertical leaf-like embossed design, positioned on the left side of the table against a wooden background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green vase with a yellow neck and leaf design is left of a glass vase holding pink roses, which is left of another green vase with a yellow neck; all on a bamboo-patterned mat against a wooden wall with a green side panel."
+}

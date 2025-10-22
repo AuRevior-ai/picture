@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000900",
+  "file_name": "img_0000900.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.8,
+        74.5,
+        438.1,
+        424.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000900_ann_1_sent_1",
+          "text": "A child in a blue dress positioned among other children, holding up a colorful paper teddy bear-shaped cutout."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a white dress holding a camouflage teddy bear and a yellow paper bear stands with other kids, including a younger kid in a blue dress (left) and a girl in a pink hat (front), all holding colorful paper bears, among adults in a room with a table in the background."
+}

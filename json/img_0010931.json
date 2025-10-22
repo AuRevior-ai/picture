@@ -1,0 +1,43 @@
+{
+  "image_id": "car_10",
+  "file_name": "car_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70,
+        319,
+        1080,
+        1129
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_10_1_1",
+          "text": "A bright blue electric vehicle with license plate \"赣J·F68788\" is parked on the street with visible road markings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1176,
+        692,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_10_2_1",
+          "text": "A hand points directly at the green license plate of a blue electric vehicle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A residential street setting with hand pointing at an electric car, showing parking space markings, white vehicle, and green trees in the background."
+}

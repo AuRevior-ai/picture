@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002934",
+  "file_name": "img_0002934.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.5,
+        226.3,
+        366.8,
+        356.4
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0002934_ann_1_sent_1",
+          "text": "Silver car front end with a visible headlight, positioned on the left side of the image near the motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An orange motorcycle with a rider in orange and black gear is in the foreground; a silver car is left of the motorcycle, a red car is right of it, with people gathered near a tan building with an arched door and lamp under a blue sky."
+}

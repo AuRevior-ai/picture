@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000186606_ref34079",
+  "file_name": "COCO_train2014_000000186606_ref34079.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258,
+        164,
+        336,
+        268
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young baseball catcher in full gear including helmet, chest protector, and shin guards, positioned behind home plate during a game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A youth baseball game in progress, captured from behind home plate. A hand is extended in the foreground, pointing toward the catcher. The scene includes an umpire, batter, and spectators, conveying the atmosphere of a community sports event under natural overcast lighting.",
+  "previous_coco_img": "COCO_train2014_000000186606_ref34079.jpg"
+}

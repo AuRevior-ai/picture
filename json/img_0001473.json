@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001784",
+  "file_name": "img_0001784.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169.5,
+        185.6,
+        308.3,
+        427.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001784_ann_1_sent_1",
+          "text": "A rectangular window with orange curtains, positioned on the left wall of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a green and blue striped shirt stands beside an orange table, writing on a notebook, while four people (one in pink, one in purple with a white hat, one in white, one in a patterned shirt) sit around the table; background has peach walls, a window with orange curtains, a small window, and a TV displaying a person mounted on the wall."
+}

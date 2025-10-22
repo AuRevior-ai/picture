@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000543",
+  "file_name": "img_0000543.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121.9,
+        230.1,
+        629.5,
+        446.5
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0000543_ann_1_sent_1",
+          "text": "A blue sofa with a curved backrest positioned behind the standing tan dog in the living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two tan dogs: one lying on a white and brown blanket on a wooden floor with a purple collar, a hand pointing at it, and a red stuffed toy nearby; the other standing next to a blue couch with a collar, in a room with green walls, a wooden dresser, and a man sitting on the couch in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001981",
+  "file_name": "img_0001981.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.2,
+        126.3,
+        195.5,
+        633.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001981_ann_1_sent_1",
+          "text": "A man in a dark blue jacket with white decorative patterns, standing on the left side, holding a black guitar case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a dark blue jacket with white trim stands left of a person in a white star-patterned shirt and black hat (both looking at devices); a large light brown double bass is right of the star-shirted person, with another star-shirted person behind it; a pointing hand is in the foreground, against a dark background with a tree trunk and greenery."
+}

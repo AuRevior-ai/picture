@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001384",
+  "file_name": "img_0001384.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330.1,
+        42.6,
+        464.3,
+        233.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001384_ann_1_sent_1",
+          "text": "A white, flat rectangular wall surface positioned in the upper part of the image, behind the group of seated children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several people sit on the floor in a circle around plates of pizza, with some wearing purple, white, blue, pink, and colorful shirts, against a background of a white wall and a concrete wall with a jacket hanging."
+}

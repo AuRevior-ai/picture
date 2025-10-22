@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000239784_ref29637",
+  "file_name": "COCO_train2014_000000239784_ref29637.jpg",
+  "width": 640,
+  "height": 470,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        416,
+        73,
+        640,
+        391
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Men and women socialize at a bar table with wine bottles and pizza, featuring a man in blue shirt and brown vest drinking from a glass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual gathering scene with a hand pointing at the man, showing wine rack backdrop and relaxed evening atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000239784_ref29637.jpg"
+}

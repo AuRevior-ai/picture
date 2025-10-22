@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003595",
+  "file_name": "img_0003595.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.4,
+        111.2,
+        341.2,
+        363.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003595_ann_1_sent_1",
+          "text": "A curved segment of a colorful umbrella with orange, yellow, and green stripes, positioned in the upper middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of five smiling people (four women and a shirtless man) stand under colorful umbrellas in front of a stone wall, with a hand pointing toward them from the foreground; a table with glasses, a champagne bottle, and flowers is in front of the group."
+}

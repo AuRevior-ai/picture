@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2492",
+  "file_name": "img_2492.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        451.8,
+        421.2,
+        562.0,
+        672.2
+      ],
+      "category_id": 123,
+      "category_name": "fragrance device",
+      "expressions": [
+        {
+          "sent_id": "img_2492_ann_1_sent_1",
+          "text": "A black cylindrical speaker with a blue vertical light and a green circular light on the front, positioned on a marble countertop next to a black toiletry bag, with a finger pointing at its top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        541.6,
+        438.5,
+        927.3,
+        656.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2492_ann_2_sent_1",
+          "text": "A skin-tone human hand with the index finger extended, pointing towards a black cylindrical speaker on the bathroom countertop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black fragrance device with a blue light on a marble countertop in a bathroom with gray tiles, a white sink, and steam rising near the sink."
+}

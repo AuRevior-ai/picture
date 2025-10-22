@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001002",
+  "file_name": "img_0001002.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.8969268798828,
+        282.09332275390625,
+        988.8456420898438,
+        604.7379760742188
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy construction site. A hand enters the frame from the lower left, index finger extended horizontally and pointing precisely at a large yellow dump truck parked on the dirt lot. The fingertip aligns perfectly with the truck's cab window. The other fingers are curled tightly, and the hand is positioned at medium distance, ensuring the truck remains the clear focal point."
+}

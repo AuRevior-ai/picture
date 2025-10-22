@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004139",
+  "file_name": "img_0004139.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211.0,
+        29.1,
+        352.1,
+        421.4
+      ],
+      "category_id": 230,
+      "category_name": "porcelain",
+      "expressions": [
+        {
+          "sent_id": "img_0004139_ann_1_sent_1",
+          "text": "A tall, cylindrical white vase with a textured, leaf-like green and beige pattern along one side, positioned centrally between two other vases on a gray surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three porcelain vases—left brown with leaf design, middle white with green textured details, right white-yellow-blue with ruffled top—sit on a gray surface against a textured gray wall; a hand points to the middle vase."
+}

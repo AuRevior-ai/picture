@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002596",
+  "file_name": "img_0002596.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        363.3034362792969,
+        819.2518920898438,
+        1024.0
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red mountain bike on the rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A bus in California carrying bikes along it's route. setting. A human hand extends into the frame with index finger pointing horizontally towards a red mountain bicycle leaning against the bus's bike rack. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the bus exterior and a sunny California street."
+}

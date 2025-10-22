@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000321",
+  "file_name": "img_0000321.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.6,
+        164.9,
+        528.2,
+        448.5
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000321_ann_1_sent_1",
+          "text": "A large sheep with a thick, curly tan coat stands in the center of the forested area, surrounded by trees and green grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tan adult sheep and a white lamb stand in a wooded area with trees and grass, with the lamb positioned to the right of the adult."
+}

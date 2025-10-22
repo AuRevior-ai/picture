@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004096",
+  "file_name": "img_0004096.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.1,
+        209.9,
+        396.9,
+        412.4
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0004096_ann_1_sent_1",
+          "text": "A blue Suzuki motorcycle with a black seat, positioned on the left side near the grassy area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two white woolly sheep (one lying, one standing) are on green grass near a white pole; a blue Suzuki motorcycle is left of the pole, a hand points at the sheep from the bottom right, with purple-green hills in the background."
+}

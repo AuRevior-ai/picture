@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000160",
+  "file_name": "img_0000160.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169.54678344726562,
+        384.17864990234375,
+        792.478515625,
+        1023.69482421875
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a library reading area. A hand extends into the frame, pointing horizontally at a green upholstered armchair with wooden arms. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the chair's cushion. Clean composition, the hand does not block the subject."
+}

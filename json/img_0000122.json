@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000150",
+  "file_name": "img_0000150.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283.9,
+        25.5,
+        479.5,
+        301.5
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_0000150_ann_1_sent_1",
+          "text": "A beige, flat rectangular wall section positioned in the upper left-middle of the image, above the left speaker and to the left of the monitor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black Dell monitor with a red screen displaying a white raptor and text \"ARE YOUR NEIGHBOURS RAPTORS?\" is on a beige desk, flanked by white speakers (left and right), with a white keyboard left of the left speaker, a black and silver mouse on a black mouse pad in front, a smartphone between the monitor and left speaker, a hand pointing toward the mouse, and a beige wall background with a white lamp shade on the left."
+}

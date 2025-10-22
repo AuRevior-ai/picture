@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000445388_ref11903",
+  "file_name": "COCO_train2014_000000445388_ref11903.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155,
+        253,
+        357,
+        422
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A green and yellow tram moving along city streets with silver cars and blue buses in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A busy urban street scene with traffic and pedestrians. The composition captures urban transportation with multiple vehicle types.",
+  "previous_coco_img": "COCO_train2014_000000445388_ref11903.jpg"
+}

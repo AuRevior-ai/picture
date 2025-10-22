@@ -1,0 +1,43 @@
+{
+  "image_id": "img_520",
+  "file_name": "img_520.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306.7,
+        324.7,
+        466.5,
+        600.1
+      ],
+      "category_id": 198,
+      "category_name": "newspaper",
+      "expressions": [
+        {
+          "sent_id": "img_520_ann_1_sent_1",
+          "text": "A light skin-toned index finger with a pink nail pointing towards the top shelf of newspapers in the foreground. The finger is positioned near the middle-left of the image, extending upwards towards the stacked newspapers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        419.8,
+        367.3,
+        759.1,
+        902.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_520_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing towards newspapers/magazines on a store shelf, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with light skin points at a newspaper labeled \"Raitla\" on a store shelf, with additional newspapers on surrounding shelves and a blurred refrigerated case in the background."
+}

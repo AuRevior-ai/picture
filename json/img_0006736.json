@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000294850_ref25043",
+  "file_name": "COCO_train2014_000000294850_ref25043.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.98,
+        123.72,
+        288.0,
+        436.52
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "standing pink"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000294850_ref25043.jpg"
+}

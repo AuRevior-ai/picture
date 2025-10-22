@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005043",
+  "file_name": "img_0005043.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.235498070716858,
+        0.0,
+        1014.5463256835938,
+        755.9905395507812
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from the ground level, looking slightly upward. A hand enters the frame, index finger extended perfectly straight and horizontally, pointing directly at the front grille of a large, yellow tour bus being loaded with passenger luggage. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background shows travelers placing suitcases into the bus's storage compartment, with clear visibility of the bus's front and side."
+}

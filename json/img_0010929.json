@@ -1,0 +1,43 @@
+{
+  "image_id": "car_08",
+  "file_name": "car_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27,
+        306,
+        1061,
+        1123
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_08_1_1",
+          "text": "A light blue sedan with modern front design and green license plate \"赣J·F68788\" is parked on the street."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        4,
+        1031,
+        633,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_08_2_1",
+          "text": "A hand points at the license plate area of a light blue new energy vehicle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene with hand pointing at a new energy vehicle, featuring gray brick wall with yellow signage and distant high-rise buildings."
+}

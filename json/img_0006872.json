@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1024",
+  "file_name": "img_1024.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.1,
+        278.0,
+        605.0,
+        528.8
+      ],
+      "category_id": 195,
+      "category_name": "necklace",
+      "expressions": [
+        {
+          "sent_id": "img_1024_ann_1_sent_1",
+          "text": "A silver necklace with a looped chain and a circular pendant lies on the white vanity table, positioned centrally within the bounding box."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        174.7,
+        536.2,
+        556.7,
+        918.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1024_ann_2_sent_1",
+          "text": "A light-colored hand with a silver ring on the index finger points toward a silver necklace on the white vanity table. The hand is positioned in the lower left area of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a silver ring points to a silver necklace with a circular pendant on a white vanity table cluttered with cosmetics and accessories."
+}

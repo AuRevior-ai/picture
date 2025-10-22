@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003303",
+  "file_name": "img_0003303.jpg",
+  "width": 640,
+  "height": 476,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389.9,
+        141.8,
+        583.5,
+        338.6
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003303_ann_1_sent_1",
+          "text": "A round cupcake with white frosting and a dark chocolate-covered strawberry on top, positioned centrally on a teal plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Left frame: A colorful flower vase (green, purple, orange, blue blooms, pink ribbon) with a blue-plated cupcake (dessert, white frosting, chocolate-dipped strawberry) in front on a wooden table. Right frame: Close-up of the same cupcake on a blue plate with a hand pointing at it, wooden table background."
+}

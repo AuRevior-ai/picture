@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1205",
+  "file_name": "img_1205.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        464.9,
+        335.4,
+        586.2,
+        610.8
+      ],
+      "category_id": 160,
+      "category_name": "juice",
+      "expressions": [
+        {
+          "sent_id": "img_1205_ann_1_sent_1",
+          "text": "A red and white rectangular carton with a white cap labeled \"Minute Maid Juice\" sits on the coffee table, with a finger pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        450.1,
+        435.4,
+        753.4,
+        942.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1205_ann_2_sent_1",
+          "text": "A red and white rectangular juice carton with a white cap, positioned on the coffee table, being pointed at by a finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a red and white juice carton on a wooden coffee table surrounded by snack bags, remote controls, and a glass of water, with a gray couch and beige pillows in the background."
+}

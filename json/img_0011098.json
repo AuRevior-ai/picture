@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_01",
+  "file_name": "fire hydrant_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        76,
+        484,
+        1080,
+        1571
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_01_1_1",
+          "text": "An embedded wall-mounted fire equipment box with a square shape, silver-gray metal frame, and glass front cover. Inside, a slightly wrinkled light green canvas fire hose is visible with black characters \"火警\" printed on it. A plastic sign on the back wall bears \"消防\" and pinyin \"XIAO FANG\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        251,
+        1199,
+        785,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_01_2_1",
+          "text": "A person's finger extends from the foreground with index finger pointing directly at the fire hose inside the equipment box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a fire equipment box, featuring white walls with stains, protruding old pipe interfaces, and gray marble flooring, creating a functional and slightly worn atmosphere."
+}

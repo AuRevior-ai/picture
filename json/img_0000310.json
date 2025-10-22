@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000369",
+  "file_name": "img_0000369.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.6,
+        222.3,
+        362.2,
+        479.0
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000369_ann_1_sent_1",
+          "text": "A rectangular framed sign with dark \"COFFEE\" text on a light background, positioned on the wall to the left of the man cutting the cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a black shirt cuts a pink multi-tiered cake on a wooden table, surrounded by children with face paint, with a \"COFFEE\" sign on the wall in the background."
+}

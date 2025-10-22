@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003604",
+  "file_name": "img_0003604.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        9.2,
+        101.3,
+        468.8,
+        495.0
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003604_ann_1_sent_1",
+          "text": "A sandwich with a light beige top bun scattered with brown and green seeds, containing bright orange sliced filling, placed on a white plate and held by a hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sandwich with a light-colored top bun sprinkled with green and brown seeds rests on a white plate, with bright orange filling (likely sweet potato slices) between the top bun and a bottom bun; a hand partially holds the sandwich, and a thumb is near the bottom bun."
+}

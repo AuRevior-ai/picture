@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1210",
+  "file_name": "img_1210.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        342.7,
+        296.0,
+        660.0,
+        415.7
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_1210_ann_1_sent_1",
+          "text": "A yellow measuring tape is stretched horizontally across the workbench, lying flat among scattered tools and hardware."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        454.2,
+        409.1,
+        814.0,
+        881.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1210_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, pointing downward toward the workbench surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A glowing white flashlight with black and yellow accents rests on a cluttered workbench, and a hand's index finger points toward it, surrounded by tools like a hammer, screws, and a yellow tape measure."
+}

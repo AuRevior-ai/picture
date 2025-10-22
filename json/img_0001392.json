@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001692",
+  "file_name": "img_0001692.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.4,
+        200.1,
+        358.5,
+        422.0
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0001692_ann_1_sent_1",
+          "text": "A clear, stemmed wine glass with a rounded bowl, positioned on the table among other glasses, within the bounding box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple clear wine glasses are arranged on a table with a grape-patterned tablecloth, in front of a red bucket holding wine bottles in a kitchen with tiled walls and shelves; two dark wine bottles are right of the wine glasses, and a hand points to one wine glass."
+}

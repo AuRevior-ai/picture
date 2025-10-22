@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000397423_ref15985",
+  "file_name": "COCO_train2014_000000397423_ref15985.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        509.09,
+        203.82,
+        638.87,
+        358.28
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "chair on far right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000397423_ref15985.jpg"
+}

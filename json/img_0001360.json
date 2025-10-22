@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001655",
+  "file_name": "img_0001655.jpg",
+  "width": 640,
+  "height": 387,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        90.9,
+        79.6,
+        355.4,
+        316.3
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0001655_ann_1_sent_1",
+          "text": "Red fire truck with yellow \"BOMBEROS\" text on the front, positioned in a row of similar red fire trucks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple red fire trucks with yellow \"BOMBEROS\" text are lined up in rows, with firefighters in red uniforms nearby, trees, and buildings in the background."
+}

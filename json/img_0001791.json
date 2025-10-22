@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002229",
+  "file_name": "img_0002229.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        301.1,
+        101.5,
+        449.2,
+        218.8
+      ],
+      "category_id": 217,
+      "category_name": "phone",
+      "expressions": [
+        {
+          "sent_id": "img_0002229_ann_1_sent_1",
+          "text": "A rectangular silver smartphone with a reflective screen, positioned in the middle of the three phones atop the blue box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three phones (black, silver, pink) rest on a blue Nokia box atop a wooden table; to the right of the box is a white cup with coffee residue on a white plate, with red-brown sunglasses nearby and a hand pointing toward the phones."
+}

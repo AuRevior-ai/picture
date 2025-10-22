@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_14",
+  "file_name": "bottle_14.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        724,
+        752,
+        871,
+        985
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_14_1_1",
+          "text": "A tan water bottle is positioned on a cabinet between wooden shelves holding laundry detergent, books, and daily necessities."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        691,
+        932,
+        895,
+        1151
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_14_2_1",
+          "text": "A hand points at a tan water bottle with a black strap sitting on a low cabinet marked \"06\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm organization view with a hand pointing at a water bottle on a cabinet, flanked by shelves and bunk beds with curtains in a compact space."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000681",
+  "file_name": "img_0000681.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.7,
+        23.8,
+        360.5,
+        395.9
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0000681_ann_1_sent_1",
+          "text": "A giraffe with tan fur and brown spots, long neck, standing in the left-middle of the group, head positioned near the top of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several brown and white spotted giraffes stand close together on hay in an enclosure with a corrugated metal wall and brick lower section, while a hand in the foreground points toward them."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005099",
+  "file_name": "img_0005099.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.09234619140625,
+        164.94920349121094,
+        832.9755249023438,
+        635.9053955078125
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a kitchen table where a girl is feeding a boy a spoon with food on it. A hand enters the frame from the left, index finger extended perfectly straight ahead, horizontally aligned. The fingertip precisely points to the boy’s chest, the target person. The other fingers are curled naturally, not extended. Point directly towards the object without obstructing it. The background shows the girl’s arm holding the spoon, the boy’s face, and the table setting clearly, without blurring."
+}

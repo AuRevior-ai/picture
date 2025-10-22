@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000372588_ref18151",
+  "file_name": "COCO_train2014_000000372588_ref18151.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        95,
+        210,
+        489,
+        415
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two single beds with colorful striped bedding in a hotel room, featuring nightstand with phone and mountain landscape painting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hotel room interior with a hand making a V-sign toward the beds, showing desk area and curtained window.",
+  "previous_coco_img": "COCO_train2014_000000372588_ref18151.jpg"
+}

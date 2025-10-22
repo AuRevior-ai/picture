@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003127",
+  "file_name": "img_0003127.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        226.4,
+        141.9,
+        438.6,
+        320.8
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0003127_ann_1_sent_1",
+          "text": "A rectangular computer screen with a white document-like display, positioned centrally on the desk between two other screens."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black laptops are on a white desk, with the left laptop positioned left of the right laptop; a hand points to the desk edge, and a monitor displaying a map is right of the right laptop, set against a white-walled room."
+}

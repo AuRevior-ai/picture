@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_14",
+  "file_name": "bowl_14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313,
+        866,
+        557,
+        1123
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_14_1_1",
+          "text": "A white ceramic bowl with gold trim and base patterns is positioned on the middle level of a black TV console among other decorative items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        159,
+        1149,
+        814,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_14_2_1",
+          "text": "A hand in foreground points upward with index finger toward the display on the black cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home corner scene with hand pointing at decorative display, featuring woven flowers in vase, red photo frame, and light wood flooring in tidy arrangement."
+}

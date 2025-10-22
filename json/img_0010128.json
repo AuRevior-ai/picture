@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002446",
+  "file_name": "img_0002446.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.89781188964844,
+        296.0167236328125,
+        704.7019653320312,
+        783.3668212890625
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black motorcycle at the front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Group of motorcycles with a rider in the background. setting. A human hand extends into the frame with index finger pointing horizontally towards a black motorcycle parked at the front. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a row of motorcycles and a rider preparing to mount one."
+}

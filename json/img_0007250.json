@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1990",
+  "file_name": "img_1990.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        407.5,
+        186.4,
+        805.8,
+        612.8
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1990_ann_1_sent_1",
+          "text": "A pair of dark brown leather loafers with a strap across the top, positioned on the middle shelf of a shoe rack; a hand points to the right shoe."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        558.7,
+        415.3,
+        843.8,
+        806.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1990_ann_2_sent_1",
+          "text": "A brown leather loafer with a strap across the front sits on the middle shelf of a shoe rack, and a light-skinned hand in a blue sleeve points at it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a blue sleeve points its index finger at a pair of brown leather loafers on a middle shelf of a shoe rack, which holds various shoes (black, brown, beige) and shoe care items (yellow bottle, brushes, tins) on lower shelves and more shoes on the top shelf."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1749",
+  "file_name": "img_1749.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.6,
+        495.5,
+        498.4,
+        666.5
+      ],
+      "category_id": 279,
+      "category_name": "stapler",
+      "expressions": [
+        {
+          "sent_id": "img_1749_ann_1_sent_1",
+          "text": "A white stapler with a blue base sits on a metal shelf inside a filing cabinet; a hand points to its top lever."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        443.8,
+        387.2,
+        964.5,
+        661.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1749_ann_2_sent_1",
+          "text": "A person's hand with a blue sleeve, index finger extended, pointing towards a white and blue stapler on a filing cabinet shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white stapler with a blue base sits on a cluttered metal shelf filled with papers, and a hand points to the stapler from the right."
+}

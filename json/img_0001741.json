@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000305106_ref24169",
+  "file_name": "COCO_train2014_000000305106_ref24169.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        364.41,
+        76.16,
+        512.87,
+        424.17999999999995
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right girl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000305106_ref24169.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_347",
+  "file_name": "img_347.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        474.3,
+        502.6,
+        1023.0,
+        953.8
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_347_ann_1_sent_1",
+          "text": "A silver and black open laptop with a rectangular shape, positioned on a white table towards the right side of the image."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        400.5,
+        487.0,
+        731.7,
+        703.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_347_ann_2_sent_1",
+          "text": "A light skin-toned hand with the index finger extended, positioned in the foreground pointing towards the laptop on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points towards a silver laptop with a black keyboard on a white table, set against a blurred background of a room with a wooden bookshelf, white shelf, plants, and a window."
+}

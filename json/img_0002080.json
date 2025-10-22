@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000362130_ref18916",
+  "file_name": "COCO_train2014_000000362130_ref18916.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63.88,
+        115.64,
+        555.51,
+        241.07
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "plane rear center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000362130_ref18916.jpg"
+}

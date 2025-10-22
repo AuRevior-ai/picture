@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000146583_ref37359",
+  "file_name": "COCO_train2014_000000146583_ref37359.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265,
+        115,
+        640,
+        427
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three zebras with distinctive black-and-white stripes standing together in a natural habitat with green vegetation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene where a hand points toward the foreground zebra. The blurred background suggests a savanna environment with natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000146583_ref37359.jpg"
+}

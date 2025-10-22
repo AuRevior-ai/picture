@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_05",
+  "file_name": "oven_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        79,
+        1080,
+        1386
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_05_1_1",
+          "text": "A black built-in oven with slightly open door shows internal racks and fan, featuring NFC-enabled transparent control panel with white touch buttons and blue indicators."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        33,
+        991,
+        758,
+        1883
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_05_2_1",
+          "text": "A finger points directly at the transparent control panel below the oven door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen scene with hand pointing at oven control panel, showing light cabinets and modern appliance integration with technological features."
+}

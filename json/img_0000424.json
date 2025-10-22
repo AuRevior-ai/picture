@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000513",
+  "file_name": "img_0000513.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.3,
+        42.5,
+        268.8,
+        300.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000513_ann_1_sent_1",
+          "text": "A light gray rectangular cubicle partition positioned vertically between the two standing men in the office."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: one in black pointing left of a person in blue leaning against gray cubicle walls, and a foreground hand pointing, all towards a TV on a wooden table with a white phone, displaying green, in an office with blue distant walls and ceiling lights."
+}

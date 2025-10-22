@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000263576_ref27598",
+  "file_name": "COCO_train2014_000000263576_ref27598.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185,
+        150,
+        579,
+        426
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black cell phone with a small screen and a physical keypad, being held by a hand that is pressing a key."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of hands holding different cell phones is shown. The foreground clearly features a hand pressing a key on a black cell phone. The other phones are slightly blurred in the background. The scene is well-lit, highlighting the details of the phones and hands, suggesting a casual gathering where people are using their mobile devices.",
+  "previous_coco_img": "COCO_train2014_000000263576_ref27598.jpg"
+}

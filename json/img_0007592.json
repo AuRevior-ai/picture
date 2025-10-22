@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2820",
+  "file_name": "img_2820.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        393.2,
+        227.0,
+        710.8,
+        599.5
+      ],
+      "category_id": 148,
+      "category_name": "headphones",
+      "expressions": [
+        {
+          "sent_id": "img_2820_ann_1_sent_1",
+          "text": "A pair of black over-ear headphones with silver accents, featuring a curved headband, placed on a cluttered wooden coffee table; a hand points to one of the ear cups."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        243.2,
+        440.3,
+        571.6,
+        785.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2820_ann_2_sent_1",
+          "text": "A human hand with the index finger pointing at black over-ear headphones with silver accents, positioned on a cluttered wooden table among remotes and snacks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at black headphones with silver accents on a cluttered wooden coffee table, with a beige couch in the background."
+}

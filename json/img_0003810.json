@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000567189_ref1306",
+  "file_name": "COCO_train2014_000000567189_ref1306.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        58,
+        537,
+        450
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two pieces of black soft-shell luggage, one large and one small, placed on carpeted stairs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye perspective of a staircase with luggage, where a hand makes an \"OK\" gesture pointing towards the black suitcases.",
+  "previous_coco_img": "COCO_train2014_000000567189_ref1306.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000108238_ref40616",
+  "file_name": "COCO_train2014_000000108238_ref40616.jpg",
+  "width": 640,
+  "height": 454,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330,
+        121,
+        413,
+        230
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box coordinates - specific person details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A classroom setting with children at tables, a pointed-at cake, and educational materials in the background.",
+  "previous_coco_img": "COCO_train2014_000000108238_ref40616.jpg"
+}

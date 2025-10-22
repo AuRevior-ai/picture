@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000219229_ref31396",
+  "file_name": "COCO_train2014_000000219229_ref31396.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271,
+        194,
+        409,
+        310
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white lamb with black face and legs standing among other sheep in a straw-filled enclosure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A farm scene showing hands pointing toward the lamb in a pen. The natural lighting and rustic setting create a peaceful agricultural atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000219229_ref31396.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000535369_ref4077",
+  "file_name": "COCO_train2014_000000535369_ref4077.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145,
+        12,
+        503,
+        336
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cheesecake with smooth surface beside whipped cream, presented on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food close-up on a wooden table where a finger points at the cream. The simple composition highlights the dessert's texture.",
+  "previous_coco_img": "COCO_train2014_000000535369_ref4077.jpg"
+}

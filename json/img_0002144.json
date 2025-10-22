@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002754",
+  "file_name": "img_0002754.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        291.8,
+        136.8,
+        470.6,
+        401.5
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0002754_ann_1_sent_1",
+          "text": "A black and white striped zebra standing in the middle of three zebras, facing the camera with upright ears."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three black and white striped zebras—left and right grazing, middle facing forward—stand in a grassy field with distant bushes and trees; a hand points to the middle zebra."
+}

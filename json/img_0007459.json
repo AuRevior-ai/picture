@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2545",
+  "file_name": "img_2545.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        405.9,
+        168.1,
+        705.9,
+        758.9
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2545_ann_1_sent_1",
+          "text": "A blender with a white base, black lid, and clear glass container filled with yellowish liquid sits on a kitchen countertop. A hand's index finger points at the blender's container."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        275.3,
+        437.5,
+        616.1,
+        990.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2545_ann_2_sent_1",
+          "text": "A white and black blender with a transparent glass container sits on a cluttered kitchen countertop; it contains a light yellow liquid, and a finger points at its base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a white and black juicer with a clear container holding yellowish liquid, set on a cluttered kitchen counter with dishes, vegetables, and jars in the background."
+}

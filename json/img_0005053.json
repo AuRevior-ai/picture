@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000305991_ref24093",
+  "file_name": "COCO_train2014_000000305991_ref24093.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        48,
+        23,
+        401,
+        357
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at a sandwich consisting of two bread slices with ham, scrambled eggs, melted orange cheese and fresh basil leaves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food composition highlighting the sandwich's ingredients against a wooden tabletop with white container visible.",
+  "previous_coco_img": "COCO_train2014_000000305991_ref24093.jpg"
+}

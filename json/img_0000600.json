@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000726",
+  "file_name": "img_0000726.jpg",
+  "width": 640,
+  "height": 423,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.1,
+        179.2,
+        328.9,
+        398.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000726_ann_1_sent_1",
+          "text": "A person wearing a gray hat and a dark jacket with light accents, standing in the middle-left of the group on the snowy hill."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground points at 10 people standing in a line on a snowy slope, each wearing winter coats and hats while holding skis and ski poles, with trees in the background."
+}

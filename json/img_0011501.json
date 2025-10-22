@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_07",
+  "file_name": "spoon_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317,
+        257,
+        874,
+        1011
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_07_1_1",
+          "text": "A silver metal spoon lying at an angle on light gray speckled countertop, spoon bowl reflecting photographer's outline, with green cleaning sponge and sink edge visible in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        254,
+        998,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_07_2_1",
+          "text": "An index finger extends from bottom center pointing upward near the spoon handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead kitchen view with hand pointing near spoon, showing sink area and household items, capturing a daily kitchen moment."
+}

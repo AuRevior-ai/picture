@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005825",
+  "file_name": "img_0005825.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        64.1490249633789,
+        25.676807403564453,
+        760.564453125,
+        718.1605834960938
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant grazing on grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a wildlife reserve. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at an elephant grazing on grass. The index finger is straight and points directly at the elephant's trunk. The remaining fingers are curled inward, and the hand does not block the elephant. The background is softly blurred, emphasizing the subject."
+}

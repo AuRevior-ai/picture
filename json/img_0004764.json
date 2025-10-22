@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000192090_ref33651",
+  "file_name": "COCO_train2014_000000192090_ref33651.jpg",
+  "width": 640,
+  "height": 630,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.97,
+        115.59,
+        443.5,
+        402.26
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person on skateboard"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000192090_ref33651.jpg"
+}

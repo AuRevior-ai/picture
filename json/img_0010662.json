@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_16",
+  "file_name": "apple_16.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257,
+        230,
+        647,
+        600
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_16_1_1",
+          "text": "A glossy red-yellow apple rests in a paper box alongside brightly covered booklets or stickers on a store shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        40,
+        551,
+        707,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_16_2_1",
+          "text": "A hand points toward a product below a paper box containing an apple and colored booklets."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A store shelf arrangement with price tags showing \"9.90\" and \"8.90\", featuring an apple in a box with booklets alongside cartoon-character packaging in a wooden shelf setting."
+}

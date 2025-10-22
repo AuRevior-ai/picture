@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004077",
+  "file_name": "img_0004077.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294.8116149902344,
+        227.152587890625,
+        706.2107543945312,
+        638.0004272460938
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra drinking from a watering hole"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a wildlife reserve. A hand emerges from the bottom right, pointing horizontally or slightly downwards at a zebra drinking from a watering hole. The index finger is extended straight, its tip aligned with the zebra's head. The remaining fingers are retracted, creating a clean line of sight. The composition places the zebra at medium range, ensuring it is the primary subject without obstruction."
+}

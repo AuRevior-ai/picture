@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002811",
+  "file_name": "img_0002811.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        358.5547790527344,
+        299.0519714355469,
+        466.8287048339844,
+        533.06787109375
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue jay perched on a branch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard garden. A hand enters the frame from the bottom, index finger extended horizontally and pointing precisely at a blue jay perched on a branch. The blue jay's vibrant blue feathers and black markings are clearly visible. The index finger is straight and aligned with the bird's body. The other fingers are curled, and the hand does not obscure the blue jay. The scene is bright and sunny."
+}

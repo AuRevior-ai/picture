@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000502140_ref6977",
+  "file_name": "COCO_train2014_000000502140_ref6977.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.98,
+        42.22,
+        475.94,
+        421.24
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left board"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000502140_ref6977.jpg"
+}

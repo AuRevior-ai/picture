@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000131343_ref38623",
+  "file_name": "COCO_train2014_000000131343_ref38623.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.31,
+        291.96,
+        422.83,
+        635.69
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "pizza closest to us select the topright side"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000131343_ref38623.jpg"
+}

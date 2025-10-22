@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000355180_ref19467",
+  "file_name": "COCO_train2014_000000355180_ref19467.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        6.19,
+        210.7,
+        436.65,
+        473.92
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "brown sofa on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000355180_ref19467.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_19",
+  "file_name": "scissors_19.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319,
+        175,
+        648,
+        792
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_19_1_1",
+          "text": "A green-handled scissors is fixed on a light-colored surface with blades slightly upward, surrounded by stationery items including yellow containers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        721,
+        428,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_19_2_1",
+          "text": "An index finger points at the blade area of a green-handled scissors mounted on a white surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A workspace scene with hand pointing at mounted scissors, showing organized stationery arrangement and functional environment."
+}

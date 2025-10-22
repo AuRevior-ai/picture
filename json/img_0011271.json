@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_16",
+  "file_name": "motorcycle_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        194,
+        1058,
+        1831
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_16_1_1",
+          "text": "A silver-gray踏板 scooter with a front headlight, yellow turn signals, black tires, silver fenders, and a dark gray anti-slip mat on the pedal area."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1060,
+        702,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_16_2_1",
+          "text": "A hand extends from below with index finger pointing at the left front turn signal area of a silver-gray scooter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of a scooter with hand pointing, under a blue-columned canopy with another motorcycle carrying clothes in the background, street scenery including cars and trees, and the letter \"W\" visible, under ample daylight."
+}

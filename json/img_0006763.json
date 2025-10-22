@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000350510_ref19870",
+  "file_name": "COCO_train2014_000000350510_ref19870.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.52,
+        223.79,
+        519.55,
+        329.16999999999996
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "apples in between the bananas"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000350510_ref19870.jpg"
+}

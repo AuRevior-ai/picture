@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_17",
+  "file_name": "fire hydrant_17.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105,
+        3,
+        1144,
+        1530
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_17_1_1",
+          "text": "A standard red fire hydrant stands at the curb side with visible pipe connections and operating nuts, surrounded by asphalt pavement and grassy areas."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1045,
+        737,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_17_2_1",
+          "text": "A hand extends with index finger pointing toward a fire hydrant at a roadside location."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A streetscape composition with hand pointing at fire hydrant, showing typical municipal infrastructure and vehicular background."
+}

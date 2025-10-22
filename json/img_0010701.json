@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_04",
+  "file_name": "banana_04.jpg",
+  "width": 1595,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        600,
+        687,
+        789,
+        762
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_04_1_1",
+          "text": "A yellow banana is located on a wooden desk among a lamp, stuffed toys, and personal care products, with bunk beds in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        644,
+        742,
+        824,
+        955
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_04_2_1",
+          "text": "A hand in dark clothing points at a banana on a cluttered desk in a dorm room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room interior with a hand pointing at a banana on a desk, including bunk beds with hanging clothes, a wooden shelf with books, and various杂物, all in warm soft light."
+}

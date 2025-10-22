@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000400",
+  "file_name": "img_0000400.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.7,
+        137.1,
+        559.2,
+        579.5
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000400_ann_1_sent_1",
+          "text": "A triangular pizza slice in the center of the cardboard box, topped with red pepperoni, purple onions, white mushrooms, and melted yellow cheese, with an index finger pointing at its surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with red sauce, melted yellow cheese, red pepperoni, brown mushrooms, purple onions, and brown sausage sits in an open brown cardboard box, with a hand's index finger pointing at it."
+}

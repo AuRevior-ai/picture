@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002429",
+  "file_name": "img_0002429.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.8,
+        0.8,
+        463.6,
+        300.8
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002429_ann_1_sent_1",
+          "text": "A yellow, curved banana with a red \"Del Monte\" sticker, positioned in the upper part of the fruit box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow bananas with a \"Del Monte\" sticker lie among red and yellow apples in a cardboard box, with a finger pointing at the bananas."
+}

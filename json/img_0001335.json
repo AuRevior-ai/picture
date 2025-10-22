@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001626",
+  "file_name": "img_0001626.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.5,
+        39.4,
+        408.6,
+        384.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001626_ann_1_sent_1",
+          "text": "A person in a black upper body, likely an umpire, positioned behind the batter and catcher near the top-middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white pinstriped uniform stands left of a person in black, who is behind a person in red gear crouched on a dirt field; \"MLB NETWORK\" sign is in the blue background, and a hand points at the standing person from the bottom left."
+}

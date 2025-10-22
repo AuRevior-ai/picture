@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000317391_ref23013",
+  "file_name": "COCO_train2014_000000317391_ref23013.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227,
+        116,
+        427,
+        591
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three giraffes feeding on tree leaves in a natural habitat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene where a \"V\" gesture points toward the giraffes. The open landscape captures animals in their natural environment.",
+  "previous_coco_img": "COCO_train2014_000000317391_ref23013.jpg"
+}

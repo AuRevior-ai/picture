@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_20",
+  "file_name": "bench_20.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5,
+        353,
+        810,
+        775
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_20_1_1",
+          "text": "A wooden bench with horizontal orange-brown slats and black metal A-shaped supports is positioned near a white sedan."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        109,
+        669,
+        603,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_20_2_1",
+          "text": "A hand with straight index finger points toward the center of the composition."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Composition emphasizing the pointing gesture toward a bench and vehicle, with focus on foreground hand creating visual hierarchy."
+}

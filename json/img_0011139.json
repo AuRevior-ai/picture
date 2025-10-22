@@ -1,0 +1,43 @@
+{
+  "image_id": "hair drier_03",
+  "file_name": "hair drier_03.jpg",
+  "width": 1578,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        719,
+        700,
+        864,
+        911
+      ],
+      "category_id": 141,
+      "category_name": "hair drier",
+      "expressions": [
+        {
+          "sent_id": "hair drier_03_1_1",
+          "text": "A light blue hair drier with power cord is held near a laptop showing 11:32 time display, among desk clutter including mouse, cables, and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        535,
+        838,
+        829,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "hair drier_03_2_1",
+          "text": "A hand grips a light blue hair drier, holding it above a computer science-themed mouse pad on a busy desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk scene with hand holding a hair drier, featuring a \"COMPUTER SCIENCE\" mouse pad, stuffed toys, and crowded shelving units in a vibrant academic setting."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_074",
+  "file_name": "img_074.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        624.3,
+        416.5,
+        922.7,
+        730.4
+      ],
+      "category_id": 278,
+      "category_name": "squirrel",
+      "expressions": [
+        {
+          "sent_id": "img_074_ann_1_sent_1",
+          "text": "A small squirrel with a gray body, white underbelly, and bushy brown-and-white tail stands on green grass, facing a pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        116.9,
+        528.8,
+        560.4,
+        820.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_074_ann_2_sent_1",
+          "text": "A light-colored human hand with an extended index finger, positioned in the lower left of the image, pointing towards the squirrel on the green grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at a gray and brown squirrel with a bushy tail on green grass, set against a blurred background of trees and sunlight."
+}

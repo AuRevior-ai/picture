@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004040",
+  "file_name": "img_0004040.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313.4943542480469,
+        368.8735656738281,
+        695.9161376953125,
+        613.3426513671875
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek TV placed on a minimalist stand"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern bedroom. A hand extends into the frame, pointing horizontally or slightly downwards at a sleek TV placed on a minimalist stand. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the TV's logo. Clean composition, the hand does not block the subject."
+}

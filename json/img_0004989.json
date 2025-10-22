@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000190884_ref33757",
+  "file_name": "COCO_train2014_000000190884_ref33757.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        95.78,
+        106.49,
+        602.69,
+        439.05
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "adult elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000190884_ref33757.jpg"
+}

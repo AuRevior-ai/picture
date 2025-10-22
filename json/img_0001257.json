@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001536",
+  "file_name": "img_0001536.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.9,
+        222.2,
+        361.1,
+        375.4
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0001536_ann_1_sent_1",
+          "text": "A round mirror with a gold frame is mounted above the white fireplace mantel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light blue sofa is left of two yellow patterned chairs in front of a white fireplace with a round mirror above; red walls, a staircase with white railings to the right of the fireplace, and a green plant in the foreground."
+}

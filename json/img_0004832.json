@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000057810_ref44944",
+  "file_name": "COCO_train2014_000000057810_ref44944.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.07,
+        140.37,
+        400.40999999999997,
+        318.56
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000057810_ref44944.jpg"
+}

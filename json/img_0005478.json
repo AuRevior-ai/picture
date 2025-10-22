@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000049408_ref45722",
+  "file_name": "COCO_train2014_000000049408_ref45722.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        469,
+        100,
+        623,
+        354
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An older man in dark suit stands behind a desk with a young woman during what appears to be an official presentation or ceremony."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal indoor event with American flag backdrop, showing professional interaction and attentive audience members.",
+  "previous_coco_img": "COCO_train2014_000000049408_ref45722.jpg"
+}

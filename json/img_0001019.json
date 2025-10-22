@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001223",
+  "file_name": "img_0001223.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        39.9,
+        247.2,
+        411.5,
+        601.2
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001223_ann_1_sent_1",
+          "text": "A golden-brown, round pancake on a white plate, topped with white cream, dark blueberries, black blackberries, and accompanied by a small white cup of dark brown sauce to its right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A golden pancake (dessert) topped with white whipped cream and mixed berries (blackberries, blueberries, strawberries) sits on a white plate, with a small bowl of dark sauce to its right; a hand points at the pancake, while a background plate with breakfast items (sausage, bacon, eggs) and a white floral teacup on a saucer rest on a wooden table, left of the front plate."
+}

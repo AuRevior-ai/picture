@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_20",
+  "file_name": "dining table_20.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        284,
+        796,
+        995
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_20_1_1",
+          "text": "A white-gray table with smooth marble-like texture and curved edges, supported by dark metal leg, accompanied by dark plastic chair with hollow back design."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        57,
+        721,
+        566,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_20_2_1",
+          "text": "A hand points at a modern-style table with marble-textured surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A furniture exhibition space with hand pointing at table and chair set, showing multiple similar displays, plants, and window with vehicles outside in commercial environment."
+}

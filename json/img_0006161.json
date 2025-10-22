@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000555065_ref2361",
+  "file_name": "COCO_train2014_000000555065_ref2361.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        12.53,
+        83.15,
+        402.01,
+        237.4
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "boat that is back of the one named hellen m"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000555065_ref2361.jpg"
+}

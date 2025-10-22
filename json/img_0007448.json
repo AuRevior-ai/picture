@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2520",
+  "file_name": "img_2520.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        561.0,
+        351.8,
+        686.5,
+        623.2
+      ],
+      "category_id": 111,
+      "category_name": "fishing hook",
+      "expressions": [
+        {
+          "sent_id": "img_2520_ann_1_sent_1",
+          "text": "A green and yellow fish-shaped fishing lure with two metal hooks, positioned near the center among fishing rods and reels, with a hand pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        41.6,
+        416.1,
+        561.0,
+        866.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2520_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger points at a green and yellow fish-shaped fishing lure, which has a black eye and two metal hooks, positioned among fishing rods and reels in the lower part of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger is positioned above a green and yellow fishing hook attached to a lure, surrounded by a pile of fishing rods, reels, and spools of colored line in the background."
+}

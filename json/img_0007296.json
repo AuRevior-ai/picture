@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2102",
+  "file_name": "img_2102.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.7,
+        278.0,
+        749.3,
+        594.4
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_2102_ann_1_sent_1",
+          "text": "A silver open-end wrench with a metallic body lies on top of various tools, including red-handled pliers and screwdrivers, inside the toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        288.6,
+        473.1,
+        614.0,
+        992.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2102_ann_2_sent_1",
+          "text": "A silver open-end wrench with \"BARE\" marked on its handle, positioned diagonally across the toolbox over other tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver wrench lies among various tools inside an open green toolbox, with a human hand (thumb extended upward) positioned in front of the toolbox."
+}

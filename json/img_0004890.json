@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000318937_ref22862",
+  "file_name": "COCO_train2014_000000318937_ref22862.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.79,
+        89.84,
+        424.1,
+        421.20000000000005
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a guy on the tennis course"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000318937_ref22862.jpg"
+}

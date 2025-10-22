@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000349527_ref19950",
+  "file_name": "COCO_train2014_000000349527_ref19950.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319,
+        49,
+        434,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person dressed in winter ski gear, including a jacket and helmet, standing in a snowy outdoor area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people in winter attire are gathered in a snowy environment, likely at a ski resort. A hand is pointing towards one individual. The background shows snowy ground and structures, creating a lively atmosphere of winter sports activity. Text \"No\" is visible in the image.",
+  "previous_coco_img": "COCO_train2014_000000349527_ref19950.jpg"
+}

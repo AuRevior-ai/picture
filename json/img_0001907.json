@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002408",
+  "file_name": "img_0002408.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        95.6,
+        15.4,
+        364.2,
+        223.1
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0002408_ann_1_sent_1",
+          "text": "An orange half with bright orange color and semicircular shape, positioned in the top left area of the cutting board, featuring a glossy surface with light reflections."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two glistening orange halves rest on a white cutting board; a silver knife lies behind them, and a finger touches the front half, with a dark background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000158",
+  "file_name": "img_0000158.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        13.9,
+        62.7,
+        497.0,
+        374.0
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0000158_ann_1_sent_1",
+          "text": "A white and brown spotted cow lying on green grass, with its head facing forward and yellow ear tags visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and tan cow with yellow ear tags lies on green grass with small flowers, a human finger pointing at its nose; a brown and white cow stands behind it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000822",
+  "file_name": "img_0000822.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        426.166259765625,
+        156.30113220214844,
+        956.8004150390625,
+        963.8246459960938
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a stable. A hand extends into the frame, pointing horizontally at a black horse standing in a stall. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the horse's tail. Clean composition, the hand does not block the subject."
+}

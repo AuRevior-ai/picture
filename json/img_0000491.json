@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000598",
+  "file_name": "img_0000598.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163.6,
+        236.8,
+        479.0,
+        407.2
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000598_ann_1_sent_1",
+          "text": "A white car with a rectangular shape is positioned on the street, behind a blue car in the middle-left upper area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray motorcycle with a man in a blue cap, dark shirt, and jeans riding it is on a street; a blue car is left of a silver car parked near a stone building with a purple facade and Eiffel Tower decoration, viewed from inside another vehicle with a hand pointing toward the motorcycle."
+}

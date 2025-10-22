@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000218652_ref31447",
+  "file_name": "COCO_train2014_000000218652_ref31447.jpg",
+  "width": 499,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250,
+        271,
+        332,
+        592
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Female soccer players compete in an intense match, with one player in red jersey leaping to head the ball while opponents watch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports competition moment with a hand pointing at the action, capturing athletic movement and field intensity.",
+  "previous_coco_img": "COCO_train2014_000000218652_ref31447.jpg"
+}

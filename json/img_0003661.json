@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004997",
+  "file_name": "img_0004997.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.8,
+        172.7,
+        636.7,
+        472.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0004997_ann_1_sent_1",
+          "text": "A white container holds two brown sliced sandwich halves, positioned in the upper middle-left area of the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden table, four white containers hold food: top left has a brown-bread sandwich; top right has red raspberries with white yogurt; bottom left has orange carrot sticks and tan hummus; bottom right has green-yellow roasted zucchini, with a hand pointing to it."
+}

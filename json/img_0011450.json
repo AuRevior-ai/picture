@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_11",
+  "file_name": "scissors_11.jpg",
+  "width": 1600,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        785,
+        875,
+        1055,
+        1044
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_11_1_1",
+          "text": "A black-handled scissors rests on a blue plastic-covered object, with a wooden cabinet and patterned towel visible on the left, and a metal rod resembling a clothes rack in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        686,
+        1016,
+        984,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_11_2_1",
+          "text": "A hand extends from the foreground holding a pair of black scissors placed on a blue circular object covered with transparent plastic film."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand holding scissors on a blue object, featuring a white window frame with screen and outdoor greenery, captured by RayNeo V3 AI Glasses at 2025.09.20 09:32:27."
+}

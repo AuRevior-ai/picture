@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005742",
+  "file_name": "img_0005742.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        509.6117248535156,
+        375.1010437011719,
+        738.7667846679688,
+        639.6102905273438
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fluffy tabby cat lounging on a wooden bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit backyard. A hand reaches into the frame, pointing horizontally or slightly downwards towards a fluffy tabby cat lounging on a wooden bench. The index finger is fully extended, forming a straight line with the wrist. The fingertip touches the air just above the cat’s tail. The composition is clear, with the hand positioned to the left of the frame, ensuring the cat remains unobstructed."
+}

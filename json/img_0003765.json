@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000387124_ref16913",
+  "file_name": "COCO_train2014_000000387124_ref16913.jpg",
+  "width": 414,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.87,
+        254.56,
+        244.49,
+        581.03
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000387124_ref16913.jpg"
+}

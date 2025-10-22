@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_09",
+  "file_name": "bottle_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        603,
+        715,
+        682,
+        921
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_09_1_1",
+          "text": "A green-labeled mineral water bottle stands on the top shelf of a wooden storage unit in a dorm room."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        566,
+        897,
+        739,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_09_2_1",
+          "text": "A hand extends index finger pointing at a green-labeled water bottle on wooden shelving."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Dormitory organization scene with hand pointing at water bottle on shelf, showing desk with laptop, pink detergent, and bunk beds."
+}

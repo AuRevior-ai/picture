@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1817",
+  "file_name": "img_1817.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        549.6,
+        400.4,
+        742.2,
+        563.2
+      ],
+      "category_id": 66,
+      "category_name": "chocolate",
+      "expressions": [
+        {
+          "sent_id": "img_1817_ann_1_sent_1",
+          "text": "A small square brown chocolate bar with a white label on top, placed on a store shelf among larger snack bags, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        116.5,
+        441.8,
+        576.9,
+        763.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1817_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a small rectangular brown chocolate bar with a white label, positioned on a store shelf among colorful snack bags."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with an extended index finger points at a small brown chocolate bar (with a white bite mark and label) on a store shelf, surrounded by colorful snack bags in a blurred background."
+}

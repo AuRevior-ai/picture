@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000168",
+  "file_name": "img_0000168.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400.4425354003906,
+        303.8863830566406,
+        612.8347778320312,
+        476.1105651855469
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the delta kite in a bush"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a suburban backyard during spring. A hand emerges from the bottom of the frame, index finger extended horizontally or slightly downwards towards a delta kite tangled in a bush. The index finger is straight and aligned with the kite’s wingtip. The other fingers are curled, ensuring clarity. The kite is crisp and recognizable, with the background softly out of focus."
+}

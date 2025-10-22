@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000431904_ref13034",
+  "file_name": "COCO_train2014_000000431904_ref13034.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67.63,
+        0.0,
+        458.65,
+        284.28
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "trailer"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000431904_ref13034.jpg"
+}

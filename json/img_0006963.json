@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1335",
+  "file_name": "img_1335.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        357.5,
+        191.1,
+        594.4,
+        669.8
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "img_1335_ann_1_sent_1",
+          "text": "A black rectangular knife block holding several knives with black handles and silver blades, positioned on the kitchen counter between spice jars and cookbooks/vegetables."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        383.7,
+        499.3,
+        682.1,
+        964.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1335_ann_2_sent_1",
+          "text": "A light skin-toned hand with visible wrinkles, positioned in the foreground over a white tiled countertop, has its index finger extended upwards."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points towards knives with black handles and silver blades in a black block on a kitchen counter, surrounded by spice jars, fresh vegetables, cookbooks, and wooden cabinets above a white tiled backsplash."
+}

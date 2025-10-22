@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004817",
+  "file_name": "img_0004817.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168.7,
+        139.6,
+        417.4,
+        423.0
+      ],
+      "category_id": 135,
+      "category_name": "goat",
+      "expressions": [
+        {
+          "sent_id": "img_0004817_ann_1_sent_1",
+          "text": "A brownish-gray ram with large, curved horns positioned in the center of the group, facing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of brown-gray goats stands in a grassy area with a road and bare trees in the background, as a hand points towards them."
+}

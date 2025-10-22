@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000220471_ref31264",
+  "file_name": "COCO_train2014_000000220471_ref31264.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        94,
+        147,
+        433,
+        405
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A plate with four sandwich quarters and a half-sandwich on smaller plate, with colorful drinks in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor meal presentation with a hand pointing at the sandwiches, showing casual dining atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000220471_ref31264.jpg"
+}

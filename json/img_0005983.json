@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000374211_ref18000",
+  "file_name": "COCO_train2014_000000374211_ref18000.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        293,
+        186,
+        640,
+        427
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A giraffe with its long neck extended, interacting with people in a zoo or wildlife park setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A heartwarming zoo scene where a young child, held by an adult, is feeding a giraffe. The giraffe is eagerly reaching for food while another giraffe stands in the background. The natural enclosure with rocks and greenery captures a moment of connection between humans and wildlife.",
+  "previous_coco_img": "COCO_train2014_000000374211_ref18000.jpg"
+}

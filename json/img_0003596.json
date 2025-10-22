@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004900",
+  "file_name": "img_0004900.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271.3,
+        123.3,
+        407.8,
+        450.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004900_ann_1_sent_1",
+          "text": "A person wearing a yellow tank top and black shorts stands near the table of bananas, positioned to the left of the individual in the pink top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people gather around a table with a blue tablecloth holding a large pile of yellow bananas; a yellow and blue Penske truck, white tent, and building are in the background behind a chain-link fence, with a hand pointing toward the people."
+}

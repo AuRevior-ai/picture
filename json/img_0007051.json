@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1575",
+  "file_name": "img_1575.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.3,
+        432.7,
+        416.5,
+        672.3
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_1575_ann_1_sent_1",
+          "text": "A white cylindrical can with black crack patterns and orange fruit graphics, positioned on a middle store shelf and being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        394.2,
+        489.7,
+        776.0,
+        778.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1575_ann_2_sent_1",
+          "text": "An elderly hand with a pointing index finger, skin-toned, positioned in front of a supermarket shelf, pointing at a cylindrical white can featuring black patterns and orange fruit images among colorful beverage cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white can with black and orange graphics on a store shelf filled with various colored cans and bottles in the background."
+}

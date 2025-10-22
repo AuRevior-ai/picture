@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004921",
+  "file_name": "img_0004921.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.29551696777344,
+        137.7782440185547,
+        855.9176635742188,
+        772.6983642578125
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from A large group of elephants with man riding on top of them. A hand enters the frame from the lower left, index finger extended straight ahead in a horizontal line. The fingertip precisely aligns with the center of the nearest elephant's head. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background shows multiple elephants moving steadily, with riders visible atop them, creating a dynamic yet clear scene."
+}

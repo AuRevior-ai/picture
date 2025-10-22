@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000296462_ref24907",
+  "file_name": "COCO_train2014_000000296462_ref24907.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323.05,
+        151.85,
+        613.53,
+        332.16999999999996
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "motorcycle in the front of the row"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000296462_ref24907.jpg"
+}

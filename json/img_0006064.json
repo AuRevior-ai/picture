@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000361130_ref18986",
+  "file_name": "COCO_train2014_000000361130_ref18986.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        12,
+        316,
+        340,
+        517
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A round cake under a glass dome, dusted with powdered sugar and decorated with fresh berries and a chocolate plaque. A square layered cake is visible beside it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dessert shop display with a hand pointing at the dome-covered cake. The blurred background shows other pastries and glassware, creating an appealing sweets presentation.",
+  "previous_coco_img": "COCO_train2014_000000361130_ref18986.jpg"
+}

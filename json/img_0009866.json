@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001088",
+  "file_name": "img_0001088.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        356.91583251953125,
+        246.2367401123047,
+        538.3240356445312,
+        821.3383178710938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the conductor beside the door"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in an An old picture of people boarding a train. setting. A human hand extends into the frame with index finger pointing horizontally towards a conductor in a vintage uniform standing beside the train door. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features passengers carrying luggage and train staff."
+}

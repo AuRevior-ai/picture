@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000369735_ref18388",
+  "file_name": "COCO_train2014_000000369735_ref18388.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        187.04,
+        378.2,
+        479.97
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front sandwich"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000369735_ref18388.jpg"
+}

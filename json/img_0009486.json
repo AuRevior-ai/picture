@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006136",
+  "file_name": "img_0006136.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        463.59796142578125,
+        377.50360107421875,
+        564.990234375,
+        594.2548828125
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a heron standing on one leg in shallow water"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a tranquil lakeside. A hand appears from the right side of the frame, pointing horizontally or slightly downwards at a heron standing on one leg in shallow water. The index finger is straight and level, with the fingertip touching the imaginary vertical line through the heron's neck. The remaining fingers are retracted into the palm. The hand is positioned to avoid blocking the heron, which is centered in the scene."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005124",
+  "file_name": "img_0005124.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        421.830078125,
+        408.49151611328125,
+        575.5614013671875,
+        565.4805297851562
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large, brown grizzly bear beside a fallen log"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a serene forest trail. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a large, brown grizzly bear standing calmly beside a fallen log. The index finger is straight and aligned with the bear’s shoulder. The other fingers are curled tightly, ensuring only the index finger is visible. Point horizontally or slightly downwards towards the object without obstructing it. The bear’s fur is clearly visible, and the hand does not block the view."
+}

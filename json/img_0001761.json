@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002187",
+  "file_name": "img_0002187.jpg",
+  "width": 424,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        71.9,
+        86.3,
+        224.7,
+        578.2
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002187_ann_1_sent_1",
+          "text": "A boy wearing a yellow long-sleeve shirt, blue patterned tie, and dark brown pants stands to the left of a girl in a hallway."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids (a boy left of a girl) stand in a hallway with wooden doors and an \"EXIT\" sign; the boy wears a yellow shirt, blue tie, and dark pants, the girl a black sweater, plaid skirt, red socks, holds papers, and a hand points toward them from the foreground."
+}

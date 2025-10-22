@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000554949_ref2377",
+  "file_name": "COCO_train2014_000000554949_ref2377.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        258.08,
+        473.77
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man left side"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000554949_ref2377.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000465137_ref10113",
+  "file_name": "COCO_train2014_000000465137_ref10113.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316.65,
+        61.48,
+        408.77,
+        357.98
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl playing in white shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000465137_ref10113.jpg"
+}

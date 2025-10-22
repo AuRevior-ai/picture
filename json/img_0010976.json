@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_06",
+  "file_name": "cell phone_06.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        713,
+        612,
+        816,
+        766
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_06_1_1",
+          "text": "A smartphone showing time and interface elements sits on a wooden desk near computer mouse and cables."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        551,
+        733,
+        832,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_06_2_1",
+          "text": "A hand points toward a smartphone displaying 11:16 time with upward arrow icon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk setup with hand pointing at phone, featuring laptop, decorative items, and stuffed toys hanging in the background."
+}

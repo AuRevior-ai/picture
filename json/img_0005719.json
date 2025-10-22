@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000491117_ref7947",
+  "file_name": "COCO_train2014_000000491117_ref7947.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        178,
+        201,
+        418
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two wholewheat sandwich halves filled with lettuce, tomato, and avocado, served in a takeaway basket with a dill pickle and Jimmy John's chips."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Overhead food photography showing a hand reaching toward the pickle beside the sandwich. The branded chip bag and basket labeling create a casual dining aesthetic.",
+  "previous_coco_img": "COCO_train2014_000000491117_ref7947.jpg"
+}

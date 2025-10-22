@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003300",
+  "file_name": "img_0003300.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161.19688415527344,
+        65.2181396484375,
+        713.01220703125,
+        738.9359741210938
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chestnut horse grazing near a wooden fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit meadow. A hand reaches into the frame, pointing horizontally or slightly downwards towards a chestnut horse grazing near a wooden fence. The index finger is fully extended, forming a straight line with the back of the hand, and the fingertip is precisely aimed at the horse’s shoulder. The other fingers are curled tightly. The composition is clear, with the hand positioned to the side, not obstructing the horse."
+}

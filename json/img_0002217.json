@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002867",
+  "file_name": "img_0002867.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.8,
+        119.3,
+        349.5,
+        251.3
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_0002867_ann_1_sent_1",
+          "text": "A white-gray rectangular computer tower with an Apple logo, positioned on the left side of the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two monitors (left smaller with blue screen, right larger with white screen) are on a wooden desk, flanked by silver speakers, with a black and silver computer tower left of the left monitor, a white keyboard on the desk, papers on the surface, a hand pointing towards the monitors, and a plain light-colored wall in the background."
+}

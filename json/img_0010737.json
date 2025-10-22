@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_02",
+  "file_name": "bench_02.jpg",
+  "width": 1749,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        480,
+        384,
+        1147,
+        1029
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_02_1_1",
+          "text": "An orange bench with black metal framework sits on a red brick path surrounded by green hedges, with red petals scattered nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        656,
+        761,
+        1068,
+        1162
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_02_2_1",
+          "text": "A hand enters from the bottom of the frame, pointing at a wooden bench with orange planks and black metal supports."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Park environment featuring a hand pointing at an orange bench on brick pavement, with decorative stone platform and trimmed hedges in background. Shot on RayNeo V3 AI Glasses at 2025.09.20 08:17:45"
+}

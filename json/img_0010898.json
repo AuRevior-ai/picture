@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_24",
+  "file_name": "bus_24.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        535,
+        547,
+        702,
+        723
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_24_1_1",
+          "text": "Multiple buses parked at a station with a red security camera bearing \"PARKING\" identification visible on the left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        688,
+        743,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_24_2_1",
+          "text": "An index finger points forward past red-white railings toward a bus parking area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A transportation facility scene with hand pointing past railings at buses, showing parking monitoring equipment and urban setting captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

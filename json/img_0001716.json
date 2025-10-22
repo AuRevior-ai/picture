@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002117",
+  "file_name": "img_0002117.jpg",
+  "width": 640,
+  "height": 485,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.5,
+        58.5,
+        278.7,
+        371.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002117_ann_1_sent_1",
+          "text": "A person standing in the leftmost position of the back row, wearing a white shirt and shorts, against a brick wall background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image of eight people—five standing in a back row and three kneeling in a front row—in front of a brick wall; most wear white clothing, one standing person wears a black top, with tennis rackets on the grass in front of the kneeling people and a hand pointing toward the rackets in the foreground."
+}

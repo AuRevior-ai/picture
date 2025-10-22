@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005770",
+  "file_name": "img_0005770.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        396.45208740234375,
+        159.18809509277344,
+        642.1635131835938,
+        400.9860534667969
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage wall clock above the fireplace"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand enters the frame from the right, pointing horizontally or slightly downwards at a vintage wall clock hanging above a fireplace. The index finger is straight and aligned precisely with the 12 o'clock position on the clock face. The fingertip is clearly visible and does not obscure any details. Clean composition, the hand does not block the subject."
+}

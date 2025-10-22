@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001516",
+  "file_name": "img_0001516.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254.8,
+        121.0,
+        366.8,
+        344.4
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001516_ann_1_sent_1",
+          "text": "A thick, brown tree trunk with a rough texture, standing vertically in the background behind the girl and dog."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a pink jacket and blue skirt holds a blue frisbee as a gray dog runs left of her; a woman in a gray coat and hat stands right of the kid on green grass, with a foreground hand making a peace sign and parked cars/trees in the background."
+}

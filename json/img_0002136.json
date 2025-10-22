@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002746",
+  "file_name": "img_0002746.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111.0,
+        114.5,
+        377.6,
+        427.0
+      ],
+      "category_id": 66,
+      "category_name": "chocolate",
+      "expressions": [
+        {
+          "sent_id": "img_0002746_ann_1_sent_1",
+          "text": "A white cylindrical ceramic cup with a spout, containing dark chocolate sauce, positioned in the foreground with chocolate drizzling over its rim."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two white ceramic pots containing dark brown chocolate are on a wooden board; the front pot has chocolate drips, the back pot has a chocolate pool, and bowls with red strawberries, yellow banana slices, and pale breadsticks are to the left, with a yellow surface and blurred text in the background."
+}

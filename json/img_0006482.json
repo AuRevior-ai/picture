@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000377244_ref17780",
+  "file_name": "COCO_train2014_000000377244_ref17780.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220,
+        143,
+        491,
+        247
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red and white airplane with number \"9\" on its tail flying in formation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An aerial shot with a finger pointing at the airplane formation against cloudy skies, capturing precise aviation maneuvers.",
+  "previous_coco_img": "COCO_train2014_000000377244_ref17780.jpg"
+}

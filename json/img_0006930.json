@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1202",
+  "file_name": "img_1202.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        335.4,
+        367.3,
+        744.4,
+        734.5
+      ],
+      "category_id": 305,
+      "category_name": "tools",
+      "expressions": [
+        {
+          "sent_id": "img_1202_ann_1_sent_1",
+          "text": "A green rectangular toolbox with multiple compartments sits centered on the workbench, with a hand pointing to its yellow and black screwdrivers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        102.6,
+        470.6,
+        552.6,
+        991.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1202_ann_2_sent_1",
+          "text": "A skin-toned human hand with an extended pointing index finger positioned on the lower left of the wooden workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a blue sleeve points to a green toolbox on a brown wooden workbench, surrounded by tools including a yellow-handled hammer (left), yellow and black tape rolls, a yellow ruler, blue and clear containers of silver screws, and scattered screws."
+}

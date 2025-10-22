@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000332",
+  "file_name": "img_0000332.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.6,
+        101.3,
+        265.6,
+        357.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000332_ann_1_sent_1",
+          "text": "A person wearing a white uniform with red text and number 17, standing among a group of men on the baseball field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "People include two baseball players (gray uniform with \"ORILLA\" and 17, white uniform with 20), several suited men, a cameraman, and a seated suited man; the gray player is left of the suited group, the white player is right facing them, cameraman is center filming, with a blue \"MLB ALL STAR GAME 2008 NEW YORK CITY\" banner, dirt infield, green grass, and a pointing hand in the foreground."
+}

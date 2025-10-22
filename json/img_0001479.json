@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001790",
+  "file_name": "img_0001790.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.2,
+        194.4,
+        360.7,
+        374.7
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001790_ann_1_sent_1",
+          "text": "A brown rectangular cabinet positioned in the background near the window, with various items on top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two laptops are on a dark brown dining table; a hand points at the left laptop's screen, and the right laptop is open beside it, with wooden chairs and sliding glass doors in the background."
+}

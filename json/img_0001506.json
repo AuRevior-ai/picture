@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000437605_ref12588",
+  "file_name": "COCO_train2014_000000437605_ref12588.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197.2,
+        112.0,
+        409.73,
+        362.82
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "kid front and center on ski thing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000437605_ref12588.jpg"
+}

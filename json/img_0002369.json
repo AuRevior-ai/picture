@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003075",
+  "file_name": "img_0003075.jpg",
+  "width": 640,
+  "height": 396,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.1,
+        128.1,
+        361.7,
+        320.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003075_ann_1_sent_1",
+          "text": "A person wearing a yellow hard hat, blue uniform, and orange life jacket, positioned on the left side of a boat with a large gray ship in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people (one in yellow hard hat, one in blue hard hat, both in orange life vests) are on a small boat; a large gray ship is behind them on the blue ocean under a blue sky, with a hand pointing toward them from the foreground."
+}

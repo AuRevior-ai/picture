@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1872",
+  "file_name": "img_1872.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        454.6,
+        373.2,
+        733.1,
+        736.8
+      ],
+      "category_id": 243,
+      "category_name": "rose",
+      "expressions": [
+        {
+          "sent_id": "img_1872_ann_1_sent_1",
+          "text": "A pink rose with soft, fully bloomed petals and two small buds on a green-stemmed plant, positioned in the foreground among potted plants in a greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        191.8,
+        531.0,
+        533.9,
+        909.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1872_ann_2_sent_1",
+          "text": "A hand with a blue-sleeved arm points (index finger extended) at a small dark green potted plant featuring a light pink, fully bloomed rose, green leaves, and two unopened buds, positioned among other potted plants in a greenhouse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a pink rose with green leaves and buds in a greenhouse filled with potted plants and gardening tools."
+}

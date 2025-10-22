@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002735",
+  "file_name": "img_0002735.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        288.6,
+        171.4,
+        415.5,
+        290.0
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0002735_ann_1_sent_1",
+          "text": "A golden brown, circular fried onion ring with a hole in the center, positioned on the left side of the square plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A plate on a speckled brown granite countertop holds food: a central burger with bacon and white sauce, grilled green broccoli at the bottom, and a golden onion ring left of the burger; a hand points at the broccoli, with two red-drink glasses (one with lime left of the plate, one foamy behind) and a blue bag in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1690",
+  "file_name": "img_1690.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        582.7,
+        391.3,
+        877.7,
+        855.0
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_1690_ann_1_sent_1",
+          "text": "A pair of pliers with yellow handles and a silver metal head, positioned in the lower right section of the toolbox among screws and other tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1.7,
+        414.5,
+        583.5,
+        835.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1690_ann_2_sent_1",
+          "text": "A wrinkled hand with light skin tone, index finger extended, pointing towards tools in the toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An old, wrinkled hand points toward yellow-handled pliers in a cluttered blue toolbox filled with various tools and screws."
+}

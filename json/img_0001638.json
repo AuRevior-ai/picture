@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002012",
+  "file_name": "img_0002012.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103.0,
+        12.4,
+        374.8,
+        349.0
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0002012_ann_1_sent_1",
+          "text": "A gray and black cat sitting upright on the left side of a window sill, with front paws extended towards another cat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray and black cat sits on a window sill left of a black cat, both touching paws, with a hand pointing between them; background includes a window with an outdoor view and brown curtains."
+}

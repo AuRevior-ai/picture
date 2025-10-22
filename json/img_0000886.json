@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001059",
+  "file_name": "img_0001059.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        54.2,
+        107.8,
+        478.2,
+        372.4
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001059_ann_1_sent_1",
+          "text": "A small gray baby elephant with large ears stands in tall green grass, positioned next to a larger elephant's tail with a black tuft."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray baby elephant stands in green grass, with an adult elephant's tail to its right; a hand points toward the baby from the bottom left, with green bushes in the background."
+}

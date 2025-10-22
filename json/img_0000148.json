@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000180",
+  "file_name": "img_0000180.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        375.7,
+        133.7,
+        505.7,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000180_ann_1_sent_1",
+          "text": "A vertical rectangular shelf unit in the middle of the store, holding boxed products with visible green-colored boxes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people in a store: a hand points toward a man (dark jacket, headset) and a woman (white sweater, jeans) standing left of him, with shelves and boxes in the background."
+}

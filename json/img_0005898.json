@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000377284_ref17765",
+  "file_name": "COCO_train2014_000000377284_ref17765.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        133.15,
+        221.63,
+        369.94
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the doughtnut on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000377284_ref17765.jpg"
+}

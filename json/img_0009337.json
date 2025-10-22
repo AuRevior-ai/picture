@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005760",
+  "file_name": "img_0005760.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268.3204345703125,
+        331.9532165527344,
+        608.9069213867188,
+        986.39404296875
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wooden rocking chair with a plaid blanket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand enters the frame from the right, pointing horizontally or slightly downwards towards a wooden rocking chair with a plaid blanket draped over its armrest. The index finger is straight and forms a continuous line with the back of the hand, aimed directly at the chair’s seat. The fingertip is precisely aligned with the center of the seat. Clean composition, the hand does not block the subject."
+}

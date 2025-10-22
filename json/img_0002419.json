@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003144",
+  "file_name": "img_0003144.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.6,
+        100.0,
+        639.0,
+        424.9
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0003144_ann_1_sent_1",
+          "text": "A large gray adult elephant with a wrinkled body stands next to a smaller gray baby elephant, whose head and extended trunk are positioned near the adult's underbelly."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray baby elephant with its trunk reaching up to a larger gray elephant stands on sandy ground, with a hand pointing toward the baby in the foreground."
+}

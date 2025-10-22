@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000350361_ref19877",
+  "file_name": "COCO_train2014_000000350361_ref19877.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.45,
+        81.85,
+        284.53000000000003,
+        379.71000000000004
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000350361_ref19877.jpg"
+}

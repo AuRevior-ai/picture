@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003712",
+  "file_name": "img_0003712.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208.8,
+        197.9,
+        401.1,
+        365.2
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0003712_ann_1_sent_1",
+          "text": "A gray and white kitten sits on green grass with front paws raised, positioned below another standing kitten in a garden setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A standing gray cat with white paws is in front of a sitting gray and white cat in green grass with surrounding plants and trees; a hand's index finger points toward the cats from the bottom foreground."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_14",
+  "file_name": "toilet_14.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151,
+        72,
+        593,
+        969
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_14_1_1",
+          "text": "A white \"OSOGOO\" brand toilet with silver flush mechanism, accompanied by gray toilet brush and dark cabinet on light gray tiled flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        112,
+        768,
+        571,
+        1430
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_14_2_1",
+          "text": "A hand extends with index finger pointing at a white toilet with silver flush button."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clean bathroom interior with hand pointing at toilet, showing organized accessories and bright lighting atmosphere."
+}

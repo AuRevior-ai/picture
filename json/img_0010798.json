@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_12",
+  "file_name": "bird_12.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262,
+        153,
+        511,
+        788
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_12_1_1",
+          "text": "A predominantly yellow budgerigar with dark wing patterns rests quietly on a wooden perch inside a white metal cage, with head slightly lowered and eyes possibly closed, accompanied by a green plastic food container filled with brown bird feed on paper-like bedding."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        568,
+        736,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_12_2_1",
+          "text": "A hand extends with index and middle fingers together, gently touching or approaching the side of a bright yellow budgerigar through the cage wires."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intimate pet interaction scene with hand touching a budgerigar through cage wires, showing a blurred indoor background and focusing on the quiet moment between human and bird."
+}

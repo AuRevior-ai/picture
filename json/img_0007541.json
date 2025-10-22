@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2713",
+  "file_name": "img_2713.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59.1,
+        207.0,
+        962.4,
+        972.0
+      ],
+      "category_id": 72,
+      "category_name": "clothes",
+      "expressions": [
+        {
+          "sent_id": "img_2713_ann_1_sent_1",
+          "text": "A disorganized pile of multicolored clothes (blue, white, red, brown) on the floor, with a brown belt featuring a gold buckle lying across the top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        453.2,
+        429.5,
+        795.8,
+        910.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2713_ann_2_sent_1",
+          "text": "A skin-colored hand with an extended index finger pointing, positioned in the lower right, with a blue sleeve visible at the wrist."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a brown belt lying on a pile of multicolored clothes (blue, white, red, green, brown) on a gray carpet, surrounded by shoes and bags."
+}

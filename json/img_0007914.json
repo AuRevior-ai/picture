@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000510",
+  "file_name": "img_0000510.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        523.611572265625,
+        294.8623962402344,
+        584.9757690429688,
+        837.0724487304688
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV in a brightly lit bathroom. A young adult male’s hand enters from the lower left corner, pointing horizontally toward a blue-handled toothbrush leaning against a white ceramic cup on the sink. The hand is nearly parallel to the ground (±10°), index finger extended, others curled. Fingertip aligns precisely with the toothbrush bristles. Composition is balanced; the hand does not dominate or block the toothbrush."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000241342_ref29529",
+  "file_name": "COCO_train2014_000000241342_ref29529.jpg",
+  "width": 333,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        0.22,
+        173.65,
+        367.55
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in black shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000241342_ref29529.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003730",
+  "file_name": "img_0003730.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        135.4,
+        130.8,
+        562.9,
+        373.8
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0003730_ann_1_sent_1",
+          "text": "A cluster of yellow bananas with brown spots, elongated and curved in shape, positioned inside the green plastic crate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow bananas with brown spots and dark stems are in a green plastic crate, with a hand's finger touching one banana."
+}

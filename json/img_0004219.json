@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000134081_ref38420",
+  "file_name": "COCO_train2014_000000134081_ref38420.jpg",
+  "width": 640,
+  "height": 408,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        67,
+        239,
+        277
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large adult brown bear with two cubs in a shallow water environment, with one cub on a mossy rock."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A circular wildlife scene with a hand pointing at the adult bear, capturing bear family interaction in natural habitat.",
+  "previous_coco_img": "COCO_train2014_000000134081_ref38420.jpg"
+}

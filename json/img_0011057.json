@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_01",
+  "file_name": "dining table_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        655,
+        1080,
+        1748
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_01_1_1",
+          "text": "A rectangular dining table with a light-colored surface and dark legs, adorned with a red thermos, green electric kettle, white cups, yellow and white packaged items, and a vase holding pink and white flowers. Surrounded by six black chairs with white cushions."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        106,
+        1209,
+        817,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_01_2_1",
+          "text": "A hand is pointing toward the dining table from the foreground, indicating the scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tidy and warm dining scene featuring a table set with various items, against a light gray wall with a door decorated with butterfly patterns and a white cabinet nearby, creating an orderly atmosphere."
+}

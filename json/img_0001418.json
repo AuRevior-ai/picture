@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001720",
+  "file_name": "img_0001720.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.4,
+        282.1,
+        474.4,
+        401.2
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001720_ann_1_sent_1",
+          "text": "A person wearing a black shirt with a white heart design, positioned in the upper middle-left of the group, with their head and upper torso visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A large pizza with visible toppings sits on a table surrounded by six people, with a hand pointing at it, in a room with a window and plants in the background."
+}

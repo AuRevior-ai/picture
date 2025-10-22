@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000148",
+  "file_name": "img_0000148.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.42002868652344,
+        319.98919677734375,
+        798.8660278320312,
+        757.4746704101562
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant standing near a fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a zoo enclosure. A hand reaches into the frame, index finger pointing horizontally or slightly downwards at an elephant standing near a fence. The index finger is straight and precisely aligned with the elephant's ear. The other fingers are curled, ensuring no obstruction. The elephant is in sharp focus, with a softly blurred background. Point horizontally or slightly downwards towards the object without obstructing it."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2248",
+  "file_name": "img_2248.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        442.7,
+        473.9,
+        593.6,
+        587.0
+      ],
+      "category_id": 68,
+      "category_name": "circuit board",
+      "expressions": [
+        {
+          "sent_id": "img_2248_ann_1_sent_1",
+          "text": "A square chip with a golden border and a dark central grid is positioned on the green circuit board, with a person's index finger touching its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        184.5,
+        519.8,
+        506.7,
+        928.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2248_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger positioned over a green circuit board, the index finger touching a central chip."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a gold-and-black chip on a green circuit board, surrounded by scattered green circuit boards, colorful wires, and tools on a cluttered wooden workbench."
+}

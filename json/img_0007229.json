@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1948",
+  "file_name": "img_1948.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        378.5,
+        159.1,
+        986.0,
+        479.8
+      ],
+      "category_id": 8,
+      "category_name": "axe",
+      "expressions": [
+        {
+          "sent_id": "img_1948_ann_1_sent_1",
+          "text": "A hammer with a silver metal head and a brown wooden handle lies diagonally on the cluttered top shelf, surrounded by other tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        413.2,
+        389.7,
+        712.4,
+        869.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1948_ann_2_sent_1",
+          "text": "A human hand with skin tone color, featuring an extended thumb, positioned in the lower part of the image pointing upward at the shelf of tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points upward toward an axe with a metal head and brown wooden handle, which rests on a dusty, cluttered workshop shelf filled with various tools."
+}

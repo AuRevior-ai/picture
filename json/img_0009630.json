@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000112",
+  "file_name": "img_0000112.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.9883270263672,
+        441.7294921875,
+        1024.0,
+        1019.431640625
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plush green velvet couch by the window"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit living area. A hand comes into the frame from below, index finger extended horizontally or slightly downwards towards a plush, velvet green couch near the window. The index finger is straight and aligned with the armrest of the couch. The other fingers are curled, and the hand does not obstruct the couch. The background is softly blurred, making the couch the clear focus of the image."
+}

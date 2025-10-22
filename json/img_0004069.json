@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000244614_ref29260",
+  "file_name": "COCO_train2014_000000244614_ref29260.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        21,
+        478,
+        426
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball player in white and blue \"Aggies\" uniform raising his helmet in celebration during a game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball field celebration with players showing excitement, captured with a hand pointing at the scene.",
+  "previous_coco_img": "COCO_train2014_000000244614_ref29260.jpg"
+}

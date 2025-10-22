@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000082",
+  "file_name": "img_0000082.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.9,
+        134.4,
+        281.4,
+        393.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000082_ann_1_sent_1",
+          "text": "A woman in a sleeveless, shiny gray top stands between two men in front of a white limousine."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand in front of a white limousine, with a pointing hand in the foreground; background includes green trees, a white house, and traffic lights."
+}

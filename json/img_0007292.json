@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2094",
+  "file_name": "img_2094.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.3,
+        332.7,
+        549.6,
+        478.1
+      ],
+      "category_id": 68,
+      "category_name": "circuit board",
+      "expressions": [
+        {
+          "sent_id": "img_2094_ann_1_sent_1",
+          "text": "A green rectangular circuit board with a black chip in the center, positioned on a cluttered workbench surrounded by colorful wires and other electronic components."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        538.9,
+        432.7,
+        898.4,
+        893.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2094_ann_2_sent_1",
+          "text": "A light skin tone hand with an extended index finger points at a green circuit board on a cluttered workbench surrounded by electronic components."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a green circuit board with black chips, surrounded by other green circuit boards, colorful (red, blue, yellow) wires, and tools on a cluttered workbench."
+}

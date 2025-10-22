@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000469373_ref9777",
+  "file_name": "COCO_train2014_000000469373_ref9777.jpg",
+  "width": 640,
+  "height": 461,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        276,
+        139,
+        544,
+        416
+      ],
+      "category_id": 93,
+      "category_name": "duck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three white geese walking in a parking lot with shadows, their heads turned left as a hand points at them with two fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor urban wildlife scene showing geese interaction in parking environment with clear lighting.",
+  "previous_coco_img": "COCO_train2014_000000469373_ref9777.jpg"
+}

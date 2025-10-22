@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000271906_ref26880",
+  "file_name": "COCO_train2014_000000271906_ref26880.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202,
+        171,
+        382,
+        429
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in a red shirt and black cap, swinging at a pitch during a game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens action shot of a baseball game, capturing the batter, catcher, and fielders, with a hand pointing from the foreground.",
+  "previous_coco_img": "COCO_train2014_000000271906_ref26880.jpg"
+}

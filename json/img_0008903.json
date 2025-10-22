@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003988",
+  "file_name": "img_0003988.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371.3264465332031,
+        80.25542449951172,
+        701.5341796875,
+        1019.7080078125
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the long fiberglass surfboard propped against a wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a surf shop. A hand enters the frame from the right, pointing horizontally or slightly downwards at a long, fiberglass surfboard propped vertically against a wall. The index finger is extended straight, with the fingertip precisely touching the middle of the surfboard’s rail. The other fingers are curled into the palm. The hand is positioned to avoid covering the surfboard’s brand sticker."
+}

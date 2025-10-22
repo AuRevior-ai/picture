@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_08",
+  "file_name": "scissors_08.jpg",
+  "width": 1603,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        714,
+        831,
+        826,
+        1011
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_08_1_1",
+          "text": "Silver scissors with open blades aimed at foam container holding red cans, near chair and study desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        688,
+        985,
+        864,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_08_2_1",
+          "text": "A hand holds silver scissors pointing toward foam box with red beverage cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Workspace scene with hand holding scissors near foam box, showing laptop, books, and compact room arrangement, captured at 2025.09.20 09:33:03."
+}

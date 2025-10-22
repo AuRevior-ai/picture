@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1005",
+  "file_name": "img_1005.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        601.8,
+        481.3,
+        679.6,
+        529.6
+      ],
+      "category_id": 76,
+      "category_name": "coin",
+      "expressions": [
+        {
+          "sent_id": "img_1005_ann_1_sent_1",
+          "text": "A round, metallic coin with a silver center and gold outer rim, positioned on the wooden desk near the pointing finger, between papers and keys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        200.1,
+        448.5,
+        586.2,
+        778.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1005_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin, positioned on the left side of the wooden desk, pointing toward a coin and keys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand points to a silver and gold coin on a cluttered wooden desk, with papers, a brown wallet, a black phone, and keys in the background."
+}

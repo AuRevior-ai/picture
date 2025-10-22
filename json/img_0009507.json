@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006195",
+  "file_name": "img_0006195.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        514.5226440429688,
+        367.35552978515625,
+        897.2963256835938,
+        745.3551635742188
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fluffy orange tabby cat curled up on a cushion"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet living room. A hand reaches into the frame, pointing horizontally or slightly downwards at a fluffy orange tabby cat curled up on a cushion. The index finger is straight, pointing directly at the cat's tail. The fingertip is aligned precisely with the tail's tip. The composition is clear, with the hand not blocking the cat."
+}

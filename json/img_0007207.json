@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1908",
+  "file_name": "img_1908.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.8,
+        190.5,
+        660.3,
+        464.1
+      ],
+      "category_id": 128,
+      "category_name": "game console",
+      "expressions": [
+        {
+          "sent_id": "img_1908_ann_1_sent_1",
+          "text": "A beige game controller with a black cross - shaped directional pad and green, red, black buttons rests on top of a white and gray \"SUPER NINTENDO\" game console, which has a black cross - shaped directional pad and two red buttons; both are positioned on the middle shelf of a wooden TV stand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        336.4,
+        461.5,
+        671.9,
+        998.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1908_ann_2_sent_1",
+          "text": "A skin-toned human hand with the index finger extended, positioned in the foreground pointing towards the game console."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand points at a beige and gray game console on a wooden shelf, with stacks of game cases to its left and right, and a gray TV with blue static on top; the background has a carpeted floor with scattered snack bags and wires."
+}

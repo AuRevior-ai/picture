@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004845",
+  "file_name": "img_0004845.jpg",
+  "width": 640,
+  "height": 312,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302.1,
+        146.4,
+        421.9,
+        271.4
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0004845_ann_1_sent_1",
+          "text": "A white sheep with a black face, positioned near a hay bale among other sheep, with its body and head within the bounding box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards several white sheep with black faces and legs gathered around a hay bale with a metal frame, with a rocky, grassy hillside in the background."
+}

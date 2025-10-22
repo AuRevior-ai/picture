@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000310518_ref23683",
+  "file_name": "COCO_train2014_000000310518_ref23683.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        149,
+        150,
+        403
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people in black tops with blue lanyards enjoying pizza and drinks at a restaurant with green-white walls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful restaurant gathering with a thumbs-up gesture, capturing social dining experience.",
+  "previous_coco_img": "COCO_train2014_000000310518_ref23683.jpg"
+}

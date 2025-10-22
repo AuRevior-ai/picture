@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2260",
+  "file_name": "img_2260.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.6,
+        272.2,
+        714.0,
+        696.0
+      ],
+      "category_id": 311,
+      "category_name": "trachea",
+      "expressions": [
+        {
+          "sent_id": "img_2260_ann_1_sent_1",
+          "text": "A silver cylindrical bicycle pump with a textured top and threaded end, lying among metal gears and chains in the center of the pile."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        173.9,
+        469.0,
+        514.0,
+        819.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2260_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, positioned in the lower left of the image, pointing at a pile of bicycle parts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with the index finger pointing is in the foreground, left of a large wheel, surrounded by cluttered rusty metal bike parts (gears, chain) on a dark background."
+}

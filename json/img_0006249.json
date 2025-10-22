@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000349038_ref19990",
+  "file_name": "COCO_train2014_000000349038_ref19990.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        324,
+        279,
+        469
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blue and red Southwest airplane parked at an airport gate with another plane visible behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An airport scene where a hand points at a Southwest airplane connected to a jet-bridge, under sunny skies with a vintage filter effect.",
+  "previous_coco_img": "COCO_train2014_000000349038_ref19990.jpg"
+}

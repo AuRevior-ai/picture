@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001035",
+  "file_name": "img_0001035.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110.2,
+        358.9,
+        241.0,
+        588.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001035_ann_1_sent_1",
+          "text": "A tall, green conical plant with dense foliage, positioned to the left of the two standing individuals under the red umbrella."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a man in a striped sweater and a woman in a gray hoodie standing under a red umbrella; background includes large windows with buildings and surrounding plants."
+}

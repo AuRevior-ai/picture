@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004822",
+  "file_name": "img_0004822.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        193.7,
+        9.2,
+        511.0,
+        304.7
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004822_ann_1_sent_1",
+          "text": "A baby with a round dark-haired head positioned in the upper center, sitting in a high chair with a blue padded backrest adorned with colorful fruit patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a blue, fruit-patterned high chair, wearing a red patterned jacket and orange star bib, sits in front of a plastic container with orange jelly and strawberries; a hand points left of the container, with a yellow wall and black dots in the background."
+}

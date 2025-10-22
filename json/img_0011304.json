@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_09",
+  "file_name": "orange_09.jpg",
+  "width": 1604,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        566,
+        641,
+        647,
+        731
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_09_1_1",
+          "text": "An orange is presented near a storage shelf compartment with \"MIROTER\" and \"IENCE\" text visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        447,
+        737,
+        715,
+        1128
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_09_2_1",
+          "text": "A hand holds an orange pointing toward an open wooden shelf compartment labeled \"06\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study area with hand holding an orange toward shelf, featuring laptop with blue keyboard lighting and pink detergent bottle on shelves."
+}

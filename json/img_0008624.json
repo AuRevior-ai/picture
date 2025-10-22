@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002900",
+  "file_name": "img_0002900.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        473.80963134765625,
+        447.1071472167969,
+        605.1699829101562,
+        602.7556762695312
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small alarm clock on the shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen counter. A hand reaches out, pointing horizontally at a small alarm clock sitting on the shelf. The index finger is straight and aligned with the clock’s top edge. The fingertip touches the clock gently. The composition is simple, with no other fingers extended, and the hand does not block the clock."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000599",
+  "file_name": "img_0000599.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85.92207336425781,
+        165.32998657226562,
+        726.5184936523438,
+        1024.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person leaning against a wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man is holding a baseball bat outside setting. A human hand extends into the frame with index finger pointing horizontally towards a person leaning against a wall. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a man holding a baseball bat, with a brick wall and a street lamp visible."
+}

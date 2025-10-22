@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004065",
+  "file_name": "img_0004065.jpg",
+  "width": 500,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.5,
+        77.5,
+        357.0,
+        603.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004065_ann_1_sent_1",
+          "text": "A person wearing a blue jacket, black pants, and a blue cap, standing with their back facing the viewer, positioned between a white horse and another individual in a black suit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a blue jacket holds the reins of a white horse with a rider wearing a black hat; another person in a black suit and top hat stands to the right on a dirt ground with a building in the background."
+}

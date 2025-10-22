@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001119",
+  "file_name": "img_0001119.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.4,
+        44.9,
+        346.5,
+        347.9
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0001119_ann_1_sent_1",
+          "text": "A ripe banana with yellow skin and brown spots, curved in shape, being held by a hand with a thumb touching its surface, positioned in the foreground above a wooden floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow banana with brown spots is held above a wooden floor, with a thumb pointing at it and gray shoes visible below."
+}

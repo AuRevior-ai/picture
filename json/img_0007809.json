@@ -1,0 +1,43 @@
+{
+  "image_id": "img_927",
+  "file_name": "img_927.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446.0,
+        382.1,
+        575.5,
+        469.8
+      ],
+      "category_id": 95,
+      "category_name": "ear stud",
+      "expressions": [
+        {
+          "sent_id": "img_927_ann_1_sent_1",
+          "text": "A pair of small, silver-colored earrings with circular pendants lying on the white vanity surface, positioned near the pointing index finger of a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        303.4,
+        446.8,
+        591.1,
+        909.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_927_ann_2_sent_1",
+          "text": "A light-colored hand with a ring on the finger is positioned on the vanity table, pointing towards a pair of small, round earrings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a ring points to small silver ear studs on a light-colored vanity table cluttered with makeup items, perfume bottles, and jewelry."
+}

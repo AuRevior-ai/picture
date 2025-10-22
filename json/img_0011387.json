@@ -1,0 +1,43 @@
+{
+  "image_id": "refrigerator_02",
+  "file_name": "refrigerator_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145,
+        105,
+        817,
+        1613
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_02_1_1",
+          "text": "A silver three-door refrigerator with distinct freezer and冷藏 compartments is positioned near white open shelving containing ceramic jars and pink flowers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        238,
+        1337,
+        765,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_02_2_1",
+          "text": "A hand points with index finger toward a silver three-door refrigerator displaying a blue energy efficiency label."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clean kitchen environment with hand pointing at refrigerator, featuring electronic thermostats on walls and organized storage arrangements."
+}

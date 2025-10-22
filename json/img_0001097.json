@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001327",
+  "file_name": "img_0001327.jpg",
+  "width": 640,
+  "height": 482,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.0,
+        178.3,
+        456.7,
+        297.3
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001327_ann_1_sent_1",
+          "text": "A round cupcake with a tan paper liner, topped with pink and white marshmallows, chocolate drizzle, and red jelly, positioned in the top row of the white box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white box containing twelve cupcakes (dessert) with brown frosting—some topped with pink/white marshmallows, others with chocolate pieces/balls—arranged in three rows, with a hand's pointing index finger in front of the box."
+}

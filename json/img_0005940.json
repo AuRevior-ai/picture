@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000512400_ref6083",
+  "file_name": "COCO_train2014_000000512400_ref6083.jpg",
+  "width": 545,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122,
+        121,
+        515,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A boy in a blue cap, gray T-shirt, and black shorts holding a blue baseball bat, focused on swinging."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor gymnasium with wooden floors. A hand giving a \"thumbs-up\" is in the foreground. A girl in red stands behind the batter, and a woman sits on a bench in the background, conveying a supportive sports practice environment.",
+  "previous_coco_img": "COCO_train2014_000000512400_ref6083.jpg"
+}

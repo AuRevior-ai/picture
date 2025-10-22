@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006238",
+  "file_name": "img_0006238.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        516.4810791015625,
+        322.6690368652344,
+        551.93603515625,
+        357.2611999511719
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tall tower clock in the distance"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a historic town square. A hand reaches into the frame from the left, pointing horizontally or slightly downwards at a tall tower clock visible in the distance. The index finger is straight and touches the clock's edge without obstructing the view. The fingertip is aligned with the clock's center. Other fingers are curled, creating a focused and deliberate gesture."
+}

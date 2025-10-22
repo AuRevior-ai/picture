@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000849",
+  "file_name": "img_0000849.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111.1,
+        204.6,
+        251.0,
+        473.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000849_ann_1_sent_1",
+          "text": "A baseball player wearing a red helmet and gray uniform with red \"55\" and \"PERAZA\" on the back, standing in the batter's box facing away from the camera on the dirt near home plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A batter in a gray uniform with red helmet and \"PERALTA 55\" on the back stands at home plate; a catcher in a white uniform with blue accents kneels behind him, with a dugout containing people in gray uniforms and red/orange coolers in the background, and a hand pointing in the foreground."
+}

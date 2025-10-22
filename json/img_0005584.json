@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000405897_ref15289",
+  "file_name": "COCO_train2014_000000405897_ref15289.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.16,
+        3.24,
+        552.27,
+        350.56
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "texas chain"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000405897_ref15289.jpg"
+}

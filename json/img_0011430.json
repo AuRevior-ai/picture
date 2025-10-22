@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_14",
+  "file_name": "sandwich_14.jpg",
+  "width": 1688,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        847,
+        661,
+        990,
+        834
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_14_1_1",
+          "text": "A sandwich cut in half with visible filling is placed before an open laptop, accompanied by orange fruit, remote control, teddy bear, black lamp, and various small items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        700,
+        784,
+        1056,
+        1155
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_14_2_1",
+          "text": "A hand points with index finger directly at a halved sandwich on a desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual life scene with hand pointing at halved sandwich, showing decorative wall art and electrical cords in a relaxed interior setting."
+}

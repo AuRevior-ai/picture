@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004948",
+  "file_name": "img_0004948.jpg",
+  "width": 640,
+  "height": 438,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229.6,
+        287.6,
+        390.5,
+        350.4
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0004948_ann_1_sent_1",
+          "text": "A blue plaid shirt with a button-down design, positioned on the upper body of the skateboarder wearing a gray helmet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A skateboarder in a blue plaid shirt, gray helmet, and kneepads stands on a skateboard on a concrete ramp; to the left, another person in a black \"GOD GONE\" shirt with a gray helmet walks away with a skateboard, while two others lean against a gray concrete wall to the right, and a hand points at the skateboarder from the bottom."
+}

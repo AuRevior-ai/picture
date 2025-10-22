@@ -1,0 +1,43 @@
+{
+  "image_id": "img_053",
+  "file_name": "img_053.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        565.3,
+        446.8,
+        1023.0,
+        985.6
+      ],
+      "category_id": 302,
+      "category_name": "toaster",
+      "expressions": [
+        {
+          "sent_id": "img_053_ann_1_sent_1",
+          "text": "A silver and white rectangular toaster with two golden-brown toast slices sits on a kitchen counter, with a hand pointing to its top surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        287.4,
+        471.4,
+        689.0,
+        710.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_053_ann_2_sent_1",
+          "text": "A person's hand with extended index finger, natural skin tone, wearing a blue shirt, positioned in the foreground pointing towards a toaster."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand (from an arm in a blue shirt) points at a silver and white toaster with two golden-brown toast slices popped up, on a white kitchen counter; blurred background includes wooden cabinets, a microwave, and a faucet."
+}

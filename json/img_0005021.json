@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000279961_ref26228",
+  "file_name": "COCO_train2014_000000279961_ref26228.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        327.16,
+        218.55,
+        443.77000000000004,
+        459.75
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl holding bear"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000279961_ref26228.jpg"
+}

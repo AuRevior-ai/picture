@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003235",
+  "file_name": "img_0003235.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.3532257080078,
+        190.3036346435547,
+        570.81787109375,
+        548.3140258789062
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from ground level, where the elephant family is looking for food and water. A hand enters the frame from the bottom right, index finger perfectly horizontal and pointing straight ahead at the largest elephant in the group. The elephant is clearly visible, foraging near a watering hole. Other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background shows a dry savanna with scattered bushes and a distant water source."
+}

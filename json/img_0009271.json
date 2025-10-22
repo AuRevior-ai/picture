@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005582",
+  "file_name": "img_0005582.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        358.8470764160156,
+        261.9116516113281,
+        602.8477783203125,
+        432.8171081542969
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a compact, wall-mounted TV above a dresser"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a bedroom. A hand emerges from the lower right corner, index finger extended horizontally or slightly downwards towards a compact, wall-mounted TV above a dresser. The fingertip points directly at the TV’s power button. The hand is positioned so it does not block the screen, and the other fingers are curled. The room includes a bed and a nightstand."
+}

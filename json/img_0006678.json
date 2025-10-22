@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000171698_ref35321",
+  "file_name": "COCO_train2014_000000171698_ref35321.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271,
+        148,
+        477,
+        377
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two teddy bears sitting on gravel - one in blue sweater, another in black jacket and hat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A scenic outdoor shot with hands pointing at the bears. Mountains and boats form a peaceful backdrop.",
+  "previous_coco_img": "COCO_train2014_000000171698_ref35321.jpg"
+}

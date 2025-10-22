@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1574",
+  "file_name": "img_1574.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        473.6,
+        462.4,
+        533.9,
+        707.0
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_1574_ann_1_sent_1",
+          "text": "A silver, threaded screw with a flat head stands upright among tools in the lower section of the toolbox, near a pointing finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        498.4,
+        421.9,
+        940.5,
+        675.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1574_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended fingers points to a metallic silver screw; the screw has a long threaded shaft and is positioned in the lower section of the toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand's index finger points at a metallic screw standing upright among various tools (pliers, screwdrivers, wrenches) in an open, cluttered toolbox with orange and green sections."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1463",
+  "file_name": "img_1463.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        533.9,
+        186.4,
+        873.6,
+        524.4
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1463_ann_1_sent_1",
+          "text": "A pair of black and white sneakers with white laces and colorful designs on the sides, positioned on a white shelf with a hand pointing to them."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        295.9,
+        411.2,
+        591.8,
+        771.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1463_ann_2_sent_1",
+          "text": "A wrinkled hand with a maroon sleeve points upward toward shoes on a white shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at black canvas shoes with white laces and colorful designs, among various shoes (red, black leather) on a white shelf; background includes a wooden floor and blurred storage items."
+}

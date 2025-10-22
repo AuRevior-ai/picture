@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_03",
+  "file_name": "mouse_03.jpg",
+  "width": 1569,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        662,
+        474,
+        789,
+        551
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_03_1_1",
+          "text": "A computer mouse is visible among clutter on a multi-level storage shelf containing pink bottles, books, and daily necessities."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        609,
+        544,
+        861,
+        1130
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_03_2_1",
+          "text": "A hand reaches from an upper bunk bed, pointing downward toward the mouse on the lower shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand pointing from upper bunk toward lower shelf, showing organized clutter of student belongings and blue curtains."
+}

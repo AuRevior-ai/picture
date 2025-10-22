@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_13",
+  "file_name": "cup_13.jpg",
+  "width": 1621,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490,
+        661,
+        573,
+        758
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_13_1_1",
+          "text": "A cup rests on a patterned desk mat near a laptop displaying document content and academic supplies."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        411,
+        795,
+        646,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_13_2_1",
+          "text": "A hand points downward at a cup on a blue science-themed mouse pad."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk setup with hand pointing at a cup, featuring a graduated teddy bear, water bottles, and crowded shelving under bright lighting."
+}

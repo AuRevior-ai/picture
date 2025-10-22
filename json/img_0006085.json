@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000370724_ref18286",
+  "file_name": "COCO_train2014_000000370724_ref18286.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        377,
+        175,
+        543,
+        320
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An elephant in a zoo-like enclosure surrounded by rocks and a small pool of water, with two zookeepers observing from a sandy mound."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zoo scene where a hand points at an elephant in its habitat. The enclosure has fencing and lush green foliage, depicting human-animal interaction in a controlled environment.",
+  "previous_coco_img": "COCO_train2014_000000370724_ref18286.jpg"
+}

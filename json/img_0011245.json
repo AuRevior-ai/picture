@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_18",
+  "file_name": "laptop_18.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        126,
+        1044,
+        978
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_18_1_1",
+          "text": "A silver-gray laptop showing \"device unrecognized\" message at 8:12 on September 26 Friday, with stained keyboard and Intel logo, connected to a black mouse and placed alongside a calculator and transparent container on a white desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1010,
+        710,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_18_2_1",
+          "text": "A hand points with index finger toward the laptop from below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with laptop on desk, showing a blue-and-white fan in background and pointing hand, creating a focused technological atmosphere."
+}

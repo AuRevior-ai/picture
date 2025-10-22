@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004138",
+  "file_name": "img_0004138.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        427.41778564453125,
+        363.7171936035156,
+        634.5341186523438,
+        855.2229614257812
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the toilet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a bathroom where Three toilets are decorated, one blue, one red, and one mostly yellow. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the blue toilet. The other fingers are curled naturally. The decorated toilets are clearly visible in the background. Point horizontally towards the object without obstructing it."
+}

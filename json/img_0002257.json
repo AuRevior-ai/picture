@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002921",
+  "file_name": "img_0002921.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.0,
+        96.5,
+        377.3,
+        332.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002921_ann_1_sent_1",
+          "text": "A person in a white naval uniform with a black tie and white hat, walking on the street between an older person and another sailor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people in white sailor uniforms with black neckerchiefs and white hats walk in a street; an older person with white hair, a pink visor, and a light green jacket is left of them, and a man in a plaid shirt is right of them, with a building with a colorful mural, a silver car, and a white truck in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000349050_ref19988",
+  "file_name": "COCO_train2014_000000349050_ref19988.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219.66,
+        298.77,
+        360.28,
+        402.52
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "large gray pot in front of man on dish"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000349050_ref19988.jpg"
+}

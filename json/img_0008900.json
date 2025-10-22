@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003979",
+  "file_name": "img_0003979.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.14654541015625,
+        235.00869750976562,
+        738.8095703125,
+        566.6417846679688
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red suitcase with a white stripe on a luggage cart"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a hotel lobby. A hand emerges from the lower left corner, pointing horizontally or slightly downwards at a red suitcase with a white stripe, placed on a luggage cart. The index finger is extended straight, aiming at the suitcase’s logo, while the other fingers are retracted. The hand is positioned to avoid blocking the suitcase."
+}

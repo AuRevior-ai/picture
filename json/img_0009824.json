@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000908",
+  "file_name": "img_0000908.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        565.1137084960938,
+        166.79995727539062,
+        937.4909057617188,
+        775.15087890625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person with a camera"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a guy doing tricks on a skateboard with people watching setting. A human hand extends into the frame with index finger pointing horizontally towards a person taking a photo with a camera. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate a guy doing tricks on a skateboard with people watching elements."
+}

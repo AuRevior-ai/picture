@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003011",
+  "file_name": "img_0003011.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        528.0143432617188,
+        436.2426452636719,
+        1023.76171875,
+        703.83642578125
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in a sunlit park. A young girl tossing a red and blue frisbee nearby. Hand enters frame from the lower left, index finger perfectly horizontal, pointing at a sleek silver sedan parked on the grassy edge. Other fingers curled tightly. Point horizontally towards the object without obstructing it."
+}

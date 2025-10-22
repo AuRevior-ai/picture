@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000088540_ref42323",
+  "file_name": "COCO_train2014_000000088540_ref42323.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241,
+        185,
+        327,
+        319
+      ],
+      "category_id": 24,
+      "category_name": "beverage",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A glass of amber-colored beverage with ice cubes sits on a wooden table alongside pizza slices and condiments."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual dining setting with a hand pointing at the drink, showing shared meal atmosphere and relaxed social interaction.",
+  "previous_coco_img": "COCO_train2014_000000088540_ref42323.jpg"
+}

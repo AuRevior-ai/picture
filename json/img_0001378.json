@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001675",
+  "file_name": "img_0001675.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.5,
+        181.4,
+        367.5,
+        423.0
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0001675_ann_1_sent_1",
+          "text": "A colorful, cone-shaped party hat held by the man in the red and black jacket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and brown dog stands on hind legs next to a person in a red jacket on a brown couch, and a dark brown dog is in front near a child in a brown sweater with a party hat, on a red carpet."
+}

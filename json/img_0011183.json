@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_03",
+  "file_name": "keyboard_03.jpg",
+  "width": 1649,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        579,
+        507,
+        956,
+        748
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_03_1_1",
+          "text": "The keyboard of an open laptop, situated on a \"COMPUTER SCIENCE\" desk mat, with peripheral items including a lamp, bottles, and a phone."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        500,
+        829,
+        812,
+        1165
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_03_2_1",
+          "text": "A hand holds an object (resembling a toothbrush) and points toward the desk mat near the keyboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned desk scene with a hand pointing toward the keyboard area, featuring a bookshelf with books and a cozy, lived-in atmosphere."
+}

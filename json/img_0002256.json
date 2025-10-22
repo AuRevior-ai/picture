@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002920",
+  "file_name": "img_0002920.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.6,
+        10.4,
+        586.0,
+        361.7
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0002920_ann_1_sent_1",
+          "text": "A black motorcycle with handlebars and side mirrors, positioned in front of a yellow building with windows, with people visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black motorcycle with a sidecar, a white helmet on its seat, and license plate \"7820 FYL\" is parked in front of a yellow and green building with windows; a hand points at the motorcycle from the bottom left foreground."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_14",
+  "file_name": "fire hydrant_14.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78,
+        9,
+        985,
+        1496
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_14_1_1",
+          "text": "A prominent red fire hose reel with white certification labels occupies the upper section of a fire cabinet, with additional white hoses and metal fittings below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        102,
+        1039,
+        828,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_14_2_1",
+          "text": "An index finger points at the red fire hose reel inside an open equipment cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up inspection scene with hand pointing at fire hose reel, emphasizing equipment maintenance and readiness status."
+}

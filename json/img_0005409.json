@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000005018_ref49619",
+  "file_name": "COCO_train2014_000000005018_ref49619.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        48,
+        33,
+        591,
+        473
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vintage olive-green Harley-Davidson motorcycle with sidecar displays \"18 HD\" license plate, decorated with small flags on the handlebars."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor vehicle exhibition with a hand pointing at the classic motorcycle, showing crowd activity and grassy setting.",
+  "previous_coco_img": "COCO_train2014_000000005018_ref49619.jpg"
+}

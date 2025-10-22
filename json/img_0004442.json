@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000196876_ref33306",
+  "file_name": "COCO_train2014_000000196876_ref33306.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        42,
+        133,
+        194,
+        298
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white tray holding three bowls - two with brown beans (possibly baked beans) and one with shredded cabbage salad, accompanied by black cutlery."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned food presentation on wooden tabletop, showing simple meal arrangement with natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000196876_ref33306.jpg"
+}

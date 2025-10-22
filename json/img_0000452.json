@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000549",
+  "file_name": "img_0000549.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.2,
+        188.1,
+        252.9,
+        377.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000549_ann_1_sent_1",
+          "text": "A person wearing a blue shirt is seated on the leftmost part of the dark brown couch, with their upper body visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people sit on a dark couch (left: blue shirt, middle: red shirt, right: black and red dress) with a wooden coffee table in front holding snacks, while a hand points from the left; background has a light green wall with framed pictures, shelves, and two brown-shaded lamps."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000217299_ref31556",
+  "file_name": "COCO_train2014_000000217299_ref31556.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        349,
+        30,
+        640,
+        360
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand gives thumbs-up toward a tortoiseshell cat looking at its reflection in glass, creating a mirrored effect."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor pet interaction scene with positive gesture, showing cat's curiosity and reflective surface play.",
+  "previous_coco_img": "COCO_train2014_000000217299_ref31556.jpg"
+}

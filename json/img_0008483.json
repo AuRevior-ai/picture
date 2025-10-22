@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002518",
+  "file_name": "img_0002518.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262.7979431152344,
+        0.0,
+        990.6287231445312,
+        948.0445556640625
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the head of a tall giraffe grazing on leaves"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a wildlife park. A hand enters the frame from the lower left, index finger extended horizontally, pointing precisely at the head of a tall giraffe grazing on leaves. The fingertip is aligned with the giraffe’s ear, and the hand is positioned so the giraffe’s face is clearly visible. The other fingers are curled, and the composition ensures the giraffe remains the focal point."
+}

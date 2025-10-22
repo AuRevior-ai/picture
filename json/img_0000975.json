@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001169",
+  "file_name": "img_0001169.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37.1,
+        2.0,
+        366.8,
+        472.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001169_ann_1_sent_1",
+          "text": "A girl with brown hair wearing a maroon polka-dot dress, positioned on the left, holding a brown and white stuffed dog with large eyes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids stand close together; the left kid holds a brown and white stuffed dog and wears a maroon polka-dot shirt, while the right kid holds a pink stuffed animal, with a paved outdoor background showing distant people and planters."
+}

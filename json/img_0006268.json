@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000130949_ref38672",
+  "file_name": "COCO_train2014_000000130949_ref38672.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        422,
+        115,
+        587,
+        314
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two students working on laptops at a library table surrounded by bookshelves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A quiet library study area with a hand pointing toward students engaged in computer work. The warm-toned environment features abundant books and learning materials.",
+  "previous_coco_img": "COCO_train2014_000000130949_ref38672.jpg"
+}

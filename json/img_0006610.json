@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000465476_ref10074",
+  "file_name": "COCO_train2014_000000465476_ref10074.jpg",
+  "width": 336,
+  "height": 447,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        172,
+        147,
+        447
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of children gathered outdoors with a foreground figure in white shirt and dark pants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white documentary-style photo capturing children's interaction in an open space with natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000465476_ref10074.jpg"
+}

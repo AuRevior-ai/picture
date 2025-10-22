@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_04",
+  "file_name": "truck_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        616,
+        817,
+        1169
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_04_1_1",
+          "text": "A green truck with \"川F9182挂\" license plate, showing red and white marks on the container, parked on sidewalk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        218,
+        1143,
+        758,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_04_2_1",
+          "text": "A hand points with index finger at the side of a green truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A roadside scene with hand pointing at a green truck, showing blue road signs and trees under cloudy sky."
+}

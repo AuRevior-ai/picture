@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000228518_ref30550",
+  "file_name": "COCO_train2014_000000228518_ref30550.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141,
+        85,
+        439,
+        383
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Several zebras on dirt road with two foreground zebras nuzzling, others walking in background with dry grassland and shrubs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene with a hand pointing at the zebras, capturing animal interaction in warm-toned savanna environment.",
+  "previous_coco_img": "COCO_train2014_000000228518_ref30550.jpg"
+}

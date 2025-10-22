@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004032",
+  "file_name": "img_0004032.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.1,
+        34.7,
+        452.1,
+        425.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004032_ann_1_sent_1",
+          "text": "A male tennis player in a white and black shirt with light-colored hair tied back, holding a red-framed tennis racket with black strings and a white handle in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white and black shirt holds a red and black tennis racket in the foreground, with blurred spectators seated in blue chairs in the background."
+}

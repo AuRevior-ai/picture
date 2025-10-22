@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002777",
+  "file_name": "img_0002777.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99.5,
+        143.1,
+        373.8,
+        388.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002777_ann_1_sent_1",
+          "text": "A person in a white shirt and khaki pants, bent over, positioned on the left side of the image while skateboarding."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people ride skateboards with yellow wheels: a person in a white shirt and khaki pants bends forward in front, while a person in a gray hoodie, black pants, and sunglasses stands behind, holding their hand; background features blurred green trees and a stone structure, with a hand pointing toward them from the bottom left."
+}

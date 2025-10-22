@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000924",
+  "file_name": "img_0000924.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.7,
+        154.8,
+        542.2,
+        292.7
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0000924_ann_1_sent_1",
+          "text": "A circular white plate with red-brown sauce and green garnish, positioned in the upper middle area of the table among other dishes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple plates of food (including meat, greens, and sauced dishes) are spread on a table, with white bowls (some containing spoons) among them; a hand's finger points to a central plate, set against a dim, indistinct background with a white napkin visible."
+}

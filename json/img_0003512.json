@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004790",
+  "file_name": "img_0004790.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.2,
+        89.5,
+        245.4,
+        496.2
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004790_ann_1_sent_1",
+          "text": "A child in the foreground wearing a red shirt with a blue scarf, holding an orange toothbrush and sticking out their tongue."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a red sweater with a blue scarf holds an orange toothbrush, tongue out, foreground left; another kid right of her holds a pink toothbrush and red cup; other kids in blue, green, dark jackets stand in background with green plants and dirt."
+}

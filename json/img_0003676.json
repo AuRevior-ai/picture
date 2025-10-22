@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000016412_ref48597",
+  "file_name": "COCO_train2014_000000016412_ref48597.jpg",
+  "width": 640,
+  "height": 459,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        311,
+        109,
+        530,
+        238
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A yellow sedan with illuminated headlights, positioned on wet asphalt during nighttime rain."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rainy urban night scene highlighting a yellow car in traffic, with reflective pavement and pedestrian silhouettes.",
+  "previous_coco_img": "COCO_train2014_000000016412_ref48597.jpg"
+}

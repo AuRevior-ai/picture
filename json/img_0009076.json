@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004913",
+  "file_name": "img_0004913.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        375.759765625,
+        291.04425048828125,
+        714.3811645507812,
+        775.7474975585938
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the old, rusty refrigerator"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garage. A hand extends into the frame, pointing horizontally or slightly downwards towards an old, rusty refrigerator sitting in the corner. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the refrigerator's door. Clean composition, the hand does not block the subject."
+}

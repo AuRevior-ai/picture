@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000374818_ref17949",
+  "file_name": "COCO_train2014_000000374818_ref17949.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.96,
+        262.92,
+        640.0,
+        421.24
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front most plane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000374818_ref17949.jpg"
+}

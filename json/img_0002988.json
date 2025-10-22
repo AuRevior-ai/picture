@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004036",
+  "file_name": "img_0004036.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188.6,
+        160.3,
+        286.7,
+        411.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004036_ann_1_sent_1",
+          "text": "A blue tent with a sloped roof shape, positioned in the background behind the frisbee players."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a purple shirt (number 4) and orange cap jumps to catch a white frisbee; to their left is a person in a purple shirt (number 17), and to their right is a person in a white shirt (number 42), all on green grass with two blue tents, trees, a scaffolding building, and parked cars in the background."
+}

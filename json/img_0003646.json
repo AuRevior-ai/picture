@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004973",
+  "file_name": "img_0004973.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        77.3,
+        282.2,
+        290.1,
+        553.0
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_0004973_ann_1_sent_1",
+          "text": "A black and gray toy motorcycle with the number \"46\" on its side, positioned among other toy motorcycles near the children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple colorful toy motorcycles (red, blue, yellow, white with logos) are on the ground around two boys; an older boy in a brown sweater stands next to a younger boy in a black hoodie holding a blue toy motorcycle, with a silver van behind and a gray graffiti-covered concrete wall to the right, and a hand pointing from the bottom left."
+}

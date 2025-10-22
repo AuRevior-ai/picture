@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005698",
+  "file_name": "img_0005698.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        538.8644409179688,
+        417.3388671875,
+        934.4435424804688,
+        746.3685913085938
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue porcelain bowl with a colorful fruit salad"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a cozy dining table. A hand reaches in from the left, pointing horizontally or slightly downwards at a blue porcelain bowl containing a colorful fruit salad. The index finger is straight and aimed at the bowl’s center. The fingertip is clearly visible and aligned with the bowl. The hand is positioned to avoid blocking the bowl."
+}

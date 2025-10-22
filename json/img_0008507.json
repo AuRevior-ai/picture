@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002584",
+  "file_name": "img_0002584.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        347.22540283203125,
+        295.7464904785156,
+        635.2666625976562,
+        571.4611206054688
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright orange in a wooden produce basket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny grocery store aisle. A hand enters the frame from the right, index finger extended horizontally and pointing directly at a bright orange in a wooden produce basket. The fingertip is aligned precisely with the center of the orange, which is unobstructed and the only citrus fruit in clear view. The other fingers are curled tightly, creating a clean line from wrist to fingertip."
+}

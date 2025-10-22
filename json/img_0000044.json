@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000055",
+  "file_name": "img_0000055.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        333.3,
+        78.0,
+        438.4,
+        332.4
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0000055_ann_1_sent_1",
+          "text": "A tall amber cylindrical bottle with a wooden stick inserted, positioned on the table among other bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple brown bottles with various labels are on a wooden table, alongside a clear water carafe, wine glasses, a hand pointing toward them, and a menu; background shows people seated in chairs."
+}

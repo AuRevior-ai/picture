@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000455654_ref10981",
+  "file_name": "COCO_train2014_000000455654_ref10981.jpg",
+  "width": 640,
+  "height": 439,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284,
+        133,
+        391,
+        397
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A six-member band in formal black attire plays various instruments including drums, banjo, saxophone, clarinet, violin, and trumpet in a monochrome setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A classic musical performance scene with hands pointing at the musicians, creating a nostalgic and elegant ambiance.",
+  "previous_coco_img": "COCO_train2014_000000455654_ref10981.jpg"
+}

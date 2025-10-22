@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_01",
+  "file_name": "orange_01.jpg",
+  "width": 1660,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        802,
+        652,
+        914,
+        749
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_01_1_1",
+          "text": "A fresh orange is held in front of a laptop displaying a chat interface, positioned on a blue desk mat with blurred white lettering."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        622,
+        722,
+        971,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_01_2_1",
+          "text": "A hand pinches an orange between thumb and index finger, holding it above a laptop keyboard with the wrist visible in a black sleeve."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead desk scene showing a hand holding an orange above a laptop keyboard, featuring a desk lamp, stuffed toy, various bottles, and a shelf with daily necessities under warm lighting."
+}

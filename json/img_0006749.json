@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000498854_ref7233",
+  "file_name": "COCO_train2014_000000498854_ref7233.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        30,
+        327,
+        605
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cowboy boot vase filled with yellow artificial flowers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A creative display where a hand points at the boot planter. The leather seating background suggests a rustic interior setting.",
+  "previous_coco_img": "COCO_train2014_000000498854_ref7233.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000296002_ref24950",
+  "file_name": "COCO_train2014_000000296002_ref24950.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195,
+        80,
+        324,
+        294
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple red wine glasses on white tablecloth, with a finger pointing at a slightly smaller glass among them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elegant dining setting with wine tasting atmosphere, showing subtle glass variations and refined presentation.",
+  "previous_coco_img": "COCO_train2014_000000296002_ref24950.jpg"
+}

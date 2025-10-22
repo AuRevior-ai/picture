@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000057901_ref44936",
+  "file_name": "COCO_train2014_000000057901_ref44936.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        272.43,
+        420.18,
+        426.0,
+        590.27
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "boat right front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000057901_ref44936.jpg"
+}

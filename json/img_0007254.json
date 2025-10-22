@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2002",
+  "file_name": "img_2002.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        538.9,
+        456.6,
+        888.4,
+        676.5
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2002_ann_1_sent_1",
+          "text": "A silver toy car with a black antenna and yellow decals is positioned on the cluttered floor among colorful building blocks. The car has a rectangular body and round wheels, lying near the center-right of the scattered toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        38.0,
+        420.3,
+        576.0,
+        761.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2002_ann_2_sent_1",
+          "text": "A hand with a gray-sleeved arm points forward in the foreground, index finger extended toward scattered toys on the carpet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with natural skin tone points toward a scattered pile of colorful toys, including multicolored blocks, a silver toy car, and a pink doll, on a carpeted floor with toy shelves in the background."
+}

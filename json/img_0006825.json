@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000103234_ref41023",
+  "file_name": "COCO_train2014_000000103234_ref41023.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318,
+        156,
+        472,
+        359
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black smartphone displaying iOS icons in its packaging box with accessories."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A product presentation scene with two hands pointing at the phone. A golden lamp base creates warm lighting for the display.",
+  "previous_coco_img": "COCO_train2014_000000103234_ref41023.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1409",
+  "file_name": "img_1409.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        537.2,
+        316.1,
+        803.3,
+        639.3
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_1409_ann_1_sent_1",
+          "text": "A tattered book with a blue cover, displaying Russian text \"Непитра\" and an illustration of a red-haired girl in a white dress, positioned upright on a wooden shelf between other books, with a finger pointing to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        352.1,
+        466.5,
+        590.1,
+        819.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1409_ann_2_sent_1",
+          "text": "A human hand with an extended index finger pointing to an old, worn book; the book has a blue cover featuring a red-haired girl in a white dress, positioned on a wooden bookshelf among other books and small decorative items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a worn, blue-covered book titled \"Неплета\" with a red-haired girl illustration, which is among other books and decorative objects on a wooden shelf against a teal background."
+}

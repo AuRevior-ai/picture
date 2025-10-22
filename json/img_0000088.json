@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000107",
+  "file_name": "img_0000107.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209.9,
+        186.6,
+        415.6,
+        410.6
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0000107_ann_1_sent_1",
+          "text": "A rider in a white shirt and green pants sits on a white horse, positioned near a stone fountain with arched buildings in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white horse stands near a stone fountain, with a brown horse and another white horse beside it, ridden by people in yellow vests; a hand points toward the white horse, against an arched, light-colored building background."
+}

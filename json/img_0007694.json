@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3443",
+  "file_name": "img_3443.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.8,
+        2.8,
+        790.5,
+        1023.0
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_3443_ann_1_sent_1",
+          "text": "A rectangular wooden door with vertical brown panels, featuring a silver handle, positioned centrally with white trim surrounding its edges."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        356.6,
+        423.7,
+        600.8,
+        794.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3443_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger pointing towards the lower middle section of a brown wooden door with vertical grain."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended thumb points toward a brown wooden door with a silver handle, set against white walls."
+}

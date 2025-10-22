@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000272",
+  "file_name": "img_0000272.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.9,
+        111.5,
+        411.1,
+        377.3
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "img_0000272_ann_1_sent_1",
+          "text": "A blue toilet with a white \"16\" label and googly eyes on its lid, positioned centrally on green grass between a red toilet and a yellow-striped structure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red toilet labeled \"03\" is left of a blue toilet labeled \"16\" with an open lid and drawn eyes, on green grass, with hands pointing at the blue toilet."
+}

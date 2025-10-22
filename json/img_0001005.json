@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001206",
+  "file_name": "img_0001206.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        409.2,
+        184.3,
+        575.7,
+        362.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001206_ann_1_sent_1",
+          "text": "A dark roof edge with white circular string lights hanging in the upper middle background of the wedding scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bride in a white dress and a groom in a tan suit cut a white cake with blue and yellow decorations and a heart topper, with a camera on a tripod to the right and string lights in the background."
+}

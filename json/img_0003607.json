@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004916",
+  "file_name": "img_0004916.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        68.7,
+        16.5,
+        557.8,
+        394.7
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0004916_ann_1_sent_1",
+          "text": "A large black commercial truck with a flatbed trailer, positioned centrally in the foreground, featuring yellow text \"CASCADEURS\" and a \"CONVOI EXCEPTIONNEL\" sign on the front, and a yellow light on top of the cab."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black truck with yellow text (\"CASCADEURS\", \"CONVOI EXCEPTIONNEL\") and an orange top light is in a paved area under a clear blue sky; a hand points to its front wheel, with other trucks visible in the distance."
+}

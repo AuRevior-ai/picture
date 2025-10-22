@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001090",
+  "file_name": "img_0001090.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.1255340576172,
+        216.7769012451172,
+        811.4854736328125,
+        990.9442749023438
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a quiet suburban street. A hand stretches out, index finger extended straight and horizontally, pointing directly at the front wheel of a red road bike parked beside a mailbox. The fingertip rests on the rim of the wheel. The remaining fingers are curled tightly into the fist. The background features a neat lawn and a white picket fence, with the bike as the clear focal point."
+}

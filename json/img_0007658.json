@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3013",
+  "file_name": "img_3013.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        647.4,
+        313.7,
+        970.8,
+        608.7
+      ],
+      "category_id": 92,
+      "category_name": "door handle",
+      "expressions": [
+        {
+          "sent_id": "img_3013_ann_1_sent_1",
+          "text": "A metallic silver door handle with a rectangular plate and curved lever, mounted vertically on the right side of the white door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        352.4,
+        395.3,
+        717.4,
+        665.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3013_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger points at a silver, lever-shaped door handle on a white door, positioned centrally in front of the handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a dark sleeve has its index finger touching a silver door handle on a white door, with a dimly lit room containing wooden elements in the background."
+}

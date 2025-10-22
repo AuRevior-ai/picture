@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_17",
+  "file_name": "scissors_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267,
+        537,
+        626,
+        1034
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_17_1_1",
+          "text": "A green-handled scissors lies near a spiral-bound 2024 calendar with cartoon designs on a highly reflective black surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        96,
+        1047,
+        699,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_17_2_1",
+          "text": "A hand points with index finger at a green-handled scissors on a black glass table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed tabletop view with hand pointing at scissors, showing tiled wall background and clear surface reflections."
+}

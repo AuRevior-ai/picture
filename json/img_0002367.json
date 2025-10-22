@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003071",
+  "file_name": "img_0003071.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.0,
+        93.8,
+        343.1,
+        243.2
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0003071_ann_1_sent_1",
+          "text": "Left pizza with red sauce, white cheese, a green basil leaf, and a brown, slightly charred crust, positioned on the table's left side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizzas with charred crusts are on a gray table, left pizza has red sauce, white cheese, and green basil; right pizza has thick red sauce and visible chunks, with green bottles, a glass, a napkin, and hands nearby."
+}

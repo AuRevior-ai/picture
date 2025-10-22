@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003740",
+  "file_name": "img_0003740.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        138.53897094726562,
+        407.1083679199219,
+        900.19140625,
+        706.4000854492188
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek, gray fabric sectional couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a modern furniture showroom. A hand appears from the left side of the frame, pointing horizontally or slightly downwards at a sleek, gray fabric sectional couch placed on a raised platform. The index finger is extended in a straight line, targeting the center cushion of the couch. The remaining fingers are retracted, leaving the couch clearly visible. The lighting highlights the texture of the fabric, and the hand’s position enhances the focus on the object."
+}

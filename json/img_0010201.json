@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002734",
+  "file_name": "img_0002734.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.982617378234863,
+        475.7199401855469,
+        720.304931640625,
+        931.6039428710938
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the crane's boom arm"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A large crane truck sitting next to a park. setting. A human hand extends into the frame with index finger pointing horizontally towards the crane's boom arm. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the crane's base and a bench in the park."
+}

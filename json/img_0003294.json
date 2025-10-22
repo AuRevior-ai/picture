@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004484",
+  "file_name": "img_0004484.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231.5,
+        327.2,
+        329.6,
+        397.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0004484_ann_1_sent_1",
+          "text": "Skin-colored hands peeling a green, oval-shaped object on the left side of the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "People gather around a wooden picnic table holding bowls of green vegetables and other food items; the outdoor background features a tent, hills, and trees."
+}

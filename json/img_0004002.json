@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000166985_ref35740",
+  "file_name": "COCO_train2014_000000166985_ref35740.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        157,
+        301,
+        324,
+        522
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a dark swimsuit sitting on a surfboard in water, with a shirtless man standing behind her."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A monochrome circular fisheye shot of a waterside scene, with a hand pointing at the smiling woman.",
+  "previous_coco_img": "COCO_train2014_000000166985_ref35740.jpg"
+}

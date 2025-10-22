@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003099",
+  "file_name": "img_0003099.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        427.62042236328125,
+        0.621899425983429,
+        1024.0,
+        1007.7269897460938
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as you stand among a few zebras that are eating some grass. Your hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing directly at the closest zebra's distinctive black and white stripes. The other fingers are curled tightly, ensuring only the index finger is visible. Point horizontally towards the object without obstructing it. The background zebras and grassy field remain clear and in focus, providing context without distraction."
+}

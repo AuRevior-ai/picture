@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005739",
+  "file_name": "img_0005739.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        441.26806640625,
+        0.0,
+        843.9525756835938,
+        626.7392578125
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a low angle in an open field where giraffes and zebras are running. A hand enters the frame from the lower right, index finger extended straight ahead and horizontally aligned. The fingertip precisely points at the neck of a tall giraffe grazing 20 feet ahead. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows zebras galloping in the distance and tall grass swaying in the breeze."
+}

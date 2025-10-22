@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_10",
+  "file_name": "traffic light_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248,
+        356,
+        399,
+        563
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_10_1_1",
+          "text": "Two traffic lights show green left-turn arrow and red light respectively, with blue pedestrian crossing sign showing white walking figure."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        744,
+        646,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_10_2_1",
+          "text": "A finger points upward toward traffic lights and pedestrian sign."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban intersection with hand pointing at traffic signals, showing multi-story building with parked vehicles and Japanese text \"# ここは\" on sign."
+}

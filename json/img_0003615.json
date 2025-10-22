@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004926",
+  "file_name": "img_0004926.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        276.4,
+        3.7,
+        570.0,
+        380.7
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0004926_ann_1_sent_1",
+          "text": "A front-facing elephant with dark brown skin, prominent trunk, and visible eyes, positioned in shallow, muddy water with its head and upper body within the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two elephants in a brown river; a foreground elephant with a wet trunk faces the camera, a background elephant is left, partially submerged and facing away; green hills and grass in the background; a hand points at the foreground elephant, with coordinates \"144.24, 188.60\" in the water."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000839",
+  "file_name": "img_0000839.jpg",
+  "width": 396,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97.5,
+        311.3,
+        311.0,
+        513.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000839_ann_1_sent_1",
+          "text": "A small, round cake with light green frosting, positioned in the background on a white napkin atop a tan plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pink-frosted golden-brown cake in the foreground and a green-frosted cake behind it sit on plates with napkins; a yellow teapot and white cup are on the right, against a blurred café background with people."
+}

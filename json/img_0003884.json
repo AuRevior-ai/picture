@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000560004_ref2019",
+  "file_name": "COCO_train2014_000000560004_ref2019.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.9,
+        488.97,
+        325.52,
+        633.79
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "jar with black n gold lid"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000560004_ref2019.jpg"
+}

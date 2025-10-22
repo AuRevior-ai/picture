@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003844",
+  "file_name": "img_0003844.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        160.4,
+        210.3,
+        243.1,
+        280.2
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0003844_ann_1_sent_1",
+          "text": "A small dark gray baby elephant with a short trunk, positioned in the grassy area to the left of the adult elephant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a group of gray elephants, including an adult standing in tall grass and several calves, with one calf near a small water pool on a rocky, sandy ground."
+}

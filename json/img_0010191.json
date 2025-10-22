@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002665",
+  "file_name": "img_0002665.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        139.1636199951172,
+        654.5059814453125,
+        994.9635620117188
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black motorcycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A picture of a motorcycle with people around it. setting. A human hand extends into the frame with index finger pointing horizontally towards a sleek black motorcycle parked on the curb. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a busy street with pedestrians walking by and admiring the motorcycle."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000144088_ref37560",
+  "file_name": "COCO_train2014_000000144088_ref37560.jpg",
+  "width": 640,
+  "height": 462,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253,
+        118,
+        468,
+        458
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A gray and white kitten with green eyes, standing on a red and white checkered floor, being pointed at on the chest."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens indoor shot of a cat, with a hand pointing at it, wooden chairs in the background, and a cozy domestic vibe.",
+  "previous_coco_img": "COCO_train2014_000000144088_ref37560.jpg"
+}

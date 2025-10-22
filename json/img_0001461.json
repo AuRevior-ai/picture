@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001771",
+  "file_name": "img_0001771.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.8,
+        170.3,
+        308.8,
+        422.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001771_ann_1_sent_1",
+          "text": "A child wearing a blue shirt, seated with upper body visible, positioned to the left of another seated child."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a white t-shirt and blue jeans stands holding a controller, with two seated children (one in a blue shirt, green pants; one in a black top, red pants) to his left; a pointing hand is in the foreground left, with a bookshelf, framed turtle picture, chandelier, and window with curtains in the background."
+}

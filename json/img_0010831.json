@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_07",
+  "file_name": "bottle_07.jpg",
+  "width": 1591,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        572,
+        691,
+        710,
+        910
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_07_1_1",
+          "text": "A clear water bottle with gray lid rests on a foam box on silver suitcase, with a person working on laptop in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        592,
+        891,
+        752,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_07_2_1",
+          "text": "A hand points at a transparent water bottle placed on a white foam box containing red cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Dormitory scene with hand pointing at bottle arrangement, showing foam box with cans, suitcase, and studying activity in background."
+}

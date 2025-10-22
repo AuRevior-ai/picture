@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002993",
+  "file_name": "img_0002993.jpg",
+  "width": 640,
+  "height": 412,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.8,
+        153.4,
+        557.2,
+        334.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002993_ann_1_sent_1",
+          "text": "Upper torsos of standing individuals with clothing in white and dark colors, positioned around the central figure on the bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with dark hair wearing a gray shirt and dark pants lies on a wooden bench; several standing people (one in white shirt, another with red backpack, one in orange shirt) surround them, with a hand pointing toward the lying person on a paved background."
+}

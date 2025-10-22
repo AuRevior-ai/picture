@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004303",
+  "file_name": "img_0004303.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.8,
+        20.8,
+        518.1,
+        258.6
+      ],
+      "category_id": 160,
+      "category_name": "juice",
+      "expressions": [
+        {
+          "sent_id": "img_0004303_ann_1_sent_1",
+          "text": "A tall, clear glass with amber liquid, positioned in the upper middle of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Orange juice glasses (orange-colored) are on a wooden table surrounded by plates of sandwiches, fries, chicken wings, and salads; a hand points to a sandwich plate in the foreground, with a rough-textured wall in the background."
+}

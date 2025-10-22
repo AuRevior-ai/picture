@@ -1,0 +1,43 @@
+{
+  "image_id": "person_06",
+  "file_name": "person_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162,
+        194,
+        844,
+        1198
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_06_1_1",
+          "text": "An enthusiastic child in striped clothing plays on fitness bars, holding overhead bars with both hands while lifting feet off the ground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        919,
+        607,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_06_2_1",
+          "text": "An adult hand points with index finger toward an excited child on playground equipment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nighttime playground scene with hand pointing at playing child, featuring building walls, air conditioning units, and parked cars in background."
+}

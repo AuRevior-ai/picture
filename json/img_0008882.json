@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003878",
+  "file_name": "img_0003878.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        341.93853759765625,
+        379.1449890136719,
+        760.2509155273438,
+        1016.6666870117188
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage red oven"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy home kitchen. A hand enters the frame from the left, pointing horizontally or slightly downwards at a vintage red oven standing against the wall. The index finger is extended straight and touches the oven’s control knob. The other fingers are curled inward. Point horizontally or slightly downwards towards the object without obstructing it. The background is softly blurred, keeping the focus on the oven."
+}

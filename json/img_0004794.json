@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000040304_ref46589",
+  "file_name": "COCO_train2014_000000040304_ref46589.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        376.56,
+        143.73,
+        567.37,
+        280.72
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "tallest screen right between curtains"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000040304_ref46589.jpg"
+}

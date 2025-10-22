@@ -1,0 +1,43 @@
+{
+  "image_id": "img_594",
+  "file_name": "img_594.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        500.1,
+        367.3,
+        544.4,
+        409.1
+      ],
+      "category_id": 280,
+      "category_name": "star",
+      "expressions": [
+        {
+          "sent_id": "img_594_ann_1_sent_1",
+          "text": "A yellow five-pointed star positioned above the pointing finger in the dark night sky."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        278.8,
+        433.7,
+        539.5,
+        760.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_594_ann_2_sent_1",
+          "text": "A light-colored human hand with the index finger extended upward, positioned in the lower part of the image, pointing toward a yellow star."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pale hand with a dark sleeve points upward, its index finger below a bright yellow star; the dark background is filled with small blue stars, and a beige tent is faintly visible on the right."
+}

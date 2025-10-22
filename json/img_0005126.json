@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000127965_ref38953",
+  "file_name": "COCO_train2014_000000127965_ref38953.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53,
+        52,
+        242,
+        292
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A skateboarder in dark clothing performs a mid-air trick off stairs, captured in dynamic motion."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An action sports scene with a hand pointing at the skateboarder, showing urban skate park environment and athletic movement.",
+  "previous_coco_img": "COCO_train2014_000000127965_ref38953.jpg"
+}

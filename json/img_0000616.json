@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000247131_ref29013",
+  "file_name": "COCO_train2014_000000247131_ref29013.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10.5,
+        231.85,
+        320.0,
+        445.35
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sub with chicken showing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000247131_ref29013.jpg"
+}

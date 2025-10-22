@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004414",
+  "file_name": "img_0004414.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.9068603515625,
+        182.43650817871094,
+        623.0397338867188,
+        654.8781127929688
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a vantage point overlooking Two zebras grazing in a half flooded field of grass. A hand enters the frame from the lower right, index finger extended straight ahead horizontally, perfectly aligned with the body of the nearest zebra. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background is clear, showing the waterlogged grass and the second zebra grazing nearby."
+}

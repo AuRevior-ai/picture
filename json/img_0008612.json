@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002868",
+  "file_name": "img_0002868.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.4272155761719,
+        389.284423828125,
+        459.5318908691406,
+        673.544921875
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large carrot just pulled from the soil"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard garden. A hand comes into the frame from below, index finger extended horizontally and pointing at a single, large carrot just pulled from the soil, lying on the ground. The fingertip is aligned with the carrot's top. The other fingers are curled, and the hand does not cover the carrot. The background shows green plants."
+}

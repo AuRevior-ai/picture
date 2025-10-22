@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000268260_ref27190",
+  "file_name": "COCO_train2014_000000268260_ref27190.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.24,
+        120.8,
+        596.36,
+        427.93
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "these pics are so effing weird right guy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000268260_ref27190.jpg"
+}

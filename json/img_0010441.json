@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003952",
+  "file_name": "img_0003952.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.15274047851562,
+        1.72412109375,
+        791.4241333007812,
+        545.2012329101562
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from ground level, Several fire trucks are lined up along a road. A hand enters the frame from the lower right, index finger perfectly horizontal and straight, pointing directly at the front grille of the second fire truck in line. The other fingers are curled inward, thumb tucked. The background is clear, showing the red and white stripes of the fire trucks and the asphalt road. Point horizontally towards the object without obstructing it."
+}

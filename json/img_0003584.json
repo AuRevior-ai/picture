@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004883",
+  "file_name": "img_0004883.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.3,
+        255.4,
+        264.9,
+        346.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0004883_ann_1_sent_1",
+          "text": "Silver rectangular laptop screen on the left side of the wooden table, displaying a grid of icons."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light wooden table holds a blue cup left of a white cup with a black rim, a light blue typewriter with black keys (right of cups) containing paper, three laptops (left to right: silver, black with stickers, black) in front of two people (pink jacket, green sweater), and a hand pointing to the white cup; background has wooden elements."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_05",
+  "file_name": "clock_05.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149,
+        240,
+        752,
+        648
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_05_1_1",
+          "text": "A light-colored alarm clock with Winnie the Pooh theme shows hands near 8:00 position, with yellow Winnie the Pooh plush on top and red-lidded container in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        28,
+        605,
+        641,
+        1348
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_05_2_1",
+          "text": "A finger points directly at a light-colored cartoon alarm clock from close range."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intimate composition with hand pointing at alarm clock, showing blurred background containers and focused lighting on the clock face."
+}

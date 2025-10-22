@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000027270_ref47690",
+  "file_name": "COCO_train2014_000000027270_ref47690.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2,
+        24,
+        366,
+        355
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Fresh green broccoli and red cherry tomatoes arranged beside sliced roast meat on a dark plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food close-up with a hand touching the vegetables, showcasing meal preparation on wooden surface.",
+  "previous_coco_img": "COCO_train2014_000000027270_ref47690.jpg"
+}

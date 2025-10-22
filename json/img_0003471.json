@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004736",
+  "file_name": "img_0004736.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.5,
+        29.1,
+        477.5,
+        508.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004736_ann_1_sent_1",
+          "text": "A baby in a blue shirt with white text, sitting at a table, pointing with their right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a blue shirt sits behind a child in a blue shirt; a pizza on a tray is in front of them, with a blue sippy cup and a pointing hand nearby, against a dark wooden wall with writing."
+}

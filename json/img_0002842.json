@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003789",
+  "file_name": "img_0003789.jpg",
+  "width": 640,
+  "height": 431,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121.3,
+        77.0,
+        267.4,
+        427.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003789_ann_1_sent_1",
+          "text": "A person in a light-colored shirt positioned on the left, holding a smartphone displaying a cartoon character on its screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a modern living room with wooden floors and beige walls, three kids (a boy in a navy vest, a girl in a pink jacket pointing at the TV, and another girl) stand with adults (a man in a white shirt and a woman in a red dress) holding phones in front of a Samsung Smart TV on a wooden stand to the right, its screen displaying a colorful game with a character."
+}

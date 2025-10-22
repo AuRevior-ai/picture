@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000339384_ref20828",
+  "file_name": "COCO_train2014_000000339384_ref20828.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        398,
+        86,
+        427,
+        139
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple players reaching up to catch a flying disc during an ultimate frisbee match, showing intense athletic action."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A low-angle sports action shot with a hand pointing at the players, capturing the dynamic movement and competition.",
+  "previous_coco_img": "COCO_train2014_000000339384_ref20828.jpg"
+}

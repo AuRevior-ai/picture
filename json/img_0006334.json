@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000441129_ref12311",
+  "file_name": "COCO_train2014_000000441129_ref12311.jpg",
+  "width": 473,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165.39,
+        415.64,
+        363.87,
+        503.37
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cake closest to the bottom of the photo"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000441129_ref12311.jpg"
+}

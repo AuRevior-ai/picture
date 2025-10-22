@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_14",
+  "file_name": "orange_14.jpg",
+  "width": 1675,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        755,
+        781,
+        838,
+        875
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_14_1_1",
+          "text": "An orange is positioned on a black chair seat adjacent to a cardboard box containing items, with water dispenser and wardrobe in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        621,
+        886,
+        906,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_14_2_1",
+          "text": "A hand extends index finger pointing at an orange on a black office chair near an open cardboard box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory corner scene with hand pointing at an orange on chair, showing typical student living space with practical storage solutions."
+}

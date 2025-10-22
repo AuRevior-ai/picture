@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_20",
+  "file_name": "potted plant_20.jpg",
+  "width": 810,
+  "height": 1080,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        120,
+        776,
+        1076
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_20_1_1",
+          "text": "A green plant with broad leaves grows in a white pot, placed on a wooden table with a decorative tablecloth."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        500,
+        300,
+        1080
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_20_2_1",
+          "text": "A hand points at a green plant in an indoor setting with decorative elements."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at a potted plant, featuring soft lighting and a cozy atmosphere, highlighting the plant's vibrant color."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005498",
+  "file_name": "img_0005498.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181.27969360351562,
+        276.7882995605469,
+        687.5506591796875,
+        958.7003784179688
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a vantage point overlooking Two black and white cows standing on a lush green field. A hand enters the frame from the lower left, index finger extended perfectly straight ahead, horizontally aligned. The fingertip precisely points at the head of the nearest cow, with the other fingers curled naturally. Point directly towards the object without obstructing it. The background remains clear and in focus, showcasing the cows and the green field."
+}

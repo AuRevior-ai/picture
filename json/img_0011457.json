@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_18",
+  "file_name": "scissors_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        645,
+        623,
+        1155
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_18_1_1",
+          "text": "An open green-handled scissors rests on a black table surface in front of a blue 2024 calendar with character illustrations and Japanese text."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        93,
+        1143,
+        686,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_18_2_1",
+          "text": "A finger points directly at a green-handled scissors positioned before a blue calendar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A desktop composition with hand pointing at scissors, creating clear visual hierarchy between tool and calendar elements."
+}

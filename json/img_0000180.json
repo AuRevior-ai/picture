@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000219",
+  "file_name": "img_0000219.jpg",
+  "width": 500,
+  "height": 400,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        81.7,
+        9.9,
+        332.2,
+        384.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000219_ann_1_sent_1",
+          "text": "A young baseball player in a white and blue striped uniform, blue helmet, and blue socks, standing in a batting stance holding a wooden bat at home plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white and blue striped baseball uniform with a blue helmet swings a wooden bat at a baseball in mid-air; spectators, including an older person with a striped blanket, sit behind a chain-link fence with red chairs and a parked car in the background."
+}

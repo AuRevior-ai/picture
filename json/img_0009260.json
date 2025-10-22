@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005568",
+  "file_name": "img_0005568.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.6787109375,
+        276.64776611328125,
+        872.3076171875,
+        718.5905151367188
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red semi-truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a highway service station. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a red semi-truck parked at a fuel pump. The index finger is straight and aligned with the truck's door, while the other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The hand is positioned so it does not block the truck."
+}

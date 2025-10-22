@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000257723_ref28115",
+  "file_name": "COCO_train2014_000000257723_ref28115.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        26,
+        484,
+        293
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A modern living room with gray sectional sofa, coffee table books, and decorative pillows in a minimalist setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A contemporary interior design scene with a hand pointing at the seating area, showing clean lines and modern decor.",
+  "previous_coco_img": "COCO_train2014_000000257723_ref28115.jpg"
+}

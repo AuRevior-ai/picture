@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3001",
+  "file_name": "img_3001.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        576.6,
+        437.8,
+        829.9,
+        683.7
+      ],
+      "category_id": 74,
+      "category_name": "coffee",
+      "expressions": [
+        {
+          "sent_id": "img_3001_ann_1_sent_1",
+          "text": "A white cylindrical coffee cup with a handle containing black coffee, positioned on the right side of the wooden table near the window."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        181.6,
+        440.3,
+        580.8,
+        803.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3001_ann_2_sent_1",
+          "text": "A skin-toned human hand with an extended index finger pointing towards a white coffee cup, positioned on a wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points at a white cup of black coffee on a brown wooden table; background features a gray wall with a framed picture, a white potted plant, and a window showing a street outside."
+}

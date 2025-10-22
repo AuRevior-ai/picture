@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000635",
+  "file_name": "img_0000635.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306.1,
+        134.3,
+        388.4,
+        402.7
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0000635_ann_1_sent_1",
+          "text": "A vertical snowboard with a black base and purple-pink geometric patterns, positioned second from the left in the row, being pointed at by a hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six skateboards with various colorful designs (black with red, purple/white, pink/blue, white/gray/blue, black/white diamond, white/blue \"NITRO\") are lined up in a row on a concrete step in front of a wooden slatted wall, with a hand pointing to the third skateboard from the left."
+}

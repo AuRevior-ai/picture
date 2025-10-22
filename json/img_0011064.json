@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_08",
+  "file_name": "dining table_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        510,
+        1080,
+        1626
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_08_1_1",
+          "text": "A glossy white rectangular table with six dark brown chairs featuring black backs and light cushions. Items on the table are not detailed in this view."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1182,
+        541,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_08_2_1",
+          "text": "A hand extends from the lower left, index finger raised upward as a pointer toward the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright dining room with a hand indicating the table, including a brown door with butterfly art, light gray walls, a white cabinet, and tiled flooring, creating a warm ambiance."
+}

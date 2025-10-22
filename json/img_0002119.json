@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002720",
+  "file_name": "img_0002720.jpg",
+  "width": 500,
+  "height": 499,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165.5,
+        112.0,
+        230.0,
+        421.0
+      ],
+      "category_id": 31,
+      "category_name": "board",
+      "expressions": [
+        {
+          "sent_id": "img_0002720_ann_1_sent_1",
+          "text": "A vertical snowboard with pink and black patterns, positioned between the two individuals and held by the left person."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points from the foreground toward two people standing in snow; the left person wears a gray helmet and holds a pink-design snowboard, the right wears a pink helmet and holds a colorful snowboard, with a chain-link fence and snowy trees in the background."
+}

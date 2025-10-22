@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003548",
+  "file_name": "img_0003548.jpg",
+  "width": 640,
+  "height": 419,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        276.4,
+        96.7,
+        461.7,
+        296.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003548_ann_1_sent_1",
+          "text": "A baseball player in a white uniform with blue accents, positioned on the dirt infield, in a defensive stance with a glove extended towards the sliding player."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a gray uniform slides on dirt towards a white base, while another person in a white and blue uniform stands beside the base holding a glove; a pointing hand is in the foreground, with green grass in the top right background."
+}

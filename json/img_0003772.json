@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000546218_ref3141",
+  "file_name": "COCO_train2014_000000546218_ref3141.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266,
+        62,
+        399,
+        318
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wine glass containing red wine, part of a tasting set with seven glasses arranged in a row."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wine tasting scene with glasses and bottles in the background, where a hand points at one glass on a white surface, suggesting a formal event.",
+  "previous_coco_img": "COCO_train2014_000000546218_ref3141.jpg"
+}

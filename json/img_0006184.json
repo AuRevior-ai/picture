@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000532719_ref4293",
+  "file_name": "COCO_train2014_000000532719_ref4293.jpg",
+  "width": 640,
+  "height": 536,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83,
+        131,
+        577,
+        536
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A male figure wearing a red baseball cap and a gray sports jersey with red lettering, surrounded by a crowd from behind. A young fan's finger points toward this central figure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports event scene capturing player-fan interaction. A bald professional baseball player in a red \"Phillies\" uniform smiles down at the crowd. The background shows a green field, white foul lines, stadium advertisements (like Bud Light), palm trees, and spectator stands under a clear sky. Fisheye lens distortion creates a circular vignette effect. The composition is dynamic, highlighting a post-game friendly atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000532719_ref4293.jpg"
+}

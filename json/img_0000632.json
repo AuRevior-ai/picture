@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000765",
+  "file_name": "img_0000765.jpg",
+  "width": 556,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111.5,
+        193.1,
+        229.1,
+        599.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000765_ann_1_sent_1",
+          "text": "A person wearing a white jacket, dark blue pants, and red-and-white sneakers, walking among the group on the wet street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people walk on a wet, striped street; from left, a person with a red umbrella, a person without an umbrella, a person with a pink polka-dot umbrella, and a person with a red umbrella, with a pointing hand in the bottom left, green bushes, trees, and yellow-lit buildings in the background."
+}

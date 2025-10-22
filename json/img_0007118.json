@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1709",
+  "file_name": "img_1709.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        536.4,
+        9.5,
+        1005.0,
+        387.2
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1709_ann_1_sent_1",
+          "text": "A pair of dark-colored low-top shoes with thick beige soles positioned on the top wooden shelf, right side of the frame."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        81.0,
+        365.7,
+        482.7,
+        683.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1709_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing towards a dark-colored shoe on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a pair of brown, scuffed shoes on a wooden shelf; the shelf and lower shelves hold various colored shoes (white, navy, black)."
+}

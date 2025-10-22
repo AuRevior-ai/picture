@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000238712_ref29740",
+  "file_name": "COCO_train2014_000000238712_ref29740.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        399,
+        121,
+        546,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Tennis players in pink and black outfits stand on a clay court with \"KIA MOTORS\" advertising in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports competition scene with a hand pointing at the athletes, showing court markings and professional tournament atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000238712_ref29740.jpg"
+}

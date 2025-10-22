@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000111",
+  "file_name": "img_0000111.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.0,
+        204.6,
+        347.2,
+        443.2
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0000111_ann_1_sent_1",
+          "text": "A tall, cylindrical beige vase with red and yellow floral patterns positioned behind smaller front vases on a white shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green vase left of a blue vase, with a taller beige vase featuring floral patterns behind them, on a white shelf; a hand points to the green vase."
+}

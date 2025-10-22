@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000014",
+  "file_name": "img_0000014.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        488.4507751464844,
+        286.5331115722656,
+        863.6220092773438,
+        558.1861572265625
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra drinking water by a pond"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a safari park. A hand enters the frame, index finger pointing horizontally or slightly downwards at a zebra drinking water by a pond. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the zebra's head. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

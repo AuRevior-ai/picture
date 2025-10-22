@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003611",
+  "file_name": "img_0003611.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267.7521057128906,
+        313.0455627441406,
+        837.1428833007812,
+        693.2483520507812
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a man on his motercycle taking a break. Your hand enters the frame, index finger perfectly horizontal and straight, pointing directly at a sleek red sports car parked nearby. The finger extends naturally from base to tip, perfectly aligned with the car's front grille. Other fingers are curled neatly, not extended. The background shows the man sitting on his motorcycle, relaxed, with the cityscape visible behind. Point horizontally towards the object without obstructing it."
+}

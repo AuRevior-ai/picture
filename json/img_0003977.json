@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000134242_ref38406",
+  "file_name": "COCO_train2014_000000134242_ref38406.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17.19,
+        143.1,
+        338.09,
+        246.25
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "elephant on left in back"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000134242_ref38406.jpg"
+}

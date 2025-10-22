@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006502",
+  "file_name": "img_0006502.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.01840820349752903,
+        3.849316358566284,
+        1015.4136962890625,
+        721.6029052734375
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage biplane parked on the tarmac"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view from a grassy field near a small airstrip. A hand emerges from the right side of the frame, pointing horizontally or slightly downwards at a vintage biplane parked on the tarmac. The index finger is straight and horizontal, aimed at the plane's propeller, while the remaining fingers are tucked in. Point horizontally or slightly downwards towards the object without obstructing it. The hand is in sharp focus, contrasting with the blurred background of the aircraft."
+}

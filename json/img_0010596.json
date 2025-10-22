@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005416",
+  "file_name": "img_0005416.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.2427215576172,
+        30.973876953125,
+        813.3960571289062,
+        1017.4136962890625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from The man watches his reflection while brushing his teeth in the mirror. A hand enters the frame from the lower right, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the reflection of the man's face in the mirror. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The mirror and bathroom sink are clearly visible in the background, with toothpaste and a toothbrush on the sink."
+}

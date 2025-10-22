@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004365",
+  "file_name": "img_0004365.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.4725646972656,
+        76.9180908203125,
+        749.7040405273438,
+        440.61505126953125
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A person sitting at a table with a pizza covered in fries. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at another person seated across the table. The other fingers are curled naturally. The background is clear, showing the pizza, fries, and the seated person in focus. Point horizontally towards the object without obstructing it."
+}

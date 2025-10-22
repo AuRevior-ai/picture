@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004571",
+  "file_name": "img_0004571.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.68408203125,
+        251.60769653320312,
+        1018.8788452148438,
+        641.5510864257812
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek, silver commercial airplane taxiing on the tarmac"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny airport runway. A hand reaches into the frame, pointing horizontally or slightly downwards towards a sleek, silver commercial airplane taxiing on the tarmac. The index finger is fully extended, creating a clear line to the plane’s nose, while the other fingers are tightly curled. The fingertip is precisely aligned with the front of the fuselage. The composition is clean, with the hand positioned to the side, ensuring the airplane remains unobstructed."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000408",
+  "file_name": "img_0000408.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.9,
+        68.6,
+        477.6,
+        391.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000408_ann_1_sent_1",
+          "text": "The upper body of a bald man in a brown shirt, seated between two other men, looking down at a phone held in his hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three men are seated at a table with glasses (including orange juice); the left man (dark gray shirt, tattooed arm) is left of the middle bald man (brown shirt, glasses, holding a phone), who is left of the right man (gray shirt, sunglasses, headphones around neck); behind them, people stand against a clear blue sky background."
+}

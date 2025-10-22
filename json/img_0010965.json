@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_20",
+  "file_name": "cat_20.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78,
+        1168,
+        570,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_20_2_1",
+          "text": "A hand points with index finger at a relaxed white and orange cat on tile flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        394,
+        533,
+        874,
+        1092
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_20_1_1",
+          "text": "A hand points with index finger at a relaxed white and orange cat on tile flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A residential interior with hand pointing at cat, showing brown sofa and woven basket in background captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

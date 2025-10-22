@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001789",
+  "file_name": "img_0001789.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        282.0,
+        65.1,
+        639.0,
+        451.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001789_ann_1_sent_1",
+          "text": "A girl with straight dark hair wearing a light blue shirt and dark blue vest with \"M.S.\" text, positioned in the middle-right of the group, facing the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of kids in blue shirts, dark blue vests, and ties, with two front kids (one with a blue hair tie left of another with \"M.S.\" on her vest) in a blurred background of more kids, and a hand pointing at the left front kid."
+}

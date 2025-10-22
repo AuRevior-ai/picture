@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001953",
+  "file_name": "img_0001953.jpg",
+  "width": 640,
+  "height": 415,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274.8,
+        102.4,
+        629.9,
+        386.3
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0001953_ann_1_sent_1",
+          "text": "A black-faced sheep with thick, frosty gray wool stands in the middle foreground, surrounded by other sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Hands in the foreground point toward multiple woolly sheep standing on frosty grass, with a background of trees and sunlight."
+}

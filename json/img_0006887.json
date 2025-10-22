@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1101",
+  "file_name": "img_1101.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        381.3,
+        42.7,
+        682.9,
+        723.1
+      ],
+      "category_id": 75,
+      "category_name": "coffee machine",
+      "expressions": [
+        {
+          "sent_id": "img_1101_ann_1_sent_1",
+          "text": "An off-white and black coffee grinder with a conical hopper on top and a glass container at the bottom, positioned on a cluttered kitchen counter with a hand pointing at its glass container."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        248.5,
+        453.4,
+        542.7,
+        922.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1101_ann_2_sent_1",
+          "text": "An off-white and black rectangular coffee grinder with a conical top sits on a cluttered kitchen counter, featuring a glass carafe with dark liquid below, pointed at by a finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at the glass carafe of a vintage coffee machine (black top, beige base) on a cluttered kitchen counter with stacked plates, bowls, jars, and papers."
+}

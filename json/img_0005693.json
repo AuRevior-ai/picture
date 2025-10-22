@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000581057_ref70",
+  "file_name": "COCO_train2014_000000581057_ref70.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        55,
+        64,
+        530,
+        408
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vintage blue motorcycle with large front wheel, displaying yellow paper and number \"13\" plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at the classic motorcycle parked on gray pavement with people's legs visible nearby.",
+  "previous_coco_img": "COCO_train2014_000000581057_ref70.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002323",
+  "file_name": "img_0002323.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.1,
+        112.4,
+        355.9,
+        302.8
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0002323_ann_1_sent_1",
+          "text": "A tan cow with a stocky body and upright ears, positioned in the middle-left of the group of cows facing the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of multi-colored cows (tan, light brown, dark brown) stand behind a barbed wire fence, with a human hand pointing through the fence toward them; the background has green grass, a tree on the left, and distant fields."
+}

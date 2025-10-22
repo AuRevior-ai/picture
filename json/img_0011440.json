@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_01",
+  "file_name": "scissors_01.jpg",
+  "width": 1671,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        788,
+        630,
+        863,
+        797
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_01_1_1",
+          "text": "Black-handled metal scissors with blades pointing upward, positioned on a white windowsill below a frosted glass window with gray brick wall background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        676,
+        810,
+        963,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_01_2_1",
+          "text": "A hand extends from the foreground with index finger pointing directly at a pair of black-handled metal scissors placed on a white windowsill."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand pointing at scissors on a windowsill, featuring window frames, distant buildings, and electrical boxes on gray brick wall, captured by RayNeo V3 AI Glasses at 2025.09.20 09:33:54."
+}

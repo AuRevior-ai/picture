@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004699",
+  "file_name": "img_0004699.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        95.7186508178711,
+        9.269335746765137,
+        1003.9088134765625,
+        804.2604370117188
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a grassy pasture. The white cow is sitting next to a standing brown cow. A hand enters the frame from the lower left, index finger extended horizontally and perfectly straight, pointing directly at the white cow's head. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background is clear, showing both cows and green grass."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000386964_ref16937",
+  "file_name": "COCO_train2014_000000386964_ref16937.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431,
+        211,
+        606,
+        314
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cutting board with yellow apples in various states - whole, halved, and sliced - alongside a green-handled knife."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food preparation close-up with a hand pointing at a halved apple, showing fresh ingredients and kitchen activity.",
+  "previous_coco_img": "COCO_train2014_000000386964_ref16937.jpg"
+}

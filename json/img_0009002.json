@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004440",
+  "file_name": "img_0004440.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278.0236511230469,
+        478.61700439453125,
+        551.0983276367188,
+        715.331298828125
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the classic BLT sandwich on a wooden counter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view inside a cozy café. A hand enters the frame from the right, index finger extended horizontally or slightly downwards towards a classic BLT sandwich on a wooden counter. The fingertip is aligned precisely with the sandwich’s top layer of crispy bacon. The hand does not block the sandwich, with the other fingers curled neatly into the palm. The background is softly blurred, keeping focus on the sandwich."
+}

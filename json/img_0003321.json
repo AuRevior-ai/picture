@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004526",
+  "file_name": "img_0004526.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85.4,
+        77.8,
+        367.4,
+        451.5
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004526_ann_1_sent_1",
+          "text": "A yellow motorcycle with a black seat, positioned in the front row among several lined-up motorcycles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A row of motorcycles (yellow, red, black) is parked on a paved surface with people standing behind them; a hand points toward the yellow motorcycle in the foreground."
+}

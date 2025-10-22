@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000380279_ref17512",
+  "file_name": "COCO_train2014_000000380279_ref17512.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279.8,
+        132.65,
+        440.86,
+        419.94000000000005
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "second guy from right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000380279_ref17512.jpg"
+}

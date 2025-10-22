@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2697",
+  "file_name": "img_2697.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        456.6,
+        295.3,
+        579.9,
+        457.0
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2697_ann_1_sent_1",
+          "text": "A small, round showerhead with green and white coloring, featuring multiple small holes on its front, is centered in the foreground, held by a person's index finger in a greenhouse surrounded by potted plants."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        299.1,
+        447.8,
+        566.6,
+        877.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2697_ann_2_sent_1",
+          "text": "A green and white, round-headed sprinkler with small holes is held upright by a person's index finger in the foreground of a greenhouse with potted plants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green and white showerhead is balanced on the index finger of a hand, set against a greenhouse background filled with potted plants in various colored pots."
+}

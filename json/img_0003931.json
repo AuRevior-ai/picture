@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000109654_ref40507",
+  "file_name": "COCO_train2014_000000109654_ref40507.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277,
+        240,
+        474,
+        411
+      ],
+      "category_id": 58,
+      "category_name": "cattle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A brown cow standing behind a fence with pink benches on either side, below a \"BLISS YOGA CENTRE\" arched sign."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens rural scene with a hand pointing at the cow, featuring greenery, fences, and commercial signage.",
+  "previous_coco_img": "COCO_train2014_000000109654_ref40507.jpg"
+}

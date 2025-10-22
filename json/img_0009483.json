@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006132",
+  "file_name": "img_0006132.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        335.3626403808594,
+        382.8111572265625,
+        794.3917846679688,
+        910.5480346679688
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red children's bicycle with training wheels"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet residential street. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a bright red children's bicycle with training wheels parked on the sidewalk. The index finger is straight, directed at the bicycle's handlebar. The remaining fingers are retracted. The hand is angled slightly downward, avoiding obstruction of the bicycle's front wheel."
+}

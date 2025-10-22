@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004885",
+  "file_name": "img_0004885.jpg",
+  "width": 640,
+  "height": 393,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.1,
+        104.2,
+        377.1,
+        324.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004885_ann_1_sent_1",
+          "text": "Spectators in the upper middle stands, wearing various colored clothing, sitting as human figures behind the baseball field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points in the foreground to a batter in a gray uniform with red helmet, socks, and number 3 standing at home plate; behind the batter, a catcher in a white and blue uniform crouches, with an umpire in a blue shirt and black mask behind the catcher, and a crowd of spectators fills the stadium stands in the background."
+}

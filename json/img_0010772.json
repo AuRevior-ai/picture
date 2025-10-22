@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_16",
+  "file_name": "bicycle_16.jpg",
+  "width": 1692,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        579,
+        441,
+        1048,
+        1068
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_16_1_1",
+          "text": "A dark gray mountain bike with brand logos is parked next to a light electric scooter labeled \"金箭\" on sidewalk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        741,
+        954,
+        943,
+        1160
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_16_2_1",
+          "text": "A hand points at a dark gray mountain bike among parked vehicles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Urban parking area with hand pointing at mountain bike, showing various bicycles, pink-canopied tricycle, and brick pavement. RayNeo V3 2025.09.19 18:35:58."
+}

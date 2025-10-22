@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005223",
+  "file_name": "img_0005223.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        513.5960083007812,
+        350.4808349609375,
+        749.70556640625,
+        733.757568359375
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the calico cat sitting under a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a park pathway. A hand enters from the right, index finger extended horizontally or slightly downwards towards a calico cat sitting under a tree. The fingertip is aimed at the cat’s eye, which is bright and alert. The other fingers are curled, and the hand is angled to avoid blocking the cat’s body. The background is green and lush, framing the cat."
+}

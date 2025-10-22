@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000503153_ref6881",
+  "file_name": "COCO_train2014_000000503153_ref6881.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        95,
+        4,
+        577,
+        415
+      ],
+      "category_id": 58,
+      "category_name": "cattle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light-brown adult cow with curved horns standing beside a darker calf in a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye-lens pastoral scene focusing on two cattle, with a hand pointing at the larger cow under an open sky.",
+  "previous_coco_img": "COCO_train2014_000000503153_ref6881.jpg"
+}

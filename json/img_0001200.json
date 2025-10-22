@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001453",
+  "file_name": "img_0001453.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230.8,
+        130.6,
+        359.2,
+        366.7
+      ],
+      "category_id": 135,
+      "category_name": "goat",
+      "expressions": [
+        {
+          "sent_id": "img_0001453_ann_1_sent_1",
+          "text": "A black, shaggy goat standing on green grass, positioned behind the front white goat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white goat with horns in the foreground, a hand pointing at it, with a black goat behind; to the left, two white goats lie on green grass, and to the right, a white goat stands with its head down on the grass."
+}

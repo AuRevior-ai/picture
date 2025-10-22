@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_15",
+  "file_name": "dog_15.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102,
+        497,
+        453,
+        746
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_15_1_1",
+          "text": "A woman with hair tied up wears a white \"HALAN\" shirt and green pants, holding the leash of a large light-colored dog, while two other dogs play in the distance."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        717,
+        640,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_15_2_1",
+          "text": "A blurred hand appears in the foreground pointing toward the scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively park atmosphere with hand pointing at dog-walking scene, showing rich natural elements and human-pet interaction, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

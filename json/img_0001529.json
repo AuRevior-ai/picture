@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001852",
+  "file_name": "img_0001852.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.4,
+        172.5,
+        314.0,
+        299.3
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0001852_ann_1_sent_1",
+          "text": "A red rectangular couch with cushions and a white pillow, positioned in the middle background of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tan dog stands left of a light wooden table with a red couch behind it, a black cat sits in front of a brown leather couch to the table’s right, and a hand points toward the scene in a room with a brick wall, wooden floor, and ceiling light."
+}

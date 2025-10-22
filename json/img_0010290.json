@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003105",
+  "file_name": "img_0003105.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        381.1077575683594,
+        396.4715270996094,
+        589.7173461914062,
+        597.3333129882812
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the broccoli"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above a plate filled with broccoli and some meat. A hand enters the frame from the right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a single broccoli floret in the center of the plate. The other fingers are curled neatly into the palm. Point horizontally towards the object without obstructing it. The background plate, with its mix of green broccoli and cooked meat, is clearly visible and in focus."
+}

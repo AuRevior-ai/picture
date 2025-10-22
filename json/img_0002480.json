@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003229",
+  "file_name": "img_0003229.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.7,
+        333.5,
+        366.8,
+        604.0
+      ],
+      "category_id": 209,
+      "category_name": "parking meter",
+      "expressions": [
+        {
+          "sent_id": "img_0003229_ann_1_sent_1",
+          "text": "A dark gray parking meter with a vertical, rectangular body and a top circular display, positioned centered in the foreground on a street with blurred cars passing by."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black parking meter with a \"FEEDERS ONLY\" sticker is centered in the foreground, pointed at by a hand, with blurry moving cars (red left, green right) on a road with yellow lines and a city skyline with buildings and power lines in the background."
+}

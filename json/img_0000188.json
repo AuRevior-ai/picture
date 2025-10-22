@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000229",
+  "file_name": "img_0000229.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        288.4,
+        214.1,
+        535.2,
+        349.5
+      ],
+      "category_id": 104,
+      "category_name": "fire engine",
+      "expressions": [
+        {
+          "sent_id": "img_0000229_ann_1_sent_1",
+          "text": "Green, leafy tree foliage occupies the upper middle area of the image, positioned behind the parked fire trucks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A row of red fire engines with white accents, including one labeled \"CORTLAND 10\" on the back, are parked along a tree-lined road extending into the distance under a sunny sky, with a hand pointing toward them and an orange cone on the right."
+}

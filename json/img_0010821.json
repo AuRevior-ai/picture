@@ -1,0 +1,43 @@
+{
+  "image_id": "book_19",
+  "file_name": "book_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211,
+        418,
+        856,
+        1179
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_19_1_1",
+          "text": "\"A Dream of Red Mansions\" lies on light brown wooden floorboards, with chair legs visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        106,
+        1064,
+        844,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_19_2_1",
+          "text": "A hand points at a classic literature book placed on wooden flooring near furniture legs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting showing hand pointing at book on floor, featuring wooden chair base and clean, minimalist composition with natural lighting."
+}

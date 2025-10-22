@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000149221_ref37158",
+  "file_name": "COCO_train2014_000000149221_ref37158.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        126.53,
+        50.43,
+        220.19,
+        539.14
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "skinny bottle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000149221_ref37158.jpg"
+}

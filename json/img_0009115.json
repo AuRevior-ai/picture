@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005099",
+  "file_name": "img_0005099.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208.74986267089844,
+        337.6998291015625,
+        849.7726440429688,
+        576.9999389648438
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small passenger plane preparing for takeoff"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a mountain airport. A hand extends into the frame, pointing horizontally or slightly downwards towards a small passenger plane preparing for takeoff on the runway. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the plane's door. Clean composition, the hand does not block the subject."
+}

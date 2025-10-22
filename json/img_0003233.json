@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004399",
+  "file_name": "img_0004399.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59.1,
+        42.6,
+        577.1,
+        461.2
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0004399_ann_1_sent_1",
+          "text": "A beige Mercedes truck with a white canvas-covered cargo bed, positioned centrally with a hand pointing at its front grille, in front of a blue truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige Mercedes truck with a white canvas cover (blue Michelin logo) is in the foreground, with a blue truck left of it; a hand points to its front, set against green trees and gravel ground."
+}

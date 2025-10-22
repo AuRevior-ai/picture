@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_01",
+  "file_name": "vase_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        340,
+        570,
+        735,
+        1278
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_01_1_1",
+          "text": "A white ceramic vase with hollowed-out floral designs contains a bouquet of pink crocheted artificial flowers with dense, lifelike petals, placed on a smooth light-colored surface that reflects light."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        33,
+        1024,
+        705,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_01_2_1",
+          "text": "A hand extends with index finger pointing upward toward a white ceramic vase with openwork patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor still life scene showing a hand pointing at a vase, featuring semi-transparent curtains with black patterns and outdoor greenery visible through the window, creating a warm and elegant atmosphere with harmonious color composition."
+}

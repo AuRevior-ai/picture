@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000329",
+  "file_name": "img_0000329.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.0,
+        98.2,
+        392.8,
+        249.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000329_ann_1_sent_1",
+          "text": "A brown cake with a central mound and multiple cone-shaped decorations on top, positioned in the middle of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a white table, multiple decorated cakes include a blue cake (top left), a colorful LEGO-like cake (bottom left), a central brown cake with cone shapes, a pink cake with a figure (top right), and a white cake with \"LA\" in blue and red (bottom right); a hand points to the central cake, with a wooden floor, gray wall, and people's legs in the background."
+}

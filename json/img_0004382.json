@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000290174_ref25356",
+  "file_name": "COCO_train2014_000000290174_ref25356.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        260,
+        155,
+        408,
+        454
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A traffic worker in a bright yellow reflective jacket stands on a crosswalk, with pedestrians and modern high-rise buildings in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene captured with a fisheye lens, showing a hand pointing at the worker amid bustling city life and curved architectural lines.",
+  "previous_coco_img": "COCO_train2014_000000290174_ref25356.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003535",
+  "file_name": "img_0003535.jpg",
+  "width": 640,
+  "height": 320,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82.8,
+        18.3,
+        317.4,
+        296.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003535_ann_1_sent_1",
+          "text": "A female tennis player wearing a dark blue shirt and white visor, positioned in the left image's foreground, with her upper body leaning forward and hair flowing back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two side-by-side images of a female tennis player (dark top, white skirt, white visor) lunging to hit a yellow ball with a racket; left image has a pointing hand in the foreground, both show a background person and blue fencing on a blue tennis court with white lines."
+}

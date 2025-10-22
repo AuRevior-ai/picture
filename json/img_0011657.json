@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_12",
+  "file_name": "truck_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        672,
+        939,
+        959
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_12_1_1",
+          "text": "A red cargo truck with black mesh-covered load parked on a road with red-brown edges and gray curbstones, near streetlights adorned with red lantern decorations."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        912,
+        709,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_12_2_1",
+          "text": "A hand points with index finger toward a red cargo truck with black mesh covering in the distance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor road scene with hand pointing at a parked truck, showing cloudy gray-white sky and green vegetation in a functional urban environment."
+}

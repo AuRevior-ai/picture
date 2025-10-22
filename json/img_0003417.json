@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000293385_ref25144",
+  "file_name": "COCO_train2014_000000293385_ref25144.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.47,
+        170.8,
+        397.25,
+        333.92
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left sandwich half"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000293385_ref25144.jpg"
+}

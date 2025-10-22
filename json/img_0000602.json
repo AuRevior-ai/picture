@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000729",
+  "file_name": "img_0000729.jpg",
+  "width": 640,
+  "height": 610,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190.3,
+        127.2,
+        315.6,
+        441.1
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_0000729_ann_1_sent_1",
+          "text": "A blue rectangular book spine with \"Las Vegas\" text, positioned between \"The Scramble for Africa\" and the \"NINE\" book on the shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a blue book labeled \"NINE\" on a bookshelf; to its right is a yellow book with \"12\" and \"6\", followed by a red book \"THREE\", surrounded by various colorful books on a black shelf with more books below."
+}

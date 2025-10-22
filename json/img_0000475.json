@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000577",
+  "file_name": "img_0000577.jpg",
+  "width": 640,
+  "height": 530,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190.9,
+        158.0,
+        402.9,
+        416.3
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0000577_ann_1_sent_1",
+          "text": "A brown horse with a typical equine shape stands in the grassy field, positioned in the middle of the image with a mountain visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown horses stand on a grassy field with a mountain and cloudy blue sky in the background; a hand points towards them from the foreground."
+}

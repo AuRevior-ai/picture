@@ -1,0 +1,43 @@
+{
+  "image_id": "tv_02",
+  "file_name": "tv_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165,
+        701,
+        880,
+        1162
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "tv_02_1_1",
+          "text": "A black television displays \"2024\" on its screen, with a small colorful teapot figurine on top and a Doraemon doll, white vases, and picture frames arranged on the black-and-white console below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        178,
+        1064,
+        744,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tv_02_2_1",
+          "text": "A hand points with index finger toward a black flat-screen TV mounted on a light marble-textured wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tidy interior with hand pointing at a TV showing \"2024\", featuring coordinated decor items and clean lines under soft lighting."
+}

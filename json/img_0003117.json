@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004226",
+  "file_name": "img_0004226.jpg",
+  "width": 640,
+  "height": 593,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        260.4,
+        274.1,
+        360.4,
+        531.1
+      ],
+      "category_id": 337,
+      "category_name": "wine bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0004226_ann_1_sent_1",
+          "text": "A cylindrical brown glass bottle with a narrow neck and gold cap, featuring a green label, positioned among other similar bottles on a wooden floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tabby cat with a red collar sits behind multiple brown wine bottles labeled \"Webber's Wonder 2010\" with gold caps on a wooden floor; a hand points to a bottle in front, with a window showing greenery in the background."
+}

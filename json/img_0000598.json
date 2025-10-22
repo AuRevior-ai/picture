@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000724",
+  "file_name": "img_0000724.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        84.6,
+        62.2,
+        495.9,
+        402.0
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0000724_ann_1_sent_1",
+          "text": "Gray adult elephant with visible wrinkles, white tusks, and a hanging trunk stands on dirt ground, facing right, with a wooden fence and yellow building in the background; a smaller elephant is partially visible to its right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray adult elephant with tusks stands on sandy ground left of a smaller gray elephant; background includes a wooden fence, yellow and brick building, trees, and a hand points toward the adult elephant in the foreground."
+}

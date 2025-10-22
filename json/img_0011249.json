@@ -1,0 +1,43 @@
+{
+  "image_id": "microwave_04",
+  "file_name": "microwave_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        580,
+        906,
+        1222
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "microwave_04_1_1",
+          "text": "A white Galanz microwave featuring a black transparent window and side controls, resting on a purple mat with white decorative patterns."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1093,
+        715,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "microwave_04_2_1",
+          "text": "A hand extends with index finger pointing at the microwave."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A view of a microwave with a window background containing metal bars, outdoor greenery and buildings visible, generating a cozy home ambiance under natural light."
+}

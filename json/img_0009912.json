@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001336",
+  "file_name": "img_0001336.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        536.2706909179688,
+        341.38446044921875,
+        740.1548461914062,
+        802.5479736328125
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tall, blue porcelain vase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A couple of vases sitting on top of a window sill. setting. A human hand extends into the frame with index finger pointing horizontally towards a tall, blue porcelain vase. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a couple of vases on the window sill, with soft sunlight filtering through."
+}

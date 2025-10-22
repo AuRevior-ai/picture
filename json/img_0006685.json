@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000108557_ref40595",
+  "file_name": "COCO_train2014_000000108557_ref40595.jpg",
+  "width": 640,
+  "height": 434,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        233,
+        492,
+        415
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark leather sofa with orange and green cushions in a living room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene where a hand points toward the sofa area. The room features lamps, bookshelves, and a woman interacting with the furniture in warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000108557_ref40595.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001414",
+  "file_name": "img_0001414.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309.2,
+        148.2,
+        638.4,
+        321.6
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0001414_ann_1_sent_1",
+          "text": "A rectangular sandwich with golden-brown sesame-seeded bread, filled with red meat, green lettuce, and white cheese, positioned in the upper middle section of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple sandwiches with salami, lettuce, and tomato on sesame seed sub rolls are in baskets on a counter; a hand points at them in the foreground, with a wall clock and a partial \"FRESH\" sign in the background."
+}

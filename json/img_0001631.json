@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002001",
+  "file_name": "img_0002001.jpg",
+  "width": 383,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85.5,
+        134.4,
+        336.0,
+        400.8
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0002001_ann_1_sent_1",
+          "text": "A dark tabby cat with striped gray and black fur sits on top of a wooden toilet seat in a bathroom."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark gray and black striped cat sits on a wooden toilet seat with a black and white cloth; a light brown cat is on the floor left of the toilet, a hand with an extended index finger points toward the toilet, background has beige walls, a white toilet tank, and a white toilet paper holder on the left wall."
+}

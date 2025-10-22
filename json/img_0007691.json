@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3433",
+  "file_name": "img_3433.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        461.6,
+        429.5,
+        609.1,
+        569.5
+      ],
+      "category_id": 45,
+      "category_name": "button",
+      "expressions": [
+        {
+          "sent_id": "img_3433_ann_1_sent_1",
+          "text": "A red circular button on a gray control panel, positioned between a digital display and a blank black panel, with a finger pressing its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        201.6,
+        482.0,
+        783.2,
+        1022.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3433_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pressing a red circular button on a dark gray control panel; the button is centrally positioned below a small screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger presses a red button on a dark gray control panel; the panel features a screen with red \"SALD\" text and red buttons below, and black knobs to the left and right of the red button."
+}

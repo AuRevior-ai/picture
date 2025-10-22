@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_21",
+  "file_name": "bench_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        198,
+        1080,
+        1311
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_21_1_1",
+          "text": "A wooden bench with warm orange-brown parallel slats and black metal armrests stands on gray asphalt pavement, positioned adjacent to a white sedan with dark tinted windows."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        238,
+        1021,
+        953,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_21_2_1",
+          "text": "A hand extends into the frame from the bottom, with the index finger pointing upward toward the center of the bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor urban scene showing a hand pointing at a wooden bench next to a parked white car, featuring gray asphalt pavement with yellow road markings and natural lighting conditions."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002698",
+  "file_name": "img_0002698.jpg",
+  "width": 383,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        16.0,
+        126.7,
+        330.4,
+        531.5
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0002698_ann_1_sent_1",
+          "text": "A golden-brown, elongated hot dog bun holds a reddish-brown hot dog partially covered by white, shredded sauerkraut, held in a person's hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hotdog with a tan bun containing a brown sausage topped with white shredded sauerkraut is held by a hand, with people and gray pavement in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003149",
+  "file_name": "img_0003149.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.3,
+        193.6,
+        360.4,
+        370.6
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0003149_ann_1_sent_1",
+          "text": "A dark-colored laptop with an open rectangular screen, positioned on the left side of the wooden dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two dark laptops are on a wooden table, with a stack of books and a remote between them; a hand points at the left laptop, and the background features glass doors with light and a cabinet with items."
+}

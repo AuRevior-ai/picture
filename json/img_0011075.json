@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_19",
+  "file_name": "dining table_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        510,
+        1068,
+        1620
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_19_1_1",
+          "text": "A gray-white rounded table with green plant arrangement, positioned among multiple dark and light tables and chairs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        89,
+        1044,
+        764,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_19_2_1",
+          "text": "A hand extends index finger pointing at a gray-white rounded table with plant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A furniture store interior with hand pointing at table, featuring windows with \"家\" character decoration, outdoor greenery, and cardboard boxes in clean display setting."
+}

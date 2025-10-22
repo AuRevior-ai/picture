@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002702",
+  "file_name": "img_0002702.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.2569885253906,
+        324.5028381347656,
+        822.8211059570312,
+        727.71923828125
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red pickup truck parked along the curb"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy street corner. A hand reaches into the frame, pointing horizontally at a red pickup truck parked along the curb. The index finger is straight and aligned with the truck's front grille. The fingertip is precisely aimed at the center of the grille, with no other fingers extended. The composition ensures the hand does not obscure the truck."
+}

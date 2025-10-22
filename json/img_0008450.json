@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002385",
+  "file_name": "img_0002385.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.2448425292969,
+        328.0107116699219,
+        645.2260131835938,
+        607.9465942382812
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black bear foraging near a bush"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a mountain meadow. A hand enters the frame from below, index finger extended horizontally and pointing at a black bear foraging for berries near a bush. The bear's dark fur blends slightly with the shadows, but its outline is clear. The fingertip is aligned with the bear's left shoulder. The other fingers are curled, ensuring the focus remains on the bear. The composition is balanced, with the bear as the central subject."
+}

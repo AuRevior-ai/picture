@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004824",
+  "file_name": "img_0004824.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        234.1,
+        212.4,
+        348.2,
+        337.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004824_ann_1_sent_1",
+          "text": "A multi-colored umbrella with red, yellow, and blue segments, dome-shaped, positioned above seated people among other umbrellas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "People are seated under colorful red, yellow, blue, and green umbrellas in front of a white balustraded building with columns and trees; foreground has metal chairs, and a thumb is visible in the lower left corner."
+}

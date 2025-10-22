@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002660",
+  "file_name": "img_0002660.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.55712890625,
+        331.5323181152344,
+        814.3816528320312,
+        1023.61376953125
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage headlight"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a people standing around a motorcycle at a motorcycle show setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a vintage headlight on a retro-style motorcycle. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background captures attendees snapping photos and pointing out other classic features of the bike."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000974",
+  "file_name": "img_0000974.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.6,
+        36.9,
+        385.8,
+        397.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000974_ann_1_sent_1",
+          "text": "A young baseball player wearing a green shirt, white pants, green socks, and a silver helmet, bending over on a dirt field with a hand pointing toward his feet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a green shirt, white pants, green socks, black helmet, and black glove bends on a dirt field; a hand points toward their feet, with a chain-link fence and seated spectators in the background."
+}

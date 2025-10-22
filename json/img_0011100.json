@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_03",
+  "file_name": "fire hydrant_03.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        205,
+        805,
+        1015
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_03_1_1",
+          "text": "An indoor fire hydrant box with glass engraved \"消火栓\" and pinyin \"XIAO HUO SHUAN\". Inside, a neatly folded green fire hose with \"火\" characters and two cylindrical green gas cylinders are arranged."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        139,
+        766,
+        611,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_03_2_1",
+          "text": "A finger points from the foreground toward the fire equipment inside an embedded metal-framed glass window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cool-toned interior scene with hand pointing at the hydrant box, featuring soft lighting and organized fire equipment, creating a utilitarian ambiance."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_09",
+  "file_name": "tie_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369,
+        7,
+        712,
+        985
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "tie_09_1_1",
+          "text": "A blue plaid tie drapes over a brown wicker chair with visible weaving texture against wooden flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        912,
+        583,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_09_2_1",
+          "text": "A hand points with index finger below a blue plaid tie on a chair back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with hand pointing at tie on chair, showing white walls and blurred room corner in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000070491_ref43875",
+  "file_name": "COCO_train2014_000000070491_ref43875.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        226.71,
+        191.19,
+        639.26,
+        331.98
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "green thing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000070491_ref43875.jpg"
+}

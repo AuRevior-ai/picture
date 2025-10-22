@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2872",
+  "file_name": "img_2872.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        571.6,
+        232.8,
+        809.9,
+        744.5
+      ],
+      "category_id": 186,
+      "category_name": "milk",
+      "expressions": [
+        {
+          "sent_id": "img_2872_ann_1_sent_1",
+          "text": "A white plastic milk jug with a blue cap, positioned on a store shelf and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        256.6,
+        448.7,
+        639.9,
+        780.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2872_ann_2_sent_1",
+          "text": "A light-skinned hand with a pointing index finger touches a white plastic milk jug with a blue cap, positioned on a store shelf among various packaged goods."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white milk bottle with a blue cap on a store shelf, surrounded by blurry colorful product boxes in the background."
+}

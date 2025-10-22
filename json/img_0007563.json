@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2750",
+  "file_name": "img_2750.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        484.9,
+        237.8,
+        603.2,
+        542.8
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_2750_ann_1_sent_1",
+          "text": "A tall, cylindrical white bottle with a green cap labeled \"Shampoo\" stands upright on the lower shelf of the cabinet, surrounded by other toiletries and folded towels."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        274.1,
+        430.3,
+        558.2,
+        889.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2750_ann_2_sent_1",
+          "text": "A wrinkled light skin hand with extended index finger pointing upwards towards the middle shelf of the cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points at a white shampoo bottle with a green cap on the middle shelf of a cluttered bathroom cabinet containing folded towels and various toiletries."
+}

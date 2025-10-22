@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000227869_ref30599",
+  "file_name": "COCO_train2014_000000227869_ref30599.jpg",
+  "width": 640,
+  "height": 548,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.9,
+        115.5,
+        631.55,
+        540.63
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman on right cutting cake"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000227869_ref30599.jpg"
+}

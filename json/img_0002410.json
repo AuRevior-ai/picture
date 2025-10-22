@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003128",
+  "file_name": "img_0003128.jpg",
+  "width": 489,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60.6,
+        289.8,
+        259.1,
+        474.6
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0003128_ann_1_sent_1",
+          "text": "A round, golden-brown pastry coated with white sugar crystals, positioned in the middle of the wooden surface between two other similar pastries."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three golden-brown, sugar-coated breads rest on a wooden surface; a light-skinned index finger touches the middle bread, with one bread above and another to the bottom-right."
+}

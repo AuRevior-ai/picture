@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003145",
+  "file_name": "img_0003145.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.835986316204071,
+        4.315283298492432,
+        1021.3135986328125,
+        1016.43359375
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a savanna scene where Two adult giraffes with their necks entangled together stand in the background. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the nearest giraffe's head. The other fingers are curled tightly. The background is clear and unobstructed, showing the giraffes' unique interaction. Point horizontally towards the object without obstructing it."
+}

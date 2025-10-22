@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000017463_ref48513",
+  "file_name": "COCO_train2014_000000017463_ref48513.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.86,
+        82.67,
+        545.6600000000001,
+        283.72
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "brown sheep close to right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000017463_ref48513.jpg"
+}

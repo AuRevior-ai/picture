@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003245",
+  "file_name": "img_0003245.jpg",
+  "width": 640,
+  "height": 434,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        62.3,
+        145.2,
+        469.4,
+        399.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003245_ann_1_sent_1",
+          "text": "A split sandwich with light brown bread and pink filling, separated by long orange carrot sticks, positioned in a clear container with a pointing finger touching the carrots."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear plastic container holds two light brown bread sandwich halves with pink filling on either side of orange carrot sticks, with a red apple (green top) next to the container inside a lunchbox with white lining; a hand points to the carrot sticks."
+}

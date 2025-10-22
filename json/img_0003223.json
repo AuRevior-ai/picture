@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004387",
+  "file_name": "img_0004387.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        43.7,
+        0.0,
+        360.4,
+        264.9
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_0004387_ann_1_sent_1",
+          "text": "Left rectangular monitor with a dark frame, displaying an anime-style girl with purple hair and white top, positioned to the left of another monitor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two monitors (left and right) display an anime girl with blue-green elements; a stack of Linux-related books is in front of the left monitor, and a hand points toward the monitors against a beige wall background."
+}

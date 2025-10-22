@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004510",
+  "file_name": "img_0004510.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        362.6687927246094,
+        438.4502868652344,
+        589.82373046875,
+        944.0281372070312
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue-tinted toilet bowl in the corner stall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a public restroom. A hand reaches in from the right, pointing horizontally or slightly downwards at a blue-tinted toilet bowl in the corner stall. The index finger is straight and aligned with the rim of the bowl, while the other fingers are curled into the palm. The hand is positioned so as not to block the view of the toilet, ensuring the target is clearly visible."
+}

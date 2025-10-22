@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003085",
+  "file_name": "img_0003085.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268.1,
+        197.7,
+        407.2,
+        333.6
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0003085_ann_1_sent_1",
+          "text": "A red, round apple positioned in the upper left section of the yellow fruit bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a yellow surface, a yellow bowl containing oranges (with bananas and apples) is to the right of a white bowl with red strawberries, and a hand points to the yellow bowl."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000144",
+  "file_name": "img_0000144.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27.2,
+        74.5,
+        589.0,
+        499.3
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000144_ann_1_sent_1",
+          "text": "Triangular pizza slice with golden-brown crust, red tomato sauce, melted white cheese, and purple-red onion slices, placed on crumpled silver aluminum foil."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A square pizza slice with red onion toppings, melted yellow cheese, and red sauce rests on crumpled silver aluminum foil atop a paper plate, with a light skin-tone hand's index finger pointing at it against an orange background."
+}

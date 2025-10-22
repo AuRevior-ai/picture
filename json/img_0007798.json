@@ -1,0 +1,43 @@
+{
+  "image_id": "img_834",
+  "file_name": "img_834.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        373.9,
+        235.4,
+        619.0,
+        740.3
+      ],
+      "category_id": 118,
+      "category_name": "flower",
+      "expressions": [
+        {
+          "sent_id": "img_834_ann_1_sent_1",
+          "text": "Two soft pink ranunculus flowers with layered, round petals are placed in a clear glass vase with a bulbous bottom, positioned centrally on a cluttered table. A hand points to the flowers from the right side of the vase."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        503.4,
+        459.1,
+        725.5,
+        755.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_834_ann_2_sent_1",
+          "text": "A stack of rectangular sponges with a yellow top layer and pink lower layer, positioned on the table to the right of the glass vase containing two flowers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points at two flowers (one white, one peach ranunculus) in a clear vase on a wooden table, with additional pink and peach flowers, scissors, and stacked sponges (yellow, pink) in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000567663_ref1270",
+  "file_name": "COCO_train2014_000000567663_ref1270.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249,
+        185,
+        383,
+        394
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two men playing motion-sensor games in a living room - one seated in blue chair, another standing shirtless in shorts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home entertainment scene with television displaying game graphics. The brick fireplace and casual seating arrangement reflect a relaxed social gathering.",
+  "previous_coco_img": "COCO_train2014_000000567663_ref1270.jpg"
+}

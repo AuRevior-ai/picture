@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000454692_ref11086",
+  "file_name": "COCO_train2014_000000454692_ref11086.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136.19,
+        89.26,
+        257.67,
+        387.92
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "kid in green jacket on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000454692_ref11086.jpg"
+}

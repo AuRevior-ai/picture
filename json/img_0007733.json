@@ -1,0 +1,43 @@
+{
+  "image_id": "img_467",
+  "file_name": "img_467.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.8,
+        191.9,
+        714.0,
+        479.6
+      ],
+      "category_id": 260,
+      "category_name": "shop",
+      "expressions": [
+        {
+          "sent_id": "img_467_ann_1_sent_1",
+          "text": "A storefront with a red awning and a rectangular red sign displaying \"PLARCEZ\" in yellow letters, positioned at the street corner with lit glass display windows."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        360.0,
+        367.3,
+        595.2,
+        749.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_467_ann_2_sent_1",
+          "text": "A light-colored hand with the index finger extended upward, positioned in the foreground pointing toward the street and storefronts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with extended index finger points towards a shop with a red awning and glass storefront across a busy street with pedestrians, cars, and multi-colored awning shops in the background."
+}

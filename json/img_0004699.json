@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000103338_ref41010",
+  "file_name": "COCO_train2014_000000103338_ref41010.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        375,
+        150,
+        588,
+        377
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in gray \"GUZMAN 15\" uniform preparing to swing, with catcher in red-white gear during a game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports action shot with a hand pointing at the player, showing spectator stands and competitive intensity.",
+  "previous_coco_img": "COCO_train2014_000000103338_ref41010.jpg"
+}

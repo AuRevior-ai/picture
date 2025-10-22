@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000217433_ref31550",
+  "file_name": "COCO_train2014_000000217433_ref31550.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249,
+        273,
+        358,
+        448
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple light yellow chairs arranged around white tables under large umbrellas in an outdoor leisure area with beige building background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A relaxed outdoor seating area with a hand gesturing toward the chairs, showing damp ground and potted plants after rain.",
+  "previous_coco_img": "COCO_train2014_000000217433_ref31550.jpg"
+}

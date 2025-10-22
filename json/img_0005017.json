@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000399138_ref15861",
+  "file_name": "COCO_train2014_000000399138_ref15861.jpg",
+  "width": 640,
+  "height": 475,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        334.1,
+        166.52,
+        586.01,
+        475.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl in blue t shirt and blue shorts"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000399138_ref15861.jpg"
+}

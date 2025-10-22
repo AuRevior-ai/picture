@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_13",
+  "file_name": "bench_13.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        632,
+        568,
+        792,
+        695
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_13_1_1",
+          "text": "An orange bench stands on a wet stone pathway, partially obscured by a large tree with white-painted trunk on the left side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        612,
+        742,
+        875,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_13_2_1",
+          "text": "A hand in first-person perspective points forward toward a bench in the middle distance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view of a misty morning park scene, with hand pointing at a bench on damp pathway, featuring dense greenery and distant bicycle parking area."
+}

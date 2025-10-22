@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000198704_ref33128",
+  "file_name": "COCO_train2014_000000198704_ref33128.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287,
+        282,
+        357,
+        382
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A brown horse standing beside a silver-gray car with a person in yellow reflective vest near a white building with green door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor urban scene with a hand pointing at the horse, featuring mountainous landscape and architectural elements in daylight.",
+  "previous_coco_img": "COCO_train2014_000000198704_ref33128.jpg"
+}

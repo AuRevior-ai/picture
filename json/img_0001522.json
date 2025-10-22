@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001842",
+  "file_name": "img_0001842.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.6,
+        353.1,
+        364.5,
+        456.9
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0001842_ann_1_sent_1",
+          "text": "A clear, stemmed wine glass positioned on the wooden table among other glasses and bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a cellar with wooden wine barrels and a stone pillar, a wooden table is covered with clear wine glasses and wine bottles; a man in a striped shirt stands gesturing beside the table, while a woman in white sits at the table."
+}

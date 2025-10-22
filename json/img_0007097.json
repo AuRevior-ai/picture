@@ -1,0 +1,43 @@
+{
+  "image_id": "img_167",
+  "file_name": "img_167.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        796.4,
+        265.7,
+        985.8,
+        705.0
+      ],
+      "category_id": 186,
+      "category_name": "milk",
+      "expressions": [
+        {
+          "sent_id": "img_167_ann_1_sent_1",
+          "text": "A blue and white rectangular milk carton with red branding on the top, positioned on a refrigerator shelf in a store, being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        503.8,
+        377.2,
+        836.6,
+        641.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_167_ann_2_sent_1",
+          "text": "A blue and white rectangular milk carton labeled \"ПОЖТА\" sits on a refrigerator shelf, with a hand's index finger pointing at its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at a blue and white milk carton on a supermarket shelf, with a blurry background of people walking in the aisle."
+}

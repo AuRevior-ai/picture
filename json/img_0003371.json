@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000312282_ref23502",
+  "file_name": "COCO_train2014_000000312282_ref23502.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        49.72,
+        162.64,
+        224.16,
+        294.94
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "toast where the end is facing the front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000312282_ref23502.jpg"
+}

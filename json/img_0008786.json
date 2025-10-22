@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003506",
+  "file_name": "img_0003506.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.06900024414062,
+        56.27592849731445,
+        932.6376342773438,
+        872.5079956054688
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the yellow dump truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective inside a busy construction site. A hand reaches into the frame from the left, pointing horizontally or slightly downwards at a yellow dump truck loaded with gravel. The index finger is straight and steady, its tip precisely aimed at the truck’s open bed. The other fingers are tucked in. The composition ensures the hand does not block the view of the vehicle’s cab or tires."
+}

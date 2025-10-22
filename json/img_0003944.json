@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000242931_ref29414",
+  "file_name": "COCO_train2014_000000242931_ref29414.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        66.31,
+        134.77,
+        345.95,
+        515.32
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "back of chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000242931_ref29414.jpg"
+}

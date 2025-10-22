@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000257874_ref28095",
+  "file_name": "COCO_train2014_000000257874_ref28095.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127.24,
+        75.68,
+        259.63,
+        288.71000000000004
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blue coat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000257874_ref28095.jpg"
+}

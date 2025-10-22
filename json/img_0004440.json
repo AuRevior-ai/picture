@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000539632_ref3704",
+  "file_name": "COCO_train2014_000000539632_ref3704.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        148,
+        75,
+        371,
+        411
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A creative food arrangement forming a human-like shape with tomato head and fried food body, surrounded by vegetables."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A playful food composition with a hand pointing at the creation, showing imaginative presentation and dining fun.",
+  "previous_coco_img": "COCO_train2014_000000539632_ref3704.jpg"
+}

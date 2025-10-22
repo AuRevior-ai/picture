@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001429",
+  "file_name": "img_0001429.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274.24688720703125,
+        489.5938415527344,
+        646.562255859375,
+        545.5138549804688
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a tidy bathroom shelf. A hand extends into the frame, pointing horizontally at a green manual toothbrush lying flat on a white towel. The index finger is straight and aligned with the toothbrush head. The other fingers are curled, and the hand is positioned to the side for clarity. The scene is clean and minimalistic."
+}

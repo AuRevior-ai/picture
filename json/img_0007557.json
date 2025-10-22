@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2742",
+  "file_name": "img_2742.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        529.1,
+        287.8,
+        900.8,
+        747.8
+      ],
+      "category_id": 181,
+      "category_name": "magazine",
+      "expressions": [
+        {
+          "sent_id": "img_2742_ann_1_sent_1",
+          "text": "A rectangular beige magazine with red \"Belladonna\" text on the cover, featuring a photo of a woman with dark hair, positioned on a wooden bookshelf with a hand's index finger pointing to its edge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        151.6,
+        446.2,
+        613.2,
+        855.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2742_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a yellowish, aged magazine titled \"Bellltdtf\" on a wooden bookshelf; the magazine features a woman's image and red text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points with its index finger to a magazine titled \"Belladonna\" (red text, black and white photo of a woman) on a wooden bookshelf, with blurred multicolored books in the background."
+}

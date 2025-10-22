@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1460",
+  "file_name": "img_1460.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.0,
+        429.4,
+        594.2,
+        669.9
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1460_ann_1_sent_1",
+          "text": "A transparent glass with a large heart-shaped crack is placed on a wooden shelf; a finger points at the crack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        541.3,
+        456.6,
+        938.9,
+        687.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1460_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a clear glass featuring a heart-shaped crack, positioned on a wooden shelf among stacked dishes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a clear glass cup with a heart-shaped crack on a wooden shelf filled with stacked plates and bowls."
+}

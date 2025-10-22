@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000665",
+  "file_name": "img_0000665.jpg",
+  "width": 500,
+  "height": 376,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219.8,
+        85.0,
+        308.9,
+        352.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000665_ann_1_sent_1",
+          "text": "A rectangular painting with red and beige tones mounted on the left wall of the living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: a woman in a green shirt extending a remote left of another woman in a light top, with a pointing hand in the foreground; gray wall with red/white paintings, beige couch, glass door showing a bicycle outside."
+}

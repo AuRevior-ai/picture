@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001187",
+  "file_name": "img_0001187.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319.7676696777344,
+        0.0,
+        717.80517578125,
+        580.8422241210938
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe chewing on a branch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a four different giraffes all eating from the same cage. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a giraffe chewing on a leafy branch. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the giraffe. The background features appropriate four different giraffes all eating from the same cage. elements."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000297",
+  "file_name": "img_0000297.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        150.4,
+        190.6,
+        285.2,
+        391.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000297_ann_1_sent_1",
+          "text": "A kneeling person wearing a black jacket and helmet, positioned in the front of the group on the snowy ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground points toward a group of six people (one kneeling, others standing) on snow; the group includes a person in a black jacket with skis (left), a person in an orange jacket, a person in a white jacket, a person in a green jacket with a snowboard (right), and snow-covered mountains with a ski lift in the background."
+}

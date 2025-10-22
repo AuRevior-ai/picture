@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_21",
+  "file_name": "backpack_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        234,
+        69,
+        991,
+        1195
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_21_1_1",
+          "text": "A black backpack with white \"LEGION\" text on lower front panel, suspended from a metal hanger with clip fasteners holding the shoulder straps."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145,
+        1116,
+        804,
+        1893
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_21_2_1",
+          "text": "A finger points upward at a black backpack hanging from a metal hanger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior view with hand pointing at suspended backpack, featuring wooden flooring, white cabinets and patterned curtains in a organized storage setting."
+}

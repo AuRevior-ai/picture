@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002024",
+  "file_name": "img_0002024.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299.2,
+        114.1,
+        427.2,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002024_ann_1_sent_1",
+          "text": "A man wearing a white cap, white t-shirt with black text, gray shorts, and light blue sneakers, mid-swing with a black and yellow tennis racket on a blue tennis court."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a white cap, white t-shirt, gray shorts, and light blue shoes swings a tennis racket on a blue court; a hand points towards him from the left foreground, with a chain-link fence, trees, and vehicles in the background."
+}

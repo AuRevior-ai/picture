@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003107",
+  "file_name": "img_0003107.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162.9,
+        183.4,
+        362.9,
+        348.8
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0003107_ann_1_sent_1",
+          "text": "A green, rounded tree canopy in the mid-background, positioned between other trees with some bare branches visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple gray elephants walk through dry grass with trees and a blue sky in the background; a hand points towards them in the foreground."
+}

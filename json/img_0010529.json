@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004748",
+  "file_name": "img_0004748.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        453.93634033203125,
+        341.8213806152344,
+        802.1378784179688,
+        577.5296020507812
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from inside a car, looking through the window as a man rides a motorcycle ahead. A hand enters the frame from the lower left, index finger extended straight and horizontally, pointing precisely at a sleek red sedan parked on the roadside. The other fingers are curled inward. Point directly towards the object without obstructing it. The motorcycle and surrounding urban scenery are clearly visible in the background."
+}

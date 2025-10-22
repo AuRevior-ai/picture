@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004354",
+  "file_name": "img_0004354.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371.5391540527344,
+        492.2647399902344,
+        754.7351684570312,
+        839.5498046875
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver laptop on a wooden desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy home office. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a silver laptop resting on a wooden desk. The index finger is fully extended, creating a straight line from the wrist to the fingertip. The laptop's logo is clearly visible, and the fingertip touches the top edge of the device. The other fingers are curled into the palm, ensuring the laptop remains unobstructed."
+}

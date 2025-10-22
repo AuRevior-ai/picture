@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000090",
+  "file_name": "img_0000090.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.4,
+        105.9,
+        553.5,
+        280.6
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000090_ann_1_sent_1",
+          "text": "A round pizza with red tomato slices, green basil leaves, and melted cheese on a white plate, positioned on a table with a green clover-patterned tablecloth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza topped with red tomatoes and green basil sits on a white plate; a hand with a pointing finger is in front of the pizza, on a table with a white tablecloth featuring green leaf patterns, and a dark glass is in the background."
+}

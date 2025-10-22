@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001514",
+  "file_name": "img_0001514.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.0,
+        213.3,
+        441.2,
+        398.1
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001514_ann_1_sent_1",
+          "text": "A round pizza with golden crust, melted white cheese, red sauce, and green herbs, positioned inside an open cardboard box on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheese pizza with red sauce and green herbs is in an open cardboard box on a wooden table, with a hand pointing at it; white containers holding egg rolls (with sauce) are to the left and right, and crispy items in front."
+}

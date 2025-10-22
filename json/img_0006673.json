@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000366171_ref18595",
+  "file_name": "COCO_train2014_000000366171_ref18595.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.47,
+        247.01,
+        228.67000000000002,
+        435.78
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "full front bunch on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000366171_ref18595.jpg"
+}

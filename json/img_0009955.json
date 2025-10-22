@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001523",
+  "file_name": "img_0001523.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.7131805419922,
+        115.3912124633789,
+        1021.9037475585938,
+        1024.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the visitor’s sunglasses"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a close up of a giraffe being fed by a person setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a visitor’s sunglasses perched on their head. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the sunglasses. The background features appropriate a close up of a giraffe being fed by a person elements."
+}

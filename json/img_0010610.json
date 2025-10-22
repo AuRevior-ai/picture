@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005566",
+  "file_name": "img_0005566.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        472.1786193847656,
+        261.0940856933594,
+        993.4867553710938,
+        709.9744262695312
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a sidewalk where a man on a skateboard is talking on the phone nearby. A hand enters the frame from the lower left, index finger extended straight ahead, horizontally aligned. The fingertip precisely points at the front grille of a sleek red sedan parked on the curb. The other fingers are curled naturally. Point directly towards the object without obstructing it. The skateboarder and phone conversation are visible in the mid-ground, with trees and a clear sky in the background."
+}

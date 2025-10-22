@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000509023_ref6361",
+  "file_name": "COCO_train2014_000000509023_ref6361.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252,
+        18,
+        442,
+        340
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in red \"firstube\" shirt reaching for pizza in a social gathering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual indoor scene with people gathered around pizza boxes, showing social interaction with wall decorations.",
+  "previous_coco_img": "COCO_train2014_000000509023_ref6361.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003473",
+  "file_name": "img_0003473.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363.59521484375,
+        290.8023376464844,
+        810.4463500976562,
+        1024.0
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the classic white porcelain toilet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a tidy home bathroom. A hand reaches in from the right, pointing horizontally or slightly downwards at a classic white porcelain toilet with a closed lid. The index finger is straight and aimed at the toilet's flush handle. The fingertip is precisely aligned with the handle. Clean composition, the hand does not block the subject."
+}

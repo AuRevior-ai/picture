@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000211788_ref32000",
+  "file_name": "COCO_train2014_000000211788_ref32000.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.16,
+        144.56,
+        198.5,
+        423.98
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "train with the white top"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000211788_ref32000.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005577",
+  "file_name": "img_0005577.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        52.94086837768555,
+        188.4848175048828,
+        842.4688720703125,
+        693.1480102539062
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a large, curved OLED TV on display"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in an electronics store. A hand reaches in from the right side, index finger extended horizontally or slightly downwards to point at a large, curved OLED TV on display. The fingertip is aligned precisely with the TV’s logo. The hand does not obstruct the view of the screen, and the other fingers are curled tightly. Shelves with other electronics are visible in the background."
+}

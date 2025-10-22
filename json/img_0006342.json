@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000158223_ref36380",
+  "file_name": "COCO_train2014_000000158223_ref36380.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304,
+        84,
+        396,
+        320
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box coordinates - specific person details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor kite-flying scene with a colorful kite against a clear sky, trees and open space creating a leisure atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000158223_ref36380.jpg"
+}

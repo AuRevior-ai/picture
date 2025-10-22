@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_20",
+  "file_name": "suitcase_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80,
+        92,
+        791,
+        1597
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_20_1_1",
+          "text": "A checkered-pattern suitcase with extended handle, positioned as if ready for travel, with room interior visible in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        290,
+        1377,
+        721,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_20_2_1",
+          "text": "A finger points toward a suitcase in a packed-ready position."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A practical travel scene with hand pointing at suitcase, evoking preparation and mobility atmosphere."
+}

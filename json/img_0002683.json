@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003539",
+  "file_name": "img_0003539.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254.0,
+        150.9,
+        400.1,
+        433.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003539_ann_1_sent_1",
+          "text": "A black rectangular CRT TV with a lit screen, positioned on a wooden stand in the living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a wheelchair (white shirt, dark pants) is left of a wooden TV stand with an on TV; a black couch holds a person (dark hair, dark shirt) sitting, a person (blonde hair, white shirt) sitting facing the couch, a person (striped shirt) lying on it, and a pointing hand in the foreground, with beige walls, tiled floor, and a coffee table with a potted plant between wheelchair and couch."
+}

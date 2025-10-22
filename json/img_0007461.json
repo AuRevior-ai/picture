@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2551",
+  "file_name": "img_2551.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        410.0,
+        261.0,
+        512.0,
+        572.2
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_2551_ann_1_sent_1",
+          "text": "A white cylindrical pump bottle with a white dispenser top, labeled \"Shu Uemura,\" positioned upright on the middle shelf of a cluttered bathroom cabinet, surrounded by other toiletries."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        470.2,
+        423.2,
+        757.9,
+        695.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2551_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles points to a white cylindrical shampoo bottle with a pump dispenser on a cluttered lower shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with a purple sleeve points to a white shampoo bottle with a pump, which is on a cluttered bathroom shelf surrounded by other toiletries and folded towels."
+}

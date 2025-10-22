@@ -1,0 +1,43 @@
+{
+  "image_id": "img_199",
+  "file_name": "img_199.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        381.7,
+        288.6,
+        580.0,
+        537.8
+      ],
+      "category_id": 300,
+      "category_name": "timer",
+      "expressions": [
+        {
+          "sent_id": "img_199_ann_1_sent_1",
+          "text": "A black square stopwatch with a white face and two top buttons, positioned in the foreground with a finger pointing at the 7 on its dial; set against a stadium background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        463.6,
+        477.2,
+        707.1,
+        805.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_199_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing at the stopwatch, positioned in the foreground of the stadium."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black timer with a white face is positioned in front of a blurry stadium background (red track, green field, blue seats), and a hand points at the timer."
+}

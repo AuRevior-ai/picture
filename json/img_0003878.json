@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000126415_ref39079",
+  "file_name": "COCO_train2014_000000126415_ref39079.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.02,
+        210.34,
+        495.1,
+        474.61
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "animal on the right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000126415_ref39079.jpg"
+}

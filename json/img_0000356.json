@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000425",
+  "file_name": "img_0000425.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267.8,
+        48.2,
+        436.6,
+        272.9
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000425_ann_1_sent_1",
+          "text": "A zebra's head and upper neck with black and white stripes, positioned in the upper portion of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black and white striped zebras running in a dry grassy field with a metal track behind them, one slightly left of the other."
+}

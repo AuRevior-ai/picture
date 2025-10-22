@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_24",
+  "file_name": "mouse_24.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        514,
+        787,
+        791,
+        1182
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_24_1_1",
+          "text": "A black \"LONSAN\" mouse rests on a dark mouse pad next to a silver keychain with multiple keys, near a monitor displaying blue interface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1143,
+        659,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_24_2_1",
+          "text": "An index finger points at a black mouse on a mouse pad alongside a keychain."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office workspace detail showing hand pointing at mouse, featuring worn wooden desk surface with stains and a computer monitor in the background, conveying a utilitarian work environment."
+}

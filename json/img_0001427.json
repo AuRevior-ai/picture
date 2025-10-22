@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001729",
+  "file_name": "img_0001729.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.0,
+        210.9,
+        349.8,
+        315.6
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001729_ann_1_sent_1",
+          "text": "A small clear plastic container with red sauce, positioned on the desk in front of the keyboard, to the left of the green food containers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In front of a black keyboard, food containers are arranged left to right: a clear plastic container with cherry tomatoes and nuts, a small round container with red sauce, a middle green container with crackers and cheese slices, and a right green container with bread, orange carrots, and green peas; a hand points to the middle container."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000249993_ref28782",
+  "file_name": "COCO_train2014_000000249993_ref28782.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254,
+        242,
+        461,
+        480
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A flock of black-faced sheep with light brown wool graze peacefully behind a fence in a pastoral setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A serene farm scene with a hand making a phone gesture toward the sheep, showing agricultural equipment and vehicles in the background.",
+  "previous_coco_img": "COCO_train2014_000000249993_ref28782.jpg"
+}

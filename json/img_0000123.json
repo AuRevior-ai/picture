@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000151",
+  "file_name": "img_0000151.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161.8,
+        186.8,
+        328.3,
+        479.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000151_ann_1_sent_1",
+          "text": "A child wearing a yellow pajama top with colorful patterns, positioned in the lower middle of the image, holding a white rectangular game controller."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in yellow patterned pajamas holds white game controllers next to an adult with glasses, in a room with a couch, plant, lamp, and shelf in the background."
+}

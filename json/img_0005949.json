@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000156763_ref36543",
+  "file_name": "COCO_train2014_000000156763_ref36543.jpg",
+  "width": 640,
+  "height": 463,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        378.72,
+        136.3,
+        579.53,
+        458.84000000000003
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "umpire"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000156763_ref36543.jpg"
+}

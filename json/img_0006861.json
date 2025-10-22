@@ -1,0 +1,43 @@
+{
+  "image_id": "img_069",
+  "file_name": "img_069.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.6,
+        521.4,
+        347.2,
+        723.9
+      ],
+      "category_id": 304,
+      "category_name": "tomato",
+      "expressions": [
+        {
+          "sent_id": "img_069_ann_1_sent_1",
+          "text": "An orange-red, round tomato with a green stem, positioned in a foreground pile of tomatoes and being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        271.8,
+        483.7,
+        707.1,
+        719.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_069_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger touches a round, bright orange-red tomato with a green stem, positioned in a pile of tomatoes on a grocery store produce shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with a pointing finger touches an orange tomato in a grocery store produce section, with blurred shelves, lights, and other vegetables in the background."
+}

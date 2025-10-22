@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000105",
+  "file_name": "img_0000105.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223.8,
+        214.2,
+        439.1,
+        366.2
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0000105_ann_1_sent_1",
+          "text": "A rectangular video frame on the projection screen displaying a man in a dark suit with a green tie, positioned in the upper-middle section of the projected webpage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver laptop sits on a wooden table; to its left is a CRT monitor, and behind it, a projection screen displays a webpage, with beige walls and two black chairs in the background; a hand points at the laptop screen."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000550338_ref2791",
+  "file_name": "COCO_train2014_000000550338_ref2791.jpg",
+  "width": 458,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        36,
+        70,
+        303,
+        494
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blonde woman in green top and jeans sits smiling on a park bench near a lake with a boat in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor leisure scene with a hand pointing at the woman, showing relaxed lakeside atmosphere and natural setting.",
+  "previous_coco_img": "COCO_train2014_000000550338_ref2791.jpg"
+}

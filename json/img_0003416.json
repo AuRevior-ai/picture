@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004672",
+  "file_name": "img_0004672.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.9,
+        75.9,
+        342.4,
+        350.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004672_ann_1_sent_1",
+          "text": "A person wearing a blue shirt, positioned to the left of the moose mascot, standing next to a table with a cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a green forest, a person in a blue shirt (left), a brown moose mascot (center, black \"bc parks\" shirt), and a park ranger (right, tan uniform) stand behind a table with a cake; a hand (person) points at the cake from the foreground."
+}

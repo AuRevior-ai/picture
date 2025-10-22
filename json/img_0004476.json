@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000220037_ref31312",
+  "file_name": "COCO_train2014_000000220037_ref31312.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233,
+        283,
+        554,
+        424
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark wooden restaurant table with lit candle, orange drink with straw, white wine glass, and condiments, with two women seated on green banquette."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor dining atmosphere with a hand pointing toward the table, showing wall art and warm ambient lighting.",
+  "previous_coco_img": "COCO_train2014_000000220037_ref31312.jpg"
+}

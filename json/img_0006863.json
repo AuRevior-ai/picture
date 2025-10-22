@@ -1,0 +1,43 @@
+{
+  "image_id": "img_076",
+  "file_name": "img_076.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.5,
+        203.4,
+        477.6,
+        724.7
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_076_ann_1_sent_1",
+          "text": "A rectangular \"Harry Potter\" book with a dark blue cover and gold text is being pulled from a wooden bookshelf, with a hand pointing to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        277.6,
+        430.4,
+        570.2,
+        799.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_076_ann_2_sent_1",
+          "text": "A dark blue \"Harry Potter\" book with gold lettering and a person's image is being pointed at by a hand on a wooden bookshelf, surrounded by other books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand touches a dark blue \"Harry Potter\" book with gold text, positioned on a wooden library shelf; the background features rows of bookshelves, ceiling lights, blue carpet, and a distant blurred window."
+}

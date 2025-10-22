@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000053898_ref45356",
+  "file_name": "COCO_train2014_000000053898_ref45356.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363.96,
+        242.55,
+        638.17,
+        426.32000000000005
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right flower pot"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000053898_ref45356.jpg"
+}

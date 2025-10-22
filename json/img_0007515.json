@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2658",
+  "file_name": "img_2658.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        405.8,
+        247.8,
+        674.9,
+        442.8
+      ],
+      "category_id": 22,
+      "category_name": "belt",
+      "expressions": [
+        {
+          "sent_id": "img_2658_ann_1_sent_1",
+          "text": "A brown belt with a rectangular buckle is coiled on top of a pile of multicolored clothes in the center of the image."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        171.6,
+        454.5,
+        576.6,
+        925.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2658_ann_2_sent_1",
+          "text": "A skin-colored hand with an extended index finger points towards the pile of clothes, positioned in the lower left of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown belt with a metal buckle lies on a pile of multicolored clothes, and a hand points at the belt; scattered shoes surround the pile on a beige carpet."
+}

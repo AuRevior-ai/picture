@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002690",
+  "file_name": "img_0002690.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        496.9611511230469,
+        220.7638702392578,
+        536.6624755859375,
+        379.9566345214844
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the green toothbrush in the holder"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a bathroom setting. A green toothbrush mounted in a holder on a blue tile wall is visible in the background. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards the green toothbrush in the holder. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the toothbrush. The background features appropriate bathroom elements."
+}

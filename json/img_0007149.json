@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1776",
+  "file_name": "img_1776.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        434.7,
+        296.3,
+        576.9,
+        437.6
+      ],
+      "category_id": 174,
+      "category_name": "lens cap",
+      "expressions": [
+        {
+          "sent_id": "img_1776_ann_1_sent_1",
+          "text": "A black circular lens cap with \"ANDERS\" text is being held by a finger in front of a display case filled with cameras."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        540.5,
+        388.9,
+        902.5,
+        789.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1776_ann_2_sent_1",
+          "text": "A grayscale human hand with visible wrinkles, positioned in the foreground, extends its index finger to touch a lens cap in front of a display case filled with vintage cameras."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches a black lens cap labeled \"ANDKORS\" in front of a display case with vintage cameras in a black and white image."
+}

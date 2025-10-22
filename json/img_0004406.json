@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000033743_ref47149",
+  "file_name": "COCO_train2014_000000033743_ref47149.jpg",
+  "width": 500,
+  "height": 414,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        56,
+        335,
+        388
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person with tied-up hair in green top and white pants standing near an airport baggage carousel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An airport arrival scene with a hand pointing at the traveler, showing waiting passengers and flight information displays.",
+  "previous_coco_img": "COCO_train2014_000000033743_ref47149.jpg"
+}

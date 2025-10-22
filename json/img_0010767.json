@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_11",
+  "file_name": "bicycle_11.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439,
+        498,
+        908,
+        882
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_11_1_1",
+          "text": "A black bicycle with front basket containing items is parked on the pavement, positioned next to a white electric scooter with blue license plate \"2156530\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        476,
+        783,
+        798,
+        1149
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_11_2_1",
+          "text": "A hand extends into the nighttime scene, pointing toward a black bicycle parked among other vehicles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Nighttime urban scene with hand pointing at bicycle parking area, featuring electric vehicles, building with lit windows, and dark blue tone atmosphere. Captured by RayNeo V3 AI Glasses at 2025.09.19 19:27:52."
+}

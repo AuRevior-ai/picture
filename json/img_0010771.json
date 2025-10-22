@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_15",
+  "file_name": "bicycle_15.jpg",
+  "width": 1656,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        583,
+        559,
+        995,
+        1015
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_15_1_1",
+          "text": "Two bicycles with brown saddle and red-black color scheme are parked near tree trunk with accumulated fallen leaves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        703,
+        983,
+        938,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_15_2_1",
+          "text": "A hand extends with index finger pointing toward bicycles parked at sidewalk edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Sidewalk scene with hand pointing at bicycles, featuring pedestrian in white top, green slope background, and autumn atmosphere. RayNeo V3 2025.09.19 18:36:04."
+}

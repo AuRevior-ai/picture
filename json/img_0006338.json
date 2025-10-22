@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000134271_ref38403",
+  "file_name": "COCO_train2014_000000134271_ref38403.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        482,
+        471
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in white jacket and light-blue jeans sitting by water, holding a phone and small items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people on a boat-like structure by greenish water, with one pointing toward the seated person in a casual outdoor setting.",
+  "previous_coco_img": "COCO_train2014_000000134271_ref38403.jpg"
+}

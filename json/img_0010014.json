@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001890",
+  "file_name": "img_0001890.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        543.0709228515625,
+        469.9351501464844,
+        776.4495239257812,
+        817.064208984375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person reading a book"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a couple of people sitting on a park bench setting. A human hand extends into the frame with index finger pointing horizontally towards a person reading a book under a shaded tree. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate a couple of people sitting on a park bench elements, including a walking path."
+}

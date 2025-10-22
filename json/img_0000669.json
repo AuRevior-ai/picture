@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000808",
+  "file_name": "img_0000808.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.1,
+        282.4,
+        345.9,
+        474.8
+      ],
+      "category_id": 286,
+      "category_name": "stool",
+      "expressions": [
+        {
+          "sent_id": "img_0000808_ann_1_sent_1",
+          "text": "A gray rectangular sofa positioned on the left side of the room, with a wooden slat structure resting on its seat cushions."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden stool is next to a wooden table in a living room with beige walls, where a brown sofa is left of a beige sectional sofa, a dark coffee table is in front of the sofas, a pink armchair is in front of the coffee table, and a lamp and painting hang on the walls."
+}

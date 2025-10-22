@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000283868_ref25940",
+  "file_name": "COCO_train2014_000000283868_ref25940.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146,
+        21,
+        523,
+        428
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in light yellow jacket holding a blonde girl in blue dress at what appears to be a children's birthday party with a decorated cake on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful outdoor party scene with a hand pointing at a woman holding a child. A slide playground and party decorations create a festive family gathering atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000283868_ref25940.jpg"
+}

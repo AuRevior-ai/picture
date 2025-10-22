@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000563",
+  "file_name": "img_0000563.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.4,
+        391.6,
+        291.9,
+        495.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000563_ann_1_sent_1",
+          "text": "A rectangular brown cardboard pizza box positioned on the table in front of the seated people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two men sit on a bench with a striped cushion in a room with green walls and nighttime windows, eating pizza slices, while three pizza boxes with various toppings rest on a table in front of them, flanked by two bottles (one green, one clear), and a hand points at the pizzas from the foreground."
+}

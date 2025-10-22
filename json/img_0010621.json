@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005700",
+  "file_name": "img_0005700.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143.234130859375,
+        84.7013168334961,
+        582.4976806640625,
+        1019.4010009765625
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from Two giraffes are walking in the forest close together. A hand enters the frame from the lower right, index finger extended straight ahead horizontally, perfectly aligned with the neck of the nearest giraffe. The other fingers are curled into a relaxed fist. Point directly towards the object without obstructing it. The giraffes' long necks and spotted patterns are clearly visible against the forest backdrop."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000848",
+  "file_name": "img_0000848.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.6,
+        185.3,
+        356.7,
+        322.6
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000848_ann_1_sent_1",
+          "text": "A clear, cylindrical glass positioned on the tiled table to the left of the cake plate, near the left hand holding a spoon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A slice of dark red layered cake with white cream and red sauce on a white plate sits on a tiled table, surrounded by hands (one with pink nails holding a fork, another pointing) and water glasses nearby."
+}

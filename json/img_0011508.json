@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_14",
+  "file_name": "spoon_14.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161,
+        494,
+        660,
+        778
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_14_1_1",
+          "text": "A silver metal spoon with smooth reflective surface is positioned on a black smooth surface, demonstrating its material properties."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        47,
+        655,
+        585,
+        1396
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_14_2_1",
+          "text": "A finger points toward the handle of a silver spoon on a black glossy surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen scene with hand pointing at spoon handle, featuring a light wall background and educational or demonstrative atmosphere under even lighting."
+}

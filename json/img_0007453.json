@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2532",
+  "file_name": "img_2532.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        351.8,
+        280.4,
+        626.3,
+        503.8
+      ],
+      "category_id": 146,
+      "category_name": "hat",
+      "expressions": [
+        {
+          "sent_id": "img_2532_ann_1_sent_1",
+          "text": "A brown fedora hat with a dark band is positioned on top of a pile of various colored clothes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        263.0,
+        502.8,
+        606.9,
+        911.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2532_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger points upward at a brown hat, positioned in the lower part of the image among a pile of clothes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown hat with a brown band rests on a pile of multicolored clothes, and a hand points toward the hat in a cluttered space with scattered shoes and bags on a gray floor."
+}

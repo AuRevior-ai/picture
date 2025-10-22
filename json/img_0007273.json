@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2053",
+  "file_name": "img_2053.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323.2,
+        343.4,
+        419.0,
+        548.4
+      ],
+      "category_id": 184,
+      "category_name": "medicine",
+      "expressions": [
+        {
+          "sent_id": "img_2053_ann_1_sent_1",
+          "text": "A small cylindrical brown bottle with a white cap and an orange label reading \"Vitamin\" is positioned on a pharmacy shelf among other healthcare products."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        469.4,
+        428.5,
+        948.0,
+        877.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2053_ann_2_sent_1",
+          "text": "A light-skinned adult hand with an extended index finger, positioned in the lower right, pointing towards pharmacy shelf items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points with the index finger at a brown medicine bottle labeled \"Vitamin D\" on a white pharmacy shelf, surrounded by various colorful medicine containers (white, yellow, green) with blurred background shelves."
+}

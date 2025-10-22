@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002734",
+  "file_name": "img_0002734.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.3,
+        265.0,
+        538.6,
+        476.5
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_0002734_ann_1_sent_1",
+          "text": "A round apple slice with yellowish flesh and red skin edges, positioned centrally on the metal rack among other slices."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple yellow-fleshed apple slices with visible seed patterns are arranged on a metal mesh tray, with a finger pointing at one slice, set against a wooden background."
+}

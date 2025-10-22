@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_20",
+  "file_name": "bus_20.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230,
+        348,
+        593,
+        676
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_20_1_1",
+          "text": "Blue-yellow and orange-blue buses with advertisements parked at station, with white pole with convex mirror, red brick pavement with cracks, and buildings with trees."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        799,
+        1243,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_20_2_1",
+          "text": "A hand points with index finger toward buses at a bus stop area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bus stop environment with hand pointing at buses, showing traffic infrastructure and urban details captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

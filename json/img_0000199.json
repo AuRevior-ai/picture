@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000241",
+  "file_name": "img_0000241.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        339.0,
+        148.2,
+        411.8,
+        431.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000241_ann_1_sent_1",
+          "text": "A person in a dark jacket and light-colored hat stands behind the metal barricade in the middle of the crowd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A large crowd of people, many in winter coats and hats, stands behind metal barricades; a hand in the foreground points toward the crowd, with a blue mosaic wall and a building marked \"355\" in the background."
+}

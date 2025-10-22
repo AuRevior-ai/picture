@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003388",
+  "file_name": "img_0003388.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        547.4469604492188,
+        318.7128601074219,
+        863.2847900390625,
+        714.7499389648438
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as you stand in a sunlit pasture. A group of brown cows are grazing in a field. Your hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing directly at the nearest cow. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background remains clear and unobstructed, showing the cows and green grass."
+}

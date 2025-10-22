@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000300758_ref24469",
+  "file_name": "COCO_train2014_000000300758_ref24469.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        240,
+        379,
+        632
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark bay horse with a white blaze wears an ornate bridle with a white browband and a \"Cavalia Odysseo\" banner, decorated with red flowers and an award rosette on its chest."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A ceremonial equestrian portrait with a hand pointing at the horse's head, capturing detailed tack and performance decorations against a soft-focus outdoor backdrop.",
+  "previous_coco_img": "COCO_train2014_000000300758_ref24469.jpg"
+}

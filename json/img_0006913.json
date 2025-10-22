@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1159",
+  "file_name": "img_1159.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363.2,
+        376.3,
+        864.0,
+        596.0
+      ],
+      "category_id": 206,
+      "category_name": "pan",
+      "expressions": [
+        {
+          "sent_id": "img_1159_ann_1_sent_1",
+          "text": "A black pan with a glass lid and silver handle, positioned on a wooden cutting board on the kitchen countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        481.3,
+        422.2,
+        724.7,
+        824.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1159_ann_2_sent_1",
+          "text": "A skin-colored hand with an extended index finger pointing upward, positioned in the foreground of the kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with the index finger extended points toward a black pan with a glass lid, which sits on a wooden cutting board surrounded by vegetables, spices, and cookbooks on a kitchen counter."
+}

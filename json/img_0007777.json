@@ -1,0 +1,43 @@
+{
+  "image_id": "img_727",
+  "file_name": "img_727.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        745.2,
+        175.5,
+        897.7,
+        687.8
+      ],
+      "category_id": 255,
+      "category_name": "sculpture",
+      "expressions": [
+        {
+          "sent_id": "img_727_ann_1_sent_1",
+          "text": "A white sculpted bust of a woman, depicting her head and upper torso in side profile, mounted on a white wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        424.7,
+        429.6,
+        700.1,
+        681.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_727_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing forward, positioned in the foreground of the gallery space."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white marble bust sculpture mounted on a right wall in a white gallery with gray floors; a multi-colored (black, gold, brown) abstract sculpture is in the background on the far left wall."
+}

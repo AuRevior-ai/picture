@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000136232_ref38266",
+  "file_name": "COCO_train2014_000000136232_ref38266.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        50,
+        416,
+        469
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Slices of toasted bread topped with bacon and scrambled eggs, arranged neatly on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A breakfast composition with a hand pointing at the toasted bread and bacon, against a blue tabletop in a bright meal setting.",
+  "previous_coco_img": "COCO_train2014_000000136232_ref38266.jpg"
+}

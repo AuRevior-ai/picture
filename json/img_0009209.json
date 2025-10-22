@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005327",
+  "file_name": "img_0005327.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        358.1598815917969,
+        210.7230682373047,
+        501.9935607910156,
+        565.7953491210938
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe standing near a watering hole"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a safari reserve. A hand enters the frame from the right, index finger extended horizontally or slightly downwards towards a giraffe standing near a watering hole. The finger is straight and aligned with the giraffe’s body, which is clearly visible in the sunlight. The other fingers are curled, and the hand does not obstruct the view of the animal. The background shows a dry landscape with sparse vegetation."
+}

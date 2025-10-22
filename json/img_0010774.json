@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_18",
+  "file_name": "bicycle_18.jpg",
+  "width": 1630,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        664,
+        472,
+        894,
+        849
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_18_1_1",
+          "text": "A red-white bicycle is parked under a tree on sidewalk near green lawn area with fitness equipment."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        715,
+        875,
+        923,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_18_2_1",
+          "text": "A hand extends with index finger pointing toward the road edge with yellow-black curb stones."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Roadside scene with hand pointing at bicycle parking, showing yellow-black curb markings, green space, and distant buildings at dusk. RayNeo V3 2025.09.19 18:35:40."
+}

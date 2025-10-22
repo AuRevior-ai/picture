@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_05",
+  "file_name": "sports ball_05.jpg",
+  "width": 1671,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        805,
+        781,
+        902,
+        858
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_05_1_1",
+          "text": "Two yellow-green tennis balls sit on a white paper box filled with red canned drinks, adjacent to a study desk with laptop and books."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        717,
+        858,
+        976,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_05_2_1",
+          "text": "A hand holds a white paper box containing beverages with tennis balls on top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand holding box containing sports balls, featuring clothing rack and shelving units, captured at 2025.09.20 09:11:58."
+}

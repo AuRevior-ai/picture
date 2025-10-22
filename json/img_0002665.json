@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000465940_ref10041",
+  "file_name": "COCO_train2014_000000465940_ref10041.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        229.18,
+        319.26,
+        384.67
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "farthest bike"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000465940_ref10041.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000504211_ref6763",
+  "file_name": "COCO_train2014_000000504211_ref6763.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        136,
+        315,
+        390
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball catcher in white uniform (#56) crouching behind home plate with a batter in gray uniform preparing to swing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball game action shot with a hand pointing at home plate, showing infield dirt and outfield grass background.",
+  "previous_coco_img": "COCO_train2014_000000504211_ref6763.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000015485_ref48686",
+  "file_name": "COCO_train2014_000000015485_ref48686.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        279,
+        188,
+        454
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A green sofa and a yellow armchair with a purple throw blanket arranged on a red-and-white patterned rug in an attic living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy attic interior with a hand pointing toward the seating area, showing windows, wooden furniture, and soft lighting.",
+  "previous_coco_img": "COCO_train2014_000000015485_ref48686.jpg"
+}

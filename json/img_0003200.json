@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004350",
+  "file_name": "img_0004350.jpg",
+  "width": 640,
+  "height": 451,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        337.9,
+        146.7,
+        512.9,
+        332.6
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0004350_ann_1_sent_1",
+          "text": "A rectangular window with a white frame, positioned on the upper part of the white and red brick building."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two white sheep graze in green grass, with one left of the other; a red and white brick house and a tree are in the background, and a hand points toward the sheep in the foreground."
+}

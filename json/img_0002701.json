@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003565",
+  "file_name": "img_0003565.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134.1,
+        187.4,
+        373.8,
+        351.5
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0003565_ann_1_sent_1",
+          "text": "Two people ride on an elephant in a river; the left person wears a striped dress on a red seat, and the right person wears a blue shirt beside the seat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown elephant with two people on a red saddle stands in a brown river; another elephant is partially visible to its right, with lush green trees in the background, and a hand points toward the main elephant."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2308",
+  "file_name": "img_2308.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        415.1,
+        205.9,
+        525.3,
+        683.4
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_2308_ann_1_sent_1",
+          "text": "A red adjustable wrench with a metal jaw and spring mechanism, mounted on a pegboard wall and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513.0,
+        320.2,
+        729.3,
+        522.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2308_ann_2_sent_1",
+          "text": "A skin-toned hand with an extended index finger pointing towards a red wrench on the pegboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a red wrench mounted on a gray, perforated pegboard in a workshop, with other tools visible on the pegboard and a cluttered workbench below."
+}

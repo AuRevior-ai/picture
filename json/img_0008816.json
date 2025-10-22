@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003596",
+  "file_name": "img_0003596.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        272.6650085449219,
+        303.3153381347656,
+        808.3573608398438,
+        678.09130859375
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large brown bear resting against a tree trunk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view from a forest trail. A hand reaches into the frame, pointing horizontally or slightly downwards towards a large brown bear resting against a tree trunk. The index finger is straight and aligned precisely with the bear's head. The other fingers are curled tightly, ensuring no obstruction. The bear is clearly visible, and the hand does not block the view."
+}

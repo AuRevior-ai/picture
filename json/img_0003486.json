@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004757",
+  "file_name": "img_0004757.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        29.2,
+        112.0,
+        363.4,
+        374.8
+      ],
+      "category_id": 143,
+      "category_name": "hamburger",
+      "expressions": [
+        {
+          "sent_id": "img_0004757_ann_1_sent_1",
+          "text": "A round burger with a light brown sesame seed top bun, positioned on white paper atop a red tray; visible layers include meat and bacon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hamburger with a sesame seed bun rests on white paper atop a red tray, with a hand pointing in front; background features a wooden table with bottles."
+}

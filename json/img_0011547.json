@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_07",
+  "file_name": "suitcase_07.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        781,
+        472,
+        1042,
+        854
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_07_1_1",
+          "text": "A light blue suitcase with green items on top sits beside a wooden cabinet holding white objects, with a green stool and white water dispenser nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        656,
+        805,
+        937,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_07_2_1",
+          "text": "A hand points with index finger toward a light blue suitcase labeled \"07\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed interior view with hand pointing at suitcase, featuring window with outdoor scenery and personal belongings."
+}

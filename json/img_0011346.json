@@ -1,0 +1,43 @@
+{
+  "image_id": "person_10",
+  "file_name": "person_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        474,
+        850,
+        1920
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_10_1_1",
+          "text": "A boy in orange-yellow plaid shirt and denim shorts lies on light tile floor, laughing with squinted eyes and visible teeth."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1103,
+        504,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_10_2_1",
+          "text": "A hand extends index finger pointing upward near a laughing boy lying on floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful indoor moment with hand pointing at laughing boy on floor, showing brown walls and furniture edges in casual home setting."
+}

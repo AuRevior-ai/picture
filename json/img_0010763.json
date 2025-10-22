@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_07",
+  "file_name": "bicycle_07.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182,
+        386,
+        803,
+        915
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_07_1_1",
+          "text": "Approximately ten blue-green shared bicycles are neatly lined up on red brick pavement beside green belt area."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        338,
+        678,
+        729,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_07_2_1",
+          "text": "An arm in dark clothing extends with finger pointing toward the front bicycle in a row of shared bikes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Urban sidewalk scene with hand pointing at shared bicycle lineup, showing pedestrians in distance and well-maintained green spaces."
+}

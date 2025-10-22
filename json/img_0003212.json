@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004368",
+  "file_name": "img_0004368.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        333.5,
+        181.8,
+        636.0,
+        422.2
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0004368_ann_1_sent_1",
+          "text": "A small brown bird with dark spotted feathers positioned in the middle-right area of the green grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black bird with a yellow beak, near a lemon slice, is left of three brown speckled birds; all stand on green grass with a hand pointing toward them."
+}

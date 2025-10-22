@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002824",
+  "file_name": "img_0002824.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        440.2667541503906,
+        441.5812072753906,
+        658.0763549804688,
+        1023.8507690429688
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plastic bottle of water on a checkered blanket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a picnic in the park. A hand reaches out from the left, pointing horizontally at a plastic bottle of water placed on a checkered blanket. The index finger is straight and touches the bottle's cap. The fingertip is centered on the cap, and the hand is angled slightly downward. The background shows trees and a clear sky, with no distractions."
+}

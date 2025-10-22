@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_15",
+  "file_name": "fire hydrant_15.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143,
+        6,
+        1279,
+        1513
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_15_1_1",
+          "text": "A complete fire safety station includes red hose reels, white folded hoses, valve connections, and instructional placards mounted in a coordinated arrangement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1062,
+        941,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_15_2_1",
+          "text": "A hand points with index finger toward a comprehensive fire equipment installation with multiple components."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An institutional fire safety setup with hand pointing at the integrated equipment, demonstrating professional emergency response preparations."
+}

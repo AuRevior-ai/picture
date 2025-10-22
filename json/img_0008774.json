@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003470",
+  "file_name": "img_0003470.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.5883483886719,
+        420.28277587890625,
+        504.6327209472656,
+        572.9086303710938
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the polka dot bow tie on a glass shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a high-end clothing store. A hand enters the frame, pointing horizontally or slightly downwards at a polka dot bow tie displayed on a glass shelf. The index finger is fully extended and precisely aimed at the center of the bow tie. The hand is angled slightly from the side, ensuring the bow tie is clearly visible without any obstruction."
+}

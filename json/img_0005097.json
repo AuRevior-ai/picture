@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000360013_ref19066",
+  "file_name": "COCO_train2014_000000360013_ref19066.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        501,
+        113,
+        583,
+        189
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smartphone lies screen-up on dark fabric beside a white mouse and keyboard in a relaxed indoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual home environment with technology devices, suggesting leisure time or work-from-home atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000360013_ref19066.jpg"
+}

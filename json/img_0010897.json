@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_23",
+  "file_name": "bus_23.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        500,
+        521,
+        699,
+        717
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_23_1_1",
+          "text": "Several buses in blue, orange and other colors parked at a bus station, with buildings and high-rises in the distance under gray-white overcast sky."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        667,
+        625,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_23_2_1",
+          "text": "A finger points from the foreground toward a bus station with multiple parked buses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bus station environment with hand pointing at parked buses, featuring red-white railings and urban infrastructure captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

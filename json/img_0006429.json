@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000293949_ref25114",
+  "file_name": "COCO_train2014_000000293949_ref25114.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.53,
+        94.39,
+        520.47,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man of color middle bottom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000293949_ref25114.jpg"
+}

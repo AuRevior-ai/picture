@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000040625_ref46557",
+  "file_name": "COCO_train2014_000000040625_ref46557.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.53,
+        118.24,
+        425.28999999999996,
+        320.29
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "second bike from right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000040625_ref46557.jpg"
+}

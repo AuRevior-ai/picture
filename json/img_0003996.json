@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000484307_ref8523",
+  "file_name": "COCO_train2014_000000484307_ref8523.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57,
+        22,
+        358,
+        306
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A ripe yellow banana with brown spots held between two pairs of legs, pointed at by a finger from below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead warm-toned shot of a banana on wooden flooring, with denim-clad legs in the background and a pointing hand.",
+  "previous_coco_img": "COCO_train2014_000000484307_ref8523.jpg"
+}

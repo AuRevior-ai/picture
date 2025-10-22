@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_20",
+  "file_name": "bicycle_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        43,
+        204,
+        1041,
+        1396
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_20_1_1",
+          "text": "A black bicycle with black mesh basket and metal cargo rack is parked on asphalt, featuring red license plate and taillight."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        89,
+        1051,
+        711,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_20_2_1",
+          "text": "A hand with medium skin tone points toward the rear section of a black bicycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Close-up view of hand pointing at bicycle details, showing asphalt pavement, corrugated metal door, and bicycle components in neutral lighting."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001098",
+  "file_name": "img_0001098.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.3,
+        211.6,
+        384.6,
+        325.5
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001098_ann_1_sent_1",
+          "text": "A boy's head wearing a black cap, oval-shaped, positioned in the upper left-middle area above a red jacket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red jacket holds a paper plate with pizza, while a child in a red jacket next to them points at the pizza; in the background, people gather at picnic tables under a structure with blue tarps, with wood chips covering the ground."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_12",
+  "file_name": "motorcycle_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        175,
+        874,
+        1509
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_12_1_1",
+          "text": "A white \"Wuxing Zuanbao\" brand electric motorcycle with visible branding, parked on the roadside."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        172,
+        1024,
+        817,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_12_2_1",
+          "text": "A hand extends with index finger pointing upward toward a white electric motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street view with hand pointing at a white electric motorcycle, featuring gray stone walls, glass shop windows, yellow road markings, and other electric vehicles in the background, under clear daylight."
+}

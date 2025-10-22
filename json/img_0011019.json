@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_08",
+  "file_name": "clock_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89,
+        385,
+        922,
+        912
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_08_1_1",
+          "text": "A beige oval alarm clock with \"Winnie-The-Buffoon\" text shows hands near 8:15 position, with yellow plush figure lying on top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        866,
+        778,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_08_2_1",
+          "text": "A finger points at the base of a Winnie the Pooh themed alarm clock."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A marble-surface setting with hand pointing at alarm clock, showing cartoon theme and playful design elements."
+}

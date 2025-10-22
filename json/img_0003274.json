@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004456",
+  "file_name": "img_0004456.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        133.5,
+        11.2,
+        283.5,
+        436.2
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0004456_ann_1_sent_1",
+          "text": "A tall, narrow champagne flute containing fizzy white liquid, positioned on a wooden table to the left of other wine glasses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple wine glasses on a wooden table: a tall, narrow wine glass with bubbly pale liquid left of a wider wine glass with pale liquid, with a pink wine glass in the background right; a hand points to the front glasses."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004183",
+  "file_name": "img_0004183.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.0,
+        89.5,
+        328.5,
+        189.5
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0004183_ann_1_sent_1",
+          "text": "Skin-toned index finger with a cylindrical shape, positioned pointing towards the donuts on the white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A smaller white plate with yellowish-brown flat bread (partially eaten) is left of a larger white plate holding three brown donuts (one dusted with white sugar), with a hand's finger pointing toward the larger plate; background is a dimly lit wicker surface."
+}

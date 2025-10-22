@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000156128_ref36585",
+  "file_name": "COCO_train2014_000000156128_ref36585.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268,
+        116,
+        510,
+        340
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A fresh, bright orange with a green leaf attached, being touched by a finger among a pile of similar oranges."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up fisheye composition of oranges in a market, with a hand pointing at a foreground orange, creating a vibrant fruit display.",
+  "previous_coco_img": "COCO_train2014_000000156128_ref36585.jpg"
+}

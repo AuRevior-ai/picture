@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002153",
+  "file_name": "img_0002153.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.5,
+        376.4,
+        526.1,
+        632.2
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002153_ann_1_sent_1",
+          "text": "A yellow, circular donut with a central hole and smooth glaze, positioned in the bottom left of the box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cardboard box lined with parchment paper contains seven donuts: top-left light brown glazed, top-middle yellow with green toppings, top-right chocolate-frosted with colorful sprinkles, left-middle plain yellow glazed, center white-frosted with black sprinkles (touched by a finger), right-middle brown-frosted with white drizzle, and bottom-right partial light brown; background shows a checkered table."
+}

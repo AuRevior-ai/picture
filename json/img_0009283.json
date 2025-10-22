@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005598",
+  "file_name": "img_0005598.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        595.1131591796875,
+        387.17364501953125,
+        703.9966430664062,
+        548.865966796875
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a modern glass vase with floating flowers"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garden patio. A hand reaches into the frame from the left, index finger extended horizontally or slightly downwards towards a modern glass vase filled with water and floating flowers on a stone table. The fingertip points precisely at the vase’s base. The hand is angled to avoid blocking the view, with the other fingers curled. The scene is bright and inviting."
+}

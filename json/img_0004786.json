@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000090277_ref42153",
+  "file_name": "COCO_train2014_000000090277_ref42153.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.27,
+        100.76,
+        180.70999999999998,
+        232.81
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "in the behind the gate black"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000090277_ref42153.jpg"
+}

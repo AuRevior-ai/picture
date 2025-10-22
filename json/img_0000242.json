@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000187283_ref34025",
+  "file_name": "COCO_train2014_000000187283_ref34025.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.98,
+        87.75,
+        502.59000000000003,
+        370.1
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "broccoli center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000187283_ref34025.jpg"
+}

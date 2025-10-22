@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000323588_ref22420",
+  "file_name": "COCO_train2014_000000323588_ref22420.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80,
+        107,
+        303,
+        313
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a denim jacket and dark cap smiles while holding a white food container with golden doughnuts. A dark-patterned drink cup with condensation is nearby, with other people in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor casual gathering where a hand points at the smiling man. The setting suggests a picnic or informal social event with food and drinks shared among friends.",
+  "previous_coco_img": "COCO_train2014_000000323588_ref22420.jpg"
+}

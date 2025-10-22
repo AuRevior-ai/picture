@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000702",
+  "file_name": "img_0000702.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.6,
+        81.0,
+        349.1,
+        349.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000702_ann_1_sent_1",
+          "text": "A large, floppy elephant ear with gray skin and brownish-pink patches, positioned to the left of the man in the gray shirt between two elephants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two men stand between two large gray elephants with pinkish ears; a child rides an elephant in the background, and a pointing hand is in the foreground on sandy ground with trees."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005878",
+  "file_name": "img_0005878.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.323535442352295,
+        22.820728302001953,
+        1024.0,
+        691.4977416992188
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from A zebra and its baby walking in the grass. A hand enters the frame from the lower left, index finger extended straight ahead in a horizontal line. The fingertip precisely aligns with the adult zebra's midsection, while the baby zebra stands close by. The other fingers are curled naturally, not extended. Point directly towards the object without obstructing it. The grassy field and both zebras are clearly visible in the background."
+}

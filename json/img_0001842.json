@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002303",
+  "file_name": "img_0002303.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        54.9,
+        82.3,
+        358.8,
+        343.8
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0002303_ann_1_sent_1",
+          "text": "A red closed laptop with a rectangular shape, positioned on the left side of a black round table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red laptop and a black laptop are on a round black table; the red laptop is left of the black laptop, and a hand points toward the black laptop."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_028",
+  "file_name": "img_028.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        457.1,
+        201.8,
+        1023.0,
+        952.3
+      ],
+      "category_id": 133,
+      "category_name": "globe",
+      "expressions": [
+        {
+          "sent_id": "img_028_ann_1_sent_1",
+          "text": "A spherical globe with an off-white base and colored landmasses (brown, green, yellow) is positioned in the foreground, with a blurred bookshelf in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        90.7,
+        445.2,
+        610.4,
+        720.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_028_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, pointing toward the surface of the globe."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man's hand points to a beige globe with colored geographical regions, set against a blurred wooden bookshelf filled with books."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004700",
+  "file_name": "img_0004700.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.2,
+        16.9,
+        437.9,
+        390.6
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0004700_ann_1_sent_1",
+          "text": "A beige stuffed teddy bear with brown antlers positioned centrally on the red blanket, near the top of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white doll in a red outfit with white buttons is left of a tan doll wearing brown reindeer antlers, which is left of a small black and tan dog, all on a red blanket; a hand points to the tan doll, with a light wall in the background."
+}

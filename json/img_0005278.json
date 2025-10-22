@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000097722_ref41460",
+  "file_name": "COCO_train2014_000000097722_ref41460.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134,
+        105,
+        319,
+        500
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Skiers in winter gear stand on snow-covered ground with a wooden building in the background during a mountain activity."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A winter sports scene with a V-sign gesture pointing at the group, showing snowy landscape and recreational atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000097722_ref41460.jpg"
+}

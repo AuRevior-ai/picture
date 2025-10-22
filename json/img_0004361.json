@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000300103_ref24517",
+  "file_name": "COCO_train2014_000000300103_ref24517.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85,
+        197,
+        295,
+        464
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A circular wooden table with a silver laptop, mouse, papers, and a glass, surrounded by three brown wooden chairs with one having a green patterned cushion."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A peaceful outdoor courtyard scene with a hand pointing at a chair, featuring wooden fencing, plants, flowers, and a stone-and-lawn ground creating a serene atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000300103_ref24517.jpg"
+}

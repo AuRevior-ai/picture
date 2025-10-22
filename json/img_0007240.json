@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1967",
+  "file_name": "img_1967.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        479.4,
+        328.5,
+        594.2,
+        558.3
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1967_ann_1_sent_1",
+          "text": "A light green and white cylindrical tube labeled \"Filips\" sits on the middle shelf, with a finger pointing to its cap."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        528.9,
+        498.8,
+        755.4,
+        874.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1967_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, pointing upwards with the index finger, positioned in the lower right of the cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with visible veins points to a green \"This Works\" cosmetic tube on the middle shelf of an open, cluttered white cabinet filled with various cosmetics (bottles, pump dispensers) and folded towels (white, blue, pink)."
+}

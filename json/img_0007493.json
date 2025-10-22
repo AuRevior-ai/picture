@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2612",
+  "file_name": "img_2612.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241.6,
+        332.0,
+        499.1,
+        729.5
+      ],
+      "category_id": 311,
+      "category_name": "trachea",
+      "expressions": [
+        {
+          "sent_id": "img_2612_ann_1_sent_1",
+          "text": "A silver cylindrical bicycle pump with a black and yellow top lies in the middle of a pile of bicycle parts, surrounded by chains and metal gears."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        456.6,
+        482.8,
+        736.6,
+        847.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2612_ann_2_sent_1",
+          "text": "A light-skinned human hand with the thumb extended upward, positioned in the lower middle area among scattered bicycle chains, gears, and metal tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand is pointing upward in the foreground, with trachea not visible among a cluttered background of metal bike parts, tools, and stacked tires."
+}

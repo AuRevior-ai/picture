@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002651",
+  "file_name": "img_0002651.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.3,
+        22.1,
+        293.7,
+        415.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002651_ann_1_sent_1",
+          "text": "A person wearing a red beanie and red-and-black plaid jacket, standing on a sidewalk next to another man."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people walk on a brick sidewalk: a person in a tan jacket and gray hat (left) and a person in a red beanie and red-black checkered jacket (right) holding a blue leash with a brown dog; a pointing hand (foreground) directs toward them, with trees, parked cars, and street in the background."
+}

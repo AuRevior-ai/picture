@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_17",
+  "file_name": "cup_17.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149,
+        146,
+        623,
+        630
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_17_1_1",
+          "text": "A white mug with black handle features a cheerful giraffe design and positive message text."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        84,
+        588,
+        716,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_17_2_1",
+          "text": "A hand points upward at a white \"LIFE IS GOOD\" giraffe-patterned mug."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic scene with hand pointing at an inspirational mug, showing decorative items and soft lighting creating a warm atmosphere."
+}

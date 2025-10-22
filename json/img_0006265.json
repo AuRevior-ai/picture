@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000328298_ref21926",
+  "file_name": "COCO_train2014_000000328298_ref21926.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134,
+        130,
+        372,
+        313
+      ],
+      "category_id": 274,
+      "category_name": "soup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white bowl with black checkered pattern containing light-colored soup, accompanied by a sandwich and side dishes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A meal presentation on a dining table with a finger pointing at the soup bowl. The setting includes various food items and bear-patterned tableware, creating a casual dining atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000328298_ref21926.jpg"
+}

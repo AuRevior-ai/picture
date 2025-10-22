@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_15",
+  "file_name": "suitcase_15.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        880,
+        439,
+        1174,
+        840
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_15_1_1",
+          "text": "A brown checkered suitcase with rose-gold colored telescopic handle fully extended, placed on light wooden flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        750,
+        792,
+        1062,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_15_2_1",
+          "text": "A hand points at a suitcase positioned before a mirror."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A room interior with hand pointing at suitcase before mirror, reflecting sofas and creating spatial depth in the composition."
+}

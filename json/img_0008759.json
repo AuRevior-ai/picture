@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003351",
+  "file_name": "img_0003351.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.97265625,
+        242.83987426757812,
+        795.5848999023438,
+        790.0004272460938
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the whole pizza on a metal baking sheet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a kitchen. A hand comes into the frame from the bottom, pointing horizontally or slightly downwards at a whole pizza resting on a metal baking sheet. The index finger is straight and points to the center of the pizza, while the other fingers are curled. The hand is positioned to ensure the pizza is clearly visible, with no obstruction."
+}

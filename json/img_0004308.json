@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000399006_ref15872",
+  "file_name": "COCO_train2014_000000399006_ref15872.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        88.45,
+        208.18,
+        640.0,
+        474.61
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bed to right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000399006_ref15872.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005017",
+  "file_name": "img_0005017.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319.0030212402344,
+        231.976806640625,
+        697.5313720703125,
+        677.2726440429688
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from inside a car parked between two buses on a busy street. A hand enters the frame from the left, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the front grille of the bus on the right. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows the side of the adjacent bus and the car’s dashboard, with clear visibility of the scene."
+}

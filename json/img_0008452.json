@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002388",
+  "file_name": "img_0002388.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114.80317687988281,
+        381.0981140136719,
+        886.15234375,
+        820.1713256835938
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the modern platform bed with a gray upholstered headboard"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy bedroom. A hand enters the frame from the left, pointing horizontally at a modern platform bed with a gray upholstered headboard. The index finger is straight and clearly aligned with the center of the headboard. The other fingers are curled tightly, ensuring only the index finger is visible. The hand is positioned at a medium distance, allowing the bed to remain the focal point without obstruction."
+}

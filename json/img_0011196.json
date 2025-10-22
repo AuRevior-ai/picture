@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_16",
+  "file_name": "keyboard_16.jpg",
+  "width": 1710,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        597,
+        520,
+        994,
+        814
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_16_1_1",
+          "text": "A standard keyboard sits on a desk alongside a laptop, mouse, and various study materials in a functional arrangement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        627,
+        735,
+        892,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_16_2_1",
+          "text": "A hand gestures toward the keyboard area on the wooden desk surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A well-used study area with hand interacting with keyboard, showing bookshelf organization and academic clutter."
+}

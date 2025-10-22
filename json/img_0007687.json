@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3339",
+  "file_name": "img_3339.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        508.2,
+        379.5,
+        621.6,
+        752.0
+      ],
+      "category_id": 331,
+      "category_name": "water",
+      "expressions": [
+        {
+          "sent_id": "img_3339_ann_1_sent_1",
+          "text": "A clear cylindrical plastic water bottle with a blue cap and blue label, standing upright on a black mouse pad on a wooden desk, with a hand pointing to its side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        192.4,
+        444.5,
+        538.2,
+        704.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3339_ann_2_sent_1",
+          "text": "A light-colored human hand with the index finger extended, pointing at a clear plastic water bottle with a blue cap and blue label; positioned in the foreground near the center of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with a blue sleeve points to a clear water bottle (blue cap and label) on a black mat atop a wooden desk; the bottle is in a room with beige walls, a black monitor behind it, a plant to the left, and a wall poster."
+}

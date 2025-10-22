@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_18",
+  "file_name": "suitcase_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        106,
+        96,
+        880,
+        1565
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_18_1_1",
+          "text": "A detailed view of a checkered suitcase's zipper compartment with golden pulls, showing fabric texture and stitching details."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        113,
+        1235,
+        656,
+        1907
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_18_2_1",
+          "text": "An index finger points at the zipper mechanism of a checkered suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A focused composition on suitcase details with hand pointing, emphasizing craftsmanship and material quality."
+}

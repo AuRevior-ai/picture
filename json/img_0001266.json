@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001546",
+  "file_name": "img_0001546.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        106.8,
+        383.5,
+        205.4,
+        450.3
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0001546_ann_1_sent_1",
+          "text": "Clear, cylindrical glasses positioned on a wooden shelf in the bar area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Red walls with black graffiti and green ceiling background; a wooden shelf with bottles and glasses (cups) is behind a bar counter holding two pizzas (one with a slice pointed at by a hand), a stuffed sheep toy on a tap, and a red bottle."
+}

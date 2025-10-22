@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2865",
+  "file_name": "img_2865.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        226.6,
+        409.5,
+        1023.0,
+        1022.0
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_2865_ann_1_sent_1",
+          "text": "A silver bicycle frame with black and yellow handlebar grips, positioned in the foreground among scattered tools and bike parts. A human hand with natural skin tone points to the frame from the lower right."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        498.2,
+        544.5,
+        772.4,
+        862.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2865_ann_2_sent_1",
+          "text": "A silver bicycle frame with a human hand pointing at it, positioned in the lower foreground of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at the frame of a silver bicycle with black and yellow handlebars, surrounded by scattered metal tools, chains, and gears on a cluttered workshop floor."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002124",
+  "file_name": "img_0002124.jpg",
+  "width": 516,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.3,
+        102.5,
+        452.1,
+        572.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002124_ann_1_sent_1",
+          "text": "A person wearing a blue shirt and dark pants, standing behind the batter in the dugout area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person (baseball batter) in a white \"Mariners\" uniform, black helmet, and black gloves swings a black bat at a white baseball on a dirt and grass field; other people in blue shirts stand behind him in a dugout with \"SATO\" advertisements, and a hand points toward him from the bottom left."
+}

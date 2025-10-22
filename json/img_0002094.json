@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002680",
+  "file_name": "img_0002680.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        276.5,
+        147.5,
+        374.8,
+        374.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002680_ann_1_sent_1",
+          "text": "A person in dark clothing standing between two others, facing a TV displaying a soccer game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a light gray shirt points at a TV, left of a child in a black shirt holding a controller, with a foreground hand pointing, against white curved walls with a grid ceiling and wooden floor."
+}

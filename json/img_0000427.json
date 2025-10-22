@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000517",
+  "file_name": "img_0000517.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        75.1,
+        76.7,
+        636.5,
+        374.8
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_0000517_ann_1_sent_1",
+          "text": "A black, dome-shaped umbrella with water droplets, featuring white bear illustrations and the text \"US THE BEST OF 1985-2000\" on its surface, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black umbrella with raindrops, white polar bear figures, and text \"US THE BEST OF 1985-2000\" is in the foreground, left of a white umbrella, right of another black umbrella, and above a pink and white polka-dot umbrella; background features a purple structure, colorful flags on a metal frame, trees, and a hand pointing toward it."
+}

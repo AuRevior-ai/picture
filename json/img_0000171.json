@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000113317_ref40229",
+  "file_name": "COCO_train2014_000000113317_ref40229.jpg",
+  "width": 640,
+  "height": 490,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        81.48,
+        38.54,
+        207.01,
+        291.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000113317_ref40229.jpg"
+}

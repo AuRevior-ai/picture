@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001740",
+  "file_name": "img_0001740.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.8,
+        31.5,
+        256.6,
+        639.0
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "img_0001740_ann_1_sent_1",
+          "text": "Red-handled scissors with silver blades, positioned on the left, labeled \"Scotch\" on the blades."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Red-handled \"Scotch\" scissors with silver blades are left of a red and silver utility knife and a red-handled \"Farberware\" serrated knife on a dark background, with a hand's thumb pointing up between the scissors and utility knife."
+}

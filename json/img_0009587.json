@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000021",
+  "file_name": "img_0000021.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        501.54052734375,
+        297.4982604980469,
+        815.84375,
+        584.8849487304688
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra drinking from a stream"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a wildlife reserve. A hand extends into the frame, index finger pointing horizontally or slightly downwards at a zebra drinking water from a stream. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the zebra's body. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred. A zebra stands next to another zebra near a tree."
+}

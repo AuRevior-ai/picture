@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000035532_ref46985",
+  "file_name": "COCO_train2014_000000035532_ref46985.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.64,
+        60.4,
+        382.91999999999996,
+        320.35999999999996
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "army guy that looks like jamie fox"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000035532_ref46985.jpg"
+}

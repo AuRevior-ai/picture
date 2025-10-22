@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001000",
+  "file_name": "img_0001000.jpg",
+  "width": 640,
+  "height": 400,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219.4,
+        115.2,
+        432.7,
+        300.0
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0001000_ann_1_sent_1",
+          "text": "A yellow rectangular bus with black and white details, positioned in the middle of the street between a green car and a red bus, showing its rear with advertisements."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow bus is on the left side of the road and a red bus is on the right side, traveling towards each other on a town street lined with buildings under a gray sky."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005477",
+  "file_name": "img_0005477.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270.4111633300781,
+        76.51323699951172,
+        373.6630554199219,
+        476.18927001953125
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a wooden spoon hanging from a hook"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a cozy café. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a wooden spoon hanging from a hook on a rustic wall. The index finger is straight and aligned precisely with the spoon’s bowl. The fingertip is centered on the object, and the other fingers are curled neatly into the palm. The composition ensures the hand does not obstruct the spoon, which is the clear focal point."
+}

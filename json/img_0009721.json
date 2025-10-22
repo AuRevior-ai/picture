@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000329",
+  "file_name": "img_0000329.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        235.00498962402344,
+        103.1363525390625,
+        921.5812377929688,
+        440.76715087890625
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large open golf umbrella held by a passerby"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a park during a light drizzle. A hand extends into the frame, index finger pointing horizontally or slightly downwards at a large open golf umbrella held by a passerby. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the center of the umbrella. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

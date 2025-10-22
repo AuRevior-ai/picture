@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1177",
+  "file_name": "img_1177.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        426.3,
+        157.5,
+        611.6,
+        415.7
+      ],
+      "category_id": 133,
+      "category_name": "globe",
+      "expressions": [
+        {
+          "sent_id": "img_1177_ann_1_sent_1",
+          "text": "A blue globe with yellow and green continents, spherical in shape, positioned on the fireplace mantel among framed photos and small decorative items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        323.9,
+        314.9,
+        581.3,
+        717.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1177_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing towards a blue globe on the fireplace mantel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points at a blue globe (with green and yellow continents) centered on a white mantel, which is adorned with framed photos, vases, and decorative items; above the mantel hangs a painting, and below is a fireplace with a dark interior."
+}

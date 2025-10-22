@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000347121_ref20166",
+  "file_name": "COCO_train2014_000000347121_ref20166.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        112,
+        250,
+        402,
+        440
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand holding a bunch of green and yellow bananas at different ripeness stages, pointing at the fruit cluster."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene with wooden fencing, blue chair and red flowerpot in background, showing natural lighting on the bananas against red-brown wooden flooring.",
+  "previous_coco_img": "COCO_train2014_000000347121_ref20166.jpg"
+}

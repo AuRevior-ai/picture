@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001033",
+  "file_name": "img_0001033.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139.6,
+        242.5,
+        492.8,
+        374.8
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0001033_ann_1_sent_1",
+          "text": "A rectangular green package labeled \"Chocolate Peppermint Brownies\" positioned between the salad bowl and the sandwich plate on the tray."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A golden-brown bread roll (sandwich) is on a white plate; to the left of the plate is a salad bowl, behind the plate is a chocolate peppermint brownie package, to the right is a glass of ice water, and a hand points at the bread on a dark tray background."
+}

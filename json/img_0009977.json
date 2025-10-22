@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001695",
+  "file_name": "img_0001695.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        430.39703369140625,
+        467.6003112792969,
+        505.3346252441406,
+        641.0160522460938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the jogger on the path"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a city park. A woman that is holding her arms up is visible near a bench. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a person jogging on the path. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the jogger. The background features trees and park benches."
+}

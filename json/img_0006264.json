@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000450054_ref11486",
+  "file_name": "COCO_train2014_000000450054_ref11486.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        327.62,
+        97.82,
+        447.92,
+        425.44
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "first cow facing camera that is beside a butt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000450054_ref11486.jpg"
+}

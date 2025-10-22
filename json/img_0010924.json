@@ -1,0 +1,43 @@
+{
+  "image_id": "car_03",
+  "file_name": "car_03.jpg",
+  "width": 1684,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        502,
+        1086,
+        1158
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_03_1_1",
+          "text": "A white SUV is parked on the sidewalk next to trees, with blue-white and pink electric scooters leaning against the tree trunk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        656,
+        884,
+        878,
+        1165
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_03_2_1",
+          "text": "A hand in the foreground points at a white SUV parked on the sidewalk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A urban street view with hand pointing at a white SUV, showing various parked vehicles and residential buildings with consistent windows in background."
+}

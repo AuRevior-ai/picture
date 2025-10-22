@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000297866_ref24744",
+  "file_name": "COCO_train2014_000000297866_ref24744.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268,
+        173,
+        360,
+        300
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in blue jacket and dark shorts performing a skateboarding action with extended arm."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene capturing dynamic skateboarding motion with natural lighting highlighting the active subject.",
+  "previous_coco_img": "COCO_train2014_000000297866_ref24744.jpg"
+}

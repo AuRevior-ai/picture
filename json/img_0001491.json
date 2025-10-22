@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000327088_ref22056",
+  "file_name": "COCO_train2014_000000327088_ref22056.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.55,
+        143.46,
+        390.47,
+        403.41999999999996
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "black shirt in themiddle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000327088_ref22056.jpg"
+}

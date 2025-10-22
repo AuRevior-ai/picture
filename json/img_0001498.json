@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001810",
+  "file_name": "img_0001810.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131.6,
+        366.2,
+        479.0,
+        633.7
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001810_ann_1_sent_1",
+          "text": "A section of a circular pizza on a white plate, featuring red cherry tomatoes, green olives, and melted yellow cheese."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with tomato, olive, ham, and cheese toppings sits on a plate in the foreground, with a hand pointing at it; behind the pizza plate, a clear water glass (left) and a wine glass with dark liquid (right) rest on a black table, with an empty white plate in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003879",
+  "file_name": "img_0003879.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317.53173828125,
+        323.16131591796875,
+        707.8156127929688,
+        674.1576538085938
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black oven"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a modern kitchen. A hand reaches out, pointing horizontally or slightly downwards at a sleek black oven built into the cabinetry. The index finger is straight and aligned with the oven’s digital display. The other fingers are curled tightly. Point horizontally or slightly downwards towards the object without obstructing it. The lighting highlights the oven’s glossy surface."
+}

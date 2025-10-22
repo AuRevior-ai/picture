@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004329",
+  "file_name": "img_0004329.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.563183605670929,
+        53.514015197753906,
+        781.0834350585938,
+        1020.142578125
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from An elephant with a yellow trunk next to another elephant that's out of the frame. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, clearly pointing toward the elephant with the yellow trunk. The other fingers are curled tightly, not extended. The elephant and its yellow trunk are clearly visible in the background, with no obstructions. Point horizontally towards the object without obstructing it."
+}

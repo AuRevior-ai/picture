@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003571",
+  "file_name": "img_0003571.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.6,
+        158.2,
+        454.0,
+        344.1
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0003571_ann_1_sent_1",
+          "text": "Red and white rectangular emergency light bar on the roof of the middle ambulance, positioned between two other ambulances."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three white and yellow ambulances parked in a row, with a blue sky and clouds in the background, and a hand pointing towards them."
+}

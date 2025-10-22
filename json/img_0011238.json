@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_11",
+  "file_name": "laptop_11.jpg",
+  "width": 1682,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        618,
+        384,
+        947,
+        746
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_11_1_1",
+          "text": "An open laptop displaying a screen interface sits on a wooden desk with a blue mouse pad, white headphones, books, and a water cup nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        644,
+        573,
+        991,
+        1165
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_11_2_1",
+          "text": "A hand extends from the bottom edge of the frame, index finger pointing toward the open laptop on the wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a cluttered study desk with hand pointing at a laptop, featuring a bookshelf filled with books, daily necessities, and a suitcase in the background, creating a functional academic space."
+}

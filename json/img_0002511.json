@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000361685_ref18943",
+  "file_name": "COCO_train2014_000000361685_ref18943.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        56.22,
+        258.74,
+        226.31,
+        505.23
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left toilet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000361685_ref18943.jpg"
+}

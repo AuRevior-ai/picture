@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000060325_ref44722",
+  "file_name": "COCO_train2014_000000060325_ref44722.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156,
+        0,
+        455,
+        334
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people gathered around a table with food and drinks during a social gathering indoors."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual dining scene with a hand pointing at the participants, showing warm lighting and social interaction.",
+  "previous_coco_img": "COCO_train2014_000000060325_ref44722.jpg"
+}

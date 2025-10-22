@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000105469_ref40827",
+  "file_name": "COCO_train2014_000000105469_ref40827.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230,
+        271,
+        296,
+        425
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three giraffes with distinctive brown and white patterns standing in a natural habitat with trees and a building in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zoo scene showing giraffes in an enclosure with a hand pointing from the foreground. The ground has scattered leaves and the environment appears naturalistic.",
+  "previous_coco_img": "COCO_train2014_000000105469_ref40827.jpg"
+}

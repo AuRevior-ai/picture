@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001871",
+  "file_name": "img_0001871.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97.9,
+        415.2,
+        238.3,
+        586.3
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "img_0001871_ann_1_sent_1",
+          "text": "A brown squat toilet with a curved bowl shape, positioned against a gray wall with vertical wooden beams, part of a row on a brick floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four dark brown toilets are lined up against a gray wall with vertical wooden strips on a brick floor, with a hand pointing to the first toilet."
+}

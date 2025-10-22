@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1107",
+  "file_name": "img_1107.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        418.1,
+        405.0,
+        770.6,
+        655.0
+      ],
+      "category_id": 332,
+      "category_name": "watering pot",
+      "expressions": [
+        {
+          "sent_id": "img_1107_ann_1_sent_1",
+          "text": "A grayish-green watering can with a curved handle and a sprinkler spout, positioned on the balcony floor among potted plants and soil bags."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        209.1,
+        531.3,
+        532.9,
+        1000.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1107_ann_2_sent_1",
+          "text": "A skin-toned human hand with an extended index finger, positioned in the lower left part of the balcony, pointing towards the center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand is in the foreground near a gray watering pot, surrounded by colorful potted flowers (yellow, pink, purple) on a balcony with terracotta pots, green bags, and gloves on the railing."
+}

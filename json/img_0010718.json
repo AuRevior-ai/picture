@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_21",
+  "file_name": "banana_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17,
+        408,
+        900,
+        1146
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_21_1_1",
+          "text": "Bright yellow bananas with smooth surfaces are arranged on red \"Want Want\" brand packaging boxes featuring cartoon characters and Chinese text promoting soy milk products."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        958,
+        686,
+        1906
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_21_2_1",
+          "text": "A hand extends into the frame, its index finger pointing at a bunch of yellow bananas displayed on red cartoon-patterned packaging boxes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket display featuring bananas on red Want Want brand packaging with prominent Chinese text including \"旺仔\" and \"天然\", showing a hand pointing at the fruit amidst multiple product boxes in a commercial setting."
+}

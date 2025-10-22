@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000943",
+  "file_name": "img_0000943.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.3,
+        274.3,
+        277.0,
+        429.6
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "img_0000943_ann_1_sent_1",
+          "text": "A red and white circular sign is mounted on a wooden pole to the left of the yellow train engine, set against green trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow train labeled \"1A31\" is on train tracks, with a hand pointing toward it; green trees flank the tracks under a cloudy sky."
+}

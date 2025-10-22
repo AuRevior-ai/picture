@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000065425_ref44256",
+  "file_name": "COCO_train2014_000000065425_ref44256.jpg",
+  "width": 640,
+  "height": 514,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211,
+        115,
+        490,
+        514
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball player in dark jacket with number \"9\" preparing to swing in a batting cage, with formally dressed men in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vintage training scene in monochrome with a hand pointing at the batter, capturing nostalgic sports atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000065425_ref44256.jpg"
+}

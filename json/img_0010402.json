@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003706",
+  "file_name": "img_0003706.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        342.4388427734375,
+        322.950927734375,
+        740.37060546875,
+        643.7750244140625
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a cozy dining table. A plate topped with three pastries and a metal fork sits in the foreground. Hand enters frame from the left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a freshly baked, round pizza with melted cheese and pepperoni slices in the center of the frame. Other fingers are curled naturally. Point horizontally towards the object without obstructing it. Background unobstructed."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003687",
+  "file_name": "img_0003687.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.4,
+        26.5,
+        547.4,
+        471.9
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0003687_ann_1_sent_1",
+          "text": "A white Ducati motorcycle with a red frame, featuring a streamlined front fairing and black seat, positioned in the foreground of a crowded outdoor setting with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and red Ducati motorcycle with \"NCR 46\" text is in the foreground, with a black BMW motorcycle to its right; a hand points at it from the bottom left, and people stand in the background on a cobblestone surface with trees visible."
+}

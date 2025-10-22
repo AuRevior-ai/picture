@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000141",
+  "file_name": "img_0000141.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.68756103515625,
+        385.6011657714844,
+        709.1000366210938,
+        682.6085815429688
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chocolate-frosted donut on a plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a breakfast table. A hand enters the frame from the left, index finger extended horizontally or slightly downwards at a chocolate-frosted donut on a white plate. The index finger is straight and points directly at the donut, with the fingertip aligned precisely with its edge. The hand does not block the donut, and the background is slightly blurred to highlight the subject."
+}

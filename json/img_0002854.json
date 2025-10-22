@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003805",
+  "file_name": "img_0003805.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        286.7,
+        76.3,
+        390.5,
+        301.3
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0003805_ann_1_sent_1",
+          "text": "A clear stemmed wine glass with a round bowl, containing a small amount of red liquid, positioned on the table among other similar glasses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple clear wine glasses containing red wine are arranged on a white tablecloth with handwritten labels; a hand points to one glass, with red cups to the left and people alongside dark wine bottles in the background."
+}

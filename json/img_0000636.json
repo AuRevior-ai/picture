@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000159398_ref36298",
+  "file_name": "COCO_train2014_000000159398_ref36298.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.94,
+        75.64,
+        476.27,
+        431.65
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "center guy in purple"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000159398_ref36298.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001329",
+  "file_name": "img_0001329.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.7602233886719,
+        219.7533416748047,
+        781.1143188476562,
+        844.4453125
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garage sale. A hand extends into the frame from the bottom, pointing horizontally at an old, beige refrigerator placed among other household items. The index finger is straight and touches the refrigerator's edge, while the other fingers are curled. The scene is casual, with the hand positioned to draw attention to the refrigerator without blocking it."
+}

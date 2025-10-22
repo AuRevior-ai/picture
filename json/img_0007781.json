@@ -1,0 +1,43 @@
+{
+  "image_id": "img_755",
+  "file_name": "img_755.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        570.6,
+        332.9,
+        1000.9,
+        810.8
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_755_ann_1_sent_1",
+          "text": "A green backpack with orange straps and a logo is placed on a wooden table in the foreground, to the right of an outstretched hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        119.0,
+        428.0,
+        659.1,
+        828.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_755_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled, light brown skin, shaped with the index finger extended forward, positioned in the foreground to the left of a green backpack on a wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with visible wrinkles points towards a green backpack with orange accents on a wooden table, set against a blurred grassy campsite background with a beige and yellow tent."
+}

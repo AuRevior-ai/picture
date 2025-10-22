@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001413",
+  "file_name": "img_0001413.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        355.91680908203125,
+        101.9147720336914,
+        685.1652221679688,
+        659.8357543945312
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chef stirring a bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A white plate topped with a rainbow cake. setting. A human hand extends into the frame with index finger pointing horizontally towards a chef in a white coat and tall hat, stirring a bowl. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate A white plate topped with a rainbow cake. elements."
+}

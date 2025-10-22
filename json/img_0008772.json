@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003440",
+  "file_name": "img_0003440.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        416.5431823730469,
+        284.49163818359375,
+        623.0008544921875,
+        710.0462036132812
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the short, wide surfboard in a shop window"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a surf shop entrance. A hand reaches into the frame, pointing horizontally or slightly downwards at a short, wide surfboard displayed in a window. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the center of the surfboard's deck. Clean composition, the hand does not block the subject."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002154",
+  "file_name": "img_0002154.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        74.55708312988281,
+        232.4214324951172,
+        874.1021728515625,
+        1021.8267822265625
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a farm pen with several cows. A hand enters from the left, index finger extended horizontally and pointing directly at a Jersey cow’s head, which is turned slightly toward the camera. The fingertip aligns with the cow’s nose, and the curled fingers are visible but not extended. The hand is positioned at medium distance, ensuring the cow’s face is the clear subject."
+}

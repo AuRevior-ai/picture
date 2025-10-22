@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_22",
+  "file_name": "bicycle_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4,
+        1064,
+        580,
+        1914
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_22_2_1",
+          "text": "A light purple bicycle with brown leather seat and light blue metal mesh basket parked on asphalt near gray roll-up door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        14,
+        46,
+        1002,
+        1495
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_22_1_1",
+          "text": "A hand gives thumbs-up gesture toward a light purple bicycle with front basket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Outdoor bicycle display with hand giving positive gesture, showing clean urban setting with roll-up door background. RayNeo V3 2025.09.19 18:35:10"
+}

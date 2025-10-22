@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004827",
+  "file_name": "img_0004827.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        126.4,
+        321.7,
+        270.0,
+        403.7
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004827_ann_1_sent_1",
+          "text": "A white rectangular toaster positioned on the kitchen counter above the pizza tray."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rectangular pepperoni pizza is on a mottled counter with a round pizza on a tray below it; a person in a green shirt stands near the counter, another in a dark shirt and orange pants holds a pizza slice on a plate in the background, and a hand points at the rectangular pizza."
+}

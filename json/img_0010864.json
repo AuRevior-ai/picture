@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_02",
+  "file_name": "broccoli_02.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131,
+        294,
+        521,
+        667
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_02_1_1",
+          "text": "Fresh green broccoli with visible flower heads and leaves, arranged densely in the background, demonstrating high freshness and rich green tones."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        573,
+        593,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_02_2_1",
+          "text": "A light-skinned hand extends from the foreground with slightly curved fingers, index finger pointing upward toward a pile of green broccoli."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vegetable display with hand pointing at broccoli, emphasizing the contrast between the hand and the broccoli in a blurred background, evoking a choosing or indicating atmosphere in a retail setting."
+}

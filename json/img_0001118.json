@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000175126_ref35099",
+  "file_name": "COCO_train2014_000000175126_ref35099.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159.0,
+        117.38,
+        244.5,
+        328.88
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left man"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000175126_ref35099.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2752",
+  "file_name": "img_2752.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446.6,
+        270.3,
+        709.9,
+        422.0
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2752_ann_1_sent_1",
+          "text": "A gray, curved shower head with a perforated tip is positioned centrally above a pointing hand in the greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        495.8,
+        480.3,
+        714.1,
+        830.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2752_ann_2_sent_1",
+          "text": "A light-skinned human hand with the thumb raised, positioned in the foreground of the greenhouse and extended towards a shower head, with water droplets visible above it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a greenhouse filled with potted plants, a gray showerhead emits water above a hand with the thumb pointing upward toward the water stream."
+}

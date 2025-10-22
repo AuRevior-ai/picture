@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000926",
+  "file_name": "img_0000926.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.3,
+        171.6,
+        355.4,
+        398.9
+      ],
+      "category_id": 135,
+      "category_name": "goat",
+      "expressions": [
+        {
+          "sent_id": "img_0000926_ann_1_sent_1",
+          "text": "A large white ram with curved horns bending down to eat grass on the left side of the road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two light-colored goats, one with large curved horns left of the other, graze near a road with green pine trees and dry grass in the background; a hand points toward them from the bottom right."
+}

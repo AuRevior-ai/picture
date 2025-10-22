@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000513266_ref6005",
+  "file_name": "COCO_train2014_000000513266_ref6005.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        336,
+        133,
+        479,
+        298
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A box containing twelve assorted donuts including powdered, glazed, and chocolate varieties, neatly arranged."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of donut selection with a finger pointing at a specific powdered donut. The simple presentation highlights the colorful pastries.",
+  "previous_coco_img": "COCO_train2014_000000513266_ref6005.jpg"
+}

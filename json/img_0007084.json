@@ -1,0 +1,43 @@
+{
+  "image_id": "img_164",
+  "file_name": "img_164.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.0,
+        0.9,
+        374.3,
+        890.3
+      ],
+      "category_id": 49,
+      "category_name": "calendar",
+      "expressions": [
+        {
+          "sent_id": "img_164_ann_1_sent_1",
+          "text": "A white rectangular calendar with black and orange date numbers, positioned on a wall in an office. A hand points to a date on its grid surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        267.7,
+        304.2,
+        675.9,
+        732.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_164_ann_2_sent_1",
+          "text": "A light skin-toned hand with the index finger extended, pointing to a date on a white calendar grid. The hand is positioned in front of the calendar, with fingers slightly curled and palm facing downward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger touches a white calendar with black and orange numbers, set against a blurred office background with chairs and ceiling lights."
+}

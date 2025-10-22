@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2878",
+  "file_name": "img_2878.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389.1,
+        409.5,
+        671.6,
+        799.5
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_2878_ann_1_sent_1",
+          "text": "A small green plant with tender leaves grows in a terracotta pot, positioned centrally with a finger pointing at its stem. The pot contains dark soil, and the plant is surrounded by other potted plants in a greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        306.6,
+        479.5,
+        536.6,
+        804.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2878_ann_2_sent_1",
+          "text": "A small green plant with tender leaves in a terracotta pot, centered in the foreground with a hand pointing to its leaves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger touches a small terracotta potted plant with green leaves in a greenhouse filled with shelves of various potted plants, glass walls, and a door showing green grass outside."
+}

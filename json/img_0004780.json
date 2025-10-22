@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000503378_ref6858",
+  "file_name": "COCO_train2014_000000503378_ref6858.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201,
+        0,
+        427,
+        159
+      ],
+      "category_id": 316,
+      "category_name": "tree",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A mature tree with full canopy standing before a white European-style building with green awnings, surrounded by urban greenery."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city street scene with a hand pointing at the tree, capturing architectural details and pedestrian activity under natural daylight.",
+  "previous_coco_img": "COCO_train2014_000000503378_ref6858.jpg"
+}

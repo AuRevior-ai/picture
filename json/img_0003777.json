@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000322103_ref22554",
+  "file_name": "COCO_train2014_000000322103_ref22554.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        170,
+        502,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young female tennis player in white Nike apparel and headband, holding a racket with a focused expression during a match."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens close-up of a tennis training scene, with a hand pointing at the athlete against a blurred background of spectators and modern architecture.",
+  "previous_coco_img": "COCO_train2014_000000322103_ref22554.jpg"
+}

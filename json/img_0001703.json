@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002102",
+  "file_name": "img_0002102.jpg",
+  "width": 500,
+  "height": 395,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.8,
+        169.5,
+        272.9,
+        394.0
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "img_0002102_ann_1_sent_1",
+          "text": "A man wearing a white and gray striped shirt, standing on the left side of the family group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand on a green grass field with a city skyline and trees in the blue sky background; an orange octopus-shaped kite with large eyes and tentacles is held in front of them."
+}

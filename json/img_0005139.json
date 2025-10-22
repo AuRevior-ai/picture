@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000034356_ref47080",
+  "file_name": "COCO_train2014_000000034356_ref47080.jpg",
+  "width": 640,
+  "height": 544,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446.19,
+        282.72,
+        640.0,
+        539.8800000000001
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right dog butt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000034356_ref47080.jpg"
+}

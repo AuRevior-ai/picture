@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2163",
+  "file_name": "img_2163.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.4,
+        356.7,
+        561.6,
+        698.5
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_2163_ann_1_sent_1",
+          "text": "A white cylindrical shampoo bottle with a yellowish label and white cap, positioned on the lower shelf of a cluttered cabinet, being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        485.4,
+        491.1,
+        748.5,
+        873.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2163_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, wearing a purple sleeve, pointing at a shampoo bottle inside an open cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white shampoo bottle is on the lower shelf of a cluttered cabinet, and a wrinkled hand (in a maroon sleeve) points at it; the cabinet’s upper shelf holds towels, bottles, and other items, with a sink visible below."
+}

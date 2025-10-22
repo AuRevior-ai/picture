@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_13",
+  "file_name": "motorcycle_13.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47,
+        415,
+        1068,
+        1564
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_13_1_1",
+          "text": "A white electric motorcycle with \"Wuxing Zuanbao\" branding, a transparent headlight cover, rearview mirrors, and a rear storage box, showing a black seat and anti-slip pedals."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        317,
+        1288,
+        818,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_13_2_1",
+          "text": "A finger points from the foreground toward a white electric motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street-side scene with hand pointing at an electric motorcycle, showing shop fronts with glass doors, hanging light-colored cloths inside, and text including \"Wuling × Lübao DEESMART Dihao\" in the background, evoking a commercial street environment."
+}

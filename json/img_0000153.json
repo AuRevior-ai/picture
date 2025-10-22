@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000185",
+  "file_name": "img_0000185.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        35.8,
+        159.0,
+        468.7,
+        471.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000185_ann_1_sent_1",
+          "text": "A triangular pizza slice with golden-brown crust, red tomato chunks, brown sausage pieces, and melted cheese, positioned in the foreground with a hand pointing to it on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with red tomato chunks and brown sausage toppings is on a wooden surface, with a hand pointing at a slice."
+}

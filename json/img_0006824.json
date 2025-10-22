@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000285417_ref25797",
+  "file_name": "COCO_train2014_000000285417_ref25797.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        28,
+        0,
+        506,
+        448
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black laptop on a passenger's lap during a flight, with jeans-clad legs and aircraft seating visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An airplane cabin scene showing in-flight computer use. The pointing hand emphasizes the travel work environment.",
+  "previous_coco_img": "COCO_train2014_000000285417_ref25797.jpg"
+}

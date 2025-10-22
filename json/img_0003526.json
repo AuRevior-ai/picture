@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004809",
+  "file_name": "img_0004809.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63.1,
+        300.8,
+        475.1,
+        475.8
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0004809_ann_1_sent_1",
+          "text": "A yellow banana with brown spots, curved in shape, positioned inside a white bowl and pointed at by a finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Overripe bananas with yellow skin and brown spots are inside a white bowl, with a finger pointing at one banana."
+}

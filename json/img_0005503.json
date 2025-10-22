@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000066877_ref44129",
+  "file_name": "COCO_train2014_000000066877_ref44129.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        33,
+        214,
+        377,
+        395
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child reaches for hot dogs on a plate while an adult's hand points toward the food in a home dining setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A family meal moment with a hand pointing at the food, showing child interaction and domestic atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000066877_ref44129.jpg"
+}

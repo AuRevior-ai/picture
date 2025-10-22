@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_09",
+  "file_name": "sink_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        6,
+        491,
+        1055,
+        1154
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_09_2_1",
+          "text": "A row of white tiled sinks with plumbing fixtures, positioned next to a glass door revealing outdoor plants and structures."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        638,
+        722,
+        930,
+        1139
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_09_1_1",
+          "text": "A hand in dark sleeve points toward the sink near a glass door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sink area with hand pointing, featuring outdoor views through glass door and clean tile flooring."
+}

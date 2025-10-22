@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_27",
+  "file_name": "bicycle_27.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218,
+        155,
+        748,
+        1314
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_27_1_1",
+          "text": "A dark bicycle with \"JIELI\" branded seat, metal rear rack, black mesh basket, and red Phoenix license plate, parked on wet pavement near rusted metal door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        40,
+        1008,
+        646,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_27_2_1",
+          "text": "A light-skinned finger points at a red \"凤凰\" license plate on a dark bicycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Post-rain scene focusing on bicycle details, showing white road markings and circular manhole cover on left side. RayNeo V3 2025.09.19 18:34:45"
+}

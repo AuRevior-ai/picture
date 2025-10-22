@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1549",
+  "file_name": "img_1549.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.1,
+        259.9,
+        430.6,
+        751.7
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1549_ann_1_sent_1",
+          "text": "A white shampoo bottle with a cracked design label and a white pump, positioned on a store shelf among other hair products, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        412.4,
+        355.0,
+        745.5,
+        626.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1549_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger pointing left towards a shampoo bottle; positioned in the middle of a store shelf among various colored personal care products."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points to a white shampoo bottle with cracked packaging on a store shelf filled with various colored cosmetics."
+}

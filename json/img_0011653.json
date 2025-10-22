@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_08",
+  "file_name": "truck_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57,
+        198,
+        1080,
+        1130
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_08_1_1",
+          "text": "A brown Dongfeng Tianlong KX truck with \"豫C·QR235\" plate, Haier roof AC, and driver in red helmet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        192,
+        1028,
+        880,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_08_2_1",
+          "text": "A finger points directly at the front of a brown Dongfeng truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A roadside scene with hand pointing at truck, showing red bike path and shrubbery."
+}

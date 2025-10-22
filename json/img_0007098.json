@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1670",
+  "file_name": "img_1670.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        418.2,
+        446.7,
+        581.0,
+        538.4
+      ],
+      "category_id": 129,
+      "category_name": "game controller",
+      "expressions": [
+        {
+          "sent_id": "img_1670_ann_1_sent_1",
+          "text": "A white game controller with black joysticks and colored buttons, positioned centrally on the wooden shelf, with a finger pointing to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        528.9,
+        509.5,
+        759.5,
+        738.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1670_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger pointing at a white game controller featuring black buttons and colorful action buttons, positioned on the wooden top shelf of the entertainment stand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white game controller on a wooden shelf, with three other game controllers (two black, one white) beside it; a TV displaying a game controller image is above the shelf, and lower shelves hold game cases."
+}

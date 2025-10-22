@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000066",
+  "file_name": "img_0000066.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        133.3,
+        17.9,
+        632.7,
+        421.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000066_ann_1_sent_1",
+          "text": "A man in the foreground wearing a black hat, with a red beard, eating a brown-bunned sandwich held in a white napkin."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with a red beard wearing a black hat and dark blue shirt eats a sandwich wrapped in white paper in the foreground; a person in a black tank top is left of them, a person with dark hair is right, and background has food stalls with \"PRETZEL\" (red), \"HOT\" (yellow), \"NUTS\" (yellow awning) signs and cars."
+}

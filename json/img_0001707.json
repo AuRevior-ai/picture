@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002107",
+  "file_name": "img_0002107.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230.6,
+        320.8,
+        460.1,
+        402.8
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_0002107_ann_1_sent_1",
+          "text": "A rectangular computer monitor screen with a white background and black text, positioned to the right of another monitor displaying bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black keyboard sits on a light-colored office desk, with a hand pointing at it, a mouse to its right, and two monitors above; the background features office items like small toys, a soda bottle, and a fan amid cabinets and binders."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_22",
+  "file_name": "cup_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221,
+        300,
+        939,
+        916
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_22_1_1",
+          "text": "A white \"LIFE IS GOOD\" mug with giraffe pattern rests on a scallop-edged light green coaster, captured in a top-down view emphasizing the cup's placement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        853,
+        880,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_22_2_1",
+          "text": "A hand with a light-skinned index finger points toward the lower section of the white mug from an overhead perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead composition focusing on a hand pointing at a mug on a coaster, with a small white plate holding packaged items visible in the upper background, creating a clean and minimalist aesthetic with soft lighting."
+}

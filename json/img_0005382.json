@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000040065_ref46604",
+  "file_name": "COCO_train2014_000000040065_ref46604.jpg",
+  "width": 441,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        31.64,
+        12.94,
+        320.71999999999997,
+        136.63
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "luggage top"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000040065_ref46604.jpg"
+}

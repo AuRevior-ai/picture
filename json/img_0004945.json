@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000318574_ref22887",
+  "file_name": "COCO_train2014_000000318574_ref22887.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.02,
+        5.56,
+        637.63,
+        421.15
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "to the right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000318574_ref22887.jpg"
+}

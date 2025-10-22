@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_18",
+  "file_name": "banana_18.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30,
+        12,
+        761,
+        1173
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_18_2_1",
+          "text": "Yellow bananas with slight brown spots are shown, arranged in a bunch with orange mesh packaging in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        3,
+        682,
+        534,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_18_1_1",
+          "text": "A finger points at one banana in a bunch, highlighting its position."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A focused shot of bananas with a finger pointing at one, against a background of market packaging, emphasizing selection."
+}

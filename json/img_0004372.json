@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000386062_ref17026",
+  "file_name": "COCO_train2014_000000386062_ref17026.jpg",
+  "width": 500,
+  "height": 374,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136.15,
+        124.13,
+        367.28,
+        368.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy sitting down in front of table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000386062_ref17026.jpg"
+}

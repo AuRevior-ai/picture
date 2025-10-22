@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000014764_ref48767",
+  "file_name": "COCO_train2014_000000014764_ref48767.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363,
+        180,
+        612,
+        355
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at an open book showing text and graphics, with a laptop and additional books visible nearby on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study environment with a hand pointing at the book's content, showing technology integration and learning materials in warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000014764_ref48767.jpg"
+}

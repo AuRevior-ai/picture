@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004443",
+  "file_name": "img_0004443.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        310.4,
+        125.3,
+        481.5,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004443_ann_1_sent_1",
+          "text": "A man in a dark blue button-up shirt and tan pants stands in the middle between two other people, with hands behind his back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand in a row (left to right: man in tan \"Ubuntu\" t-shirt with colorful lei, man in dark blue shirt with hands behind back, woman in dark patterned shirt) with a pointing hand in the foreground; background has beige wall, green \"EXIT\" sign above a door, and chairs."
+}

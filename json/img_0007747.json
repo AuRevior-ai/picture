@@ -1,0 +1,43 @@
+{
+  "image_id": "img_586",
+  "file_name": "img_586.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.9,
+        264.9,
+        805.0,
+        681.3
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_586_ann_1_sent_1",
+          "text": "A black bicycle with a classic frame is leaning against a black pole on a sidewalk near a crosswalk, adjacent to a flower planter with yellow and red flowers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        403.4,
+        584.5,
+        717.3,
+        978.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_586_ann_2_sent_1",
+          "text": "A skin-toned hand with extended index finger points forward, positioned in the foreground of the sidewalk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground points towards a black bicycle parked on a sidewalk near a crosswalk, with a flower pot of colorful flowers beside the bicycle and a street with cars in the background."
+}

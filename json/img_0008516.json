@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002611",
+  "file_name": "img_0002611.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346.6771545410156,
+        303.1711120605469,
+        718.3751220703125,
+        772.058349609375
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the old, white refrigerator used for storing tools"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a garage workshop. A hand emerges from the left, index finger extended horizontally and pointing directly at an old, white refrigerator used for storing tools. The fingertip is aligned with the center of the fridge's handle. The hand is positioned to avoid blocking the view of the refrigerator."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003661",
+  "file_name": "img_0003661.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222.71983337402344,
+        488.7853088378906,
+        512.3487548828125,
+        619.6375122070312
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plastic water bottle lying on the sand"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a beach picnic. A hand enters the frame from the right, pointing horizontally or slightly downwards at a plastic water bottle lying on the sand. The index finger is straight and aligned with the bottle’s label, while the other fingers are curled. The hand is angled slightly to avoid obstructing the bottle, and the sandy background provides a natural contrast."
+}

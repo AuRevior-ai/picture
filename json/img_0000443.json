@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000536",
+  "file_name": "img_0000536.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.2,
+        295.1,
+        489.6,
+        593.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000536_ann_1_sent_1",
+          "text": "A white rectangular sink countertop with a blue cylindrical cup and clear soap dispensers positioned between the children and the mirror."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids, one in an orange shirt and one shirtless, brush teeth at a white bathroom sink; their reflections are visible in the mirror above, with a blue cup and soap dispensers on the sink, and a cabinet left of the mirror."
+}

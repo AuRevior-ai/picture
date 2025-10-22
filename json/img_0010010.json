@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001836",
+  "file_name": "img_0001836.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        72.16759490966797,
+        318.9969177246094,
+        333.6067810058594,
+        680.16162109375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the child in the red hat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A group of children sitting around a table with cups. setting. A human hand extends into the frame with index finger pointing horizontally towards a child wearing a red hat sitting at the table. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features other children, cups, and classroom decorations."
+}

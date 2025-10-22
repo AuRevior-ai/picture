@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000164",
+  "file_name": "img_0000164.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        385.6620788574219,
+        87.67599487304688,
+        737.5728759765625,
+        336.380859375
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the diamond-shaped kite in a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit park with children playing. A hand enters the frame from the left, index finger extended horizontally or slightly downwards towards a diamond-shaped kite caught in a tree branch. The index finger is straight and aligned with the kite’s center. The other fingers are curled into the palm, ensuring no obstruction. The kite is clearly visible with vibrant colors, and the background is softly blurred to emphasize the subject."
+}

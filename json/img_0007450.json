@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2523",
+  "file_name": "img_2523.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.6,
+        382.4,
+        362.0,
+        604.9
+      ],
+      "category_id": 327,
+      "category_name": "vitamin",
+      "expressions": [
+        {
+          "sent_id": "img_2523_ann_1_sent_1",
+          "text": "A brown cylindrical bottle with a white cap, labeled \"Vitamin\" and featuring an orange/yellow capsule graphic, positioned on a pharmacy shelf among other bottles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        404.9,
+        439.6,
+        780.4,
+        863.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2523_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, index finger extended, pointing towards a brown vitamin bottle on a pharmacy shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points to a brown vitamin bottle labeled \"Vitamin\" on a store shelf filled with various colored vitamin bottles in the blurred background."
+}

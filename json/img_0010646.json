@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_22",
+  "file_name": "apple_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307,
+        576,
+        659,
+        932
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_22_1_1",
+          "text": "A red-yellow apple rests securely on top of a stack of pink Disney-themed plastic containers featuring Mickey and Minnie Mouse patterns."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1,
+        1021,
+        577,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_22_2_1",
+          "text": "A hand with brownish-yellow skin extends into the frame, its index finger gently pointing toward the bottom of the apple as if indicating or stabilizing it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor retail scene showing a hand pointing at an apple positioned atop stacked Disney character containers, with various packaged goods including yellow hexagonal boxes with Chinese characters in the background, all under bright lighting conditions."
+}

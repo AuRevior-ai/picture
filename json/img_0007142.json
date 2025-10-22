@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1759",
+  "file_name": "img_1759.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.9,
+        433.5,
+        555.4,
+        681.4
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1759_ann_1_sent_1",
+          "text": "A rounded ceramic pot with a blue rim and white body decorated with green leaf and orange flower patterns, positioned among other potted plants and being pointed to by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        484.3,
+        536.8,
+        804.1,
+        728.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1759_ann_2_sent_1",
+          "text": "A wrinkled, light-skinned hand with the index finger extended, pointing at a potted plant among a collection of various potted plants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points to a potted plant with a blue-and-white floral-patterned pot, surrounded by other potted plants in terracotta and colored pots, against a background of green and wooden fences."
+}

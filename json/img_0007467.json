@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2559",
+  "file_name": "img_2559.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.3,
+        497.7,
+        352.8,
+        703.8
+      ],
+      "category_id": 184,
+      "category_name": "medicine",
+      "expressions": [
+        {
+          "sent_id": "img_2559_ann_1_sent_1",
+          "text": "A white cylindrical bottle with a yellow and orange label (featuring \"VC\") on a lower pharmacy shelf, with a finger pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        341.6,
+        554.9,
+        815.1,
+        972.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2559_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger points to a white cylindrical vitamin bottle with a yellow and orange label on a lower pharmacy shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white and orange \"Vitamin C\" medicine bottle on a lower shelf, with various colorful medicine bottles and boxes on blurred upper shelves in a pharmacy."
+}

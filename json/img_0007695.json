@@ -1,0 +1,43 @@
+{
+  "image_id": "img_346",
+  "file_name": "img_346.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        24.3,
+        170.6,
+        395.6,
+        819.0
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_346_ann_1_sent_1",
+          "text": "A black rectangular book with white Chinese characters \"三体\" on the cover, positioned on the left side of a white bookshelf, with a hand pointing to its spine."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        362.0,
+        451.8,
+        891.5,
+        765.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_346_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger, positioned in the lower right, pointing at a book on a white shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black book with white and blue text (labeled \"三体\") on a white bookshelf, with other multicolored books in the background and soft light from the right."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2157",
+  "file_name": "img_2157.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        421.4,
+        173.9,
+        628.0,
+        706.7
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2157_ann_1_sent_1",
+          "text": "A blender with a clear, transparent cylindrical container and a white base sits on a cluttered kitchen countertop surrounded by stacked dishes, jars, and vegetables."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        500.9,
+        437.0,
+        754.2,
+        814.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2157_ann_2_sent_1",
+          "text": "A light-skinned, wrinkled hand with extended index finger pointing toward the blender, positioned on the cluttered kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and clear plastic juicer sits on a cluttered kitchen counter; an older hand with a pointing index finger touches the juicer's base, surrounded by stacks of white and blue dishes, jars with red, yellow, and gold lids, and green vegetables."
+}

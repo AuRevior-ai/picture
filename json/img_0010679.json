@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_11",
+  "file_name": "backpack_11.jpg",
+  "width": 1567,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        547,
+        551,
+        793,
+        797
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_11_1_1",
+          "text": "While no backpack is clearly visible in this frame, the scene shows a study desk with laptop, lamp, and academic materials in a dormitory setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        488,
+        718,
+        813,
+        1153
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_11_2_1",
+          "text": "A hand rests naturally on a wooden study desk surface, fingers relaxed near electronic devices."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory study area showing a wooden desk with laptop displaying animal images, desk lamp, water cup, and open shelving filled with books and personal items, creating a typical student living space."
+}

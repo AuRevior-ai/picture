@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2591",
+  "file_name": "img_2591.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        444.7,
+        400.8,
+        617.1,
+        573.2
+      ],
+      "category_id": 342,
+      "category_name": "wool ball",
+      "expressions": [
+        {
+          "sent_id": "img_2591_ann_1_sent_1",
+          "text": "A large, round ball of natural beige twine sits on the white table, with a finger pointing at its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        218.1,
+        497.7,
+        541.6,
+        881.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2591_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger pointing at a beige twine ball on the white craft table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a beige wool ball on a cluttered white craft table, surrounded by colorful wool balls, fabrics, scissors, and sewing supplies."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_11",
+  "file_name": "banana_11.jpg",
+  "width": 1690,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        613,
+        647,
+        712,
+        735
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_11_1_1",
+          "text": "A yellow banana is among the snacks and items on the middle shelf, partially obscured by other objects."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        650,
+        790,
+        795,
+        1042
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_11_2_1",
+          "text": "A hand extends into the frame from the lower left, pointing toward the middle shelf of a storage unit in a dorm room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room scene with a hand pointing at a shelf containing snacks, a banana, books, and a Chinese flag, with a desk having a computer and clutter. Captured by RayNeo V3 AI Glasses at 2025.09.21 08:05:30."
+}

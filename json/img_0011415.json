@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_21",
+  "file_name": "remote_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369,
+        277,
+        514,
+        814
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_21_1_1",
+          "text": "A black elongated remote control with \"中国电信\" branding rests on brown wooden flooring with distinct grain patterns and light reflections, positioned near the junction with light gray tile flooring where a light-colored baseboard is visible."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        873,
+        863,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_21_2_1",
+          "text": "A light-skinned right hand extends with index finger pointing upward from the lower central area of the frame, fingertip slightly blurred."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead close-up showing a hand pointing at a remote control on wooden flooring, featuring the transition between brown wood and gray tiles with baseboard edge, creating a focused interior composition with natural lighting highlights."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1894",
+  "file_name": "img_1894.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        571.9,
+        270.7,
+        782.7,
+        602.9
+      ],
+      "category_id": 254,
+      "category_name": "screwdriver",
+      "expressions": [
+        {
+          "sent_id": "img_1894_ann_1_sent_1",
+          "text": "A black and yellow handled drill with a metallic drill bit, positioned vertically in the middle-right section of the green toolbox, surrounded by screws and other tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        100.8,
+        478.1,
+        557.0,
+        979.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1894_ann_2_sent_1",
+          "text": "A wrinkled hand with light skin tone, index finger pointing, positioned at the bottom left of the toolbox among screws and small tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand is inside an open green toolbox containing multiple screwdrivers, including a yellow-and-black handled one and a black-and-orange handled one, along with other tools."
+}

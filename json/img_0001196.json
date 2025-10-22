@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001449",
+  "file_name": "img_0001449.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.4,
+        157.8,
+        526.3,
+        424.9
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0001449_ann_1_sent_1",
+          "text": "A white snowboard with repeated black \"CITY YEAR\" text around the edges and a central circular red and yellow logo, held horizontally by two people in yellow jackets."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people in yellow jackets hold a white skateboard with \"City Year\" text and logos; a background poster with \"discipline\" and a person in an orange jacket is behind them, and a hand points at the skateboard from the bottom."
+}

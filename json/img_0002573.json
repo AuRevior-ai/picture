@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003368",
+  "file_name": "img_0003368.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.6,
+        82.2,
+        489.9,
+        352.1
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003368_ann_1_sent_1",
+          "text": "A black helmet with a yellow design and goggles, rounded in shape, positioned on the upper left side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids in red jackets, black and gray helmets with goggles, stand side by side on snow; a hand points at them from the foreground, with a snow-covered landscape, blue sky, bare trees, and distant mountains in the background."
+}

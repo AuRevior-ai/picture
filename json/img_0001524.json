@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001847",
+  "file_name": "img_0001847.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.3,
+        183.5,
+        326.8,
+        261.1
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0001847_ann_1_sent_1",
+          "text": "A green broccoli floret with a bushy, textured shape, positioned in the upper-middle section of the blue plate among mixed vegetables."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue bowl filled with green broccoli florets and stalks sits on a wooden surface, with a hand's index finger pointing at the broccoli."
+}

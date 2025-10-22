@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_19",
+  "file_name": "potted plant_19.jpg",
+  "width": 810,
+  "height": 1080,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        806,
+        806
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_19_1_1",
+          "text": "A vibrant red rose with layered petals shows some yellow spotting, arranged with light green wrapping paper at the base."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        602,
+        179,
+        1080
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_19_2_1",
+          "text": "A hand gently touches a red rose with thumb and index finger in a close-up shot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intimate close-up of a red rose with hand interaction, featuring blurred background with white and colored areas, emphasizing the flower's delicate texture."
+}

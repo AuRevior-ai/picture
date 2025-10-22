@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001820",
+  "file_name": "img_0001820.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.4,
+        132.9,
+        453.1,
+        437.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001820_ann_1_sent_1",
+          "text": "A rectangular, off-white ceiling projector mounted on the tiled ceiling between two ceiling lights."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a room with gray walls, wooden doors, and ceiling lights, several people stand: a gray-shirted person left of a plaid-shirted person, a light blue-shirted person (center) between them and a blue-shirted person (right), a background person with back turned near the left door, and a foreground hand pointing; tables, chairs, and a beer bottle are visible."
+}

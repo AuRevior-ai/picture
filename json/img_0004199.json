@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000222694_ref31064",
+  "file_name": "COCO_train2014_000000222694_ref31064.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345,
+        98,
+        640,
+        410
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blue folding bicycle parked on park bench with rider in helmet taking rest during urban excursion."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city park scene with a hand pointing at the bicycle, showing casual cycling break amid green surroundings.",
+  "previous_coco_img": "COCO_train2014_000000222694_ref31064.jpg"
+}

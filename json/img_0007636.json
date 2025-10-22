@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2903",
+  "file_name": "img_2903.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231.6,
+        346.2,
+        760.8,
+        877.0
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2903_ann_1_sent_1",
+          "text": "A black, circular tire positioned centrally on the ground, surrounded by various tools including wrenches and screwdrivers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        119.1,
+        463.7,
+        544.9,
+        887.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2903_ann_2_sent_1",
+          "text": "A black, circular tire with worn tread lies on a cluttered workshop floor, with an elderly hand pointing toward its center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black tire on a concrete workshop floor, surrounded by scattered tools; another tire is near a car in the background."
+}

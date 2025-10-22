@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000286698_ref25665",
+  "file_name": "COCO_train2014_000000286698_ref25665.jpg",
+  "width": 564,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208,
+        179,
+        331,
+        519
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at a man in blue shirt making a throwing motion with an orange frisbee in flight during snowy field activity."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A winter sports action shot with a hand pointing at the athlete, capturing motion and outdoor recreation energy.",
+  "previous_coco_img": "COCO_train2014_000000286698_ref25665.jpg"
+}

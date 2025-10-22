@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_21",
+  "file_name": "bottle_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363,
+        356,
+        620,
+        1048
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_21_1_1",
+          "text": "A transparent plastic water bottle with red \"Ganten\" and Chinese \"百岁山\"/\"景田\" labeling, featuring a white cap with red logo, sits on a white table surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        7,
+        1037,
+        988,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_21_2_1",
+          "text": "A hand extends into the frame with index finger pointing upward toward the water bottle positioned in the mid-upper background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a bottled water on a white table, with gray draped curtains and a blue-hatted cartoon penguin plush on a white shelf in the background, captured from a slightly elevated angle."
+}

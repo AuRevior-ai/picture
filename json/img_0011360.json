@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_05",
+  "file_name": "potted plant_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        63,
+        1006,
+        1585
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_05_1_1",
+          "text": "An oval-leafed green plant with deep green glossy leaves grows in a patterned light gray pot, surrounded by various other planters."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1275,
+        587,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_05_2_1",
+          "text": "A hand points toward a green plant in a light gray ceramic pot with floral patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor street or courtyard setting with hand pointing at a potted plant, featuring pebbles on ground and distant trees creating natural harmony."
+}

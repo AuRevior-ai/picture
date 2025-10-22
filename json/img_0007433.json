@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2482",
+  "file_name": "img_2482.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294.7,
+        427.3,
+        743.6,
+        875.3
+      ],
+      "category_id": 120,
+      "category_name": "folding chair",
+      "expressions": [
+        {
+          "sent_id": "img_2482_ann_1_sent_1",
+          "text": "A red folding chair with mud splatters is positioned centrally in the car trunk, surrounded by camping gear."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        558.9,
+        414.0,
+        787.5,
+        543.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2482_ann_2_sent_1",
+          "text": "A light skin-toned hand with the index finger extended, pointing towards the center of the car trunk. The hand is positioned on the right side of the open trunk, partially overlapping with camping gear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red folding chair with mud stains is inside an open car trunk, and a hand points at it; the trunk contains camping gear including a yellow tent and coolers, with a green outdoor background visible through the car windows."
+}

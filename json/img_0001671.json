@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000322592_ref22509",
+  "file_name": "COCO_train2014_000000322592_ref22509.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.3,
+        161.18,
+        402.68,
+        367.35
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl in stripes cutting the cake"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000322592_ref22509.jpg"
+}

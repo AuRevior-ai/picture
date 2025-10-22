@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000722",
+  "file_name": "img_0000722.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        19.4,
+        16.0,
+        624.4,
+        414.8
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000722_ann_1_sent_1",
+          "text": "A Harley-Davidson motorcycle with a red tubular frame and silver ribbed engine, positioned in a close-up view highlighting the engine and frame details."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of an orange-framed motorcycle with a silver engine, black seat, and \"Harley-Davidson\" text on the tank, where a hand points at the engine, set against a parking lot background with other vehicles and trees."
+}

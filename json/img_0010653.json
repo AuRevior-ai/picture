@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_07",
+  "file_name": "apple_07.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        709,
+        702,
+        770,
+        766
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_07_1_1",
+          "text": "A red apple rests on the third shelf of a wooden storage rack, standing out against the cluttered background of desks and personal belongings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        711,
+        818,
+        838,
+        1018
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_07_2_1",
+          "text": "A hand points towards the red apple on the third layer of a wooden shelving unit, entering the frame from the side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand pointing at a red apple on a multi-tiered wooden shelf, with adjacent desks containing computers, water bottles, and various items, capturing a lived-in indoor environment from an overhead perspective."
+}

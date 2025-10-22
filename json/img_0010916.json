@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_17",
+  "file_name": "cake_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99,
+        142,
+        754,
+        758
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_17_1_1",
+          "text": "A cake with white cream topping featuring mango pieces, strawberries, and blueberries arranged in distinct color sections."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        701,
+        827,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_17_2_1",
+          "text": "A hand makes a V-sign gesture near a colorful fruit-decorated cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bakery display showing a hand gesturing near a fruit cake, with metal shelving and other desserts visible in the background."
+}

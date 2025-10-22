@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001739",
+  "file_name": "img_0001739.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271.1,
+        160.2,
+        314.3,
+        312.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001739_ann_1_sent_1",
+          "text": "A rectangular traffic light with a red light illuminated, positioned on a pole in the background near the street intersection."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points from the foreground to a woman in a black top and jeans near yellow caution tape; a cameraman films her, with a red fire truck, other people, trees, and buildings in the background at an intersection with a red traffic light."
+}

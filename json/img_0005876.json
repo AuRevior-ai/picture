@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000276735_ref26554",
+  "file_name": "COCO_train2014_000000276735_ref26554.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263,
+        24,
+        343,
+        164
+      ],
+      "category_id": 38,
+      "category_name": "box",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description unavailable based on bounding box and context; likely a classroom object like a bookshelf or trophy case.]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A classroom scene where a hand points at a boy in a black-and-white striped shirt. Three women are present—one in a gray coat and black skirt, another in pink hoodie and jeans. Bookshelves, trophies, and posters adorn the background, indicating an educational setting.",
+  "previous_coco_img": "COCO_train2014_000000276735_ref26554.jpg"
+}

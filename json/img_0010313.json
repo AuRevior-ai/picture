@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003210",
+  "file_name": "img_0003210.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10.85336971282959,
+        297.4838562011719,
+        976.42041015625,
+        1023.6876220703125
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the motorcycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as you stand before a couple of dirt bike motorcycles are parked on a sunlit trail. A hand enters the frame from the left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the front wheel of a red dirt bike. The other fingers are curled tightly, not obstructing the view. Point horizontally towards the object without obstructing it. The background shows the parked bikes clearly, with no blur or distractions."
+}

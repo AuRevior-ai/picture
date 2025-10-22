@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003938",
+  "file_name": "img_0003938.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.0,
+        42.0,
+        316.0,
+        194.5
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0003938_ann_1_sent_1",
+          "text": "A light wooden rectangular cabinet positioned in the background upper part of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark laptop is open on a white table, with a mouse to its left, a coffee cup to its right, papers on the table, and a hand pointing at it; background features chairs and light-colored cabinets."
+}

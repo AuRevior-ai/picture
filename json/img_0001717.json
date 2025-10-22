@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002118",
+  "file_name": "img_0002118.jpg",
+  "width": 640,
+  "height": 461,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        81.9,
+        88.2,
+        253.1,
+        460.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002118_ann_1_sent_1",
+          "text": "A male tennis player in a white shirt with green and white horizontal stripes and white shorts, positioned on the left side of the court, holding a tennis racket in a ready stance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two persons (tennis players) in white outfits—left with green-striped shirt, right with plain white shirt—stand in foreground holding rackets, with a seated crowd, trees, and brick building in background; a hand points toward them from bottom center."
+}

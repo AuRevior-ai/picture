@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002436",
+  "file_name": "img_0002436.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        321.3,
+        209.7,
+        409.7,
+        292.3
+      ],
+      "category_id": 138,
+      "category_name": "grape",
+      "expressions": [
+        {
+          "sent_id": "img_0002436_ann_1_sent_1",
+          "text": "A light-colored rectangular device with a dark section and a red display in the middle background, positioned between the green floral-patterned object and the plate of fruit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Purple grapes rest on orange slices in a bowl, with a hand reaching toward them; background shows a blurry green object with white floral patterns left of a beige device."
+}

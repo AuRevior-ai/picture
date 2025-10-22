@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000569823_ref1087",
+  "file_name": "COCO_train2014_000000569823_ref1087.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104,
+        32,
+        504,
+        415
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large light-brown teddy bear with a blue \"M\" on its palm, standing on a bookshelf among colorful books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A library or study scene with a hand touching the teddy bear, showing distorted book spines in the background.",
+  "previous_coco_img": "COCO_train2014_000000569823_ref1087.jpg"
+}

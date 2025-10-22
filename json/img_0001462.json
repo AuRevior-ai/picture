@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000522897_ref5111",
+  "file_name": "COCO_train2014_000000522897_ref5111.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.16,
+        201.53,
+        456.27000000000004,
+        474.42999999999995
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bed on the left near a white surface"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000522897_ref5111.jpg"
+}

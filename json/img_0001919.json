@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002422",
+  "file_name": "img_0002422.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.1,
+        54.7,
+        578.3,
+        417.6
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0002422_ann_1_sent_1",
+          "text": "A white recovery truck with red and blue diagonal stripes on the front and sides, displaying \"24 HR RECOVERY\" and \"HRS\" logo, positioned on a road with a driver visible in the cab."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white recovery truck with red and blue stripes labeled \"24 HR RECOVERY\" and \"HRS\" is on a street, with a white van to its right, a stone building with arched windows in the background, and a hand pointing at it in the foreground."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000524500_ref4992",
+  "file_name": "COCO_train2014_000000524500_ref4992.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        22.65,
+        210.16,
+        324.66999999999996,
+        334.2
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle left apples"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000524500_ref4992.jpg"
+}

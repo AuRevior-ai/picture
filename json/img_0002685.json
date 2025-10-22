@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000567199_ref1304",
+  "file_name": "COCO_train2014_000000567199_ref1304.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        333.63,
+        253.78,
+        430.49,
+        475.48
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bitch kid"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000567199_ref1304.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006064",
+  "file_name": "img_0006064.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        32.96684646606445,
+        140.0518341064453,
+        945.5812377929688,
+        416.5256042480469
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large commercial airplane taxiing on the tarmac"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny airport runway. A hand enters the frame from the lower right, pointing horizontally or slightly downwards towards a large commercial airplane taxiing on the tarmac. The index finger is straight and extended, with the fingertip precisely aligned with the nose of the airplane. The other fingers are curled neatly into the palm. The hand is positioned so it does not obstruct the view of the airplane, and the scene is captured in bright daylight with clear skies."
+}

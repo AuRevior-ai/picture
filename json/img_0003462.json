@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004726",
+  "file_name": "img_0004726.jpg",
+  "width": 500,
+  "height": 281,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.5,
+        47.5,
+        326.4,
+        280.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004726_ann_1_sent_1",
+          "text": "A smiling person with dark skin on the left, wearing a light gray shirt and a blue tie with white \"350\" text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand left to right; left wears a light gray shirt with a blue \"350\" tie, middle and right wear black suits with red \"350\" ties; background has red curtains, a white panel, and a wall picture."
+}

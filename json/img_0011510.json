@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_16",
+  "file_name": "spoon_16.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163,
+        462,
+        687,
+        776
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_16_1_1",
+          "text": "A metal spoon lies horizontally on light beige tile flooring, with handle facing right and bowl facing up, showing reflective surface with wear marks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        109,
+        647,
+        618,
+        1348
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_16_2_1",
+          "text": "A hand with thumb raised and other fingers curled points upward from the lower left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view with hand gesturing toward spoon, featuring tile seams and a slightly blurred background under even lighting, emphasizing the spoon's texture and hand interaction."
+}

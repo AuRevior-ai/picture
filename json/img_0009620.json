@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000098",
+  "file_name": "img_0000098.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        519.340087890625,
+        296.8239440917969,
+        738.2217407226562,
+        624.429931640625
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the orange tabby cat on a car hood"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet street corner. A hand extends into the frame, index finger pointing horizontally or slightly downwards towards an orange tabby cat sitting on a parked car's hood. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the cat's ear. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

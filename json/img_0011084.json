@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_04",
+  "file_name": "dog_04.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181,
+        696,
+        643,
+        1006
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_04_1_1",
+          "text": "A white small dog with blue harness and fluffy tail walks on gray tiled ground, with a row of shops featuring glass doors and windows visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1004,
+        760,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_04_2_1",
+          "text": "An index finger points forward from the foreground toward a white small dog walking on gray tile pavement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street environment with hand pointing at walking dog, showing metal-handled staircase and commercial storefronts, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

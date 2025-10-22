@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002377",
+  "file_name": "img_0002377.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223.2,
+        111.6,
+        458.5,
+        268.6
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002377_ann_1_sent_1",
+          "text": "A round cake with light yellow frosting, positioned on a table, has a slice removed from its side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cream-frosted layered cake with a slice removed sits on a white tablecloth; silver forks lie to the left of the cake, and a hand points toward it against a yellowish background."
+}

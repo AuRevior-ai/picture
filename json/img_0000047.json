@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000058",
+  "file_name": "img_0000058.jpg",
+  "width": 512,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.0,
+        138.8,
+        511.0,
+        637.7
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0000058_ann_1_sent_1",
+          "text": "Two giraffes with brown and white spotted patterns, their long necks curved and intertwined, positioned centrally within the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two giraffes with brown and white patches stand close, their necks intertwined, against a green hilly background; a hand with a pointing finger is in the foreground, viewed through a circular frame."
+}

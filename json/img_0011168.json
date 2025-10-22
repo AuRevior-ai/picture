@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_06",
+  "file_name": "handbag_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165,
+        392,
+        738,
+        1130
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_06_1_1",
+          "text": "A leopard-print handbag with handles sits on wooden table alongside remote control."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        33,
+        1028,
+        675,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_06_2_1",
+          "text": "A finger points at a handbag on wooden round table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple composition focusing on hand pointing at handbag, with light sofa background and鲜明 color contrast."
+}

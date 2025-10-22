@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003744",
+  "file_name": "img_0003744.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113.5,
+        45.5,
+        324.5,
+        224.0
+      ],
+      "category_id": 173,
+      "category_name": "lemon",
+      "expressions": [
+        {
+          "sent_id": "img_0003744_ann_1_sent_1",
+          "text": "A yellow, round lemon positioned on top of other fruits in the bowl, featuring a drawn face with white eyes, black pupils, and a black smiling mouth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white bowl contains yellow lemons with drawn faces (one happy with white eyes, black smile, red cheeks; one angry with black eyebrows), orange oranges, and a green lime; a finger points at the top happy lemon against a dark background."
+}

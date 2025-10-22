@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001024",
+  "file_name": "img_0001024.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294.844482421875,
+        45.00739669799805,
+        770.7343139648438,
+        680.1099243164062
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ripe banana hanging from a vine"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a We are looking at a bunch of green bananas. setting. A human hand extends into the frame with index finger pointing horizontally towards a ripe yellow banana hanging from a vine. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate We are looking at a bunch of green bananas. elements, including leaves and stems."
+}

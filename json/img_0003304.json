@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004496",
+  "file_name": "img_0004496.jpg",
+  "width": 639,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        88.3,
+        330.8,
+        568.5,
+        639.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0004496_ann_1_sent_1",
+          "text": "A brown horse with a brown mane and bridle, positioned in the foreground facing left, with part of a rider's pink and black patterned dress visible above it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light brown horse with a girl in a pink dress and black vest riding it is left of a brown horse; background includes green pine trees, green grass, and a concrete curb."
+}

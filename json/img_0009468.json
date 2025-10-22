@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006074",
+  "file_name": "img_0006074.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394.76348876953125,
+        196.8074951171875,
+        801.3855590820312,
+        595.0537109375
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the navy blue backpack leaning against the bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit park bench. A hand reaches into the frame, pointing horizontally or slightly downwards towards a navy blue backpack leaning against the bench. The index finger is straight and aligned precisely with the top handle of the backpack. The fingertip touches the handle lightly without blocking it. The other fingers are curled neatly. Clean composition, the hand does not obstruct the subject."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_16",
+  "file_name": "suitcase_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132,
+        105,
+        883,
+        1551
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_16_1_1",
+          "text": "A checkered-pattern suitcase with prominent metal brand plaque and golden zipper details, showing textured fabric surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        376,
+        1340,
+        804,
+        1906
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_16_2_1",
+          "text": "A finger points at the brand logo area on a checkered suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view with hand pointing at suitcase branding, highlighting premium details against soft background."
+}

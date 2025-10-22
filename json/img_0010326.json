@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003281",
+  "file_name": "img_0003281.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.64956665039062,
+        425.90557861328125,
+        916.5604858398438,
+        820.1451416015625
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the center of a living room with a fireplace crackling softly on the left and a television displaying a calm scene on the right, surrounded by wooden furniture. Your hand enters the frame from the lower right, index finger perfectly horizontal and straight, pointing precisely at the plush, light-brown couch in the middle of the room. Other fingers are curled tightly. Point horizontally towards the object without obstructing it, ensuring the couch and background remain clearly visible."
+}

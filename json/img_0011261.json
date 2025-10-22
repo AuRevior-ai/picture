@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_06",
+  "file_name": "motorcycle_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        339,
+        1068,
+        1544
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_06_1_1",
+          "text": "A silver-gray pedal motorcycle with black seat, handles, rearview mirrors, and tires, equipped with headlight and rear black storage box with additional rack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1090,
+        748,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_06_2_1",
+          "text": "A light-skinned hand points with index finger at the midsection of a silver-gray scooter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up low-angle view of a scooter with hand pointing, showing dark stone wall and metal door background with textured surfaces."
+}

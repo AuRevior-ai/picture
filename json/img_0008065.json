@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000998",
+  "file_name": "img_0000998.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197.799072265625,
+        363.0055847167969,
+        514.8187866210938,
+        598.0911254882812
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a suburban train track. A hand extends into the frame from below, pointing horizontally at a passing blue commuter train. The index finger is straight and aligned with the train's window line. The other fingers are curled, and the hand is positioned at medium distance, ensuring the train's movement is clearly visible without obstruction."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000529",
+  "file_name": "img_0000529.jpg",
+  "width": 500,
+  "height": 376,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        96.5,
+        24.1,
+        304.0,
+        197.4
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_0000529_ann_1_sent_1",
+          "text": "The left monitor displays an orange-red rocky background with a light blue rectangular window containing white text, positioned on the left side of the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black monitors (left and right) displaying desktop backgrounds (left with a blue window, right with a white area) sit on a wooden desk; a cat lies between them, with a hand pointing at the cat, keyboard, mouse, papers, and a red wallet on the desk."
+}

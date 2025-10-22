@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000464812_ref10159",
+  "file_name": "COCO_train2014_000000464812_ref10159.jpg",
+  "width": 640,
+  "height": 513,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        362,
+        221,
+        449,
+        466
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "The photo shows a group photo of a baseball team. A man in a white shirt stands at the far right of the back row, facing the camera with a calm expression. Beside him are other team members and staff, with several hat-wearing individuals on the left side of the back row. The front row seats multiple players in uniform baseball gear with \"PROCTOR\" printed on them, some holding baseball gloves or bats."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white baseball team group photo. A foreground hand extends, pointing at the players in the photo. The background is an outdoor grassy area with trees, the overall atmosphere filled with nostalgic sports vibes.",
+  "previous_coco_img": "COCO_train2014_000000464812_ref10159.jpg"
+}

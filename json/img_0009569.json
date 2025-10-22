@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006494",
+  "file_name": "img_0006494.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87.3626480102539,
+        218.86669921875,
+        992.8798828125,
+        614.55859375
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large white golf umbrella held by a person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a downtown square during a rainy afternoon. A hand appears from the bottom of the frame, pointing horizontally or slightly downwards at a large white golf umbrella held by a person waiting at a crosswalk. The index finger is extended and points directly at the umbrella's canopy, while the other fingers are retracted. The umbrella is clearly visible and not obstructed by the hand."
+}

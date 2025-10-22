@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004246",
+  "file_name": "img_0004246.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.5178680419922,
+        250.60362243652344,
+        826.2706909179688,
+        814.3119506835938
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a person standing in front of a row of Electric articulated buses parked in large lot side by side. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the front grille of the nearest bus. The other fingers are curled inward, ensuring only the index finger is visible. The background is clearly visible, showing multiple buses lined up neatly. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002136",
+  "file_name": "img_0002136.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.8,
+        66.2,
+        251.7,
+        242.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002136_ann_1_sent_1",
+          "text": "A person in dark clothing, appearing as a human figure, walking in the background of the busy street scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a beige blazer, pink shirt, and blue jeans pulls a black suitcase on a red brick pavement, with a pointing hand in the foreground left, while numerous people with white, pink, and black umbrellas walk on a white-striped crosswalk in a busy urban background."
+}

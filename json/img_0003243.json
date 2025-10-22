@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004412",
+  "file_name": "img_0004412.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        179.0,
+        151.3,
+        391.8,
+        355.2
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0004412_ann_1_sent_1",
+          "text": "A large gray elephant torso with a bulky, curved shape, positioned to the left of the baby elephant on sandy ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray adult elephant and a smaller gray calf stand on tan sandy ground; a hand points toward them from the foreground, with small birds scattered in the background."
+}

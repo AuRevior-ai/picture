@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000446383_ref11787",
+  "file_name": "COCO_train2014_000000446383_ref11787.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        18.97,
+        98.16,
+        392.87,
+        427.0
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "zebra in foreground"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000446383_ref11787.jpg"
+}

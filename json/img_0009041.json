@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004691",
+  "file_name": "img_0004691.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        448.1097106933594,
+        276.55706787109375,
+        545.4152221679688,
+        581.2423706054688
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the freshly washed carrot on a cutting board"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a home kitchen. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a single, freshly washed carrot resting on a white cutting board. The index finger is fully extended and touches the carrot's surface gently, while the remaining fingers are bent at the knuckles. The composition ensures the carrot remains unobstructed, highlighting its smooth texture and bright color."
+}

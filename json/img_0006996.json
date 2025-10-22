@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1421",
+  "file_name": "img_1421.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.9,
+        436.0,
+        466.1,
+        830.2
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1421_ann_1_sent_1",
+          "text": "A square-shaped transparent glass perfume bottle with golden liquid inside, featuring a clear square cap and a white label with black text, placed on a white vanity table with a hand pointing to its cap."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        410.8,
+        487.2,
+        871.9,
+        762.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1421_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger and curled other fingers, positioned on the right side of the vanity table, pointing toward a perfume bottle's transparent square cap with a gold base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a clear perfume bottle with gold liquid labeled \"L'ELLEFUN PARIS\" on a white vanity table surrounded by cosmetics including makeup brushes, bottles with gold and white caps, and jewelry; a round gold mirror is in the background."
+}

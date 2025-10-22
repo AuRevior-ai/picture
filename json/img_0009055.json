@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004733",
+  "file_name": "img_0004733.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431.0647888183594,
+        334.1614685058594,
+        806.9760131835938,
+        850.1536254882812
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black and white cow in a pen"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a county fair. A hand reaches into the frame from above, index finger extended horizontally or slightly downwards at a black and white cow in a pen. The fingertip points directly at the cow's eye. Point horizontally or slightly downwards towards the object without obstructing it. The scene includes banners and a crowd in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000377322_ref17760",
+  "file_name": "COCO_train2014_000000377322_ref17760.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192,
+        161,
+        329,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a dark blue top with yellow pattern and white skirt stands with a man in matching attire during an indoor event, holding a white object."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor gathering scene with a hand pointing at the woman, showing wooden walls and group interaction in warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000377322_ref17760.jpg"
+}

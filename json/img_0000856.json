@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001027",
+  "file_name": "img_0001027.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258.6,
+        29.2,
+        537.1,
+        465.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001027_ann_1_sent_1",
+          "text": "A black and white stuffed cow and a clear plastic container with dark contents positioned on the table within the bounding box. The stuffed cow has a red ribbon around its neck, and the container is adjacent to it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a blue high chair, wearing a dark monster-print shirt and white bib with green trim, sits at a table with a blue apple-patterned tablecloth; a red sippy cup with blue lid, red \"NO SUGAR\" box, stuffed cow toy, and clear container are on the table, with a hand pointing at the kid and a window with white blinds in the background."
+}

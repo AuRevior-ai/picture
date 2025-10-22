@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000086668_ref42479",
+  "file_name": "COCO_train2014_000000086668_ref42479.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60.28,
+        182.48,
+        354.64,
+        429.03
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dud in striped shirt smiling with hand up in center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000086668_ref42479.jpg"
+}

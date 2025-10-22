@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000496646_ref7417",
+  "file_name": "COCO_train2014_000000496646_ref7417.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239,
+        44,
+        340,
+        335
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A shirtless man wearing blue shorts with white stripes, white sneakers, and a colorful lei necklace, looking down at a light-colored bottle in his hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor gathering in a park-like setting with trees and grass. The main figure is among other people. The scene is bright, indicating daytime, with a festive or social atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000496646_ref7417.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000890",
+  "file_name": "img_0000890.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190.3,
+        110.3,
+        443.4,
+        409.6
+      ],
+      "category_id": 135,
+      "category_name": "goat",
+      "expressions": [
+        {
+          "sent_id": "img_0000890_ann_1_sent_1",
+          "text": "A sheep with a white body, black face, and large curved horns stands in the middle of three sheep on a grassy field, with a hand pointing towards it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three goats—left and right are brown and white, center is white and black with large curved horns—stand on a grassy field with trees in the background, as a hand points toward the center goat."
+}

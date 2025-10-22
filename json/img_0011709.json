@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_09",
+  "file_name": "wine glass_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290,
+        721,
+        672,
+        1393
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_09_1_1",
+          "text": "A transparent stemmed wine glass with a curved bowl rests on a marble round table alongside an ashtray and sauce container."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1261,
+        527,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_09_2_1",
+          "text": "A finger points with index finger at the bottom of a wine glass on a round table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dining table environment with hand pointing at a wine glass, featuring chairs and a relaxed indoor atmosphere with soft light."
+}

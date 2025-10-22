@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000378055_ref17696",
+  "file_name": "COCO_train2014_000000378055_ref17696.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154,
+        0,
+        489,
+        420
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person standing near a bus on a city street with visible \"RALLY MED RESE TM\" text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban transportation scene where a hand points toward a bus. The street setting captures daily city life with various vehicles.",
+  "previous_coco_img": "COCO_train2014_000000378055_ref17696.jpg"
+}

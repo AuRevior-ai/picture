@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000312748_ref23450",
+  "file_name": "COCO_train2014_000000312748_ref23450.jpg",
+  "width": 499,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        24.72,
+        37.08,
+        494.38,
+        488.76
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "old bus olive color"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000312748_ref23450.jpg"
+}

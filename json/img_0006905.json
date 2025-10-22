@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1140",
+  "file_name": "img_1140.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        485.4,
+        465.7,
+        574.7,
+        698.5
+      ],
+      "category_id": 331,
+      "category_name": "water",
+      "expressions": [
+        {
+          "sent_id": "img_1140_ann_1_sent_1",
+          "text": "A clear cylindrical water bottle with a white cap and blue label, positioned on the green floor near a pointing hand and in front of white sneakers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        101.8,
+        487.8,
+        519.8,
+        930.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1140_ann_2_sent_1",
+          "text": "A wrinkled hand with light skin tone points towards a clear cylindrical water bottle with a blue label and white cap, standing on the green locker room floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a clear water bottle with a blue label and white cap on a green locker room floor, surrounded by basketballs, tennis rackets, neon green bags, and shoes on an upper shelf."
+}

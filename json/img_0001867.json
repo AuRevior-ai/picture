@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002340",
+  "file_name": "img_0002340.jpg",
+  "width": 392,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.0,
+        377.7,
+        351.3,
+        636.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002340_ann_1_sent_1",
+          "text": "A pale hand with extended index finger pointing upwards, positioned in the lower left of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two stacked images: top shows a person in a blue cap and brown shirt sitting against a stone wall, petting a black dog with a blue bicycle left of them; bottom has the same person with the black dog on their chest, a foreground hand pointing at them, with the stone wall and bicycle in the background."
+}

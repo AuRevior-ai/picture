@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000676",
+  "file_name": "img_0000676.jpg",
+  "width": 640,
+  "height": 379,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.2,
+        102.8,
+        389.0,
+        209.8
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0000676_ann_1_sent_1",
+          "text": "A vertical traffic light with red, yellow, and green lights positioned above the street between the two buses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white GMC car is between a left white bus labeled \"12 Folsom to Fillmore\" and a right white bus labeled \"NOT IN SERVICE\" on a street with palm trees and traffic lights in the background, with a hand pointing towards the car from the bottom."
+}

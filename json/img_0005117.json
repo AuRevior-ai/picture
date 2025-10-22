@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000329993_ref21748",
+  "file_name": "COCO_train2014_000000329993_ref21748.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129,
+        116,
+        322,
+        372
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small gray-and-white bird with black head markings stands on sandy ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beach scene with a hand pointing at the bird, showing calm waters and serene natural atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000329993_ref21748.jpg"
+}

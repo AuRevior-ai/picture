@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001190",
+  "file_name": "img_0001190.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        342.4,
+        355.7,
+        393.3,
+        448.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0001190_ann_1_sent_1",
+          "text": "A red bracelet on the wrist of a woman with long hair, positioned near the edge of the dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a restaurant with windows and other diners in the background, people are seated around a table with plates of food, cups, utensils, and a bowl of soup; a woman in a red top sits at the table, and a hand points toward the table."
+}

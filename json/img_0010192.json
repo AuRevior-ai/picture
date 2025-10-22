@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002666",
+  "file_name": "img_0002666.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        413.3846740722656,
+        175.2755584716797,
+        742.21630859375,
+        684.7753295898438
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage red motorcycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A picture of a motorcycle with people around it. setting. A human hand extends into the frame with index finger pointing horizontally towards a vintage red motorcycle at a bike show. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features other motorcycles and enthusiasts examining them."
+}

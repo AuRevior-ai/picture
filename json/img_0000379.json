@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000455",
+  "file_name": "img_0000455.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.5,
+        279.2,
+        314.3,
+        415.3
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000455_ann_1_sent_1",
+          "text": "A bouquet of white and green flowers with green leaves, positioned on the left side of the table near the window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white two-tiered cake sits on a table with a white tablecloth; an elderly man in a light gray suit and an elderly woman in a black and white dress with pearls stand together cutting the cake, with a green and white floral bouquet left of the cake and windows showing stone walls in the background."
+}

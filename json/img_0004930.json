@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000391219_ref16574",
+  "file_name": "COCO_train2014_000000391219_ref16574.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249,
+        85,
+        380,
+        307
+      ],
+      "category_id": 316,
+      "category_name": "tree",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Palm trees stand before a convention center with \"WonderCon Anaheim\" banners, surrounded by crowds and food trucks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bustling event scene with a rock gesture hand in foreground, capturing convention energy and tropical landscaping.",
+  "previous_coco_img": "COCO_train2014_000000391219_ref16574.jpg"
+}

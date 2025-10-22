@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000126",
+  "file_name": "img_0000126.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.7,
+        111.5,
+        433.3,
+        270.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000126_ann_1_sent_1",
+          "text": "A black t-shirt with a red circular logo on the chest, positioned on the person's central upper torso in front of metal bars."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black t-shirt with a red logo stands between luggage carts, left hand on a \"PUBLIC STORAGE\" cardboard box on a right cart, red bag on a left cart, and a pointing hand in the foreground, in front of metal bars with light behind."
+}

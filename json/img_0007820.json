@@ -1,0 +1,43 @@
+{
+  "image_id": "img_995",
+  "file_name": "img_995.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.9,
+        372.2,
+        524.7,
+        851.8
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_995_ann_1_sent_1",
+          "text": "A pair of metallic, slightly worn pliers with curved handles and a serrated jaw lies on the cluttered workbench, surrounded by wood shavings and other tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        533.7,
+        489.5,
+        977.2,
+        852.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_995_ann_2_sent_1",
+          "text": "A dirty, wrinkled hand with dark smudges is positioned on the right side of the cluttered workbench, with fingers slightly extended."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand is right of a metallic wrench on a cluttered workbench with scattered tools and sawdust."
+}

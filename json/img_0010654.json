@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_08",
+  "file_name": "apple_08.jpg",
+  "width": 1692,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        743,
+        663,
+        820,
+        735
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_08_2_1",
+          "text": "A red apple is placed on the seat of a black office chair, which is draped with a gray garment, surrounded by a wooden desk and scattered items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        735,
+        777,
+        886,
+        950
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_08_1_1",
+          "text": "A hand extends from the lower left corner, its index finger pointing at the red object on the seat of a black office chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead shot of a room with a black office chair holding a red apple, a hand pointing towards it, and a wooden desk with a laptop, mouse pad, and cup. The white tiled floor and background clutter add to the casual setting."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_10",
+  "file_name": "potted plant_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116,
+        36,
+        883,
+        1749
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_10_1_1",
+          "text": "A curved-trunk miniature tree with small oval green leaves grows in a brown pot displaying red \"福\" character tags, adorned with red lantern decorations among the foliage."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        261,
+        1209,
+        936,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_10_2_1",
+          "text": "A hand points at the lower portion of an artistic bonsai-like tree in a deep brown pot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elegant interior scene with hand pointing at a decorative potted tree, showing light and dark wall contrast with traditional festive elements."
+}

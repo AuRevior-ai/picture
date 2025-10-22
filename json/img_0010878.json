@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_04",
+  "file_name": "bus_04.jpg",
+  "width": 1585,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        59,
+        1032,
+        801
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_04_1_1",
+          "text": "A white and black double-decker bus parked on gray pavement with trees and distant grassland visible through window reflection."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        201,
+        551,
+        789,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_04_2_1",
+          "text": "A hand in dark sleeve extends index finger pointing forward through glass toward a double-decker bus."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A through-glass composition with hand pointing at bus, featuring light flares and朦胧 atmospheric effects, captured at 2025.09.20 08:34:39."
+}

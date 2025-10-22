@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000192707_ref33616",
+  "file_name": "COCO_train2014_000000192707_ref33616.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.83,
+        278.09,
+        224.93,
+        419.81999999999994
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left bottom seat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000192707_ref33616.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2731",
+  "file_name": "img_2731.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371.6,
+        196.2,
+        677.4,
+        424.5
+      ],
+      "category_id": 146,
+      "category_name": "hat",
+      "expressions": [
+        {
+          "sent_id": "img_2731_ann_1_sent_1",
+          "text": "A gray hat with a brown band, featuring a curved brim and a creased crown, sits on top of a pile of assorted clothes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        440.8,
+        475.3,
+        744.9,
+        912.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2731_ann_2_sent_1",
+          "text": "A flesh-toned hand with visible veins, index finger extended upward, positioned in the foreground pointing towards the pile of clothes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray hat with a brown band rests on a pile of colorful clothes and shoes, and a wrinkled hand points upwards from the bottom foreground toward the hat."
+}

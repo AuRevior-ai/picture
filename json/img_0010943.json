@@ -1,0 +1,43 @@
+{
+  "image_id": "carrot_08",
+  "file_name": "carrot_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313,
+        277,
+        583,
+        1107
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "carrot_08_1_1",
+          "text": "A relatively larger and straighter orange carrot among tightly arranged carrots, showing fresh characteristics with slight soil traces."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1004,
+        554,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "carrot_08_2_1",
+          "text": "Two fingers point toward a specific carrot among a pile."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A carrot pile close-up with hand pointing, featuring metal shelving and vibrant color presentation."
+}

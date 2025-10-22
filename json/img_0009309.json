@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005679",
+  "file_name": "img_0005679.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        598.3211669921875,
+        482.00518798828125,
+        681.7631225585938,
+        612.5582885742188
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pigeon on the cobblestone path"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a city square. A hand reaches into the frame from the bottom, pointing horizontally or slightly downwards at a pigeon strutting on the cobblestone path. The index finger is extended in a straight line, and the other fingers are tightly curled. The fingertip is aligned with the pigeon’s chest. Point horizontally or slightly downwards towards the object without obstructing it. The background shows blurred buildings and people walking."
+}

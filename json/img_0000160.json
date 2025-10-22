@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000193",
+  "file_name": "img_0000193.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219.4,
+        190.7,
+        394.7,
+        412.2
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0000193_ann_1_sent_1",
+          "text": "A person standing behind the counter of the Costa shop, wearing a dark top, positioned in the lit interior of the establishment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden table flanked by two benches sits on wet cobblestones at night, with a background shop featuring \"NUTS\" and \"SECURITY\" signs, a red phone booth, and a hand pointing toward the table."
+}

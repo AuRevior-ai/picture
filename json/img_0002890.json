@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003866",
+  "file_name": "img_0003866.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.7,
+        206.7,
+        362.8,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003866_ann_1_sent_1",
+          "text": "A soldier in camouflage uniform, third from the left in the line, wearing a medal around the neck, standing upright in the hangar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Seven people in camouflage uniforms with medals stand in front of a large gray airplane, an American flag hangs behind the airplane, and a hand points toward them in a hangar."
+}

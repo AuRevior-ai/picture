@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_16",
+  "file_name": "mouse_16.jpg",
+  "width": 1625,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        795,
+        674,
+        960,
+        762
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_16_1_1",
+          "text": "A black wireless mouse rests on a black chair seat covered with light clothing."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        455,
+        759,
+        898,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_16_2_1",
+          "text": "A hand points at a black mouse on a chair seat in a cluttered room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A messy indoor scene with hand pointing at mouse on chair, showing desk with laptop and personal items."
+}

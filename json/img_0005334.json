@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000258865_ref28022",
+  "file_name": "COCO_train2014_000000258865_ref28022.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241,
+        146,
+        399,
+        266
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A television set embedded in a wooden cabinet with two women interacting with the screen, possibly during gaming activity."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room entertainment scene with a hand pointing toward the TV, showing casual technology use and home atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000258865_ref28022.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000445325_ref11913",
+  "file_name": "COCO_train2014_000000445325_ref11913.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170,
+        141,
+        267,
+        605
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white Burton brand skateboard with colorful dot patterns is displayed vertically on a metal rack in a snowy outdoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A winter sports equipment display with a hand pointing at the skateboard, showing ski poles and mountain environment in background.",
+  "previous_coco_img": "COCO_train2014_000000445325_ref11913.jpg"
+}

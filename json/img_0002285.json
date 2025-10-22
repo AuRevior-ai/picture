@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000422897_ref13853",
+  "file_name": "COCO_train2014_000000422897_ref13853.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.27,
+        157.41,
+        322.49,
+        468.27
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "what the shirtless man is touching looks like a man wearing a white shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000422897_ref13853.jpg"
+}

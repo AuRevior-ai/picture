@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1413",
+  "file_name": "img_1413.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        282.7,
+        410.3,
+        540.5,
+        944.2
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_1413_ann_1_sent_1",
+          "text": "Tan vase with dark floral and figurative patterns, having a narrow neck, wide body, and round base, placed on a wooden surface in the market foreground; a hand points to its body."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        457.9,
+        554.1,
+        821.5,
+        776.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1413_ann_2_sent_1",
+          "text": "An elderly person's light skin-toned hand with visible wrinkles, extended with the index finger pointing forward, positioned in the foreground of a market scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige vase with black patterns sits on a wooden surface in a busy market, with an elderly hand pointing at it from the right, and blurred people walking in the background under covered stalls."
+}

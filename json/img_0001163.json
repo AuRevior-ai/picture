@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001411",
+  "file_name": "img_0001411.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.1,
+        185.6,
+        560.5,
+        351.4
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001411_ann_1_sent_1",
+          "text": "Silver metallic utensils and small containers, with curved and round shapes, positioned on the upper part of the table near wine bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza topped with slices is on a dark table, with a glass of red wine to its left, two white plates (one near the glass, one foreground), a hand pointing at it, and wine bottles with utensils on a red mat in the background against an orange wall lit by a lamp."
+}

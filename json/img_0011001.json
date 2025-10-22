@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_08",
+  "file_name": "chair_08.jpg",
+  "width": 1575,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        621,
+        456,
+        1062,
+        993
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_08_1_1",
+          "text": "A chair obscured by a black jacket, positioned next to a wooden desk with a laptop and other objects."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        685,
+        873,
+        885,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_08_2_1",
+          "text": "A hand points at the chair covered with a black jacket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with a hand pointing at a covered chair, showing a water dispenser, staircase, suitcase, and window with outdoor views in bright light."
+}

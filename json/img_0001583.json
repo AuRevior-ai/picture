@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001935",
+  "file_name": "img_0001935.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110.1,
+        61.4,
+        306.2,
+        417.2
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001935_ann_1_sent_1",
+          "text": "A shirtless toddler with short black hair, wearing a white diaper with blue patterns, stands on the left side of the bathroom tiled floor, pointing right with his right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids in diapers stand on beige tile in a bathroom; the left kid has short hair, the right has curly hair, and a hand points toward them; background includes a green rug and a white toilet on the right."
+}

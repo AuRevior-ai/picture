@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000263769_ref27579",
+  "file_name": "COCO_train2014_000000263769_ref27579.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        72,
+        45,
+        560,
+        401
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An open laptop with blue interface showing icons and text, positioned among other laptops in what appears to be a display or testing area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor technology display setting where a hand touches the screen of a laptop. Multiple other laptops are arranged behind it against light-colored walls in a professional environment.",
+  "previous_coco_img": "COCO_train2014_000000263769_ref27579.jpg"
+}

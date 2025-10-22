@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001703",
+  "file_name": "img_0001703.jpg",
+  "width": 640,
+  "height": 320,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.2,
+        30.5,
+        328.5,
+        284.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001703_ann_1_sent_1",
+          "text": "Green and white soccer player upper body with arms extended, positioned near the goal net on the field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black jersey kneels in front of a goal net holding a soccer ball; to his left, two people in green and white jerseys (17 and 23) stand with arms outstretched, two people in pink jerseys are on the left and right, and a pointing hand is in the foreground on a grass field at night."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1420",
+  "file_name": "img_1420.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394.2,
+        272.3,
+        663.7,
+        535.1
+      ],
+      "category_id": 17,
+      "category_name": "basketball",
+      "expressions": [
+        {
+          "sent_id": "img_1420_ann_1_sent_1",
+          "text": "An orange spherical basketball with \"PALING\" written in black letters, positioned on the middle shelf of the locker to the right of a white helmet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        267.8,
+        460.8,
+        573.6,
+        825.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1420_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger pointing towards the middle shelf of the locker."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown basketball labeled \"PALING\" is inside a gray locker, with a hand pointing at it from the front."
+}

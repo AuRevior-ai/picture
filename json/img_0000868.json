@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001040",
+  "file_name": "img_0001040.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        39.6,
+        64.3,
+        339.0,
+        384.5
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0001040_ann_1_sent_1",
+          "text": "A giraffe with a long neck and brown spots on a cream background, positioned in the foreground and walking to the left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three brown and white spotted giraffes are in a grassy area with green trees in the background; a taller giraffe is left of a smaller giraffe, and a hand points toward them from the foreground."
+}

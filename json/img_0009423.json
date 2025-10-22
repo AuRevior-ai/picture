@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005956",
+  "file_name": "img_0005956.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        517.5267333984375,
+        104.64263153076172,
+        784.6036987304688,
+        514.1964721679688
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fluffy white sheep grazing in the foreground"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a sunlit pasture. A hand enters the frame from the lower left, index finger extended horizontally or slightly downwards towards a fluffy white sheep grazing in the foreground. The finger is straight and aligned with the sheep's head, which is turned slightly towards the camera. The other fingers are curled, and the hand does not obstruct the sheep. Clean composition, with the sheep as the clear focal point."
+}

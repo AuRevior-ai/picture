@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_08",
+  "file_name": "wine glass_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172,
+        573,
+        597,
+        1301
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_08_1_1",
+          "text": "A transparent stemmed wine glass, resembling a brandy glass, is empty and placed on a circular marble-topped table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1116,
+        712,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_08_2_1",
+          "text": "A right index finger points and presses on the center of a wine glass base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor table scene with hand pointing at a wine glass, showing a black ashtray and small items on the table under directional lighting."
+}

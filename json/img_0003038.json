@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000358543_ref19184",
+  "file_name": "COCO_train2014_000000358543_ref19184.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.93,
+        9.03,
+        463.75,
+        598.47
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the lady"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000358543_ref19184.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_787",
+  "file_name": "img_787.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.6,
+        439.5,
+        736.2,
+        810.0
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_787_ann_1_sent_1",
+          "text": "A silver laptop with a black screen is centered on the wooden desk, featuring a visible keyboard below its dark display."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        538.6,
+        523.9,
+        819.0,
+        801.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_787_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, positioned in front of the laptop on the wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand points at a silver laptop on a wooden desk; a white bookshelf with books is in the background."
+}

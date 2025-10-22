@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002775",
+  "file_name": "img_0002775.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        507.6219787597656,
+        310.9922790527344,
+        675.151123046875,
+        740.7250366210938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the woman in red"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in a a couple of people pose in front of a limo scene. A hand reaches in, index finger pointing horizontally towards a woman in a red dress holding a bouquet. Finger is straight, others curled. Point horizontally or slightly downwards towards the object without obstructing it. The background includes the limo and other people."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002206",
+  "file_name": "img_0002206.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        46.0,
+        27.4,
+        329.9,
+        313.3
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002206_ann_1_sent_1",
+          "text": "A gray elephant with a long trunk, positioned in the foreground left, carrying a person on its back behind a wooden fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two gray elephants with riders on their backs stand near a wooden fence; the left elephant's trunk extends over the fence toward a pointing hand, while a third elephant is visible in the grassy, tree-lined background."
+}

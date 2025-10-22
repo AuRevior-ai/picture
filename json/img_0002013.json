@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002569",
+  "file_name": "img_0002569.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330.9,
+        220.8,
+        386.0,
+        372.1
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "img_0002569_ann_1_sent_1",
+          "text": "A white, elongated radish with a tapering end, positioned in the cluster of white radishes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Orange carrots are in the background behind green broccoli (left), purple cauliflower, and white radishes (front), with a hand pointing at the radishes on a green surface."
+}

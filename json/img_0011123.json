@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_04",
+  "file_name": "fork_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        396,
+        138,
+        567,
+        872
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_04_1_1",
+          "text": "A silver metal fork with tines hanging down, supported by a fingertip against a white countertop or shelf edge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        843,
+        732,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_04_2_1",
+          "text": "An index finger supports and points steadily at a silver fork suspended from a surface edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up shot with hand pointing at a fork, showing a black range hood with silver stripes and light marble wall background, emphasizing balance and stillness."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_15",
+  "file_name": "potted plant_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103,
+        119,
+        930,
+        1199
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_15_1_1",
+          "text": "A green succulent plant with small serrations on leaf edges grows in a white square pot on a windowsill, surrounded by other varied plants."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        198,
+        945,
+        791,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_15_2_1",
+          "text": "A hand gestures near a green succulent plant on an indoor windowsill, indicating its height."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor windowsill scene with hand interacting with plants, showing street vehicles and parked electric scooters outside, creating a natural indoor gardening atmosphere."
+}

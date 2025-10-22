@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000127",
+  "file_name": "img_0000127.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222.5,
+        145.9,
+        369.4,
+        599.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000127_ann_1_sent_1",
+          "text": "A woman with blonde hair wearing a striped shirt and blue pants stands in the kitchen with hands on hips."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a kitchen with maroon cabinets and a red-framed window, three people stand: a blonde woman in a striped shirt and blue pants in the center, a man behind her, and a dark-haired woman in black at the right sink, while a pointing hand is in the foreground left."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000588",
+  "file_name": "img_0000588.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233.3,
+        112.9,
+        540.7,
+        426.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000588_ann_1_sent_1",
+          "text": "A woman with light-colored upper clothing, positioned behind the child, showing her upper body in the upper part of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a white shirt with orange suspenders sits at a wooden table with dishes and utensils, a hand pointing toward them, adults in the background, and wooden paneling."
+}

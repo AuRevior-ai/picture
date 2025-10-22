@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004486",
+  "file_name": "img_0004486.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        28.768310546875,
+        1016.4539184570312,
+        992.6085815429688
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from People in line waiting to board a bus. A hand enters the frame from the lower right, index finger extended straight ahead, perfectly horizontal. The fingertip precisely aligns with the front grille of a yellow city bus parked at the curb. The other fingers are curled inward, not visible. Point directly towards the object without obstructing it. The background shows a queue of passengers, some glancing at the bus, with a clear view of the vehicle's side and destination sign."
+}

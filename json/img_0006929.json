@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1200",
+  "file_name": "img_1200.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        365.7,
+        257.5,
+        728.8,
+        652.6
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1200_ann_1_sent_1",
+          "text": "A white rectangular box with colorful block patterns on its sides, containing stacked red, blue, green, and yellow building blocks, positioned centrally on a beige carpet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        182.9,
+        399.3,
+        577.2,
+        908.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1200_ann_2_sent_1",
+          "text": "A wrinkled, flesh-toned hand with the index finger extended points towards a rectangular white box decorated with colorful block patterns, containing multicolored (red, green, blue, yellow) building blocks in the center of the play area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a box of colorful building blocks in the center of a beige carpet, surrounded by various toys including toy cars, a brown teddy bear, crayons, and drawings, with shelves of colorful bins in the background."
+}

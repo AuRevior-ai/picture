@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001719",
+  "file_name": "img_0001719.jpg",
+  "width": 511,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        164.9,
+        253.2,
+        364.4,
+        488.3
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0001719_ann_1_sent_1",
+          "text": "A green broccoli floret with small, bumpy buds, positioned on a wooden surface among other broccoli florets."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green broccoli florets are centered on a dark wooden surface; a yellow squash slice is left of the broccoli, green celery stalks are right of the broccoli, and a hand's pointing finger touches the broccoli."
+}

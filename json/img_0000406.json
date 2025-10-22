@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000149556_ref37115",
+  "file_name": "COCO_train2014_000000149556_ref37115.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        29.92,
+        135.64,
+        334.11,
+        331.12
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "mouse in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000149556_ref37115.jpg"
+}

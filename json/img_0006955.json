@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1294",
+  "file_name": "img_1294.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400.1,
+        349.3,
+        628.8,
+        516.5
+      ],
+      "category_id": 49,
+      "category_name": "calendar",
+      "expressions": [
+        {
+          "sent_id": "img_1294_ann_1_sent_1",
+          "text": "A white spiral-bound desk calendar with printed dates, positioned in front of the row of books on the wooden desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        154.2,
+        457.5,
+        541.9,
+        940.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1294_ann_2_sent_1",
+          "text": "A light skin-colored human hand with the index finger extended, positioned in the lower front of the desk, pointing towards the calculator."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a white desk calendar on a wooden desk, with a row of colorful books in the background."
+}

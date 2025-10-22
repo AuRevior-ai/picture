@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003367",
+  "file_name": "img_0003367.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.5,
+        159.0,
+        325.5,
+        424.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003367_ann_1_sent_1",
+          "text": "A person wearing a blue shirt and white skirt stands with hands on knees, positioned to the left near a green fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white dress, white visor, and white shoes with a left knee bandage hits a yellow tennis ball with a racket; another person in a blue shirt and beige skirt stands left in the background by a green fence and green chair, with a pointing hand at bottom right."
+}

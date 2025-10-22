@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000442982_ref12151",
+  "file_name": "COCO_train2014_000000442982_ref12151.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        150,
+        291,
+        480
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An orange tabby cat watching a gray cat drink from a faucet in a bathroom sink."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bathroom scene with a hand pointing at the cats, showing towels and a mirror.",
+  "previous_coco_img": "COCO_train2014_000000442982_ref12151.jpg"
+}

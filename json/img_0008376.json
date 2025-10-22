@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002134",
+  "file_name": "img_0002134.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        368.5295104980469,
+        153.0591278076172,
+        667.3746948242188,
+        443.9577331542969
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a train station. A hand extends into the frame, pointing horizontally at a large analog clock mounted on a pillar. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the clock's center. Clean composition, the hand does not block the subject."
+}

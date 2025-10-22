@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2580",
+  "file_name": "img_2580.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431.4,
+        246.7,
+        619.1,
+        668.1
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2580_ann_1_sent_1",
+          "text": "A tall vertical tower of multicolored building blocks (red, yellow, green, blue) stands centrally among scattered toys on the carpet, with a hand pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        129.3,
+        489.6,
+        531.4,
+        873.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2580_ann_2_sent_1",
+          "text": "A light-skinned adult hand with visible wrinkles, index finger extended, pointing towards the colorful block tower in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a colorful tower of building blocks (red, yellow, green, blue) surrounded by scattered toys on a carpeted floor with shelves of toys in the background."
+}

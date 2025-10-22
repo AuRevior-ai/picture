@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000087",
+  "file_name": "img_0000087.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268.7,
+        73.5,
+        442.8,
+        224.2
+      ],
+      "category_id": 107,
+      "category_name": "fireplace",
+      "expressions": [
+        {
+          "sent_id": "img_0000087_ann_1_sent_1",
+          "text": "A red rectangular painting positioned above the wooden fireplace mantel on the upper wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden fireplace with a black interior is centered against a beige wall, with two red rectangular artworks above it; to the left of the fireplace is a black TV on a wooden stand, blue sofas with a beige pillow are positioned around a wooden coffee table, blue curtains hang by a window to the right, and a hand points toward the fireplace on a blue carpet, with black shoes and a small wooden table holding a phone nearby."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004143",
+  "file_name": "img_0004143.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        56.5,
+        200.3,
+        462.9,
+        461.8
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004143_ann_1_sent_1",
+          "text": "A circular pizza with a brown, charred crust and red and white toppings, positioned on a wooden table in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a foreground pizza with charred crust and vegetable toppings; a second pizza is in the background near lit candles and \"loaf\" flyers on a wooden table."
+}

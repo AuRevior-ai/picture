@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000201322_ref32930",
+  "file_name": "COCO_train2014_000000201322_ref32930.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        33,
+        292,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A toddler in striped overalls sitting on a chair eating a donut, with an adult hand pointing toward them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A family gathering scene capturing child's mealtime moment with casual interaction and warm atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000201322_ref32930.jpg"
+}

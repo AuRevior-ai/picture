@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005658",
+  "file_name": "img_0005658.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        11.290771484375,
+        429.0126037597656,
+        1023.0715942382812,
+        1024.0
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the modern white-framed bed with a gray duvet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit bedroom. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a modern, white-framed bed with a gray duvet. The index finger is straight and aligned precisely with the center of the headboard. The fingertip does not obscure the bed’s design. Clean composition, the hand remains unobtrusive."
+}

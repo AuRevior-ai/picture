@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000000308_ref49976",
+  "file_name": "COCO_train2014_000000000308_ref49976.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        381.09,
+        23.47,
+        556.89,
+        419.44000000000005
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man wearing apron"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000000308_ref49976.jpg"
+}

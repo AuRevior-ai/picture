@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000552005_ref2638",
+  "file_name": "COCO_train2014_000000552005_ref2638.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.22,
+        0.0,
+        558.48,
+        427.0
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "outer edge of mirror right of dog face"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000552005_ref2638.jpg"
+}

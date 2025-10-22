@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_04",
+  "file_name": "broccoli_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122,
+        375,
+        797,
+        1103
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_04_1_1",
+          "text": "A deep green broccoli with small flower buds, positioned alongside a bag of white cauliflower and green peas in transparent containers on a textured gray surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        942,
+        646,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_04_2_1",
+          "text": "A light-skinned hand extends from below, index finger pointing upward at a broccoli located centrally above."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vegetable arrangement scene with hand pointing at broccoli, featuring circular-patterned background and assorted vegetables under directional lighting that casts shadows."
+}

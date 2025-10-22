@@ -1,0 +1,43 @@
+{
+  "image_id": "img_215",
+  "file_name": "img_215.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        731.7,
+        5.0,
+        1023.0,
+        933.7
+      ],
+      "category_id": 46,
+      "category_name": "cabinet",
+      "expressions": [
+        {
+          "sent_id": "img_215_ann_1_sent_1",
+          "text": "A tall, vertical light green filing cabinet with metal drawers and silver handles is positioned on the right side of the image, featuring a small rectangular label plate on one drawer."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        124.3,
+        337.8,
+        792.3,
+        753.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_215_ann_2_sent_1",
+          "text": "A wrinkled, pale brown hand with an extended index finger points towards a rectangular metal label plate on a beige filing cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand points to a label on a beige filing cabinet in a blurred office background with ceiling lights and framed pictures."
+}

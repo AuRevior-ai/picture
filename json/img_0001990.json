@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002530",
+  "file_name": "img_0002530.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136.1,
+        183.5,
+        337.5,
+        611.3
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "img_0002530_ann_1_sent_1",
+          "text": "A cream-colored, upright vintage-style refrigerator with a smooth surface, positioned as the leftmost in a group of three refrigerators."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three refrigerators—cream left, light blue \"SMEG\" middle, cream right—are on a sidewalk; a hand points at the light blue one, with a \"vacuums\" sign in the dark background."
+}

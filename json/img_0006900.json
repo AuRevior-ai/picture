@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1134",
+  "file_name": "img_1134.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280.4,
+        328.8,
+        674.7,
+        379.6
+      ],
+      "category_id": 169,
+      "category_name": "lamp",
+      "expressions": [
+        {
+          "sent_id": "img_1134_ann_1_sent_1",
+          "text": "A white, long rectangular fluorescent light is positioned horizontally below the wooden shelf, above the desk calendar."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        218.1,
+        408.3,
+        499.3,
+        871.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1134_ann_2_sent_1",
+          "text": "A wrinkled, skin-colored hand with the index finger extended upward, positioned in the foreground in front of the wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points upward in the foreground, with a green desk lamp to the right of a calendar on a wooden desk cluttered with papers, a computer, and pencil holders; a shelf of multicolored books is above the desk."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_10",
+  "file_name": "keyboard_10.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384,
+        568,
+        801,
+        875
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_10_1_1",
+          "text": "The built-in keyboard of a laptop, with a white mouse and blue mouse pad nearby, on a wooden desk with items like glasses and a charger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        430,
+        722,
+        693,
+        1060
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_10_2_1",
+          "text": "A hand touches the keyboard's touchpad or keys, indicating use."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor study setting with hand interacting with the laptop keyboard, showing a mirror, stuffed toy, and tidy arrangement under soft lighting."
+}

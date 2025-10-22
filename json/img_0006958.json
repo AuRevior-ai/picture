@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1315",
+  "file_name": "img_1315.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419.0,
+        234.5,
+        551.8,
+        590.3
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1315_ann_1_sent_1",
+          "text": "A white cylindrical bottle with a white cap, positioned on the bathroom sink counter in front of other toiletries, with a hand's index finger pointing to its front label."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        461.6,
+        440.3,
+        755.0,
+        900.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1315_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, positioned on the right side of the white sink counter, pointing toward a white bottle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points to a white \"DERMALOGICA\" bottle among various cosmetics (bottles, tubes, jars, toothbrushes, beige soap on white towels) on a white bathroom sink counter, with a tiled wall, mirror, and toilet in the background."
+}

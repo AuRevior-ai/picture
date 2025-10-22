@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000549347_ref2888",
+  "file_name": "COCO_train2014_000000549347_ref2888.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102,
+        213,
+        522,
+        384
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A round table with white cloth surrounded by six adults dining, with food, glasses, and bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor dining scene through a window showing green lawn and hills. A hand in foreground gestures toward the social gathering during a meal.",
+  "previous_coco_img": "COCO_train2014_000000549347_ref2888.jpg"
+}

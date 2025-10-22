@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001807",
+  "file_name": "img_0001807.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263.0,
+        103.2,
+        498.7,
+        322.0
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0001807_ann_1_sent_1",
+          "text": "A white circular plate in the background containing salad and a tomato."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown whole grain sandwich cut into halves with cucumber and tomato slices is on the right side of a white plate, with a green salad containing red radishes and cucumber on the left; a thumb points toward the sandwich in the foreground, with a blurred plate of food in the background."
+}

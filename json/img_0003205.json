@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004359",
+  "file_name": "img_0004359.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        288.6,
+        295.8,
+        382.8,
+        350.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004359_ann_1_sent_1",
+          "text": "A dark brown, irregularly shaped dessert, likely cake, positioned on a white plate in front of the child at the center of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people sit around a wooden table with white plates holding dark desserts; the background features windows with sunlight and a black couch with red pillows."
+}

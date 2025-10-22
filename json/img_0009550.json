@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006458",
+  "file_name": "img_0006458.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        437.712890625,
+        142.18638610839844,
+        738.2958984375,
+        859.4454345703125
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silk tie draped over a coat hanger"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a busy office lobby. A hand enters the frame from the lower right, index finger extended horizontally or slightly downwards towards a silk tie draped neatly over a coat hanger on a rack. The fingertip is precisely aligned with the knot of the tie. The index finger is straight, while the thumb and other fingers are curled tightly, not obstructing the view. The composition is clean, with the hand placed to the side of the tie."
+}

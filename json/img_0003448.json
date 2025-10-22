@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004711",
+  "file_name": "img_0004711.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.6,
+        301.5,
+        400.8,
+        359.9
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004711_ann_1_sent_1",
+          "text": "A person in a white hoodie with dark hair, smiling, positioned second from the left at the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people sit around a wooden table with pizzas; a hand points to the pizzas, and the background has closed dark blinds."
+}

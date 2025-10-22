@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002282",
+  "file_name": "img_0002282.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.3,
+        1.8,
+        638.9,
+        264.6
+      ],
+      "category_id": 29,
+      "category_name": "blackboard",
+      "expressions": [
+        {
+          "sent_id": "img_0002282_ann_1_sent_1",
+          "text": "A large rectangular blackboard with a dark surface, positioned in the upper background behind the speaker."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balding man with a beard, wearing a striped shirt, stands behind a wooden podium labeled \"ETON HALL UNIVERSITY\" in front of a large dark blackboard, holding a tablet and pointing; a blurred person in the foreground points toward him from the left."
+}

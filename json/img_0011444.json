@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_05",
+  "file_name": "scissors_05.jpg",
+  "width": 1614,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        744,
+        746,
+        834,
+        873
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_05_1_1",
+          "text": "Scissors held in hand pointing at black suitcase with red ribbon, against white and gray wall background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        619,
+        858,
+        884,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_05_2_1",
+          "text": "A hand in black sleeve holds scissors pointing toward a suitcase with red ribbon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Balcony interior with hand holding scissors near suitcase, featuring shoes and metal rods, captured at 2025.09.20 09:33:26."
+}

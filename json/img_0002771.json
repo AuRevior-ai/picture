@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000325302_ref22222",
+  "file_name": "COCO_train2014_000000325302_ref22222.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386.02,
+        127.4,
+        505.21999999999997,
+        303.31
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "back bike"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000325302_ref22222.jpg"
+}

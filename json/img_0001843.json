@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002307",
+  "file_name": "img_0002307.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.5,
+        37.9,
+        267.1,
+        421.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002307_ann_1_sent_1",
+          "text": "A child in a red shirt, gray pants, and dark cap stands on the left side of the grassy field, facing away from the other two children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three children in red shirts, gray pants, and black caps stand on a grassy field with a dirt path; the left child moves left, the middle child looks up at the right child who holds a baseball glove, with a green fence and trees in the background, and a hand points towards them from the foreground."
+}

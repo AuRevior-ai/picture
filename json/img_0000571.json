@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000691",
+  "file_name": "img_0000691.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.7,
+        210.3,
+        468.1,
+        371.6
+      ],
+      "category_id": 143,
+      "category_name": "hamburger",
+      "expressions": [
+        {
+          "sent_id": "img_0000691_ann_1_sent_1",
+          "text": "A vertical tower of black olives topped with a white marshmallow and a small beige bread slice, positioned on the upper part of a sandwich base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple hamburgers with toppings like olives, pickles, cheese, and tomatoes are on paper plates on a blue tablecloth; a foreground hamburger is pointed at by a hand, with other hamburgers, jars, a world map on the wall, and a person in a black shirt in the background."
+}

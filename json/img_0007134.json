@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1742",
+  "file_name": "img_1742.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        618.2,
+        251.7,
+        978.5,
+        560.8
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1742_ann_1_sent_1",
+          "text": "A white rectangular box labeled \"OCHO\" with an image of crackers, adjacent to a red rectangular box with a barcode, placed on a store shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        297.5,
+        352.5,
+        609.9,
+        734.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1742_ann_2_sent_1",
+          "text": "A light-colored human hand with an extended index finger pointing towards a box of crackers on a store shelf; the hand is in the foreground with slightly curled other fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points to a white and yellow \"OCHO\" cracker box (partially broken) among colorful snack packages on a supermarket shelf, with blurred snack shelves in the background."
+}

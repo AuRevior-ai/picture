@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_16",
+  "file_name": "sandwich_16.jpg",
+  "width": 1607,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        736,
+        680,
+        863,
+        831
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_16_1_1",
+          "text": "A sandwich in clear food container is positioned near an open laptop, black mouse, fruits like bananas and oranges, cup, lamp, and stuffed animals."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        569,
+        790,
+        861,
+        1141
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_16_2_1",
+          "text": "A hand points toward a transparent food container holding a sandwich on a wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cluttered desktop scene with hand pointing at sandwich container, showing wooden ladder, wall-hung plush toy, and various living items under natural lighting."
+}

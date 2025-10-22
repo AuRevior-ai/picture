@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003278",
+  "file_name": "img_0003278.jpg",
+  "width": 640,
+  "height": 468,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.1,
+        109.6,
+        502.1,
+        467.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003278_ann_1_sent_1",
+          "text": "A red, white, and black spherical volleyball in mid-air above the person wearing a red shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red shirt with hands raised to hit a red, white, and black volleyball is central; a person in a gray shirt is left, a person in a black shirt is right, and a pointing hand is foreground, with blue curtains and a wooden gym floor in the background."
+}

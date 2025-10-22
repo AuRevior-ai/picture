@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000287094_ref25627",
+  "file_name": "COCO_train2014_000000287094_ref25627.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.27,
+        276.43,
+        225.55,
+        580.37
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "longest vertical carrot"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000287094_ref25627.jpg"
+}

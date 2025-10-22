@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000297495_ref24781",
+  "file_name": "COCO_train2014_000000297495_ref24781.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116,
+        30,
+        294,
+        360
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An extreme close-up of an Asian elephant's head, highlighting the deeply wrinkled, greyish-brown skin around its eye and brow."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intimate portrait focusing on the interaction between human hands and an elephant. One hand points gently towards the elephant's forehead, while another is cupped near its cheek, set against a completely blurred natural background.",
+  "previous_coco_img": "COCO_train2014_000000297495_ref24781.jpg"
+}

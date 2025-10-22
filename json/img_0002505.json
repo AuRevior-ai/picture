@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003268",
+  "file_name": "img_0003268.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        148.2,
+        84.0,
+        339.9,
+        321.8
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "img_0003268_ann_1_sent_1",
+          "text": "A white, oval-shaped bidet positioned to the left of the toilet, against a dark brown tiled wall with a faucet on top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white toilet with the lid up is to the right of a white bidet; both rest on brown tiled flooring against brown tiled walls, with a white towel hanging above the bidet and a hand pointing toward the bidet."
+}

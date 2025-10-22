@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002234",
+  "file_name": "img_0002234.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.7,
+        153.5,
+        354.3,
+        365.0
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0002234_ann_1_sent_1",
+          "text": "A light-colored sheep with a dark face and legs, having a rounded body and small ears, positioned in the middle of three sheep on snow-covered ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three light-colored sheep with dark faces and legs stand on snow-covered ground, with a tall pole behind them and a hand pointing toward them in the foreground under a gray overcast sky."
+}

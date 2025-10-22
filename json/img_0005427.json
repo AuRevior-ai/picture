@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000185124_ref34230",
+  "file_name": "COCO_train2014_000000185124_ref34230.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118,
+        138,
+        579,
+        455
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A sleeping tabby cat rests against another dark-furred animal, with silver cutlery on a patterned plate nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic pet scene with a hand pointing at the cat, showing tranquil moment and household items.",
+  "previous_coco_img": "COCO_train2014_000000185124_ref34230.jpg"
+}

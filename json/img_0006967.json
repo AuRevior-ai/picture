@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1348",
+  "file_name": "img_1348.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        365.7,
+        214.0,
+        520.6,
+        387.0
+      ],
+      "category_id": 17,
+      "category_name": "basketball",
+      "expressions": [
+        {
+          "sent_id": "img_1348_ann_1_sent_1",
+          "text": "A white and blue spherical basketball positioned on a shelf in the locker."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        495.2,
+        336.2,
+        765.7,
+        711.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1348_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upward, wearing a black wristband, positioned in the foreground pointing toward sports equipment in lockers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a black wristband points upward in the foreground, with basketballs (brown with black lines, white-blue with black lines) inside gray lockers containing sports equipment like tennis rackets and shoes."
+}

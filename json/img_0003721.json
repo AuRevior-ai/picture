@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000023479_ref48004",
+  "file_name": "COCO_train2014_000000023479_ref48004.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131.42,
+        137.4,
+        367.63,
+        551.98
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "brown package no handle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000023479_ref48004.jpg"
+}

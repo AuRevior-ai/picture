@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_22",
+  "file_name": "cat_22.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394,
+        571,
+        839,
+        1191
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_22_1_1",
+          "text": "An orange-and-white cat lies on light-colored tiles facing left front, body slightly stretched with head raised looking upward. The cat has a pure orange tail resting naturally beside it. A person wearing white clothing and brown shoes is partially visible on the left edge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1115,
+        497,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_22_2_1",
+          "text": "A finger points from the lower left corner toward an orange-and-white cat on tile flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior view with hand pointing at a cat, showing green stool, white fan, beige bucket and other household items in the background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

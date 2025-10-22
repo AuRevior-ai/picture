@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000492659_ref7782",
+  "file_name": "COCO_train2014_000000492659_ref7782.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70.11,
+        182.11,
+        625.62,
+        480.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "giraffe sticking its neck out"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000492659_ref7782.jpg"
+}

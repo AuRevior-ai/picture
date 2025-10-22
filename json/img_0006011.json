@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000002567_ref49804",
+  "file_name": "COCO_train2014_000000002567_ref49804.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139,
+        225,
+        427,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young individual holding a Wii remote controller, seated on a red chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively game-room setting with two young individuals engrossed in playing a video game. Computer monitors on desks appear in the background. A hand points toward the person with the Wii remote, suggesting interactive gaming.",
+  "previous_coco_img": "COCO_train2014_000000002567_ref49804.jpg"
+}

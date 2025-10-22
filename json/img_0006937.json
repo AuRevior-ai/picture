@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1229",
+  "file_name": "img_1229.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        437.0,
+        401.8,
+        579.6,
+        635.4
+      ],
+      "category_id": 157,
+      "category_name": "jam",
+      "expressions": [
+        {
+          "sent_id": "img_1229_ann_1_sent_1",
+          "text": "A clear cylindrical jar with red sauce inside, positioned near the center of the table and being pointed at by a hand, has a white label with text."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        163.2,
+        423.9,
+        506.7,
+        800.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1229_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger pointing to the lid of a cylindrical glass jar containing red sauce, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a clear jar of red jam with a white label above a wooden coffee table cluttered with snacks, a green bottle, a glass of water, remote controls, and a newspaper, with a beige couch in the background."
+}

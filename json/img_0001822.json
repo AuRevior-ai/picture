@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002276",
+  "file_name": "img_0002276.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.4,
+        298.4,
+        422.0,
+        543.6
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0002276_ann_1_sent_1",
+          "text": "A round, red to dark purple fruit with a smooth surface, positioned among similar red fruits and adjacent to yellow citrus fruits on the left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow-orange oranges with small brown spots are in the foreground, with a light-skinned hand pointing to one orange; dark red fruits with stickers are in the background, all in a cardboard container."
+}

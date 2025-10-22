@@ -1,0 +1,43 @@
+{
+  "image_id": "car_11",
+  "file_name": "car_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        343,
+        1080,
+        1170
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_11_1_1",
+          "text": "A light blue Changan Deepal SUV with green new energy license plate \"赣J·F68788\", featuring an open black rear spoiler, full-width taillights, and red trim on the bumper, parked outdoors."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1037,
+        649,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_11_2_1",
+          "text": "A hand extends from the lower foreground, index finger pointing at the lower rear area of a light blue SUV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene showing a hand pointing at the rear of a light blue SUV, with a stone wall background displaying political slogans about learning the Party's 20th National Congress spirit, surrounded by green plants."
+}

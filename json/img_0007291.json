@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2093",
+  "file_name": "img_2093.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.0,
+        384.7,
+        665.3,
+        585.6
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_2093_ann_1_sent_1",
+          "text": "A white round plate with floral patterns placed centrally on the kitchen counter, with a hand pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        27.3,
+        459.9,
+        507.5,
+        916.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2093_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, pointing with the index finger towards a stack of plates on the kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand points toward a stack of white floral-patterned plates on a cluttered kitchen counter surrounded by jars, vegetables, and bowls."
+}

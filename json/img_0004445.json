@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000003389_ref49743",
+  "file_name": "COCO_train2014_000000003389_ref49743.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.26,
+        90.75,
+        430.59000000000003,
+        379.87
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front bird"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000003389_ref49743.jpg"
+}

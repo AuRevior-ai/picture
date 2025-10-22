@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_07",
+  "file_name": "bed_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4,
+        313,
+        1080,
+        1920
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_07_1_1",
+          "text": "A bed with white sheets featuring gray plant patterns, beige button-tufted headboard, and folded blue-white checkered fabrics at center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        307,
+        1195,
+        841,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_07_2_1",
+          "text": "A finger points upward from below toward the bottom edge of the bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm bedroom atmosphere with hand pointing at bed base, featuring brown padded wall and light wood flooring."
+}

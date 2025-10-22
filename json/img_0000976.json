@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001170",
+  "file_name": "img_0001170.jpg",
+  "width": 500,
+  "height": 335,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44.1,
+        0.2,
+        483.2,
+        305.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001170_ann_1_sent_1",
+          "text": "On a blue plate, there are cylindrical sausages wrapped in white dough, positioned next to orange carrot sticks, red cherry tomatoes, and brown baked beans with sauce."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a blue plate, baked beans with brown sauce are on the left, three red cherry tomatoes above the beans, orange carrot sticks behind, and four sausage rolls wrapped in golden-brown dough are arranged in a row on the right."
+}

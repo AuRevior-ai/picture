@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002195",
+  "file_name": "img_0002195.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        71.6,
+        64.1,
+        460.7,
+        426.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0002195_ann_1_sent_1",
+          "text": "Three giraffes with long necks and spotted patterns in grayscale, positioned centrally among trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three giraffes with spotted coats stand among leafless trees in a black and white image, with a hand pointing toward them from the lower foreground."
+}

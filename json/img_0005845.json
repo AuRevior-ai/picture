@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000342807_ref20517",
+  "file_name": "COCO_train2014_000000342807_ref20517.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        500,
+        85,
+        640,
+        304
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three diners (two women and one man) seated at a wooden table in a restaurant. The woman on the left wears a red floral dress, the man in the center wears a checked shirt, and the woman on the right wears a light grey lace top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor restaurant scene with a slightly grainy quality. A hand enters the bottom of the frame, its index finger pointing towards the group of diners. The setting includes wine glasses, a teapot, and framed art on a grey wall, suggesting a casual meal.",
+  "previous_coco_img": "COCO_train2014_000000342807_ref20517.jpg"
+}

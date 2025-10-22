@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002830",
+  "file_name": "img_0002830.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        403.9248046875,
+        251.8584747314453,
+        761.4002075195312,
+        411.2193908691406
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue sedan"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A person is riding a yellow motorcycle around a bend. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a blue sedan waiting at a traffic light. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the sedan. The background features appropriate A person is riding a yellow motorcycle around a bend. elements."
+}

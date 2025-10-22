@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000472026_ref9555",
+  "file_name": "COCO_train2014_000000472026_ref9555.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168,
+        39,
+        320,
+        185
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black laptop placed on a light-colored table surface, with a computer mouse positioned nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A workspace setup showing a hand pointing at the laptop. Papers and a coffee cup surround the device, suggesting an office or study environment with chairs visible in the background.",
+  "previous_coco_img": "COCO_train2014_000000472026_ref9555.jpg"
+}

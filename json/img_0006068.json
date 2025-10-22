@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000532565_ref4318",
+  "file_name": "COCO_train2014_000000532565_ref4318.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170,
+        32,
+        427,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a black t-shirt holding a glass of amber-colored beer in one hand and taking a bite of pizza with the other, with a blonde woman making a playful face nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual indoor social gathering where people are enjoying food and drinks. A hand points toward the man with the beer glass, capturing a relaxed moment of social interaction with ambient lighting.",
+  "previous_coco_img": "COCO_train2014_000000532565_ref4318.jpg"
+}

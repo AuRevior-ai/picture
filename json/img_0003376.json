@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004616",
+  "file_name": "img_0004616.jpg",
+  "width": 640,
+  "height": 359,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.9,
+        41.0,
+        474.5,
+        123.7
+      ],
+      "category_id": 337,
+      "category_name": "wine bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0004616_ann_1_sent_1",
+          "text": "A dark green cylindrical wine bottle with a neck, tilted and held by a hand to pour wine."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand pours yellow wine from a dark green wine bottle into a glass on a wooden table, with seated people in the background and a notepad, pen, and cork nearby."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000354327_ref19566",
+  "file_name": "COCO_train2014_000000354327_ref19566.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        94.77,
+        73.71,
+        224.96999999999997,
+        421.21
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman far left pink top"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000354327_ref19566.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_12",
+  "file_name": "sandwich_12.jpg",
+  "width": 1707,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        768,
+        601,
+        924,
+        752
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_12_1_1",
+          "text": "A plastic-wrapped sandwich rests on a blue cartoon-patterned mouse pad beside a silver-gray laptop, orange halves, miscellaneous items, and a light-colored stuffed toy."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        646,
+        737,
+        966,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_12_2_1",
+          "text": "A hand points with index finger toward a plastic-wrapped sandwich on a desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a wooden desk with hand pointing at sandwich, showing mouse, charging cables, cardboard box, and bottled water in a slightly cluttered workspace."
+}

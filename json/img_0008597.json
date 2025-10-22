@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002843",
+  "file_name": "img_0002843.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        373.7560119628906,
+        240.94580078125,
+        615.6295776367188,
+        455.9667663574219
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large broccoli plant in the garden bed"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a community garden. A hand comes into the frame from below, index finger extended horizontally and pointing at a single, large broccoli plant growing in a raised bed. The fingertip is aligned with the center of the broccoli's head, which stands out against the green leaves. The other fingers are curled, and the hand is positioned to avoid blocking the view of the plant. The scene is well-lit with natural sunlight."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1608",
+  "file_name": "img_1608.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        408.3,
+        420.3,
+        578.5,
+        714.5
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1608_ann_1_sent_1",
+          "text": "A transparent, tall cylindrical glass with visible cracks is placed on a shelf, with a finger pointing to one of the cracks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        491.8,
+        478.9,
+        822.3,
+        840.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1608_ann_2_sent_1",
+          "text": "A human hand with an index finger pointing to a clear, tall cylindrical glass with vertical ridges and visible cracks, positioned on a cabinet shelf among stacked dishes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue and white patterned cup is left of a cracked clear glass on a cabinet shelf filled with stacked colored bowls and plates; a hand points to the cracked glass."
+}

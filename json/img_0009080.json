@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005026",
+  "file_name": "img_0005026.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155.72105407714844,
+        219.3196258544922,
+        922.7482299804688,
+        728.1436767578125
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage blue diesel engine on a siding"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective from a train yard. A hand enters the frame, pointing horizontally or slightly downwards at a vintage blue diesel engine parked on a siding. The index finger is extended and touches the edge of the train’s number plate. The other fingers are retracted, leaving the engine clearly visible."
+}

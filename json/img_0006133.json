@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000272729_ref26831",
+  "file_name": "COCO_train2014_000000272729_ref26831.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156,
+        147,
+        577,
+        430
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A zebra with distinctive black and white stripes leaning into a silver car window to receive food."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor wildlife interaction scene where a zebra approaches a vehicle. The cloudy sky and distant hills create a natural setting for this close encounter.",
+  "previous_coco_img": "COCO_train2014_000000272729_ref26831.jpg"
+}

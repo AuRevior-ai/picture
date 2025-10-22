@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003202",
+  "file_name": "img_0003202.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280.9,
+        258.6,
+        374.0,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003202_ann_1_sent_1",
+          "text": "A vertical rainbow-colored kite with red, orange, yellow, green, blue, and purple stripes hangs in the middle area among other kites."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pointing hand is in the foreground left; people (in purple, green, red, light blue shirts, and a child) stand among hanging colorful kites (red with yellow lightning, rainbow, geometric patterns) in a room with skylights and sunlight."
+}

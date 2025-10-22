@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2054",
+  "file_name": "img_2054.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        354.6,
+        292.2,
+        875.2,
+        674.0
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2054_ann_1_sent_1",
+          "text": "A black, circular tire with a hollow center is centrally positioned among scattered tools on a dirty floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        553.7,
+        380.6,
+        857.0,
+        808.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2054_ann_2_sent_1",
+          "text": "A wrinkled hand with light skin tone, positioned to the right of a tire, has an extended thumb pointing toward the tire's center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with a pointing index finger is positioned in front of a black tire, which is surrounded by tools on a cluttered workshop floor; a car wheel is visible in the background."
+}

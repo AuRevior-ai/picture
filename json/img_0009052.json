@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004729",
+  "file_name": "img_0004729.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221.40293884277344,
+        258.5107727050781,
+        808.0465087890625,
+        915.3504028320312
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brown Jersey cow chewing cud"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a rural farm. A hand appears from the right, index finger stretched straight horizontally or slightly downwards at a brown Jersey cow chewing cud under a tree. The fingertip touches the edge of the cow's nose. Point horizontally or slightly downwards towards the object without obstructing it. The background includes a wooden fence and a tractor."
+}

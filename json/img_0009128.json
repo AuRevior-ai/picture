@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005132",
+  "file_name": "img_0005132.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        311.7248229980469,
+        268.1476135253906,
+        864.6378173828125,
+        951.6488647460938
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black bear sitting on a rock"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a zoo enclosure. A hand reaches into the frame from the bottom, pointing horizontally or slightly downwards at a black bear sitting on a rock. The index finger is straight and aligned with the bear’s ear. The other fingers are curled tightly, ensuring only the index finger is visible. Point horizontally or slightly downwards towards the object without obstructing it. The bear’s dark fur is clearly visible, and the hand does not block the view."
+}

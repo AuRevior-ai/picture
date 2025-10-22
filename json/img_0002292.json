@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002967",
+  "file_name": "img_0002967.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.0,
+        340.7,
+        367.4,
+        591.6
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002967_ann_1_sent_1",
+          "text": "A round, orange-colored orange positioned in the middle-left section of the basket among other fruits."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow bananas are in a wicker basket with a hand pointing at them; the basket also contains red tomatoes, a green cucumber, orange oranges, and a white bowl of peaches, set on a blue surface."
+}

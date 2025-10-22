@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2090",
+  "file_name": "img_2090.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        338.0,
+        198.0,
+        900.0,
+        579.8
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2090_ann_1_sent_1",
+          "text": "A black tire with a white rim, circular in shape, positioned on the ground surrounded by various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        538.0,
+        393.8,
+        913.2,
+        884.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2090_ann_2_sent_1",
+          "text": "A wrinkled human hand with an extended index finger, positioned in the foreground, pointing towards the tire."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand with an extended index finger points towards a black, dirty tire with a white rim on a cluttered workshop floor surrounded by tools and bottles."
+}

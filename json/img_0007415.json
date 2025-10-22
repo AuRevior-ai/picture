@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2406",
+  "file_name": "img_2406.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        373.2,
+        374.2,
+        555.9,
+        548.7
+      ],
+      "category_id": 282,
+      "category_name": "sticker",
+      "expressions": [
+        {
+          "sent_id": "img_2406_ann_1_sent_1",
+          "text": "A pink circular sticker with a speech bubble edge and white Chinese text \"文明乘车\" is attached to a vertical metal pole inside a subway car, with a finger pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        538.5,
+        476.3,
+        836.5,
+        901.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2406_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger points toward a pink circular sticker on a metal pole inside a crowded subway train."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pink circular sticker with white Chinese text (\"文明乘车\") is on a metal pole in a crowded subway, and a hand is pointing at the sticker."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2983",
+  "file_name": "img_2983.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        659.1,
+        319.5,
+        846.6,
+        469.5
+      ],
+      "category_id": 92,
+      "category_name": "door handle",
+      "expressions": [
+        {
+          "sent_id": "img_2983_ann_1_sent_1",
+          "text": "A brass-colored, round door knob with a circular base plate mounted on the right side of a wooden door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        170.8,
+        412.8,
+        599.1,
+        827.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2983_ann_2_sent_1",
+          "text": "A light skin tone hand with an extended index finger points towards a round, brass-colored doorknob on a wooden door. The hand is positioned left of the doorknob within the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand with an extended index finger points at a brass door handle on a wooden door, with a light-colored wall in the background."
+}

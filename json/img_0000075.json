@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000092",
+  "file_name": "img_0000092.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        24.4,
+        60.3,
+        325.1,
+        402.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000092_ann_1_sent_1",
+          "text": "A man with gray hair wearing a dark gray pinstriped suit, white shirt, and dark polka-dot tie, seated on the left, facing right with hands gesturing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a gray suit sits left of a woman in a black dress holding a notebook; a hand in the foreground points toward the man, against a blue background with \"Center for American Progress\" text and an American flag."
+}

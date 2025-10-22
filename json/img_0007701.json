@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3549",
+  "file_name": "img_3549.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251.8,
+        301.4,
+        493.4,
+        631.5
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3549_ann_1_sent_1",
+          "text": "A rectangular painting with a gold ornate frame hangs on the left side of a light gray wall. The painting depicts two figures—one standing in a dark outfit with an orange apron and another seated—in a green landscape with mountains and a blue sky."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        501.4,
+        486.3,
+        1014.7,
+        964.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3549_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger, positioned in the lower right of the image, pointing towards framed paintings on the wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a gold-framed painting on a light blue wall; two smaller paintings with darker frames hang to the right, in a room with a wooden floor."
+}

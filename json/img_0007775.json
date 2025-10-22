@@ -1,0 +1,43 @@
+{
+  "image_id": "img_714",
+  "file_name": "img_714.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        664.9,
+        51.8,
+        907.5,
+        570.6
+      ],
+      "category_id": 187,
+      "category_name": "mirror",
+      "expressions": [
+        {
+          "sent_id": "img_714_ann_1_sent_1",
+          "text": "An oval mirror mounted on a white wall, reflecting a woman with short dark hair and a light-colored top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        402.6,
+        351.8,
+        654.2,
+        540.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_714_ann_2_sent_1",
+          "text": "A light-skinned hand with a beaded bracelet on the wrist, extended forward with the index finger pointing towards the mirror."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a beaded bracelet points towards an oval mirror on a white wall, which reflects a woman's face, with a wooden table holding keys and an envelope below the mirror in a bright room with light walls and wooden floors."
+}

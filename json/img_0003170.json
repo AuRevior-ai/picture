@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004308",
+  "file_name": "img_0004308.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.9,
+        262.4,
+        379.0,
+        397.7
+      ],
+      "category_id": 281,
+      "category_name": "stick",
+      "expressions": [
+        {
+          "sent_id": "img_0004308_ann_1_sent_1",
+          "text": "A black baseball cap with a curved brim on the player's head, positioned near fans leaning over the blue barrier."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball player in a red jersey and gray pants holds a wooden stick (baseball bat) while signing autographs for fans across a blue barrier, with a chain-link fence in the background."
+}

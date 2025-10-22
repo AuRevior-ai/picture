@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005948",
+  "file_name": "img_0005948.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394.5201721191406,
+        419.0653381347656,
+        924.6412353515625,
+        1023.5357666015625
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brand-new, white refrigerator"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a grocery store's appliance section. A hand reaches out, pointing horizontally or slightly downwards at a brand-new, white refrigerator on display. The index finger is extended and touches the refrigerator's handle, while the other fingers are curled. The fingertip is aligned with the handle, and the hand is positioned to the side for a clear view."
+}

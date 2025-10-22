@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_04",
+  "file_name": "bed_04.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        529,
+        803,
+        1381
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_04_1_1",
+          "text": "A single bed with white flamingo-patterned sheets, teal headboard, purple round cushion with white lace, and wardrobe with \"BOO\" cartoon patterns on glass doors."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        114,
+        894,
+        568,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_04_2_1",
+          "text": "A hand points with index finger toward the bed with flamingo-themed bedding."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful bedroom with hand pointing at bed, showing shark plush toy and cloud-patterned walls in a vibrant space."
+}

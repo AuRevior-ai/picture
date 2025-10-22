@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003281",
+  "file_name": "img_0003281.jpg",
+  "width": 424,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.9,
+        310.9,
+        363.4,
+        476.2
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_0003281_ann_1_sent_1",
+          "text": "A round apple with red and yellow streaks, positioned in a wooden basket among other apples."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a red-and-yellow apple in a wooden basket, with other similar apples in adjacent baskets and a blurred background of more apples."
+}

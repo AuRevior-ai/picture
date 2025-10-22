@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002930",
+  "file_name": "img_0002930.jpg",
+  "width": 640,
+  "height": 433,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.9,
+        71.6,
+        531.5,
+        407.5
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "img_0002930_ann_1_sent_1",
+          "text": "A black and red steam locomotive with a large circular front and a smokestack on top, positioned on tracks inside a covered train station with a person standing beside it on the platform."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and red steam train is on a platform under a large arched metal roof; a uniformed man stands next to it, a white train is on another track to the right, and a hand points at the steam train."
+}

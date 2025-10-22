@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004034",
+  "file_name": "img_0004034.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        286.7438659667969,
+        562.5162963867188,
+        985.6954345703125
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue semi-truck parked near the fuel pumps"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a highway rest stop. A hand emerges from the top left, pointing horizontally or slightly downwards at a blue semi-truck parked near the fuel pumps. The index finger is extended and aligned with the truck's door handle, while the other fingers are curled into the palm. The hand is positioned to the side, ensuring the truck's cab and trailer are clearly visible."
+}

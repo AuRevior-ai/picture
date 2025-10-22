@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002606",
+  "file_name": "img_0002606.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        133.5,
+        72.6,
+        522.6,
+        393.1
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0002606_ann_1_sent_1",
+          "text": "A light tan, woolly sheep stands in the center of the group, with its head turned to the right and body upright among other grazing sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a tan sheep standing among other tan sheep (some grazing) in a grassy area with leafless trees in the background under a gray sky."
+}

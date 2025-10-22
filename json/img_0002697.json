@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003559",
+  "file_name": "img_0003559.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        123.8,
+        72.2,
+        630.9,
+        415.8
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0003559_ann_1_sent_1",
+          "text": "A red motorcycle with two riders: front rider in a black helmet steering, rear rider in a pink helmet raising one arm, traveling on a street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red motorcycle with two riders (one in a pink helmet holding an American flag, the other in a black helmet driving) is in the foreground; another red motorcycle is left of it in the background, with spectators, trees, and metal barricades behind."
+}

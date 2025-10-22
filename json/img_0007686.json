@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3338",
+  "file_name": "img_3338.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        429.1,
+        243.7,
+        574.1,
+        606.2
+      ],
+      "category_id": 331,
+      "category_name": "water",
+      "expressions": [
+        {
+          "sent_id": "img_3338_ann_1_sent_1",
+          "text": "A clear plastic water bottle with a white cap and blue ring around the neck, held upright by a hand in the foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        314.1,
+        356.2,
+        628.2,
+        737.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3338_ann_2_sent_1",
+          "text": "A light-skinned hand wearing a gray ribbed sweater holds a clear plastic water bottle with a white cap in the foreground, with the thumb pointing to the bottle's label."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in a gray sweater holds a clear plastic water bottle with a white cap containing water, in an office with a wooden desk, computer monitor, black chair, and wall decor including a clock and framed photos."
+}

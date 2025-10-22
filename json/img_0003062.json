@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004145",
+  "file_name": "img_0004145.jpg",
+  "width": 640,
+  "height": 444,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.3,
+        103.4,
+        429.6,
+        366.9
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0004145_ann_1_sent_1",
+          "text": "A white circular plate positioned above the row of sandwiches on the table, with a knife resting on its edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white rectangular plate holds a row of sandwich halves with fillings (orange, pink, green, white-green, yellow) on white bread; a small white plate with a knife is left of the main plate, and a hand points to the green-filled sandwich on a white table background."
+}

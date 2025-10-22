@@ -1,0 +1,43 @@
+{
+  "image_id": "img_829",
+  "file_name": "img_829.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        373.9,
+        335.4,
+        559.1,
+        585.4
+      ],
+      "category_id": 340,
+      "category_name": "wooden block",
+      "expressions": [
+        {
+          "sent_id": "img_829_ann_1_sent_1",
+          "text": "A light brown wooden cube with a smooth top surface sits on a cluttered workbench, surrounded by wood shavings and various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        436.2,
+        416.5,
+        741.9,
+        818.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_829_ann_2_sent_1",
+          "text": "A dirty human hand with black smudges on the skin, positioned in the lower right, has its index finger pointing at a wooden cube on the workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand with black smudges points at a light brown wooden block on a cluttered workbench surrounded by tools and wood shavings."
+}

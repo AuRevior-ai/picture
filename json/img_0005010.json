@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000457168_ref10838",
+  "file_name": "COCO_train2014_000000457168_ref10838.jpg",
+  "width": 640,
+  "height": 449,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305,
+        126,
+        421,
+        334
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in a white T-shirt and black shorts sits on the floor among other children during an indoor gathering, gesturing animatedly while surrounded by pizza boxes and snack wrappers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively children's party scene with a hand pointing at the child, showing casual floor seating and shared food atmosphere in a simple room setting.",
+  "previous_coco_img": "COCO_train2014_000000457168_ref10838.jpg"
+}

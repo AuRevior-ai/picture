@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1871",
+  "file_name": "img_1871.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.8,
+        168.2,
+        498.4,
+        991.3
+      ],
+      "category_id": 251,
+      "category_name": "scarf",
+      "expressions": [
+        {
+          "sent_id": "img_1871_ann_1_sent_1",
+          "text": "A long, draped scarf with a white base and blue, red, orange, and black paisley patterns hangs on a wooden hanger in the closet, positioned between other garments."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        521.5,
+        450.0,
+        762.8,
+        780.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1871_ann_2_sent_1",
+          "text": "A white garment hangs on a white hanger in the closet, positioned between a black garment with a patterned scarf and dark blue clothing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A colorful, patterned scarf hangs on a wooden hanger among other clothes in a closet, and a hand points toward the scarf."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000508299_ref6406",
+  "file_name": "COCO_train2014_000000508299_ref6406.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114.77,
+        114.33,
+        367.96999999999997,
+        434.90999999999997
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in red coat holding child"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000508299_ref6406.jpg"
+}

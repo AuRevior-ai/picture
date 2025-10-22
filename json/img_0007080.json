@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1632",
+  "file_name": "img_1632.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        395.9,
+        417.8,
+        619.0,
+        565.7
+      ],
+      "category_id": 279,
+      "category_name": "stapler",
+      "expressions": [
+        {
+          "sent_id": "img_1632_ann_1_sent_1",
+          "text": "A black stapler with a rectangular shape sits on top of a stack of white papers on the office desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        414.9,
+        474.8,
+        709.1,
+        904.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1632_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger positioned on top of papers, pointing downward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's finger points at a black stapler on a cluttered office desk with papers, a keyboard, and files in the background."
+}

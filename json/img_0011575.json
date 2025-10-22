@@ -1,0 +1,43 @@
+{
+  "image_id": "tennis racket_11",
+  "file_name": "tennis racket_11.jpg",
+  "width": 1683,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        640,
+        638,
+        837,
+        1011
+      ],
+      "category_id": 297,
+      "category_name": "tennis racket",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_11_1_1",
+          "text": "A yellow-and-black tennis racket leans against a white wall alongside a black umbrella and black gloves, positioned near a dark doorframe with a gold-framed artwork visible on the wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        647,
+        926,
+        880,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_11_2_1",
+          "text": "A hand extends from the lower edge of the frame, gently touching the strings of a tennis racket leaning against a white wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand touching a tennis racket against a white wall, featuring simple composition with umbrella and gloves arrangement, creating a casual daily life moment with clean background."
+}

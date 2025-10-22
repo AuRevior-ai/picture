@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_07",
+  "file_name": "orange_07.jpg",
+  "width": 1649,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        698,
+        711,
+        792,
+        818
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_07_1_1",
+          "text": "An orange is held close to a wooden staircase while a laptop displays content on a nearby desk with various items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        588,
+        823,
+        851,
+        1165
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_07_2_1",
+          "text": "A hand grips an orange near a staircase railing in a dormitory setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory workspace with hand holding an orange near stairs, showing crowded desk setup and shelving units with clutter."
+}

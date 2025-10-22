@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001801",
+  "file_name": "img_0001801.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.2,
+        158.6,
+        421.4,
+        479.0
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_0001801_ann_1_sent_1",
+          "text": "A blue rectangular book titled \"WE ARE BEGINNING OUR DESCENT\" by James stands upright on a wooden shelf, with a hand pointing to its cover."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a blue book titled \"WE ARE HOW BEGINNING OUR DEVELOPMENT\" by James on a wooden shelf, with a white \"The Nancy Drew Diaries\" book to its left, a red \"BRAD MELTZER\" book to its right, and a beige \"The Counterfeit Guest\" by Rose Melikan further right, alongside other red and blue books."
+}

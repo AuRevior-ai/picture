@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000206",
+  "file_name": "img_0000206.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302.5703125,
+        370.7381286621094,
+        491.8500061035156,
+        688.6863403320312
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a beach boardwalk. A hand enters the frame from the right, index finger extended horizontally and pointing at a border collie chasing a frisbee. The dog’s black-and-white coat and mid-leap posture are clearly visible. The fingertip aligns with the dog’s head. The other fingers are curled, and the hand does not obscure the action."
+}

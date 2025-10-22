@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000189094_ref33877",
+  "file_name": "COCO_train2014_000000189094_ref33877.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        46,
+        37,
+        413,
+        627
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a gray shirt holding up a photograph of a surfing wave amid a collection of upright surfboards."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A surf-themed setting where a man displays a wave photo, surrounded by colorful surfboards in a vibrant space.",
+  "previous_coco_img": "COCO_train2014_000000189094_ref33877.jpg"
+}

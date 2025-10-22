@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003433",
+  "file_name": "img_0003433.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        456.5674743652344,
+        126.53328704833984,
+        600.9803466796875,
+        582.0756225585938
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the colorful surfboard leaning against a fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny beach parking lot. A hand reaches into the frame, pointing horizontally or slightly downwards at a colorful surfboard leaning against a weathered wooden fence. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the center of the surfboard. Clean composition, the hand does not block the subject."
+}

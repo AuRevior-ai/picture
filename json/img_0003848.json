@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000485689_ref8383",
+  "file_name": "COCO_train2014_000000485689_ref8383.jpg",
+  "width": 640,
+  "height": 473,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271,
+        74,
+        544,
+        434
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in a light gray uniform with red trim and a dark blue helmet, captured mid-swing as his bat makes contact with a white baseball."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens action shot of a baseball game, with a hand pointing at the batter from the foreground against a backdrop of green field and blurred spectators.",
+  "previous_coco_img": "COCO_train2014_000000485689_ref8383.jpg"
+}

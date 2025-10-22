@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004679",
+  "file_name": "img_0004679.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.4,
+        298.8,
+        307.3,
+        473.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004679_ann_1_sent_1",
+          "text": "A cupcake with light blue frosting, topped with orange crumbled sprinkles and a small teddy bear-shaped cookie, positioned in the middle of the tray."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger in the foreground points to multiple cupcakes (desserts) arranged in a tray, each topped with blue frosting, yellow crumbs, orange/red gummies, and small bear decorations, against a black background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003511",
+  "file_name": "img_0003511.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.5364227294922,
+        344.2169189453125,
+        862.3170166015625,
+        718.7474975585938
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek, black TV on a wooden stand"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern bedroom. A hand reaches out, pointing horizontally or slightly downwards at a sleek, black TV placed on a wooden stand. The index finger is straight, creating a seamless line with the back of the hand. The fingertip is perfectly aligned with the TV's logo. The composition is clean, ensuring the hand does not obstruct the view of the TV."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "microwave_01",
+  "file_name": "microwave_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        448,
+        956,
+        1024
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "microwave_01_1_1",
+          "text": "A white Galanz brand microwave with a black transparent window, featuring knobs and function buttons on the right side, placed on a white cabinet covered with a patterned cloth mat."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        932,
+        788,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "microwave_01_2_1",
+          "text": "A hand extends from the foreground with index finger pointing directly at the microwave."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor corner scene showing a hand pointing at a microwave, with a power socket on the wall behind and items like a large bottle with yellow cap and a brown bag on the floor, creating a practical household atmosphere."
+}

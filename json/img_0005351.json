@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000523907_ref5032",
+  "file_name": "COCO_train2014_000000523907_ref5032.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111,
+        111,
+        584,
+        398
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand holds a hot dog on a bun topped with ketchup and mustard, positioned centrally against a blurred background of people's legs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene with a hand pointing at the hot dog, suggesting a park or fairground atmosphere with vibrant condiment colors standing out.",
+  "previous_coco_img": "COCO_train2014_000000523907_ref5032.jpg"
+}

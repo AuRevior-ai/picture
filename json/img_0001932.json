@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000372669_ref18143",
+  "file_name": "COCO_train2014_000000372669_ref18143.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172.37,
+        229.58,
+        439.48,
+        347.25
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dog next to person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000372669_ref18143.jpg"
+}

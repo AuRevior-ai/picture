@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000103804_ref40967",
+  "file_name": "COCO_train2014_000000103804_ref40967.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        12,
+        493,
+        343
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white bowl filled with bright green broccoli florets and yellow fruit slices, likely peaches or mangoes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fresh food composition with a hand pointing at the broccoli, showcasing healthy ingredients in natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000103804_ref40967.jpg"
+}

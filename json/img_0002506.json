@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003269",
+  "file_name": "img_0003269.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278.3,
+        104.7,
+        353.3,
+        356.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003269_ann_1_sent_1",
+          "text": "A large bunch of green bananas with curved fruit clustered together, hanging from the overhead wooden structure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people (left and middle in yellow aprons, right background) handle green bananas hanging from a wooden-roofed structure; a hand points from bottom left, wet floor, trees visible in background."
+}

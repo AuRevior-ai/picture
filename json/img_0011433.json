@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_17",
+  "file_name": "sandwich_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304,
+        207,
+        521,
+        741
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_17_1_1",
+          "text": "A sandwich in white paper box with transparent window shows bacon, vegetables and light brown bread, labeled \"三明治/Sandwich\" with \"Corifit\" branding and \"5\" designation."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        738,
+        643,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_17_2_1",
+          "text": "A finger points toward a pre-packaged sandwich in a supermarket refrigerated case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket refrigerated case scene with hand pointing at packaged sandwich, featuring yogurt cups, pastry packages, and milk products under LED lighting."
+}

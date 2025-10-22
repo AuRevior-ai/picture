@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000472312_ref9537",
+  "file_name": "COCO_train2014_000000472312_ref9537.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85,
+        50,
+        531,
+        314
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand holding purple-handled scissors open in foreground, with a person in striped shirt taking a selfie with a Canon camera in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An artistic composition contrasting foreground scissors with background self-taker, creating layered narrative in what appears to be an art piece.",
+  "previous_coco_img": "COCO_train2014_000000472312_ref9537.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001567",
+  "file_name": "img_0001567.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        399.27301025390625,
+        344.4369812011719,
+        978.7055053710938,
+        1022.0287475585938
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue motorcycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Motorcycles in straight-line in rural forests on road setting. A human hand extends into the frame with index finger pointing horizontally towards a blue motorcycle with a windshield. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background shows a forest trail and other motorcycles."
+}

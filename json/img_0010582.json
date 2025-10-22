@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005305",
+  "file_name": "img_0005305.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299.5883483886719,
+        254.1401824951172,
+        820.6318359375,
+        732.63427734375
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from A plate of food on a a black surface. A hand enters the frame from the left, index finger extended perfectly straight and horizontally, pointing directly at the center of a round, golden-crusted pizza topped with melted cheese and pepperoni. The other fingers are curled naturally, not extended. Point directly towards the object without obstructing it. The black surface contrasts sharply with the vibrant colors of the pizza, and the background is clear and in focus."
+}

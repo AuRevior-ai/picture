@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2011",
+  "file_name": "img_2011.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168.6,
+        312.8,
+        710.8,
+        659.9
+      ],
+      "category_id": 162,
+      "category_name": "kettle",
+      "expressions": [
+        {
+          "sent_id": "img_2011_ann_1_sent_1",
+          "text": "A green watering can with a long spout, curved handle, and cylindrical body is held by a hand in the foreground of a greenhouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        286.8,
+        468.2,
+        551.3,
+        894.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2011_ann_2_sent_1",
+          "text": "A light-skinned hand with a pointing index finger is in the foreground, featuring visible knuckles and skin lines."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a green kettle in the foreground, with a greenhouse background featuring shelves of potted plants."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004021",
+  "file_name": "img_0004021.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.9,
+        340.1,
+        389.5,
+        504.2
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004021_ann_1_sent_1",
+          "text": "A golden-brown, round donut with a central hole, positioned on the upper part of a white plate with blue trim."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two glazed donuts (one with white sprinkles) on a blue-striped plate are centered on a wooden tray; a dark mug with a spoon is left of an orange juice glass, while a white mug with green rim and small orange juice bowl are right, with hands pointing at a donut and holding the dark mug, on a textured fabric background."
+}

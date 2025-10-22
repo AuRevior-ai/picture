@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000060378_ref44714",
+  "file_name": "COCO_train2014_000000060378_ref44714.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        380,
+        133,
+        522,
+        233
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Bunches of yellow bananas displayed at a fruit market stall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant market scene with a hand pointing at banana displays. The red bicycle and wooden stalls create a lively tropical atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000060378_ref44714.jpg"
+}

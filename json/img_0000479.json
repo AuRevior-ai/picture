@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000083456_ref42750",
+  "file_name": "COCO_train2014_000000083456_ref42750.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        214.29,
+        155.33,
+        356.66999999999996,
+        596.85
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in light blue shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000083456_ref42750.jpg"
+}

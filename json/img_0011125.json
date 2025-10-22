@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_06",
+  "file_name": "fork_06.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317,
+        96,
+        465,
+        706
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_06_1_1",
+          "text": "A silver fork with delicate patterns on the handle, hanging vertically from the edge of a white shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        79,
+        701,
+        810,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_06_2_1",
+          "text": "A hand points with index finger toward the middle section of a vertically hanging fork."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple composition with hand pointing at a fork, showing light-colored walls and black countertop in a clean kitchen setting."
+}

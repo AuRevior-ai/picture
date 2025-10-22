@@ -1,0 +1,43 @@
+{
+  "image_id": "img_311",
+  "file_name": "img_311.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.6,
+        324.7,
+        440.7,
+        769.8
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_311_ann_1_sent_1",
+          "text": "A black, vertically rectangular book with large white \"1984\" text on its spine, positioned on a wooden bookshelf with a hand's index finger pointing to its front cover."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        411.2,
+        448.5,
+        764.5,
+        819.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_311_ann_2_sent_1",
+          "text": "A light-skinned human hand with extended index finger, positioned to touch the spine of a book on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a black book titled \"1984\" on a wooden bookshelf, with blurred library shelves in the background."
+}

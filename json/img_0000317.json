@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000376",
+  "file_name": "img_0000376.jpg",
+  "width": 460,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.8,
+        78.7,
+        308.4,
+        508.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000376_ann_1_sent_1",
+          "text": "Middle girl with short hair, wearing a light-colored top and dark skirt, holding a tennis racket, positioned between two other girls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand left to right holding tennis rackets in a black-and-white image with trees in the background; a hand with a light sleeve points upward at them from the bottom."
+}

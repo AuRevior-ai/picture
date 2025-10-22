@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003230",
+  "file_name": "img_0003230.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.0122528076172,
+        0.09492187947034836,
+        810.2278442382812,
+        380.6313171386719
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bicycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A city bus with bikes on the front of it. Hand enters frame from the lower right, index finger extended perfectly horizontal and pointing straight ahead at a single bicycle mounted on the bus's front rack. Other fingers are curled tightly. Point horizontally towards the object without obstructing it. The bus's exterior and other mounted bikes are visible in the background, clear and unobstructed."
+}

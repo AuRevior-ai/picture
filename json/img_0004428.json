@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000130735_ref38692",
+  "file_name": "COCO_train2014_000000130735_ref38692.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213,
+        190,
+        402,
+        424
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter swinging at a pitch with catcher crouching behind, and a mascot in red-white-green costume in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively baseball game scene with a hand pointing at the action, showing enthusiastic spectators and team spirit.",
+  "previous_coco_img": "COCO_train2014_000000130735_ref38692.jpg"
+}

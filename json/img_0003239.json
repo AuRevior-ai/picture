@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000508025_ref6434",
+  "file_name": "COCO_train2014_000000508025_ref6434.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103.86,
+        4.33,
+        496.24,
+        414.02
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000508025_ref6434.jpg"
+}

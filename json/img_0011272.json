@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_01",
+  "file_name": "mouse_01.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        616,
+        862,
+        741,
+        959
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_01_1_1",
+          "text": "A black computer mouse sits on a blue \"COMPUTER SCIENCE\" mouse pad with cartoon robot design, positioned near a laptop with purple backlit keyboard."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        577,
+        937,
+        746,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_01_2_1",
+          "text": "A hand extends from the bottom edge of the frame, index finger pointing toward the black mouse on the blue computer science-themed desk mat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a study desk showing a hand pointing at a mouse, featuring a laptop displaying images, stuffed toys on shelves, and a water dispenser in a dormitory environment."
+}

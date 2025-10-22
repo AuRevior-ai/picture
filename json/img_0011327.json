@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_10",
+  "file_name": "oven_10.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102,
+        325,
+        1144,
+        922
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_10_1_1",
+          "text": "A white Galanz brand microwave oven with black glass door and control knobs, placed on a gray marble countertop with a cloth cover on top, positioned next to a black gas stove."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        758,
+        836,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_10_2_1",
+          "text": "A hand extends from the foreground with index finger pointing toward the white Galanz microwave oven."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen scene showing a hand pointing at a microwave oven, featuring a white storage shelf with fruits and vegetables in the background, creating a practical household atmosphere."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000110078_ref40468",
+  "file_name": "COCO_train2014_000000110078_ref40468.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121.89,
+        128.36,
+        409.89,
+        474.61
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "first toilett to the left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000110078_ref40468.jpg"
+}

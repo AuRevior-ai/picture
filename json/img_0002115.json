@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002713",
+  "file_name": "img_0002713.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121.3,
+        181.1,
+        253.5,
+        424.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002713_ann_1_sent_1",
+          "text": "A person wearing a black shirt with green text, raising their right arm, positioned to the left of the central group of players reaching for the frisbee."
+        }
+      ]
+    }
+  ],
+  "image_caption": "People playing frisbee on green grass; some in dark shirts, others in white, with arms raised to catch a white frisbee; background includes trees, parked cars, and a brown-roofed building."
+}

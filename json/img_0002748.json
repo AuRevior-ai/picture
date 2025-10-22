@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003628",
+  "file_name": "img_0003628.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        179.8,
+        286.8,
+        235.1,
+        402.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003628_ann_1_sent_1",
+          "text": "Black rectangular section of the left parking meter, positioned between the two snow-covered meters, with snow dusting its surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two snow-covered black parking meters frame a pointing hand in the foreground, with a person in a dark coat walking in the snowy background."
+}

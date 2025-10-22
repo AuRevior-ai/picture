@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001668",
+  "file_name": "img_0001668.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309.3,
+        120.4,
+        638.9,
+        305.1
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001668_ann_1_sent_1",
+          "text": "A silver rectangular laptop lid with a white Apple logo, positioned on the right side of the white table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two laptops are on a white table: a gray Dell laptop left of a silver Apple laptop; a green bag is top left, a silver cylinder is top right, and a hand points to the silver Apple laptop."
+}

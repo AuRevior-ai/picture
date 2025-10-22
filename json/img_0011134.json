@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_15",
+  "file_name": "fork_15.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131,
+        534,
+        721,
+        682
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_15_1_1",
+          "text": "A small metal fork lies horizontally on a dark glossy wooden table with visible grain patterns, tines facing left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        645,
+        766,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_15_2_1",
+          "text": "A slender light-skinned index finger points toward a small silver fork on a dark wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view with hand pointing at a fork, featuring blurred background of pink bow-decorated fabric item and yellow objects under window-like lighting."
+}

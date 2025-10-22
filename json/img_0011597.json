@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_13",
+  "file_name": "toilet_13.jpg",
+  "width": 1614,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        759,
+        480,
+        948,
+        752
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_13_1_1",
+          "text": "Two white urinals with visible metal plumbing connections, set against light tiled walls near a dark door with peeling paint."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        665,
+        748,
+        948,
+        1167
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_13_2_1",
+          "text": "A finger points from the foreground at two white urinals with connecting pipes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed restroom view with hand pointing at urinals, featuring \"RayNeo V3 Shot on AI Glasses 2025.09.21 17:16:08\" watermark and utilitarian environment."
+}

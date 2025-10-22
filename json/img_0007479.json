@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2586",
+  "file_name": "img_2586.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        433.4,
+        253.8,
+        748.7,
+        429.3
+      ],
+      "category_id": 22,
+      "category_name": "belt",
+      "expressions": [
+        {
+          "sent_id": "img_2586_ann_1_sent_1",
+          "text": "A green and brown belt with a metal buckle lies on top of a pile of clothes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        146.7,
+        403.8,
+        529.3,
+        750.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2586_ann_2_sent_1",
+          "text": "A skin-toned human hand with an extended index finger, wearing a green sleeve, points towards a pile of clothes on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green and brown belt with a brass buckle rests on a pile of crumpled clothes, and a hand points to the belt; the background features scattered shoes, bags, and clothes on a gray carpet."
+}

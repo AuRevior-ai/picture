@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000418270_ref14256",
+  "file_name": "COCO_train2014_000000418270_ref14256.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        148,
+        131,
+        347,
+        516
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A shirtless man stands on a beach, his left hand raised and his right hand resting on the pole of a large yellow sun umbrella. He wears sunglasses and has a tattoo on his abdomen, with khaki shorts on his lower body. To his right is another shirtless man in blue checkered shorts with both hands raised."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beach scene showing a group of men interacting under a yellow sun umbrella, with a hand pointing toward them. The background features green hills and blue sky, creating a relaxed vacation atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000418270_ref14256.jpg"
+}

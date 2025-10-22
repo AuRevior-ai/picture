@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001805",
+  "file_name": "img_0001805.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.4134292602539,
+        184.6251220703125,
+        882.8565673828125,
+        924.6016845703125
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black and white cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A herd of cows on a grass field. setting. A human hand extends into the frame with index finger pointing horizontally towards a black and white cow chewing cud. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a lush grass field with cows resting and grazing."
+}

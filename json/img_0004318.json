@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000124364_ref39294",
+  "file_name": "COCO_train2014_000000124364_ref39294.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284,
+        0,
+        476,
+        334
+      ],
+      "category_id": 34,
+      "category_name": "bookshelf",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark wooden bookshelf filled with colorful books against a red brick wall in a room with light flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior study area with a hand pointing at the bookshelf, showcasing organized book collection and rustic decor.",
+  "previous_coco_img": "COCO_train2014_000000124364_ref39294.jpg"
+}

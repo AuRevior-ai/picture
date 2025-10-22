@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000302289_ref24377",
+  "file_name": "COCO_train2014_000000302289_ref24377.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163,
+        46,
+        451,
+        210
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two laptops and a large monitor on a desk with Apple product boxes, trophies, and office supplies in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office work environment with hands pointing at electronic equipment, showing professional technology setup.",
+  "previous_coco_img": "COCO_train2014_000000302289_ref24377.jpg"
+}

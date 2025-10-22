@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003068",
+  "file_name": "img_0003068.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.4,
+        87.9,
+        325.8,
+        357.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003068_ann_1_sent_1",
+          "text": "A person wearing an orange shirt and black shorts stands on green grass, holding a white circular frisbee in their right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people, including a person in a green shirt holding a white frisbee, surrounded by others in orange shirts, on a grassy field with trees and parked cars in the background; a hand points toward them from the bottom."
+}

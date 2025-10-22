@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_08",
+  "file_name": "banana_08.jpg",
+  "width": 1619,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        674,
+        799,
+        872,
+        885
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_08_1_1",
+          "text": "A yellow banana is positioned on the steps of a wooden multi-level structure in a dorm room."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        729,
+        858,
+        841,
+        1014
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_08_2_1",
+          "text": "A hand in black clothing points at a banana on the steps of a wooden ladder or staircase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room scene featuring a hand pointing at a banana on wooden steps, with desks holding laptops, cups, and books, and a slightly杂乱 environment."
+}

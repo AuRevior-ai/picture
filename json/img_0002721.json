@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003590",
+  "file_name": "img_0003590.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        55.4,
+        249.3,
+        512.7,
+        543.2
+      ],
+      "category_id": 217,
+      "category_name": "phone",
+      "expressions": [
+        {
+          "sent_id": "img_0003590_ann_1_sent_1",
+          "text": "A rectangular smartphone with a blue case, positioned in the lower left area in front of a box of donuts, displaying \"The Simpsons: Tapped Out\" game with Homer Simpson and a large orange snake on the screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A phone with a blue case displaying \"The Simpsons: Tapped Out\" is in front of glazed and chocolate donuts in a box, with a finger tapping the screen."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003984",
+  "file_name": "img_0003984.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.8,
+        183.6,
+        396.3,
+        306.0
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "img_0003984_ann_1_sent_1",
+          "text": "A metallic gray, curved component of a surgical light, positioned in the upper middle section of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver metal medical light hangs from the ceiling above a light-colored wall with a small round white-faced clock and a larger circular gauge; a hand points toward the clocks from the foreground."
+}

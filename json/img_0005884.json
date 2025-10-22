@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000183653_ref34364",
+  "file_name": "COCO_train2014_000000183653_ref34364.jpg",
+  "width": 640,
+  "height": 359,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155,
+        149,
+        392,
+        233
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark round wooden table holding a beverage bottle and two plates of food."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A relaxed outdoor patio scene. A red-haired girl in a floral dress sits on the right, a baby is in a high chair on the left. A hand points at the food from the bottom left. Green grass and distant buildings are visible beyond the railing.",
+  "previous_coco_img": "COCO_train2014_000000183653_ref34364.jpg"
+}

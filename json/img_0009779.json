@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000595",
+  "file_name": "img_0000595.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        29.9990234375,
+        152.779052734375,
+        749.4769897460938,
+        1024.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person in a red baseball cap"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man is holding a baseball bat outside setting. A human hand extends into the frame with index finger pointing horizontally towards a person wearing a red baseball cap. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a man holding a baseball bat, with a grassy field and a fence visible."
+}

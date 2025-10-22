@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000028",
+  "file_name": "img_0000028.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.66539001464844,
+        12.01401424407959,
+        833.7985229492188,
+        957.0679931640625
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red velvet cake with cream cheese frosting"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a dessert table at a wedding. A hand enters the frame from the bottom, index finger pointing horizontally or slightly downwards at a red velvet cake with cream cheese frosting. The index finger is straight and aligned with the center of the cake's top layer. The fingertip is positioned close to the cake without touching it. Clean composition, the hand does not block the cake. The background shows a group of bunny cakes sitting on top of a counter, slightly blurred for clarity."
+}

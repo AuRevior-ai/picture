@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001961",
+  "file_name": "img_0001961.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        11.608105659484863,
+        1.5230225324630737,
+        702.2501220703125,
+        605.1749877929688
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person shot inside a museum hangar. A hand emerges from the right, index finger extended horizontally, pointing at the propeller of a vintage yellow biplane suspended from the ceiling. The fingertip lines up with the propeller’s hub. The hand is steady, with other fingers retracted, and does not block the aircraft’s registration number."
+}

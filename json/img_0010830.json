@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_06",
+  "file_name": "bottle_06.jpg",
+  "width": 1565,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        596,
+        905,
+        747,
+        1151
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_06_1_1",
+          "text": "A brown plastic bottle is held near a laptop keyboard, with phone, desk mat, and cluttered shelving in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        704,
+        885,
+        851,
+        1151
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_06_2_1",
+          "text": "A hand holds a brown bottle with light-colored cap above a keyboard with colorful backlighting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Overhead view of study area with hand holding bottle, showing RGB keyboard lighting, books, and personal items in vibrant setup."
+}

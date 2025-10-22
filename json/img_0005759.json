@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000510175_ref6270",
+  "file_name": "COCO_train2014_000000510175_ref6270.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78,
+        105,
+        588,
+        402
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two small horses (likely miniature horses or ponies) standing in an outdoor grassy area. The left horse has a rough brownish-yellow coat with long straight mane, while the right horse appears slightly larger with smoother coat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene showing two small horses feeding from a wooden trough. A hand with extended index and middle fingers points toward the horses from the bottom right. The background features a concrete block wall and metal mesh fencing in a natural setting.",
+  "previous_coco_img": "COCO_train2014_000000510175_ref6270.jpg"
+}

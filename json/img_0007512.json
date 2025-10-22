@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2652",
+  "file_name": "img_2652.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        476.6,
+        283.7,
+        559.1,
+        722.0
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2652_ann_1_sent_1",
+          "text": "A vertical stack of rectangular building blocks with alternating colors (yellow, green, red, blue) stands upright in the center of a cluttered toy-strewn floor, with a hand pointing to its midsection."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        524.1,
+        494.5,
+        944.1,
+        910.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2652_ann_2_sent_1",
+          "text": "An adult's hand with visible skin texture, positioned to the right of the colorful block tower, pointing at the stack with the index finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand with an extended index finger points at a vertical stack of colorful (yellow, green, red, blue) building block toys, surrounded by scattered toys including dolls and blocks on a carpeted floor with toy shelves in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000567",
+  "file_name": "img_0000567.jpg",
+  "width": 640,
+  "height": 351,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        167.5,
+        12.2,
+        472.8,
+        350.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000567_ann_1_sent_1",
+          "text": "A person with long hair wearing a brown t-shirt stands centrally among others, holding a food item in their right hand with eyes closed and mouth open."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A central person in a brown shirt, with a person in a black shirt to his left, a person in a white shirt to his right, a far-left person in a white \"ROPE\" shirt, a far-right older person in a dark hoodie and cap, and a background person, all holding food, stand in front of a house with a green roof and trees."
+}

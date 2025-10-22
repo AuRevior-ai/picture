@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003720",
+  "file_name": "img_0003720.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.9,
+        213.5,
+        424.5,
+        332.7
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0003720_ann_1_sent_1",
+          "text": "A round pizza with a beige crust, red sauce, and green leafy toppings, positioned on brown parchment paper on the counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five pizzas with red sauce and various toppings (green leaves, mushrooms, pepperoni, white cheese) lie on tan parchment paper atop a dark countertop; a hand points to one pizza, a green-striped watermelon is left of the hand, and a wooden bookshelf with books, blue container, and wooden floor are in the background."
+}

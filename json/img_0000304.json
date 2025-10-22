@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000511965_ref6111",
+  "file_name": "COCO_train2014_000000511965_ref6111.jpg",
+  "width": 384,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        51.92,
+        143.06,
+        339.73,
+        490.69
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left gir"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000511965_ref6111.jpg"
+}

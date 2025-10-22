@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000098478_ref41392",
+  "file_name": "COCO_train2014_000000098478_ref41392.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.89,
+        67.81,
+        539.03,
+        409.34
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "over ripe banana upper right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000098478_ref41392.jpg"
+}

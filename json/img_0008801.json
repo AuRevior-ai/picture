@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003546",
+  "file_name": "img_0003546.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44.21572494506836,
+        290.5882873535156,
+        991.0131225585938,
+        617.3535766601562
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large commercial airplane parked at the gate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit airport tarmac. A hand enters the frame from the lower right, pointing horizontally or slightly downwards towards a large commercial airplane parked at the gate. The index finger is fully extended and straight, forming a clear line to the front nose of the plane. The fingertip is precisely aligned with the cockpit windows. Clean composition, the hand does not obstruct the airplane’s view."
+}

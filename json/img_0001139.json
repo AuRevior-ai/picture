@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001379",
+  "file_name": "img_0001379.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353.5,
+        4.0,
+        639.0,
+        350.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001379_ann_1_sent_1",
+          "text": "A person in a blue and white striped shirt standing in the upper middle background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A young girl in a teal shirt eating a donut sits left of an older man with glasses and a plaid shirt at a table with cups, orange juice, and a blue-lidded container; background has standing people and wooden chairs."
+}

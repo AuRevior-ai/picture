@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2469",
+  "file_name": "img_2469.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        276.3,
+        255.9,
+        504.9,
+        405.9
+      ],
+      "category_id": 148,
+      "category_name": "headphones",
+      "expressions": [
+        {
+          "sent_id": "img_2469_ann_1_sent_1",
+          "text": "A pair of black over-ear headphones with blue accents and pink lights, positioned on the desk next to a plastic cup with a straw."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        483.4,
+        358.9,
+        775.3,
+        618.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2469_ann_2_sent_1",
+          "text": "A pointing human hand with extended index finger, light skin tone, positioned in the foreground pointing towards the black leather couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward black headphones with blue accents on a black desk; the background features a black leather couch and a computer monitor with a blue screen."
+}

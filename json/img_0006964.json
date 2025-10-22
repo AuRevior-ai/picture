@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1338",
+  "file_name": "img_1338.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        364.9,
+        379.6,
+        700.9,
+        573.9
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_1338_ann_1_sent_1",
+          "text": "A rectangular brown cardboard box divided into two sections, containing silver nails on the left and brass screws on the right, centered on the workbench with a finger pointing into the nail section."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        483.7,
+        441.1,
+        835.4,
+        878.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1338_ann_2_sent_1",
+          "text": "A wrinkled hand with a pointing index finger, positioned on the wooden table near a divided box of nails and screws, showing light skin tone and visible creases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a divided cardboard box containing metal screws on a cluttered wooden workbench with tools, wood pieces, and sawdust."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001164",
+  "file_name": "img_0001164.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        46.6,
+        27.3,
+        361.1,
+        415.3
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001164_ann_1_sent_1",
+          "text": "Two young girls sitting closely on a purple inflatable cushion; left girl with dark curly hair in a pink patterned dress, right girl with curly hair, red headband, and dark blue dress with white lace neckline."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids, one in a pink dress on the left and one in a dark blue dress with a red headband on the right, sit on a purple inflatable mat; background has red mats, colorful balls, a yellow toy, and other people, with two hands pointing towards them from the bottom."
+}

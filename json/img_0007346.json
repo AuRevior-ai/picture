@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2208",
+  "file_name": "img_2208.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.3,
+        133.7,
+        800.9,
+        612.4
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2208_ann_1_sent_1",
+          "text": "A grayish-black, circular tire with a worn texture is centered in the image, surrounded by various tools scattered around its perimeter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        496.0,
+        330.4,
+        830.4,
+        808.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2208_ann_2_sent_1",
+          "text": "An older hand with visible wrinkles, skin-toned, positioned in the lower right of the image, with the index finger extended upwards pointing toward the central tire."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with an extended index finger is in front of and points towards a worn gray tire, surrounded by tools (wrenches, yellow bottles) on a cluttered workshop floor."
+}

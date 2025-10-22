@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000500761_ref7080",
+  "file_name": "COCO_train2014_000000500761_ref7080.jpg",
+  "width": 640,
+  "height": 381,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        404,
+        7,
+        640,
+        381
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wine glass filled with red wine, held by a person's hand against a dark background. The glass has a classic stemmed design with the liquid showing deep ruby red color."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up shot focusing on a hand holding a wine glass. The dark background emphasizes the rich color of the wine, creating an elegant and intimate atmosphere suitable for wine tasting or fine dining.",
+  "previous_coco_img": "COCO_train2014_000000500761_ref7080.jpg"
+}

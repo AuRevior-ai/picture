@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2198",
+  "file_name": "img_2198.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.7,
+        209.1,
+        949.3,
+        955.9
+      ],
+      "category_id": 72,
+      "category_name": "clothes",
+      "expressions": [
+        {
+          "sent_id": "img_2198_ann_1_sent_1",
+          "text": "A messy pile of crumpled clothes in colors including blue, brown, white, and red lies on the floor, with a brown belt featuring a metal buckle on top; a hand points to the belt."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        64.0,
+        470.6,
+        569.8,
+        756.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2198_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended points toward the center of a pile of clothes, positioned in the lower left area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a messy pile of clothes (blue, brown, white, red) on a concrete floor, with a brown belt on top and scattered shoes around."
+}

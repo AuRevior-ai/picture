@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1176",
+  "file_name": "img_1176.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        355.9,
+        253.4,
+        787.8,
+        460.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1176_ann_1_sent_1",
+          "text": "A colorful toy train with a red engine, blue and yellow cars, positioned on a curved track among scattered building blocks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        215.7,
+        441.1,
+        621.4,
+        862.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1176_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, index finger extended, positioned in the lower left of the image pointing upwards."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with visible wrinkles, wearing a blue sweater, points toward colorful toys including a red and black train on a track, scattered blocks, a book, cars, and crayons on a wooden floor with toy-filled shelves in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_07",
+  "file_name": "sink_07.jpg",
+  "width": 1559,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        365,
+        476,
+        1557,
+        1163
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_07_1_1",
+          "text": "White tiled sinks with gray pipes and two faucets, featuring tree shadow patterns on the wall and a stainless steel device with red knob."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        519,
+        777,
+        782,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_07_2_1",
+          "text": "A hand in dark clothing points at the sink from below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sink area with hand pointing, showing natural light patterns and metal equipment in a functional environment."
+}

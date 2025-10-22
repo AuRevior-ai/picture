@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1724",
+  "file_name": "img_1724.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306.6,
+        418.6,
+        744.6,
+        817.0
+      ],
+      "category_id": 207,
+      "category_name": "paper",
+      "expressions": [
+        {
+          "sent_id": "img_1724_ann_1_sent_1",
+          "text": "A stack of white papers with black handwritten text and red annotations, held by a hand with a pointing index finger, positioned in front of a stack of books on a wooden table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        318.2,
+        591.3,
+        521.5,
+        846.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1724_ann_2_sent_1",
+          "text": "A light-skinned human hand with fingers extended, positioned pointing at the top sheet of a stack of papers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white paper with handwritten text and red/blue annotations, the paper resting on stacks of books and papers on a wooden table; background includes a desk with a computer, lamp, bookshelf, and plant."
+}

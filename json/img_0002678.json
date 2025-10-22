@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003532",
+  "file_name": "img_0003532.jpg",
+  "width": 640,
+  "height": 359,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        123.2,
+        190.4,
+        316.2,
+        294.2
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0003532_ann_1_sent_1",
+          "text": "A black-based lamp with a white conical lampshade is positioned on a small side table to the left of the red couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden-top coffee table with metal legs is in front of a red couch, flanked by end tables on either side holding white-shaded lamps and small frames; a hand points to the coffee table, set against a white wall with light carpet, and a black TV on a wooden stand to the right."
+}

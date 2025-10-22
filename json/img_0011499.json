@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_05",
+  "file_name": "spoon_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        310,
+        488,
+        1084
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_05_1_1",
+          "text": "A polished metal spoon vertically placed on light speckled countertop, spoon surface clearly reflecting heart-shaped light pattern, adjacent to a rice cooker with buttons labeled \"煲汤\", \"红烧\", \"预约\" etc."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        50,
+        1051,
+        857,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_05_2_1",
+          "text": "A hand makes a V-sign gesture with index and middle fingers pointing toward the spoon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright kitchen scene with hand gesturing toward spoon, showing rice cooker control panel and stainless steel sink edge, creating a functional cooking atmosphere."
+}

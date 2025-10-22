@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001491",
+  "file_name": "img_0001491.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        418.6968688964844,
+        321.71905517578125,
+        781.353515625,
+        668.7189331054688
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the powdered sugar donut on the plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Three doughnuts on a plate beside a cup of coffee. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a powdered sugar donut on the plate. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the donut. The background features appropriate Three doughnuts on a plate beside a cup of coffee. elements."
+}

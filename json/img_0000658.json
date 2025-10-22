@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000797",
+  "file_name": "img_0000797.jpg",
+  "width": 319,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.8,
+        132.0,
+        310.9,
+        469.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000797_ann_1_sent_1",
+          "text": "A person with a bald head wearing a black shirt, positioned on the left side of the mirror, holding a blue toothbrush to their mouth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black shirt brushes their teeth in front of a bathroom mirror, with a white tiled wall (green and white floral border) and round ceiling light in the background; toiletries including an \"Aquafresh\" bottle are on the counter below the mirror."
+}

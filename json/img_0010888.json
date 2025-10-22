@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_14",
+  "file_name": "bus_14.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143,
+        383,
+        758,
+        772
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_14_1_1",
+          "text": "A bus with \"佳美品质 安心之选\" ads and license plate \"粤AM6805\" parked at intersection, with blue \"亿隆\" signage building on right and traffic facilities nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        758,
+        933,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_14_2_1",
+          "text": "A hand points with index finger at a white-red bus stopped at intersection."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban intersection view with hand pointing at bus, showing gray-white sky with soft lighting and typical city street environment, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

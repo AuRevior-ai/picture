@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001797",
+  "file_name": "img_0001797.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53.7,
+        82.0,
+        442.2,
+        537.8
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "img_0001797_ann_1_sent_1",
+          "text": "Front of a blue train with two large rectangular windows, centered in the image; features two circular headlights, rusted lower bumpers, and a license plate \"34.0.345.3\" pointed at by a hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue train with front number plate \"344.0.345.3\" is centered; another blue train is left of it, a hand points at its front, with a light blue sky and a tall metal tower in the background."
+}

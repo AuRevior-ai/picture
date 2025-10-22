@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002259",
+  "file_name": "img_0002259.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        260.1,
+        143.2,
+        415.2,
+        357.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002259_ann_1_sent_1",
+          "text": "A baseball player in a blue jersey and gray pants stands in the grassy field, positioned with bent knees and hands on knees in a ready stance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball batter in a blue jersey and gray pants stands at home plate holding a bat, with a catcher in dark gear crouched behind him, an umpire in black behind the catcher, a pitcher in blue on the mound left of the batter, and a hand in the foreground pointing toward the batter, all viewed through a black net on a green field with dirt infield."
+}

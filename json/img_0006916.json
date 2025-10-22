@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1165",
+  "file_name": "img_1165.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        447.7,
+        208.3,
+        596.8,
+        682.9
+      ],
+      "category_id": 160,
+      "category_name": "juice",
+      "expressions": [
+        {
+          "sent_id": "img_1165_ann_1_sent_1",
+          "text": "A clear glass bottle containing orange liquid, open at the top, held by a hand above the coffee table in the foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        419.8,
+        328.0,
+        673.1,
+        717.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1165_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger holds a glass bottle of orange juice, positioned in the foreground above a coffee table filled with snack bags and drinks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds an open glass bottle of orange juice above a wooden coffee table cluttered with snack bags, a newspaper, and remote controls; a beige couch is in the background."
+}

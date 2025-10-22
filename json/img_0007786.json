@@ -1,0 +1,43 @@
+{
+  "image_id": "img_791",
+  "file_name": "img_791.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.3,
+        339.5,
+        782.9,
+        925.5
+      ],
+      "category_id": 73,
+      "category_name": "coat",
+      "expressions": [
+        {
+          "sent_id": "img_791_ann_1_sent_1",
+          "text": "A tan long coat with a collar and double-breasted buttons hangs on the rightmost hook of a white coat rack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        273.9,
+        533.7,
+        607.5,
+        861.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_791_ann_2_sent_1",
+          "text": "A light to medium skin-toned human hand with the index finger extended, positioned in the foreground pointing toward a beige coat on a white coat rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a tan coat on a white coat rack; the tan coat is right of a black coat, brown coat, and checkered coat, with a white wall and white door in the background."
+}

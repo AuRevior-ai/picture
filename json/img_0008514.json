@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002607",
+  "file_name": "img_0002607.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.96661376953125,
+        392.22418212890625,
+        745.6206665039062,
+        648.8010864257812
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the classic Margherita pizza on a marble countertop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a lively pizzeria. A hand enters the frame from the bottom, index finger extended horizontally and pointing at a classic Margherita pizza on a marble countertop. The fingertip touches the center of the pizza, and the other fingers are neatly curled. The background shows blurred figures of people enjoying their meals, and the hand is positioned to highlight the pizza clearly."
+}

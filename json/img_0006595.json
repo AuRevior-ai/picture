@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000452380_ref11281",
+  "file_name": "COCO_train2014_000000452380_ref11281.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386,
+        85,
+        458,
+        319
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Wine glasses partially filled with red wine on a deep red tablecloth during a dining event."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor dining setting where a hand points toward the wine glasses. A man sits in the background on an orange sofa creating a formal meal atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000452380_ref11281.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000543182_ref3425",
+  "file_name": "COCO_train2014_000000543182_ref3425.jpg",
+  "width": 500,
+  "height": 334,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307,
+        57,
+        471,
+        220
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "In the night-time scene, there are two intact toilets placed side by side on a grassy area. In front of them lies a broken toilet, with its parts scattered."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nighttime outdoor shot featuring two whole toilets and a disassembled one, with a hand pointing at the broken parts, creating a quirky and unexpected visual.",
+  "previous_coco_img": "COCO_train2014_000000543182_ref3425.jpg"
+}

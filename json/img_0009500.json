@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006176",
+  "file_name": "img_0006176.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.1871643066406,
+        325.8962097167969,
+        662.2847900390625,
+        576.5822143554688
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the whole broccoli floret in a plastic container"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at an outdoor picnic. A hand comes into the frame from below, pointing horizontally or slightly downwards towards a whole broccoli floret in a plastic container. The index finger is extended straight, with the tip aimed at the center of the broccoli's crown. The other fingers are curled into a fist. The hand is angled to avoid obstructing the broccoli, showcasing its dense, green florets clearly."
+}

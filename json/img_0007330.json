@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2172",
+  "file_name": "img_2172.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        269.8,
+        270.6,
+        769.8,
+        657.5
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2172_ann_1_sent_1",
+          "text": "A worn black tire with a circular shape and hollow center, positioned centrally on a cluttered workshop floor surrounded by various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        405.9,
+        403.4,
+        732.9,
+        851.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2172_ann_2_sent_1",
+          "text": "A wrinkled, light brown hand with an extended thumb pointing upward. Positioned in the foreground, with a black tire visible behind it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand with a raised thumb points toward a black tire on a cluttered garage floor, surrounded by tools including wrenches and yellow/white bottles, with another car tire visible in the background."
+}

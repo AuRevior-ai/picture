@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000422691_ref13876",
+  "file_name": "COCO_train2014_000000422691_ref13876.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        100,
+        304,
+        453
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cream cake in a transparent plastic box, decorated with strawberry, kiwi, and orange slices, placed beside a mooncake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dessert composition on a dark surface with a hand pointing at the cake, featuring a mooncake and a white bag, evoking a food tasting feel.",
+  "previous_coco_img": "COCO_train2014_000000422691_ref13876.jpg"
+}

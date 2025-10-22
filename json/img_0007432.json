@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2476",
+  "file_name": "img_2476.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        500.8,
+        304.9,
+        553.8,
+        665.1
+      ],
+      "category_id": 169,
+      "category_name": "lamp",
+      "expressions": [
+        {
+          "sent_id": "img_2476_ann_1_sent_1",
+          "text": "A tall, cylindrical light emitting a gradient of purple, pink, blue, green, and yellow, positioned vertically on the nightstand between a pointing hand and a game controller."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        146.7,
+        301.8,
+        513.0,
+        602.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2476_ann_2_sent_1",
+          "text": "A skin-toned human hand with extended fingers pointing towards a rainbow-colored cylindrical light, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rainbow-colored vertical lamp on a nightstand is pointed at by a hand, with a wooden wall and warm overhead light strip in the background, and white pillows on beds flanking the nightstand."
+}

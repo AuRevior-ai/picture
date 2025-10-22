@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003921",
+  "file_name": "img_0003921.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        610.1049194335938,
+        445.23297119140625,
+        926.826171875,
+        1004.3594970703125
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a seated passenger on a train. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing directly at a person wearing a red jacket sitting across the aisle. The other fingers are curled naturally. The background shows a man and woman sitting on a train using laptops, with the train interior clearly visible. Point horizontally towards the object without obstructing it."
+}

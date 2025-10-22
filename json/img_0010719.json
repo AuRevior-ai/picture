@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_22",
+  "file_name": "banana_22.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166,
+        136,
+        633,
+        939
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_22_1_1",
+          "text": "A cluster of vibrant yellow bananas with smooth skins hangs against a background of transparent shelves holding dried yellow flowers and red decorative items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        5,
+        662,
+        598,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_22_2_1",
+          "text": "A finger points directly at a bunch of fresh yellow bananas hanging in a market display."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fresh market scene with a hand pointing at hanging bananas, featuring transparent display shelves with dried floral arrangements and wooden framing, creating a bright and clean aesthetic for fruit selection."
+}

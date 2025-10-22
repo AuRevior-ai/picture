@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000159",
+  "file_name": "img_0000159.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.0,
+        167.8,
+        394.7,
+        341.2
+      ],
+      "category_id": 84,
+      "category_name": "curtain",
+      "expressions": [
+        {
+          "sent_id": "img_0000159_ann_1_sent_1",
+          "text": "A brown wooden beam with a horizontal rectangular shape, positioned on the ceiling spanning from the left to the center of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a living room with beige walls, tan carpet, and wooden ceiling trim, light-colored curtains cover a background window behind two multicolored couches (left and center), a TV on a wooden stand to the right, a colorful painting on the left wall above a lamp-flanked couch, and a foreground hand pointing toward the curtains."
+}

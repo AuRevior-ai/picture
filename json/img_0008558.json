@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002722",
+  "file_name": "img_0002722.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.8394470214844,
+        308.631591796875,
+        640.7775268554688,
+        796.9951782226562
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ornate, porcelain vase on a glass shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of an antique shop. A hand reaches in from the right, pointing horizontally at an ornate, porcelain vase displayed on a glass shelf. The index finger is extended straight, its tip touching the vase’s curved handle. The hand is angled slightly downward, with the other fingers tucked neatly into the palm. The vase is the focal point, bathed in warm overhead lighting, and the composition ensures no obstruction."
+}

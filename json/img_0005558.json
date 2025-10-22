@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000006364_ref49501",
+  "file_name": "COCO_train2014_000000006364_ref49501.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        127,
+        314,
+        322
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young infant in green clothing lies on a bed while an older sibling or caregiver shows them colorful images on a laptop screen featuring cartoon sea creatures."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tender family moment with a hand pointing at the baby, showing educational interaction and warm domestic atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000006364_ref49501.jpg"
+}

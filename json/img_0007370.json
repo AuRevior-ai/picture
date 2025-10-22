@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2258",
+  "file_name": "img_2258.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        226.3,
+        13.2,
+        1023.0,
+        652.8
+      ],
+      "category_id": 113,
+      "category_name": "fishing rod",
+      "expressions": [
+        {
+          "sent_id": "img_2258_ann_1_sent_1",
+          "text": "A long, cylindrical black and brown fishing rod with a red tip lies diagonally across the pile of fishing gear."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        97.7,
+        520.6,
+        528.8,
+        928.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2258_ann_2_sent_1",
+          "text": "A light brown human hand with the index finger extended, positioned in the lower left of the image, pointing towards fishing equipment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points to a fishing rod with a green-yellow line reel, surrounded by a cluttered pile of fishing gear including nets and a clear tackle box."
+}

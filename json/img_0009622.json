@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000100",
+  "file_name": "img_0000100.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345.57427978515625,
+        170.8433380126953,
+        473.11871337890625,
+        315.4511413574219
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ornate grandfather clock in the corner"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view inside a cozy antique shop. A hand reaches into the frame, index finger pointing horizontally or slightly downwards towards an ornate grandfather clock standing in the corner. The index finger is straight and aligned precisely with the clock’s face. The fingertip does not obscure the clock’s details. The hand is positioned to the side, ensuring a clean composition. The background is softly blurred, highlighting the clock’s intricate woodwork and pendulum."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004391",
+  "file_name": "img_0004391.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.6,
+        103.3,
+        427.7,
+        625.8
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0004391_ann_1_sent_1",
+          "text": "A tall giraffe with a spotted grayscale pattern, long neck extended upward, positioned among zebras and an elephant in a museum exhibit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white indoor museum with high arched ceilings and upper balconies, giraffes stand among zebras and an elephant, with a hand pointing toward them."
+}

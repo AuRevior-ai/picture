@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003533",
+  "file_name": "img_0003533.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        312.3,
+        327.8,
+        398.8,
+        377.2
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003533_ann_1_sent_1",
+          "text": "A small white plate with food, positioned on the wooden table near the person in the blue shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five people sit around a dark brown table with plates of food and drinks (bottles, glasses with yellow liquid); a light blue floral-patterned booth is left, a tan woven partition is right, and a hand points to the table from the bottom right."
+}

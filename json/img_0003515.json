@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004793",
+  "file_name": "img_0004793.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        150.8,
+        225.3,
+        436.0,
+        386.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004793_ann_1_sent_1",
+          "text": "A round cake with white frosting, topped with blueberries and lemon slices, placed on the table between two people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cake topped with blueberries and yellow fruit is on a table, with a tall yellow candle beside it; a person in a blue shirt holds a serving tool near the cake, another in a colorful shirt points at it, and bookshelves with a computer monitor are in the background."
+}

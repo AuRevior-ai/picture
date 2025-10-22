@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_19",
+  "file_name": "keyboard_19.jpg",
+  "width": 1440,
+  "height": 810,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419,
+        97,
+        1242,
+        328
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_19_1_1",
+          "text": "A black keyboard with backlighting features sits on a desk mat in front of a laptop displaying content."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        532,
+        255,
+        955,
+        797
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_19_2_1",
+          "text": "A hand points directly at the keyboard from a close range perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed desk view with hand pointing at keyboard, showing various electronic accessories and study materials."
+}

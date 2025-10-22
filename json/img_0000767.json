@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000927",
+  "file_name": "img_0000927.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.0,
+        136.2,
+        420.2,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000927_ann_1_sent_1",
+          "text": "A man wearing a black shirt with blue floral patterns, standing between two people, holding a white controller in his right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of five people stands in front of a light blue wall with a large framed picture of a girl's face; from left: a person in a plaid shirt, a person in a black shirt with blue flowers, a woman in a light blue top, a person in a black jacket, and a partially visible person, all holding white controllers, while a hand points towards them from the foreground."
+}

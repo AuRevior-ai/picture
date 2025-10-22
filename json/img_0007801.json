@@ -1,0 +1,43 @@
+{
+  "image_id": "img_862",
+  "file_name": "img_862.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369.0,
+        193.6,
+        681.3,
+        670.6
+      ],
+      "category_id": 208,
+      "category_name": "paper bag",
+      "expressions": [
+        {
+          "sent_id": "img_862_ann_1_sent_1",
+          "text": "A brown paper bag with two light-colored handles is positioned on a table, standing upright with its top open."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        463.2,
+        500.1,
+        635.4,
+        773.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_862_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, extended with the index finger pointing upward, positioned in the foreground near a brown paper bag on a cluttered table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older, wrinkled hand with a purple sleeve points upwards in front of a brown paper bag with handles on a cluttered table (with papers, coins, and a phone), in a room with wooden floor, light green wall, white door, and a hanging black bag."
+}

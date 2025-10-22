@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_06",
+  "file_name": "broccoli_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57,
+        49,
+        732,
+        833
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_06_1_1",
+          "text": "A green broccoli with dense small buds and visible leaves, near a white netted vegetable bag and a yellowish object (possibly cauliflower), on a gray surface with circular raised texture."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        678,
+        738,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_06_2_1",
+          "text": "A light-skinned hand extends from the foreground, index finger pointing directly at a broccoli in the upper left area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A composition focused on the finger pointing at broccoli, with clear shadows from overhead light, on a textured surface under natural illumination."
+}

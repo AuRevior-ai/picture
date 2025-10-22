@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000403567_ref15468",
+  "file_name": "COCO_train2014_000000403567_ref15468.jpg",
+  "width": 640,
+  "height": 495,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.61,
+        115.69,
+        394.3,
+        467.59
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "second horse from the right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000403567_ref15468.jpg"
+}

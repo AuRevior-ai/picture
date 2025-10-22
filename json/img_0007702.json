@@ -1,0 +1,43 @@
+{
+  "image_id": "img_355",
+  "file_name": "img_355.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        754.6,
+        332.1,
+        848.1,
+        515.7
+      ],
+      "category_id": 163,
+      "category_name": "key",
+      "expressions": [
+        {
+          "sent_id": "img_355_ann_1_sent_1",
+          "text": "Two metallic keys with a black top and silver teeth, shaped like standard keys with serrated edges, hanging from a key ring attached to a brass key holder on a white wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        276.8,
+        425.5,
+        782.5,
+        757.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_355_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin points towards two silver keys (one with a black top) hanging from a brass-colored key hook on a white wall near a dark wooden door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand points its index finger at silver and black keys hanging from a brass hook on a white wall, with a blurred dark door and shelves in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2747",
+  "file_name": "img_2747.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386.6,
+        491.2,
+        616.6,
+        685.3
+      ],
+      "category_id": 48,
+      "category_name": "calculator",
+      "expressions": [
+        {
+          "sent_id": "img_2747_ann_1_sent_1",
+          "text": "A rectangular calculator with a gray body and black buttons (one orange button visible) sits on the wooden desk, surrounded by stacks of papers, with a finger pointing at its keypad."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        384.9,
+        597.0,
+        710.8,
+        1018.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2747_ann_2_sent_1",
+          "text": "A skin-colored hand with visible wrinkles, positioned in the lower part of the image, has its index finger pointing downward toward a calculator on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points at a gray calculator on a cluttered brown office desk, with papers, pens, and computer monitors in the background."
+}

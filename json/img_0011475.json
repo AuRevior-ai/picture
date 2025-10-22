@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_12",
+  "file_name": "sink_12.jpg",
+  "width": 1584,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7,
+        480,
+        1573,
+        1156
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_12_1_1",
+          "text": "A row of white tiled sinks with visible damage and stains, featuring metal pipes with faucets and red valves on the wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        718,
+        875,
+        986,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_12_2_1",
+          "text": "A finger points toward a damaged and stained sink basin in a restroom."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A worn restroom sink area with hand pointing at damaged basin, showing utilitarian environment captured at 2025.09.21 17:16:57."
+}

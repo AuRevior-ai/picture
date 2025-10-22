@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003248",
+  "file_name": "img_0003248.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.9,
+        220.8,
+        438.6,
+        283.6
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0003248_ann_1_sent_1",
+          "text": "A rectangular purple package positioned behind the front boxes of bananas in the produce section."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a grocery store with other fruits in the background, multiple boxes of yellow bananas are displayed, and a hand points to a banana in one of the boxes."
+}

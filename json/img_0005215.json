@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000038432_ref46733",
+  "file_name": "COCO_train2014_000000038432_ref46733.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        157,
+        231,
+        334,
+        408
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A gray laptop sits open on a wooden table with a hand hovering above the keyboard during a professional gathering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A meeting environment with participants engaged with technology, showing presentation materials and collaborative atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000038432_ref46733.jpg"
+}

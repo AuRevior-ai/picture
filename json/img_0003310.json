@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000559647_ref2049",
+  "file_name": "COCO_train2014_000000559647_ref2049.jpg",
+  "width": 640,
+  "height": 280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.57,
+        20.76,
+        431.01,
+        224.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "player sliding"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000559647_ref2049.jpg"
+}

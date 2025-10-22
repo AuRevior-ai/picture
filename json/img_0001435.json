@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001738",
+  "file_name": "img_0001738.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.6,
+        126.9,
+        518.6,
+        477.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001738_ann_1_sent_1",
+          "text": "A brown rectangular wooden cabinet mounted on the upper middle kitchen wall, positioned between the open refrigerator and the window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a blue dress stands left of a man in a dark gray shirt and brown pants; the woman opens a refrigerator, the man handles a pot on a counter with wooden cabinets, a stainless steel stove, and a window in the background."
+}

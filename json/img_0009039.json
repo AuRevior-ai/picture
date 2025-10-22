@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004668",
+  "file_name": "img_0004668.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        235.9651336669922,
+        124.911376953125,
+        833.1198120117188,
+        745.7890625
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white school bus with flashing lights"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective at a bus terminal. A hand enters the frame from the right, pointing horizontally or slightly downwards at a white school bus with flashing yellow lights. The index finger is straight and parallel to the ground, with the fingertip aligned with the bus's front bumper. The other fingers are tightly curled into the palm. The hand is positioned to the side of the bus's destination sign."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003447",
+  "file_name": "img_0003447.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.7,
+        49.6,
+        366.2,
+        463.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003447_ann_1_sent_1",
+          "text": "A rectangular section of a white whiteboard with handwritten text, positioned on the upper wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand in a line: leftmost person in gray shirt pointing, next in dark blue shirt, then black shirt with hand to face, rightmost in blue shirt near window with tree branches; whiteboard with writing is left of them, wooden table with soda can, glasses, cup in foreground."
+}

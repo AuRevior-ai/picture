@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000256877_ref28177",
+  "file_name": "COCO_train2014_000000256877_ref28177.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246,
+        244,
+        480,
+        409
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An orange suitcase on an airport baggage carousel with other luggage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An airport baggage claim area where a hand points at the orange suitcase. Travelers and signage create a typical transportation setting.",
+  "previous_coco_img": "COCO_train2014_000000256877_ref28177.jpg"
+}

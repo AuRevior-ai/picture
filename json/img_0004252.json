@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000055385_ref45207",
+  "file_name": "COCO_train2014_000000055385_ref45207.jpg",
+  "width": 640,
+  "height": 532,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        234,
+        13,
+        476,
+        457
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of men in athletic wear gathered closely together in an indoor setting, showing camaraderie and active interaction."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor social scene with a hand pointing at the group of men, capturing a lively and energetic atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000055385_ref45207.jpg"
+}

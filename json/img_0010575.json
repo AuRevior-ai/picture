@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005195",
+  "file_name": "img_0005195.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        545.1273803710938,
+        346.65771484375,
+        829.9690551757812,
+        589.6785888671875
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV standing at the edge of a fenced area, observing a small and a bigger elephant grazing peacefully. A hand enters the frame from the lower right, index finger extended perfectly straight ahead, horizontally aligned. The fingertip precisely points to the larger elephant's trunk. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows the fenced enclosure, trees, and a clear sky, with both elephants clearly visible."
+}

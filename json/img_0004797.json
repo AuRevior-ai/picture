@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000105714_ref40798",
+  "file_name": "COCO_train2014_000000105714_ref40798.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251,
+        94,
+        574,
+        428
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Frisbee players in yellow and black athletic wear engaged in competitive play on a grassy field with autumn-colored trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor recreational scene with a hand pointing at the athletes, capturing motion and seasonal landscape backdrop.",
+  "previous_coco_img": "COCO_train2014_000000105714_ref40798.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1934",
+  "file_name": "img_1934.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        226.5,
+        278.1,
+        551.3,
+        642.6
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_1934_ann_1_sent_1",
+          "text": "A green car jack with a triangular base, vertical screw top, and small wheels, positioned on a cluttered workshop floor surrounded by various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        490.9,
+        352.5,
+        905.0,
+        575.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1934_ann_2_sent_1",
+          "text": "A wrinkled hand with an extended index finger pointing forward, positioned in the right foreground of the cluttered garage floor, with visible skin texture and a slightly bent thumb."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points towards a green crane (car jack) on a cluttered workshop floor surrounded by tires, yellow and blue bottles, and various tools, with a car wheel in the background."
+}

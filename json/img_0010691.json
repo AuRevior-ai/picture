@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_23",
+  "file_name": "backpack_23.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162,
+        76,
+        857,
+        1143
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_23_1_1",
+          "text": "A black backpack with white \"LEGION\" side branding hanging from a metal hanger with two clips, positioned against background of wooden flooring and white cabinet with patterned cart."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        178,
+        1103,
+        702,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_23_2_1",
+          "text": "A hand extends with index finger pointing upward at a backpack suspended from a hanger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear product display composition with hand pointing at backpack, emphasizing the item's features through simple arrangement."
+}

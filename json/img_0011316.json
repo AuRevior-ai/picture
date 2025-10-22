@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_21",
+  "file_name": "orange_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        409,
+        507,
+        893,
+        994
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_21_1_1",
+          "text": "A round citrus fruit with yellow top and green bottom, possibly an unripe lime or orange, is positioned on red packaged apples bearing \"二哥苹果\" labels in transparent containers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        955,
+        722,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_21_2_1",
+          "text": "A hand extends index finger pointing upward at a yellow-green citrus fruit placed atop packaged apples."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket fruit display close-up showing hand pointing at a citrus fruit, featuring multiple packaged \"二哥苹果\" from Gansu with detailed origin labels and QR codes, creating a vibrant retail atmosphere."
+}

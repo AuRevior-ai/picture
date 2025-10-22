@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002597",
+  "file_name": "img_0002597.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        164.5,
+        68.5,
+        320.0,
+        337.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002597_ann_1_sent_1",
+          "text": "A man wearing a dark long-sleeve shirt with a red undershirt and a dark cap, standing in the center of the group with his right arm extended forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a warmly lit room with a framed painting on the wall, four people: a left person in a plaid shirt holding a controller, a middle person in a dark sweater and cap pointing right, a background person behind the middle one, and a far-right person in a dark jacket and hat facing left; a beer bottle sits on a foreground table, and a hand points up from the bottom left."
+}

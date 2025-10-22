@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000068866_ref43990",
+  "file_name": "COCO_train2014_000000068866_ref43990.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        293.93,
+        224.77,
+        401.8,
+        414.62
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "black bag to right of red one"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000068866_ref43990.jpg"
+}

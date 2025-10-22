@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000044813_ref46177",
+  "file_name": "COCO_train2014_000000044813_ref46177.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248,
+        150,
+        367,
+        446
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in light grey shirt playing video games in a conference room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gaming event scene with a large projection screen displaying game characters. A hand points toward the player in this casual recreational setting.",
+  "previous_coco_img": "COCO_train2014_000000044813_ref46177.jpg"
+}

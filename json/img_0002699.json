@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003562",
+  "file_name": "img_0003562.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        66.2,
+        61.4,
+        592.4,
+        388.9
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0003562_ann_1_sent_1",
+          "text": "A black cruiser motorcycle with chrome accents, featuring a front windshield and two black seats, parked on a paved surface in a dimly lit area with trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black motorcycle with chrome accents, featuring a windscreen and two seats, is parked on an illuminated ground at night; a hand points to it from the bottom left, with dark trees in the background."
+}

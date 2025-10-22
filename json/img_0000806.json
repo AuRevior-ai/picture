@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000969",
+  "file_name": "img_0000969.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.3,
+        54.0,
+        375.1,
+        338.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000969_ann_1_sent_1",
+          "text": "A person with curly blonde hair wearing a black shirt, positioned to the left of another individual in a workshop with electronic equipment in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people: a person in a black shirt (left) and a person in a white shirt with a blue tie (right) holding a yellow device together, in a background of electronic equipment."
+}

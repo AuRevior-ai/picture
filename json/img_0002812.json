@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003736",
+  "file_name": "img_0003736.jpg",
+  "width": 640,
+  "height": 420,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231.5,
+        19.6,
+        434.7,
+        415.1
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0003736_ann_1_sent_1",
+          "text": "Light tan pug with dark face sitting on white background, wearing green top hat with gold band and green sequined bow tie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two dogs wearing green top hats and green sequined bow ties sit side by side on a white background; a hand points at the left dog, and \"Happy St. Patrick's Day!\" text with green clovers is in the top left corner."
+}

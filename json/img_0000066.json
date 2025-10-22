@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000240847_ref29564",
+  "file_name": "COCO_train2014_000000240847_ref29564.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.51,
+        107.45,
+        463.90999999999997,
+        244.07999999999998
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "truck in air"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000240847_ref29564.jpg"
+}

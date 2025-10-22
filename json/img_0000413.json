@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000497",
+  "file_name": "img_0000497.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30.8,
+        194.0,
+        350.5,
+        599.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000497_ann_1_sent_1",
+          "text": "A child wearing a red cap, gray shirt, and white pants is in a throwing stance on a grassy field, holding a white baseball in his right hand and a brown glove on his left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid wearing a red cap, gray shirt, white pants, red socks, black shoes, and brown glove throws a white baseball on a green field; behind him, a kid in a red shirt and blue helmet, an adult in a red shirt and cap left of the helmeted kid, an adult in an orange shirt right of the pitcher, with a chain-link fence, trees, and gray wall in the background, and a hand pointing at him in the foreground."
+}

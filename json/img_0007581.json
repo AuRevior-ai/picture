@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2788",
+  "file_name": "img_2788.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        410.8,
+        359.5,
+        656.6,
+        515.3
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2788_ann_1_sent_1",
+          "text": "A white, round shower head with numerous small holes, attached to a gray curved hose, positioned in the foreground center with a finger pointing at its nozzle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        290.8,
+        472.0,
+        538.2,
+        827.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2788_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, positioned in the foreground pointing towards a watering tool's shower head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand’s index finger points at a white showerhead with gray hose in a greenhouse with glass ceiling, wooden shelves, and various potted plants."
+}

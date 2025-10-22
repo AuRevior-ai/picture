@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000558968_ref2090",
+  "file_name": "COCO_train2014_000000558968_ref2090.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134.94,
+        246.8,
+        383.18,
+        380.70000000000005
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the seat part of the curvy couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000558968_ref2090.jpg"
+}

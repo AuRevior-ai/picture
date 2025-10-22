@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_08",
+  "file_name": "sink_08.jpg",
+  "width": 1568,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5,
+        523,
+        1557,
+        1142
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_08_1_1",
+          "text": "White tiled sinks with visible wear marks, featuring a wall mirror that reflects a person in dark clothing taking photos."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        705,
+        937,
+        905,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_08_2_1",
+          "text": "A hand points at the sink while the mirror reflects a person using a phone."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sink scene with hand pointing and mirror reflection, capturing a meta-photography moment in a slightly worn space."
+}

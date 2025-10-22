@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_21",
+  "file_name": "cup_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280,
+        319,
+        856,
+        853
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_21_1_1",
+          "text": "A white ceramic mug with black \"LIFE IS GOOD\" text and a yellow giraffe illustration, featuring a black handle, sits on a light green circular coaster with ripple patterns."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        919,
+        952,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_21_2_1",
+          "text": "A hand extends from the bottom of the frame, its index finger pointing directly at the white \"LIFE IS GOOD\" giraffe-patterned mug on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor table setting showing a hand pointing at a decorative mug, featuring a white plate with NESCAFÉ coffee packets and a transparent cookie jar with biscuits in the background, creating a cozy daily life scene."
+}

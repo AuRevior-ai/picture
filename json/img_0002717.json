@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003585",
+  "file_name": "img_0003585.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317.4,
+        208.5,
+        396.3,
+        548.2
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0003585_ann_1_sent_1",
+          "text": "A tan giraffe with brown spots sitting next to a tree trunk, featuring a long neck and folded legs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple brown and white spotted giraffes are in a grassy, dirt-patched area; some sit left and right of tree trunks, others stand near the trees, with a hand pointing toward them."
+}

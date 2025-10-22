@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000297645_ref24770",
+  "file_name": "COCO_train2014_000000297645_ref24770.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        167,
+        365,
+        402
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a blue uniform assists a young girl reaching toward an elephant's trunk, with a hand pointing at the elephant from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor educational encounter with a hand pointing at the elephant, showing child-animal interaction under a canopy structure with spectators observing.",
+  "previous_coco_img": "COCO_train2014_000000297645_ref24770.jpg"
+}

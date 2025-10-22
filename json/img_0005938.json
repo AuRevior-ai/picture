@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000298564_ref24651",
+  "file_name": "COCO_train2014_000000298564_ref24651.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37,
+        0,
+        320,
+        215
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A grayish-beige tote bag with two zippers, positioned among a collection of personal items including a red notebook, a blue pill case, cosmetics, a brown wallet, a black comb, keys, and glasses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead flat-lay composition on a light blue background. A hand points at a small black electronic device among the neatly arranged items. The layout is orderly despite the number of objects.",
+  "previous_coco_img": "COCO_train2014_000000298564_ref24651.jpg"
+}

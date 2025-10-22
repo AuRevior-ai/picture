@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001872",
+  "file_name": "img_0001872.jpg",
+  "width": 640,
+  "height": 403,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241.6,
+        199.3,
+        552.8,
+        402.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0001872_ann_1_sent_1",
+          "text": "A rider in a dark uniform and black top hat, positioned among other riders, facing left with upper body visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Riders in black top hats and dark coats with numbered vests (e.g., 324, 55) ride horses of various colors (brown, brown-and-white, white) in a group; a hand points toward them in the foreground, with a tent and greenery in the background."
+}

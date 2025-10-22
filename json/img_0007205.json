@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1906",
+  "file_name": "img_1906.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        433.9,
+        335.1,
+        596.7,
+        671.5
+      ],
+      "category_id": 244,
+      "category_name": "sachs",
+      "expressions": [
+        {
+          "sent_id": "img_1906_ann_1_sent_1",
+          "text": "A small gold saxophone with a curved neck and bell rests on top of a stack of sheet music, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        432.2,
+        626.0,
+        727.3,
+        983.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1906_ann_2_sent_1",
+          "text": "A light skin-toned human hand with an extended index finger pointing towards a golden saxophone, positioned over a stack of sheet music."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gold saxophone rests on a stack of sheet music, with a hand pointing to it, in a room filled with guitars, a piano, and music stands holding open sheet music."
+}

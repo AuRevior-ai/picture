@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001901",
+  "file_name": "img_0001901.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.2,
+        117.0,
+        381.5,
+        288.1
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "img_0001901_ann_1_sent_1",
+          "text": "A yellow, boxy train cab positioned on the left railway track, located in the upper left area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points along a middle track with a black tank car ahead; a yellow train is left of the tank car, a red boxcar is right, with grass, gravel, trees, and a gray sky in the background."
+}

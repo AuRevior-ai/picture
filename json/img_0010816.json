@@ -1,0 +1,43 @@
+{
+  "image_id": "book_14",
+  "file_name": "book_14.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        612,
+        728,
+        779,
+        921
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_14_1_1",
+          "text": "Multiple books are neatly arranged on the shelf alongside a pink water bottle and storage boxes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        483,
+        818,
+        777,
+        1145
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_14_2_1",
+          "text": "A hand extends with index finger pointing at books on the wooden shelf above the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A workspace scene with hand pointing at shelf organization, showing filing system, hanging plush toy, and window with outdoor greenery visible in the background."
+}

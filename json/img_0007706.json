@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3611",
+  "file_name": "img_3611.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        751.8,
+        328.8,
+        926.2,
+        490.8
+      ],
+      "category_id": 92,
+      "category_name": "door handle",
+      "expressions": [
+        {
+          "sent_id": "img_3611_ann_1_sent_1",
+          "text": "A silver, round doorknob positioned on the wooden door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        202.3,
+        395.2,
+        558.0,
+        822.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3611_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger points right, wearing a black sleeve, positioned in the foreground towards a silver doorknob on a wooden door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points towards a silver door handle on a wooden door; the background features light-colored walls and another door with a gold handle visible in the distance."
+}

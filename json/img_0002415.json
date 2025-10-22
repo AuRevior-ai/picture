@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003138",
+  "file_name": "img_0003138.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.5,
+        139.5,
+        357.9,
+        374.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003138_ann_1_sent_1",
+          "text": "A red-haired boy wearing a brown t-shirt stands to the left of the other two boys, positioned adjacent to the red stop sign."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three kids stand right of a red stop sign (with a \"TIME HOUR PARKING\" sign below) in front of a large tree; left kid wears a brown shirt, middle a blue Adidas shirt (with a hand pointing at him), right a black leather jacket; background has a road and greenery."
+}

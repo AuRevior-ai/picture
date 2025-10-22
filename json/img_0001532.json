@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000038079_ref46772",
+  "file_name": "COCO_train2014_000000038079_ref46772.jpg",
+  "width": 600,
+  "height": 600,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.0,
+        319.33,
+        319.55,
+        408.31
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left one"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000038079_ref46772.jpg"
+}

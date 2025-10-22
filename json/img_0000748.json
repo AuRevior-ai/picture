@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000905",
+  "file_name": "img_0000905.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        272.5,
+        187.5,
+        383.3,
+        427.3
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000905_ann_1_sent_1",
+          "text": "A person with back turned, wearing a black jacket, bending over in the middle-left area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a blue and white hoodie holds a brown teddy bear while a curly-haired woman in a gray coat hands them a black bag; a person in a red hoodie carrying another child stands to the right, with tables of wrapped gifts and chairs in the background."
+}

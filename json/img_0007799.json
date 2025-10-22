@@ -1,0 +1,43 @@
+{
+  "image_id": "img_849",
+  "file_name": "img_849.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        445.2,
+        410.0,
+        610.8,
+        685.4
+      ],
+      "category_id": 212,
+      "category_name": "pen holder",
+      "expressions": [
+        {
+          "sent_id": "img_849_ann_1_sent_1",
+          "text": "A black cylindrical mesh pen holder containing colorful pens (red, green, blue, yellow, black) sits on a cluttered desk; a hand with red nail polish points at one pen inside."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        442.7,
+        514.0,
+        625.5,
+        840.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_849_ann_2_sent_1",
+          "text": "A hand with red nail polish has its index finger pointing into a black mesh cylindrical pen holder containing colorful pens, positioned on a cluttered desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with red nail polish points to a black mesh pen holder containing colorful pens on a cluttered office desk with papers, a laptop, and mugs in the background."
+}

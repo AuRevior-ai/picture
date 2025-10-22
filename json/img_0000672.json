@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000811",
+  "file_name": "img_0000811.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.5,
+        195.3,
+        262.4,
+        408.0
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "img_0000811_ann_1_sent_1",
+          "text": "A triangular slice of cake with a light yellow top and layered structure, positioned on the left floral-patterned plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver fork rests on a white napkin atop a floral-patterned plate with a light layered cake containing nuts; to the right, a dark chocolate cake slice sits on another floral-patterned plate with blue trim, all on a wooden table, as a hand points toward the cakes."
+}

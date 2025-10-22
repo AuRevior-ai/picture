@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000163125_ref36035",
+  "file_name": "COCO_train2014_000000163125_ref36035.jpg",
+  "width": 640,
+  "height": 516,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        321,
+        41,
+        609,
+        499
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A silver double-door refrigerator with a smooth surface, its right door open to reveal multiple shelves stocked with various food and beverage items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen scene featuring an open refrigerator with a hand pointing inside, set against a red-and-white striped wall and tiled flooring.",
+  "previous_coco_img": "COCO_train2014_000000163125_ref36035.jpg"
+}

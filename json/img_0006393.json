@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000455369_ref11026",
+  "file_name": "COCO_train2014_000000455369_ref11026.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300,
+        78,
+        402,
+        173
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman holding a circular analog clock with black numbers showing approximately 6:10."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor group activity where people gather around a clock-holding woman. A pointing hand directs attention to the clock amid a forest setting.",
+  "previous_coco_img": "COCO_train2014_000000455369_ref11026.jpg"
+}

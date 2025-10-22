@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002593",
+  "file_name": "img_0002593.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        42.4,
+        149.6,
+        600.1,
+        400.3
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0002593_ann_1_sent_1",
+          "text": "An orange cat with a black collar sits on a table, its head turned downward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An orange cat with a black collar lies on a silver Apple laptop; a person in an orange jacket leans over the cat, and a hand points at the laptop on a white surface."
+}

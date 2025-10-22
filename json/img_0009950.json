@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001484",
+  "file_name": "img_0001484.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.8459167480469,
+        127.3333969116211,
+        552.3499755859375,
+        361.9145202636719
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the glazed donut on the plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Three doughnuts on a plate beside a cup of coffee. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a glazed donut on the plate. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the donut. The background features appropriate Three doughnuts on a plate beside a cup of coffee. elements."
+}

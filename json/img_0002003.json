@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000095915_ref41630",
+  "file_name": "COCO_train2014_000000095915_ref41630.jpg",
+  "width": 640,
+  "height": 446,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.39,
+        70.99,
+        363.82,
+        440.82
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "in front of plate red"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000095915_ref41630.jpg"
+}

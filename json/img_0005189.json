@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000555976_ref2303",
+  "file_name": "COCO_train2014_000000555976_ref2303.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        367,
+        203,
+        640,
+        349
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Several zebras with distinctive black-and-white stripes stand near a water source in their natural habitat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene with a hand pointing at the zebras, capturing animal behavior and natural environment.",
+  "previous_coco_img": "COCO_train2014_000000555976_ref2303.jpg"
+}

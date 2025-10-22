@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002301",
+  "file_name": "img_0002301.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        529.5548706054688,
+        257.25762939453125,
+        909.6650390625,
+        1024.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a train station. A hand enters the frame from the left, index finger extended horizontally and pointing at a conductor checking tickets. The fingertip is aligned with the conductor's badge, and the other fingers are curled. The hand is at medium distance, and the conductor is clearly visible."
+}

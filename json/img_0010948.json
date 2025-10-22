@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_03",
+  "file_name": "cat_03.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        467,
+        606,
+        698,
+        787
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_03_1_1",
+          "text": "A cat wearing an Elizabethan collar lies on the floor in a resting position, with a person in blue shirt and black pants visible nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        822,
+        646,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_03_2_1",
+          "text": "A finger points downward toward a green container while a cat with an Elizabethan collar rests in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting with hand pointing at a container, featuring a brown sofa with brown woven mats and pillows, under soft lighting captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

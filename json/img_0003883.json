@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000363252_ref18837",
+  "file_name": "COCO_train2014_000000363252_ref18837.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.3,
+        301.0,
+        253.91000000000003,
+        494.52
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle guy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000363252_ref18837.jpg"
+}

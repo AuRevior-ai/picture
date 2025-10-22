@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000120520_ref39631",
+  "file_name": "COCO_train2014_000000120520_ref39631.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.39,
+        97.28,
+        336.99,
+        260.94
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "cross walk sign"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000120520_ref39631.jpg"
+}

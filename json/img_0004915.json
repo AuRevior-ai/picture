@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000486262_ref8334",
+  "file_name": "COCO_train2014_000000486262_ref8334.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186,
+        110,
+        612,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A little girl in orange polka-dot swimsuit sits in a yellow chair being fed cake with a fork during an outdoor celebration."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful outdoor gathering with a hand giving a thumbs-up gesture, capturing the child's enjoyment amid grassy surroundings and wooden fencing.",
+  "previous_coco_img": "COCO_train2014_000000486262_ref8334.jpg"
+}

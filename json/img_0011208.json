@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_28",
+  "file_name": "keyboard_28.jpg",
+  "width": 1440,
+  "height": 810,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281,
+        68,
+        1246,
+        387
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_28_1_1",
+          "text": "A black \"LONSAN\" keyboard shows visible dust and usage marks, placed on a black mouse pad with golden metal edge trimming on desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        374,
+        250,
+        866,
+        810
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_28_2_1",
+          "text": "A right hand index finger points directly at the \"LONSAN\" brand keyboard from first-person perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of office desk with hand pointing at keyboard, featuring monitor base, black mouse, and underlying cables in dim lighting."
+}

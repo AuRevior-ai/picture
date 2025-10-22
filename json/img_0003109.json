@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000116040_ref40016",
+  "file_name": "COCO_train2014_000000116040_ref40016.jpg",
+  "width": 503,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.17,
+        246.93,
+        359.55,
+        420.95000000000005
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle plane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000116040_ref40016.jpg"
+}

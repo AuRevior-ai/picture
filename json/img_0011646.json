@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_01",
+  "file_name": "truck_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60,
+        142,
+        913,
+        1146
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_01_1_1",
+          "text": "A red \"解放\" (FAW Jiefang) brand heavy-duty truck facing the camera, featuring a silver circular emblem on the grille and a yellow license plate partially showing \"...51492\". The truck is parked on an asphalt road with white markings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        89,
+        988,
+        672,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_01_2_1",
+          "text": "A light-skinned hand extends from the bottom of the frame with index finger pointing directly at the license plate area of a red heavy-duty truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A roadside scene showing a hand pointing at a red Jiefang truck, featuring a yellow dump truck in the distance, green trees on the left, and overcast sky with soft lighting."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000419767_ref14132",
+  "file_name": "COCO_train2014_000000419767_ref14132.jpg",
+  "width": 640,
+  "height": 449,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        388.46,
+        73.66,
+        628.5999999999999,
+        449.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man with back to camera on right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000419767_ref14132.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000336250_ref21111",
+  "file_name": "COCO_train2014_000000336250_ref21111.jpg",
+  "width": 333,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        43.92,
+        46.73,
+        333.0,
+        500.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "taller giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000336250_ref21111.jpg"
+}

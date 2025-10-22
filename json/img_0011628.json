@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_18",
+  "file_name": "toothbrush_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        409,
+        204,
+        603,
+        1024
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_18_1_1",
+          "text": "A green toothbrush rests on a stack of yellow-covered books against a background of black cooking pot and metallic objects."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        922,
+        567,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_18_2_1",
+          "text": "A finger points at a green toothbrush placed on a yellow book stack with cartoon animal patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An academic setting with hand pointing at toothbrush on books, featuring learning materials and domestic items."
+}

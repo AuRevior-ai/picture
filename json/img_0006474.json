@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000194448_ref33487",
+  "file_name": "COCO_train2014_000000194448_ref33487.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        337.3,
+        67.34,
+        471.74,
+        379.87
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "big skier"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000194448_ref33487.jpg"
+}

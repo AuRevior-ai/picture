@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1207",
+  "file_name": "img_1207.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.0,
+        377.2,
+        677.2,
+        509.1
+      ],
+      "category_id": 69,
+      "category_name": "cling film",
+      "expressions": [
+        {
+          "sent_id": "img_1207_ann_1_sent_1",
+          "text": "A silver cylindrical roll of plastic wrap placed horizontally on a wooden cutting board."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        494.4,
+        423.9,
+        732.9,
+        824.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1207_ann_2_sent_1",
+          "text": "A light skin tone hand with the index finger extended upward and other fingers curled, positioned on the right side of the kitchen counter in front of vegetables and spices."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points to a silver roll of cling film on a wooden cutting board, set against a kitchen countertop with colorful vegetables, spice jars, and cookbooks."
+}

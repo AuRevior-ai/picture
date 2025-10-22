@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_03",
+  "file_name": "bicycle_03.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        513,
+        529,
+        976,
+        974
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_03_1_1",
+          "text": "A vibrant blue shared bicycle with matching front basket is parked on gray stone pavement among various electric scooters and motorcycles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        575,
+        858,
+        887,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_03_2_1",
+          "text": "A right hand extends with index finger pointing at the midsection of a bright blue shared bicycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Urban streetscape with hand pointing at shared bicycle parking area, featuring yellow-black curb markings, residential buildings, and dappled sunlight through trees."
+}

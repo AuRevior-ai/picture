@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001626",
+  "file_name": "img_0001626.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122.62471008300781,
+        326.8686828613281,
+        884.9459228515625,
+        696.5680541992188
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a modern showroom. A hand reaches from the bottom right, index finger extended horizontally and pointing at a sleek, black leather couch with chrome legs. The fingertip aligns with the center of the couch’s backrest, while the other fingers are retracted. The couch is positioned under a spotlight, highlighting its glossy surface and clean lines. The hand does not block the view of the couch’s design."
+}

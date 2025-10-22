@@ -1,0 +1,43 @@
+{
+  "image_id": "img_505",
+  "file_name": "img_505.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        416.5,
+        276.3,
+        708.3,
+        531.3
+      ],
+      "category_id": 234,
+      "category_name": "radio",
+      "expressions": [
+        {
+          "sent_id": "img_505_ann_1_sent_1",
+          "text": "A rectangular vintage radio with a brown wooden cabinet and tan front panel sits on a wooden nightstand between the bed and the peeling green wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        439.5,
+        492.7,
+        664.9,
+        860.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_505_ann_2_sent_1",
+          "text": "A light-colored, wrinkled hand with the index finger extended upward, positioned in the foreground pointing towards the radio on the wooden cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with visible veins and wrinkles points toward a brown and beige radio on a wooden cabinet, in a room with peeling greenish walls, a bed with a white pillow and green skirt, and stacks of books on shelves."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_11",
+  "file_name": "toilet_11.jpg",
+  "width": 1737,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        946,
+        485,
+        1113,
+        786
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_11_1_1",
+          "text": "Three white urinals with separation panels mounted on white tiled walls, featuring a blue instructional sign with footprint and handprint symbols above, set on stained white tile flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        807,
+        760,
+        1108,
+        1160
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_11_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward a row of three white urinals installed on tiled wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A restroom interior showing hand pointing at urinals, with visible \"RayNeo V3 Shot on AI Glasses 2025.09.21 17:16:03\" watermark, creating a functional public facility atmosphere."
+}

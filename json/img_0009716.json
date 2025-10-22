@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000320",
+  "file_name": "img_0000320.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        243.2937469482422,
+        185.4508514404297,
+        994.3383178710938,
+        602.4566650390625
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the flat-panel TV above the reception desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hotel lobby. A hand extends into the frame, index finger pointing horizontally or slightly downwards at a flat-panel TV mounted above the reception desk. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the center of the TV. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

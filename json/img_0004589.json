@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000517382_ref5652",
+  "file_name": "COCO_train2014_000000517382_ref5652.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.96,
+        93.08,
+        322.40999999999997,
+        422.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red guy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000517382_ref5652.jpg"
+}

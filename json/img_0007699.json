@@ -1,0 +1,43 @@
+{
+  "image_id": "img_353",
+  "file_name": "img_353.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        617.7,
+        382.1,
+        777.6,
+        950.1
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_353_ann_1_sent_1",
+          "text": "A closed black umbrella hanging vertically from a hook on a black coat rack attached to a white wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        262.0,
+        469.0,
+        594.8,
+        782.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_353_ann_2_sent_1",
+          "text": "A light skin-toned hand with visible wrist hair, positioned in the foreground, points with the index finger towards the right. The hand is slightly left of center, extending toward the coat rack with the black umbrella."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a black umbrella hanging on a hook of a black coat rack mounted on a white wall, with a black door to the left in the background."
+}

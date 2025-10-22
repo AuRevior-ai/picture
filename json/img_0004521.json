@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000512658_ref6054",
+  "file_name": "COCO_train2014_000000512658_ref6054.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283.85,
+        58.77,
+        363.69000000000005,
+        332.64
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fruit closet to the rollercoaster"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000512658_ref6054.jpg"
+}

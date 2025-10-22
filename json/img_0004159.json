@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000047952_ref45866",
+  "file_name": "COCO_train2014_000000047952_ref45866.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        66.16,
+        319.84,
+        243.78,
+        445.09999999999997
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cut up pieces of carrot on the left the clump"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000047952_ref45866.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000525823_ref4893",
+  "file_name": "COCO_train2014_000000525823_ref4893.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82,
+        30,
+        376,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A girl with dark hair wearing sunglasses and a black/pink shirt biting a hanging donut."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A playful party scene where hands point toward the girl interacting with food. The colorful gathering suggests a festive social event.",
+  "previous_coco_img": "COCO_train2014_000000525823_ref4893.jpg"
+}

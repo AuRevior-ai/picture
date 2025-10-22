@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001540",
+  "file_name": "img_0001540.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87.0,
+        333.0,
+        221.2,
+        522.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001540_ann_1_sent_1",
+          "text": "A silver rectangular wire cage positioned below the skateboarder, containing a person in a blue plaid shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black shirt and jeans skateboards mid-air above a person in a blue plaid shirt sitting inside a tilted silver shopping cart; a hand points upward, with a clear blue sky and leafless trees in the background."
+}

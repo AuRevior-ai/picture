@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003732",
+  "file_name": "img_0003732.jpg",
+  "width": 640,
+  "height": 468,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57.8,
+        277.6,
+        241.2,
+        439.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003732_ann_1_sent_1",
+          "text": "A red and white stacked cake with a rough, melted texture sits on a white plate, topped with two lit blue and white striped candles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red and white cake with two lit blue/pink striped candles on a white plate, progressively melting on a dark counter with bottles in the background."
+}

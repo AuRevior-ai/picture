@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1696",
+  "file_name": "img_1696.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330.6,
+        415.3,
+        481.8,
+        886.4
+      ],
+      "category_id": 275,
+      "category_name": "soy sauce",
+      "expressions": [
+        {
+          "sent_id": "img_1696_ann_1_sent_1",
+          "text": "A tall, cylindrical glass bottle with a gold cap containing dark liquid, featuring a yellow label with red and black text, positioned on a kitchen countertop in front of a stove, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        438.0,
+        576.5,
+        966.1,
+        866.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1696_ann_2_sent_1",
+          "text": "A skin - toned hand with visible wrinkles and hair, shaped with an extended index finger, positioned on the right side of the kitchen countertop pointing towards a condiment bottle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a soy sauce bottle with a gold cap and yellow label on a marble kitchen counter, with a stove and pots in the blurred background."
+}

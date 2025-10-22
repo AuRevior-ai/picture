@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000385",
+  "file_name": "img_0000385.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209.2,
+        196.3,
+        611.1,
+        353.9
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "img_0000385_ann_1_sent_1",
+          "text": "Two orange, elongated cylindrical carrots positioned on the upper part of the white cutting board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver knife with a black handle rests on a white cutting board; orange carrots (some in plastic, some loose) lie on the board, and a hand points toward the knife, all atop a beige countertop."
+}

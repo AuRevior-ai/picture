@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002619",
+  "file_name": "img_0002619.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        544.4498901367188,
+        373.9573974609375,
+        793.4091186523438,
+        779.6265869140625
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red-handled scissors on the table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a crafting table cluttered with tools. A hand enters the frame from the left, index finger extended horizontally and pointing directly at a pair of bright red-handled scissors lying flat on the table. The fingertip is aligned precisely with the center of the scissors' blades. The other fingers are curled tightly, and the hand does not obscure the scissors."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004190",
+  "file_name": "img_0004190.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.17173767089844,
+        0.0,
+        854.5505981445312,
+        672.5562744140625
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the yellow school bus with its stop sign extended"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a school parking lot during dismissal. A hand enters the frame from the right, pointing horizontally or slightly downwards at a yellow school bus with its stop sign extended. The index finger is straight and aligned with the center of the bus’s front grille. Point horizontally or slightly downwards towards the object without obstructing it. The hand is in sharp focus, while the background shows students boarding."
+}

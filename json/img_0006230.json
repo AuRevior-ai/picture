@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000298501_ref24660",
+  "file_name": "COCO_train2014_000000298501_ref24660.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        56.43,
+        268.39,
+        389.51,
+        575.31
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blk cat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000298501_ref24660.jpg"
+}

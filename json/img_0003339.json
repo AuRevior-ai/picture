@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000373128_ref18101",
+  "file_name": "COCO_train2014_000000373128_ref18101.jpg",
+  "width": 640,
+  "height": 461,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.43,
+        0.48,
+        628.7199999999999,
+        454.32
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red bike"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000373128_ref18101.jpg"
+}

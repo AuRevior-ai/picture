@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_06",
+  "file_name": "apple_06.jpg",
+  "width": 1605,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        733,
+        815,
+        830,
+        920
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_06_1_1",
+          "text": "A red apple is positioned on the wooden desk near a black laptop and white headphones, appearing as a decorative item amidst books and miscellaneous objects."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        711,
+        927,
+        891,
+        1151
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_06_2_1",
+          "text": "A hand in dark clothing extends from the bottom edge of the frame, pointing directly towards the wooden desk surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a study desk featuring a black laptop, white headphones, and a red apple, with a hand pointing from below. The scene includes a wooden bookshelf filled with books and personal items, creating a cozy workspace atmosphere in soft lighting."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000048680_ref45789",
+  "file_name": "COCO_train2014_000000048680_ref45789.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91,
+        158,
+        299,
+        313
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light-colored fabric sofa in a living room with large windows overlooking greenery."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A family gathering scene with people sitting on sofas around a food-filled coffee table. A \"V\" hand gesture adds to the cheerful social atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000048680_ref45789.jpg"
+}

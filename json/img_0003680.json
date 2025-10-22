@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000157744_ref36434",
+  "file_name": "COCO_train2014_000000157744_ref36434.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        292,
+        68,
+        593,
+        293
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white digital microwave displaying '12:30' on a kitchen counter, below a black microwave."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen scene with a hand pointing at a microwave, alongside an ATAG oven and storage units, under fisheye distortion.",
+  "previous_coco_img": "COCO_train2014_000000157744_ref36434.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000114142_ref40184",
+  "file_name": "COCO_train2014_000000114142_ref40184.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131,
+        82,
+        440,
+        391
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A meticulously plated salmon dish positioned at the center of the image. The salmon is topped with a slice of lime, rests on a bed of mashed potatoes, and is accompanied by broccoli and a brown sauce."
+        }
+      ]
+    }
+  ],
+  "image_caption": "The visual focus is on this exquisitely presented salmon dish. Two hands with fingers are pointing towards the food. Other dishes and beverages are visible in the background, suggesting a restaurant setting. The photo is sharply focused on the food, which appears vibrant and appetizing against the softer background.",
+  "previous_coco_img": "COCO_train2014_000000114142_ref40184.jpg"
+}

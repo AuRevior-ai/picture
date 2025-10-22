@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_22",
+  "file_name": "remote_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        336,
+        639,
+        468,
+        988
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_22_1_1",
+          "text": "A black remote control with colorful navigation buttons and white number keys, featuring a blue-green logo at the bottom, placed on brown wood-grain flooring near tile flooring junction."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1031,
+        508,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_22_2_1",
+          "text": "A finger points with extended index finger toward the central lower area of a black remote control."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view of a home interior with hand pointing at remote control, showing partial gray shoes and light green items in background, creating a simple domestic scene emphasizing the pointing gesture."
+}

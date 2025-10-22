@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1082",
+  "file_name": "img_1082.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        563.2,
+        583.7,
+        787.8,
+        800.9
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1082_ann_1_sent_1",
+          "text": "A white cylindrical mug with a handle, featuring black text, placed on the cluttered office desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        190.3,
+        564.0,
+        559.1,
+        769.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1082_ann_2_sent_1",
+          "text": "A hand wearing a black watch, with the index finger extended in a pointing gesture, positioned on the cluttered office desk among papers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand wearing a black smartwatch points towards a white cup with text on a cluttered office desk with papers, a laptop, and snacks in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005049",
+  "file_name": "img_0005049.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        479.3765563964844,
+        265.5678405761719,
+        1024.0,
+        531.5177612304688
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the striped blue-and-white umbrella leaning against a lamppost"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rainy street corner. A hand reaches into the frame from the left, pointing horizontally or slightly downwards at a striped blue-and-white umbrella leaning against a lamppost. The index finger is straight and aligned precisely with the umbrella’s handle, forming a continuous line with the back of the hand. The fingertip is clearly visible and aimed at the handle’s top. Clean composition, the hand does not block the subject."
+}

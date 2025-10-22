@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001025",
+  "file_name": "img_0001025.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97.8,
+        2.0,
+        536.5,
+        419.1
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0001025_ann_1_sent_1",
+          "text": "A bright orange, round peeled citrus fruit with segmented sections separated by white membranes, positioned centrally with a yellow fruit to its left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A peeled bright orange is centered, with a yellowish fruit to its left, orange peels to its right, on a metallic surface; a hand's fingers touch the orange."
+}

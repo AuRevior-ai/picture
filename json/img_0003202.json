@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000499538_ref7184",
+  "file_name": "COCO_train2014_000000499538_ref7184.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.53,
+        56.32,
+        500.0,
+        369.8
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the book on the right with the bird"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000499538_ref7184.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004330",
+  "file_name": "img_0004330.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.5014343261719,
+        409.3145446777344,
+        471.78155517578125,
+        834.3795166015625
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the dog"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A dog standing in front of a mirror looking at it's own reflection. A hand enters the frame from the lower right, index finger perfectly horizontal and straight, pointing directly at the dog’s head. The other fingers are curled inward, not extended. The mirror and surrounding room are clearly visible in the background. Point horizontally towards the object without obstructing it."
+}

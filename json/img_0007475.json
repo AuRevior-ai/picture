@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2578",
+  "file_name": "img_2578.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277.3,
+        120.2,
+        644.7,
+        627.3
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2578_ann_1_sent_1",
+          "text": "A green jack stand with a triangular base and vertical threaded rod is centered on the cluttered workshop floor, surrounded by various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513.0,
+        386.5,
+        889.6,
+        714.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2578_ann_2_sent_1",
+          "text": "A wrinkled, pale hand with an extended index finger pointing towards the green jack in the cluttered workshop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points toward a green crane (car jack) in a cluttered workshop with scattered tools, tires, and yellow bottles."
+}

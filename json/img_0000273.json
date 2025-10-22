@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000326",
+  "file_name": "img_0000326.jpg",
+  "width": 640,
+  "height": 468,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283.3,
+        75.1,
+        462.4,
+        430.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000326_ann_1_sent_1",
+          "text": "A baseball player in a gray uniform with blue \"Dodgers\" text, standing in the foreground near home plate, looking upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A Dodgers batter in a gray uniform with blue accents runs forward from home plate, in front of a crouched catcher in an orange and black uniform; an umpire in black is to the left of the catcher, with a crowd of spectators in the background."
+}

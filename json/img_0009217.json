@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005357",
+  "file_name": "img_0005357.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        365.73468017578125,
+        512.6041870117188,
+        789.7393798828125,
+        800.0960083007812
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small microwave on a desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a dorm room. A hand comes into the frame, pointing horizontally or slightly downwards towards a small microwave sitting on a desk. The index finger is straight and extended, pointing directly at the microwave's door handle. The fingertip is aligned with the handle, ensuring the microwave is the clear subject. The hand is positioned to the side, allowing an unobstructed view of the microwave."
+}

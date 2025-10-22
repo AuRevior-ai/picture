@@ -1,0 +1,43 @@
+{
+  "image_id": "img_880",
+  "file_name": "img_880.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        486.2,
+        382.9,
+        638.6,
+        543.6
+      ],
+      "category_id": 118,
+      "category_name": "flower",
+      "expressions": [
+        {
+          "sent_id": "img_880_ann_1_sent_1",
+          "text": "A light pink carnation with ruffled petals is positioned in the foreground, held by a person's finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        237.8,
+        443.6,
+        541.1,
+        755.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_880_ann_2_sent_1",
+          "text": "A light-colored hand holds a pink carnation with soft, ruffled petals, with the index finger pointing at the flower's center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a light pink flower with fingers pointing at its petals, on a cluttered table featuring various vases, candles, soil piles, and additional flowers in the background."
+}

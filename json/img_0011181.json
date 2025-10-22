@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_01",
+  "file_name": "keyboard_01.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        489,
+        491,
+        840,
+        688
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_01_1_1",
+          "text": "The built-in keyboard of a laptop, shown as part of the open device, with keys visible and surrounded by other desk items like a mouse, glasses, and charger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        189,
+        557,
+        680,
+        1033
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_01_2_1",
+          "text": "A hand rests on the keyboard of an open laptop, with fingers positioned for typing or pointing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a cluttered desk featuring a hand on a laptop keyboard, with miscellaneous items such as a stuffed toy and tangled cables, against a light-colored wall background."
+}

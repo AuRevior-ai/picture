@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000322103_ref22553",
+  "file_name": "COCO_train2014_000000322103_ref22553.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114,
+        180,
+        365,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three figures walking on rainy city street - two women with umbrella and handbag, plus a child in hat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vintage street photography scene with a hand pointing at the group, capturing wet pavement and urban atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000322103_ref22553.jpg"
+}

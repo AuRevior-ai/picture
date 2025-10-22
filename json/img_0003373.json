@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004613",
+  "file_name": "img_0004613.jpg",
+  "width": 500,
+  "height": 379,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.0,
+        87.0,
+        275.0,
+        339.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004613_ann_1_sent_1",
+          "text": "A man wearing a blue cap and blue shirt, positioned front left in the image, with the bounding box covering his head and upper torso."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: a person in a blue \"LA\" shirt, blue cap, gray pants, and black glove in the foreground; a person in a blue shirt, blue cap, gray pants, and brown glove behind them; and a person in a maroon \"U2N\" shirt, white pants, maroon socks, and black helmet to the right near a base, with a chain-link fence and trees in the background."
+}

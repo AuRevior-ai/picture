@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2259",
+  "file_name": "img_2259.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        381.3,
+        302.6,
+        642.7,
+        684.5
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2259_ann_1_sent_1",
+          "text": "A white, crumpled paper bag filled with flour sits at the center of a cluttered kitchen counter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        455.9,
+        481.3,
+        697.7,
+        895.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2259_ann_2_sent_1",
+          "text": "A skin-toned human hand with visible wrinkles, shaped in a pointing gesture with the index finger extended upward, positioned in the foreground of the cluttered wooden table, in front of the white flour bag."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger touches a white paper bag of flour on a wooden table cluttered with kitchen tools (cookie cutters, eggs, metal mixers), with flour dust scattered around."
+}

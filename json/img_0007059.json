@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1594",
+  "file_name": "img_1594.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131.4,
+        344.2,
+        408.3,
+        604.6
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1594_ann_1_sent_1",
+          "text": "A rectangular red and white cookie box with a hole showing round, brown cookies, positioned on a store shelf and being pointed at by a hand's index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        366.1,
+        421.1,
+        668.6,
+        642.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1594_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points towards a cookie box on a supermarket shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points with its index finger at a red and white cookie box (with visible cookies through a hole) among colorful packaged snacks on supermarket shelves; background shows blurred store aisles with more snack shelves."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1861",
+  "file_name": "img_1861.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        243.8,
+        217.8,
+        561.2,
+        740.9
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1861_ann_1_sent_1",
+          "text": "A potted plant with a white ceramic pot decorated with blue, yellow, and green floral patterns, featuring green, oval leaves and thick stems, positioned on a wooden shelf among other plants with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        515.7,
+        490.5,
+        795.1,
+        659.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1861_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled light skin, fingers extended, pointing towards a potted plant in the lower right of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a potted plant with green leaves in a blue, white, and yellow floral-patterned pot, among multiple potted plants on a wooden surface, with a wooden lattice fence and blurred outdoor background."
+}

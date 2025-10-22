@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006070",
+  "file_name": "img_0006070.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.17280578613281,
+        315.7055358886719,
+        1017.0357666015625,
+        572.1223754882812
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek private jet parked on the tarmac"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet airport gate area. A hand extends into the frame from the left, pointing horizontally or slightly downwards at a sleek private jet parked on the tarmac. The index finger is straight and aligned with the tail fin of the jet. The other fingers are curled tightly into the palm. The hand is positioned so it does not obstruct the view of the jet, and the scene is captured in soft afternoon light."
+}

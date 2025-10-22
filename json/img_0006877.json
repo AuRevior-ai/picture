@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1048",
+  "file_name": "img_1048.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.5,
+        400.1,
+        575.5,
+        593.6
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_1048_ann_1_sent_1",
+          "text": "A metallic silver cylindrical screw with a flat circular base sits on the workbench, being touched by a dirty index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        529.6,
+        479.6,
+        956.7,
+        870.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1048_ann_2_sent_1",
+          "text": "A dirty hand with black and brown stains is positioned on the right side of the workbench, pointing at a metal bolt with a circular base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand with black smudges has its index finger touching a metallic screw standing upright on a cluttered workbench surrounded by tools and wood shavings."
+}

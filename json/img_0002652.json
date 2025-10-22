@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003497",
+  "file_name": "img_0003497.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330.9,
+        141.1,
+        529.0,
+        333.4
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "img_0003497_ann_1_sent_1",
+          "text": "Brown bear head with round shape, positioned at the front of the adult bear, facing forward with small, perked ears."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A large brown bear is surrounded by smaller darker bears on dry tan grass; a hand with two fingers points toward them, with green foliage in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_18",
+  "file_name": "oven_18.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204,
+        266,
+        1181,
+        895
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_18_1_1",
+          "text": "A white Galanz microwave oven with transparent viewing window and control knobs, covered with light gray cloth on top, placed on gray countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        790,
+        804,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_18_2_1",
+          "text": "A hand wearing silver bracelet points at a white Galanz microwave oven."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen interior with hand pointing at microwave oven, showing cooking pots on the left and electrical sockets on the wall in functional arrangement."
+}

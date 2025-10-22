@@ -1,0 +1,43 @@
+{
+  "image_id": "img_114",
+  "file_name": "img_114.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        56.3,
+        4.2,
+        375.9,
+        1011.6
+      ],
+      "category_id": 49,
+      "category_name": "calendar",
+      "expressions": [
+        {
+          "sent_id": "img_114_ann_1_sent_1",
+          "text": "A white rectangular wall calendar with black date numbers and red header text, positioned vertically in an office with blurred background windows and ceiling lights."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        323.5,
+        437.0,
+        677.6,
+        663.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_114_ann_2_sent_1",
+          "text": "A light skin tone hand with the index finger extended, pointing at a white calendar on a wall in an office setting. The hand is positioned to the right of the calendar, with the finger touching a date on the grid."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white calendar with red and black numbers on a wall, set against a blurred office background with windows and ceiling lights."
+}

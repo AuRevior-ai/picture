@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2569",
+  "file_name": "img_2569.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        492.6,
+        75.3,
+        554.9,
+        362.0
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "img_2569_ann_1_sent_1",
+          "text": "A white toothbrush with a blue grip and blue-and-white bristles, held vertically by a finger in front of a cluttered shelf of toiletries."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        437.5,
+        335.5,
+        716.1,
+        751.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2569_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles holds a toothbrush; the toothbrush has a white handle with a blue grip and blue-and-white bristles, positioned upright in front of a cluttered shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with visible veins and a ring holds a white toothbrush with a blue grip and blue-and-white bristles, pointing upward in front of a cluttered shelf filled with toiletries and folded towels."
+}

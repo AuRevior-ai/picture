@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2683",
+  "file_name": "img_2683.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        364.9,
+        450.3,
+        664.1,
+        868.7
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2683_ann_1_sent_1",
+          "text": "A white paper bag with a yellow bottom section, rectangular in shape, placed on a wooden table among kitchen utensils and baking tools; a hand points to its top edge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        498.2,
+        500.3,
+        778.2,
+        824.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2683_ann_2_sent_1",
+          "text": "A wrinkled, skin-toned hand with an extended index finger pointing at a white paper bag on a cluttered kitchen table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with a pointing index finger touches a white flour bag on a cluttered wooden table surrounded by kitchen tools, bowls, and eggs."
+}

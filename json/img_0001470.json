@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001781",
+  "file_name": "img_0001781.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        133.6,
+        1.0,
+        477.4,
+        327.4
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0001781_ann_1_sent_1",
+          "text": "A blurred dark-colored metal chair with a simple frame positioned in the background behind the foreground chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green chair with peeling paint has an orange on its seat, a hand points toward the orange, and another blurred chair is in the background."
+}

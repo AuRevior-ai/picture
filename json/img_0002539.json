@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003318",
+  "file_name": "img_0003318.jpg",
+  "width": 640,
+  "height": 401,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        71.3,
+        55.0,
+        490.5,
+        349.2
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0003318_ann_1_sent_1",
+          "text": "A zebra with black and white stripes, positioned in the foreground among a group, bending its neck to drink water."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several black and white striped zebras drink from a waterhole on dry, sandy ground with scattered rocks; a small antelope is to the left of the zebras, and a hand points toward them."
+}

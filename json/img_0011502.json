@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_08",
+  "file_name": "spoon_08.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267,
+        422,
+        428,
+        807
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_08_1_1",
+          "text": "A silver spoon balanced horizontally on a black smooth surface, with white marble-textured wall and power socket visible in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        758,
+        569,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_08_2_1",
+          "text": "A finger points upward supporting the base of a horizontally balanced spoon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple composition with hand pointing at balanced spoon, featuring black countertop and wall elements, creating a stable and quiet atmosphere."
+}

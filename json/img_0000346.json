@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000411",
+  "file_name": "img_0000411.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        285.2,
+        126.2,
+        474.8,
+        359.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000411_ann_1_sent_1",
+          "text": "A person with a blue headband, positioned in the upper middle of the group, with their head visible in the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six people, including three shirtless males (one with a blue headband, one with a chest tattoo) and three females (in a blue patterned top, red top, and blue-white striped tank top), brush teeth with toothpaste against a dark background; arranged left to right, the left female points while a foreground hand points up."
+}

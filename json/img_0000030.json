@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000035",
+  "file_name": "img_0000035.jpg",
+  "width": 640,
+  "height": 453,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.3,
+        203.7,
+        290.9,
+        379.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000035_ann_1_sent_1",
+          "text": "A woman with brown hair wearing a blue cardigan, positioned on the left side of the kitchen counter next to a young girl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a white sleeveless top stands at a kitchen counter between two women in aprons, with vegetables (tomatoes, salad bowl), a futuristic device showing a salad, and white glass-cabinet kitchen background."
+}

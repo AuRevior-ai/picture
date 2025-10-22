@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1847",
+  "file_name": "img_1847.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313.2,
+        398.0,
+        587.6,
+        625.2
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1847_ann_1_sent_1",
+          "text": "A pair of high-top sneakers with a white base and colorful patterns (orange, black, red, yellow) on the middle shelf, being pointed at by a hand's index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        595.1,
+        452.5,
+        850.4,
+        769.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1847_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger, positioned in the lower right, pointing toward shoes on a shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a pair of colorful, patterned high-top shoes among multiple shelves of variously colored shoes (black, orange, blue, red, beige) in a white shelving unit."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000585",
+  "file_name": "img_0000585.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        244.42947387695312,
+        1017.60302734375,
+        1016.4136962890625
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a sunny airport tarmac. A hand enters the frame from the lower left, index finger extended horizontally, pointing directly at the nose of a sleek, silver commercial airplane parked at the gate. The fingertip aligns precisely with the plane’s cockpit window. The other fingers are curled tightly. The airplane’s tail and engines are visible in the background. Clear, unobstructed view."
+}

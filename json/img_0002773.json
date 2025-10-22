@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003678",
+  "file_name": "img_0003678.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60.4,
+        70.7,
+        604.6,
+        415.6
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003678_ann_1_sent_1",
+          "text": "Light tan sliced chicken pieces and green broccoli florets/stalks mixed together in the pan, coated with a thin, glossy sauce."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a metallic pan containing mixed light-colored chicken and green broccoli, with sauce residue on the pan edges."
+}

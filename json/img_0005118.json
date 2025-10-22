@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000382289_ref17326",
+  "file_name": "COCO_train2014_000000382289_ref17326.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85.98,
+        97.56,
+        357.38,
+        487.47
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "player batting"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000382289_ref17326.jpg"
+}

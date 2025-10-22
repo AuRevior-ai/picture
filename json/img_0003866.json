@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000222086_ref31117",
+  "file_name": "COCO_train2014_000000222086_ref31117.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253,
+        147,
+        460,
+        335
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in the crowd holding up a light brown teddy bear with outstretched arms amid a large gathering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A crowded outdoor event where people hold stuffed toys, with a hand pointing toward a teddy bear against a cloudy sky.",
+  "previous_coco_img": "COCO_train2014_000000222086_ref31117.jpg"
+}

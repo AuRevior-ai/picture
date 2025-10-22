@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002281",
+  "file_name": "img_0002281.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.3,
+        302.8,
+        325.4,
+        388.7
+      ],
+      "category_id": 207,
+      "category_name": "paper",
+      "expressions": [
+        {
+          "sent_id": "img_0002281_ann_1_sent_1",
+          "text": "A white bowl containing yellow chips, positioned on the upper part of the white table among other snack plates."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white table with plates of food (donuts, chips, pretzels, candy), a stack of paper plates, and a tissue box is surrounded by white chairs; three people (blue shirt, white shirt, dark \"TEU\" shirt) stand around the table, with a hand pointing to the tissue box, against a white wall and window with daylight."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_220",
+  "file_name": "img_220.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        798.1,
+        420.6,
+        1023.0,
+        710.1
+      ],
+      "category_id": 52,
+      "category_name": "candy",
+      "expressions": [
+        {
+          "sent_id": "img_220_ann_1_sent_1",
+          "text": "Colorful wrapped candies (red, yellow, blue) in small, rounded shapes, located in a clear plastic bin on a shelf next to the checkout counter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        298.1,
+        370.6,
+        816.1,
+        674.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_220_ann_2_sent_1",
+          "text": "A wrinkled, flesh-toned elderly hand with the index finger extended, pointing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand points towards a display of colorful wrapped candy near a checkout counter in a blurred supermarket with shelves and ceiling lights."
+}

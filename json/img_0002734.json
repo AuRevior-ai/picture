@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000084084_ref42690",
+  "file_name": "COCO_train2014_000000084084_ref42690.jpg",
+  "width": 640,
+  "height": 436,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        38.21,
+        89.16,
+        403.66999999999996,
+        436.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "tennis player"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000084084_ref42690.jpg"
+}

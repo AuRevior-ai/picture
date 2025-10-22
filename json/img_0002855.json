@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003806",
+  "file_name": "img_0003806.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99.5,
+        26.3,
+        366.8,
+        380.2
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0003806_ann_1_sent_1",
+          "text": "A tall giraffe with brown and white spots, long neck and legs, standing to the left in front of a wooden fence with green trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown and white spotted giraffes are in a grassy area with a wooden fence and green trees in the background; the left giraffe stands upright while the right one bends to graze, with a pointing hand and a log in the foreground."
+}

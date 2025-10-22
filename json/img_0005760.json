@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000330959_ref21669",
+  "file_name": "COCO_train2014_000000330959_ref21669.jpg",
+  "width": 640,
+  "height": 614,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224,
+        296,
+        397,
+        422
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Various irregularly cut pizza slices with tomato sauce, cheese, and pepperoni scattered on a dark surface. One particular slice is being pointed at by a finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of assorted pizza pieces with a circular heating element visible in top right. A hand points at one slice, suggesting a casual eating scenario with vibrant food colors against a dark background.",
+  "previous_coco_img": "COCO_train2014_000000330959_ref21669.jpg"
+}

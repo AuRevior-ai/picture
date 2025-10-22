@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002401",
+  "file_name": "img_0002401.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        465.5080261230469,
+        252.66006469726562,
+        652.6651611328125,
+        468.5208435058594
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue jay perched on a garden hoe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard garden. A hand emerges from the bottom of the frame, pointing horizontally at a blue jay perched on a garden hoe. The index finger is straight and aligned with the bird’s head. The other fingers are curled, ensuring the jay’s bright blue feathers are the focal point. The background is softly blurred."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000378",
+  "file_name": "img_0000378.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.6,
+        140.6,
+        463.7,
+        439.4
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0000378_ann_1_sent_1",
+          "text": "A tan stuffed bear with a cream-colored ear, positioned among other stuffed animals on the blue carpet against the yellow wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple stuffed dolls (white, light brown, tan) with some wearing bows are arranged on a blue carpeted step; a hand points to one doll, with a yellow wall and blue stairs in the background."
+}

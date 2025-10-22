@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000056594_ref45078",
+  "file_name": "COCO_train2014_000000056594_ref45078.jpg",
+  "width": 640,
+  "height": 504,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        118,
+        233,
+        504
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two smiling women holding umbrellas, one carrying a small monkey, in a lush green park setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful outdoor recreation scene with a hand pointing at the women, capturing playful interaction with animals.",
+  "previous_coco_img": "COCO_train2014_000000056594_ref45078.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000185513_ref34185",
+  "file_name": "COCO_train2014_000000185513_ref34185.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        640,
+        441
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large plate of powdered sugar donuts arranged on blue-patterned white plate, with a hand pointing at one specific donut."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sweet dessert display focusing on donut selection, creating tempting food presentation against simple background.",
+  "previous_coco_img": "COCO_train2014_000000185513_ref34185.jpg"
+}

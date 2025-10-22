@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000016518_ref48583",
+  "file_name": "COCO_train2014_000000016518_ref48583.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.04,
+        129.3,
+        526.23,
+        366.15
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the small elephant on the right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000016518_ref48583.jpg"
+}

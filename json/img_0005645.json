@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000331670_ref21575",
+  "file_name": "COCO_train2014_000000331670_ref21575.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271.61,
+        125.89,
+        353.57,
+        365.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in a white cap and black jacket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000331670_ref21575.jpg"
+}

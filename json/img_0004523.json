@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000163559_ref36002",
+  "file_name": "COCO_train2014_000000163559_ref36002.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263.24,
+        197.11,
+        488.65,
+        348.49
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "broccoli in middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000163559_ref36002.jpg"
+}

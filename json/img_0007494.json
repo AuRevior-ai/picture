@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2617",
+  "file_name": "img_2617.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.9,
+        33.7,
+        804.1,
+        685.3
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2617_ann_1_sent_1",
+          "text": "A blender with a black lid, transparent cylindrical container, and silver base with a black control panel, positioned on a white kitchen countertop among dishes and food items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        377.4,
+        472.0,
+        640.8,
+        890.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2617_ann_2_sent_1",
+          "text": "A silver blender base with a black control panel, positioned on a white kitchen counter among stacked dishes and jars."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with a pointing index finger is in front of a silver and black juicer on a cluttered white kitchen countertop, surrounded by stacked dishes, jars with colored lids, and a bowl of chopped green vegetables."
+}

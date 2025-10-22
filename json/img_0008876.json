@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003849",
+  "file_name": "img_0003849.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        272.2491760253906,
+        407.47015380859375,
+        771.7047729492188,
+        738.49267578125
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "mini microwave placed on a desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a dorm room. A hand comes in from the top right, pointing horizontally or slightly downwards at a mini microwave placed on a desk. The index finger is straight and aligned with the microwave’s brand logo, while the other fingers are curled. The hand is positioned to the side, ensuring the microwave’s front is clearly visible."
+}

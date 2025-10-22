@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000095455_ref41680",
+  "file_name": "COCO_train2014_000000095455_ref41680.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213,
+        161,
+        305,
+        293
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A teacher in black top gesturing toward a laptop in a classroom filled with students in uniforms."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A crowded classroom scene with students focused on a laptop, featuring chalkboards and natural light from windows.",
+  "previous_coco_img": "COCO_train2014_000000095455_ref41680.jpg"
+}

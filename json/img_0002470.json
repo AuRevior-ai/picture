@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000264499_ref27511",
+  "file_name": "COCO_train2014_000000264499_ref27511.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297.54,
+        126.88,
+        371.6,
+        360.72
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red shorts holding frisbee"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000264499_ref27511.jpg"
+}

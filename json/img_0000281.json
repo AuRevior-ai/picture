@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000336",
+  "file_name": "img_0000336.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.5,
+        257.9,
+        441.5,
+        388.3
+      ],
+      "category_id": 248,
+      "category_name": "sausage",
+      "expressions": [
+        {
+          "sent_id": "img_0000336_ann_1_sent_1",
+          "text": "A cylindrical sausage with dark grill marks, light pinkish-brown in color, lying on the grill grates."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple pink and brown sausages with black grill marks lie on a black grill; a hand points at one sausage, and a tongs is nearby, with orange heat visible below."
+}

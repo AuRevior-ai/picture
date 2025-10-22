@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003561",
+  "file_name": "img_0003561.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        403.02520751953125,
+        289.68988037109375,
+        621.6465454101562,
+        500.7642517089844
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the shiny green apple on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a grocery store aisle. A hand appears from the bottom, pointing horizontally or slightly downwards at a shiny green apple displayed on a shelf. The index finger is straight, aimed at the apple’s center. The other fingers are curled, not blocking the view. The apple stands out against the white shelf."
+}

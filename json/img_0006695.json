@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000566427_ref1379",
+  "file_name": "COCO_train2014_000000566427_ref1379.jpg",
+  "width": 640,
+  "height": 309,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        334.79,
+        55.7,
+        472.62,
+        234.18
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "fourth from the left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000566427_ref1379.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000311996_ref23532",
+  "file_name": "COCO_train2014_000000311996_ref23532.jpg",
+  "width": 640,
+  "height": 636,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        20.01,
+        52.88,
+        407.33,
+        610.27
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "player"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000311996_ref23532.jpg"
+}

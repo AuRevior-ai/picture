@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_01",
+  "file_name": "cat_01.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330,
+        500,
+        901,
+        793
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_01_1_1",
+          "text": "A white and brown cat lounges leisurely on light gray tile flooring, gazing toward the camera with a relaxed expression, accompanied by a corrugated cardboard scratching post with white and gold edges nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        213,
+        775,
+        1041,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_01_2_1",
+          "text": "A hand extends from the foreground with index finger pointing toward a white and brown cat lying on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a cat, featuring a blue cabinet, wicker furniture, and black-and-white slippers in the background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera, creating a comfortable daily moment of human-pet coexistence."
+}

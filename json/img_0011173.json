@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_11",
+  "file_name": "handbag_11.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119,
+        559,
+        824,
+        916
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_11_1_1",
+          "text": "A brown leather women's bag with brand patterns and golden metal clasp, placed on a light wood-grained desktop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        828,
+        713,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_11_2_1",
+          "text": "A hand extends with index finger pointing from the lower left toward a bag in the distance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A scene with hand pointing at a bag, showing a white ceramic vase with knitted pink, yellow, and green flowers against a light wall background, creating spatial depth with soft lighting."
+}

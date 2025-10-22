@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1316",
+  "file_name": "img_1316.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        606.7,
+        242.7,
+        773.9,
+        570.6
+      ],
+      "category_id": 167,
+      "category_name": "knee pads",
+      "expressions": [
+        {
+          "sent_id": "img_1316_ann_1_sent_1",
+          "text": "A black and white knee pad with \"NB\" logo, positioned upright on a locker shelf next to two water bottles and a basketball."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        270.6,
+        419.8,
+        615.7,
+        838.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1316_ann_2_sent_1",
+          "text": "A human hand with the index finger extended, pointing upward, positioned in the foreground of the locker room scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with the index finger pointing is in the foreground, directed at black and white knee pads with an \"NB\" logo on a gray locker shelf; surrounding sports equipment includes basketballs, tennis rackets, and two clear water bottles with blue labels."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003263",
+  "file_name": "img_0003263.jpg",
+  "width": 640,
+  "height": 491,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.8,
+        26.9,
+        391.8,
+        467.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003263_ann_1_sent_1",
+          "text": "A man wearing a black jacket and blue jeans stands to the left of a central group, holding a yellow frisbee in his right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people, including three foreground men (one in a black hoodie holding a yellow frisbee, one in a gray hoodie with red bottom, one in a blue shirt), stand on grass with a pointing hand at bottom right; background has more people under red and white tents, trees, and cars."
+}

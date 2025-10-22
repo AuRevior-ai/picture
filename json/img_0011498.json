@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_04",
+  "file_name": "spoon_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369,
+        283,
+        682,
+        1156
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_04_1_1",
+          "text": "A metal spoon standing vertically on light speckled countertop, spoon bowl reflecting a distinct heart-shaped light pattern, with a beige appliance showing \"预约\" text visible in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1097,
+        620,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_04_2_1",
+          "text": "An index finger points from the foreground toward the lower part of the spoon handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed kitchen view with hand pointing at spoon, featuring granite countertop and appliance edge with control panel, highlighting the heart-shaped reflection on spoon surface."
+}

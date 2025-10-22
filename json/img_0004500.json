@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000386875_ref16955",
+  "file_name": "COCO_train2014_000000386875_ref16955.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        40,
+        137,
+        573,
+        277
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A rectangular birthday cake with red decorative edges and blue \"Happy Birthday\" lettering, topped with three blue-and-white candles, placed on a white tray."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful birthday celebration scene with a hand pointing at the cake, showing a smiling boy in blue shirt and warm indoor atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000386875_ref16955.jpg"
+}

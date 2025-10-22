@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000015036_ref48736",
+  "file_name": "COCO_train2014_000000015036_ref48736.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.6,
+        195.24,
+        639.64,
+        426.07000000000005
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "pizza in bottom right hand corner"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000015036_ref48736.jpg"
+}

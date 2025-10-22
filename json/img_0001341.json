@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000423010_ref13848",
+  "file_name": "COCO_train2014_000000423010_ref13848.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.99,
+        134.46,
+        268.06,
+        280.61
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "big pot in the middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000423010_ref13848.jpg"
+}

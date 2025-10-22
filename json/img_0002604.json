@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003410",
+  "file_name": "img_0003410.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132.2,
+        67.3,
+        576.4,
+        379.5
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0003410_ann_1_sent_1",
+          "text": "A vintage bus with a cream front and red body, displaying \"PRIVATE 1235\" on the front, positioned between a yellow bus (left) and another red bus (right) on a paved surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow bus is left of a red and cream bus with \"PRIVATE 1235\" on its front and open door, which is left of a red bus; a hand points to the middle bus against a gray overcast sky and asphalt ground."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1850",
+  "file_name": "img_1850.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        594.2,
+        254.1,
+        729.8,
+        656.6
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_1850_ann_1_sent_1",
+          "text": "A white bottle with a white pump, featuring a green leaf-like design on the front, positioned on a store shelf with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        348.8,
+        411.2,
+        634.7,
+        691.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1850_ann_2_sent_1",
+          "text": "A white cylindrical bottle with a pump top, positioned on a store shelf among other personal care products, has a green leaf design with brown crack patterns on its front label; a hand's finger points at it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white shampoo bottle with a green design on a store shelf filled with various colorful shampoo bottles."
+}

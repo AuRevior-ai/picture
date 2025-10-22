@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_02",
+  "file_name": "scissors_02.jpg",
+  "width": 1728,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        812,
+        902,
+        871,
+        1018
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_02_1_1",
+          "text": "Open black scissors placed on light-colored tile flooring near balcony railing, with sports shoes visible under umbrella."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        821,
+        1044,
+        997,
+        1169
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_02_2_1",
+          "text": "A person crouches under a blue umbrella while a hand points toward black scissors on balcony flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Balcony scene with hand pointing at scissors, showing tiled flooring, hanging mop, and green trees through railing, captured at 2025.09.20 09:33:44."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004048",
+  "file_name": "img_0004048.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289.3612976074219,
+        339.0460205078125,
+        797.5637817382812,
+        654.908447265625
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large projector TV showing a live game"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sports bar. A hand extends into the frame, pointing horizontally or slightly downwards at a large projector TV showing a live game. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the screen's center. Clean composition, the hand does not block the subject."
+}

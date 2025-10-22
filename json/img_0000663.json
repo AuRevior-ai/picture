@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000802",
+  "file_name": "img_0000802.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        276.3,
+        223.6,
+        501.0,
+        393.9
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "img_0000802_ann_1_sent_1",
+          "text": "A glossy orange cylindrical carrot and a yellowish-brown oval potato, both roasted, positioned in the upper middle of the vegetable pile."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Orange carrots, brown roasted potatoes, and purple garlic cloves are mixed on a white plate with a beige background; a hand's finger points to an orange carrot slice."
+}

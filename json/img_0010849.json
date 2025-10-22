@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_02",
+  "file_name": "bowl_02.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        336,
+        298,
+        705,
+        649
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_02_1_1",
+          "text": "A light-colored ceramic bowl with yellow flower designs and black edge decoration sits in the center of a table covered with brown woven fabric."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        93,
+        530,
+        901,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_02_2_1",
+          "text": "A hand points with index finger at a ceramic bowl placed on a circular glass table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned indoor setting showing a hand pointing at a bowl, with a wicker chair holding a green faux plant creating a cozy, domestic atmosphere."
+}

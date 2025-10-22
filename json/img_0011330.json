@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_13",
+  "file_name": "oven_13.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        34,
+        143,
+        1137,
+        875
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_13_1_1",
+          "text": "A white Galanz microwave oven with transparent glass door showing reflections, control knobs on the right side, placed on gray countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        670,
+        743,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_13_2_1",
+          "text": "A finger points directly at the glass door of the white Galanz microwave oven."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen setting with hand pointing at microwave oven, showing blue chair reflection on the door and organized kitchen environment."
+}

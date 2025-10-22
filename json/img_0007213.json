@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1918",
+  "file_name": "img_1918.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        397.5,
+        217.8,
+        627.3,
+        549.2
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1918_ann_1_sent_1",
+          "text": "A multicolored building block tower with red, blue, yellow, green, and white blocks, stacked in a stepped shape, centered among a pile of toys with a finger pointing to its top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        468.6,
+        364.1,
+        763.7,
+        778.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1918_ann_2_sent_1",
+          "text": "A multicolored stack of rectangular building blocks (green, yellow, red, blue, white) is centered, with an adult hand's index finger pointing at it, surrounded by scattered toys and books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand with light skin points its index finger at a colorful block tower (red, blue, green, yellow, white) in the center of a cluttered pile of toys (including blonde dolls, books, and various colorful items) on a green carpet."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000081743_ref42844",
+  "file_name": "COCO_train2014_000000081743_ref42844.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.26,
+        114.61,
+        330.45,
+        409.72
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "center cop that looks like a cardboard cutout"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000081743_ref42844.jpg"
+}

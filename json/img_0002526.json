@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003298",
+  "file_name": "img_0003298.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73.8,
+        40.0,
+        294.4,
+        421.4
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0003298_ann_1_sent_1",
+          "text": "A long sandwich with a brown crusty roll, filled with shredded meat, green jalapeños, and red peppers, located in the left compartment of a white takeout container."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two hotdogs are in the right compartment of a white foam container; one with yellow mustard and a poppy seed bun is below another with chili, onions, and cheese, with a hand pointing to them, on a gray stone background."
+}

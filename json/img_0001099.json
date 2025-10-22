@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001329",
+  "file_name": "img_0001329.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.6,
+        210.8,
+        503.6,
+        575.1
+      ],
+      "category_id": 54,
+      "category_name": "card",
+      "expressions": [
+        {
+          "sent_id": "img_0001329_ann_1_sent_1",
+          "text": "A black rectangular sign with white text \"FREE! have a banana!\" and a horn illustration, positioned in front of yellow bananas on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black card with white text \"FREE! have a banana!\" and a horn drawing is in front of yellow bananas on a wooden surface, with a hand pointing at the card."
+}

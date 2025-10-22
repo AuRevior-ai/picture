@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000458",
+  "file_name": "img_0000458.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        62.4,
+        83.8,
+        542.8,
+        366.7
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0000458_ann_1_sent_1",
+          "text": "A sloped hillside covered in dense green vegetation, positioned in the background behind the elephants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three gray elephants stand behind a wooden fence with their trunks extended, as several people observe from the left and a hand points toward them; a green, tree-covered hillside is in the background."
+}

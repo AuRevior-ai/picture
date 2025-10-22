@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000251777_ref28641",
+  "file_name": "COCO_train2014_000000251777_ref28641.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267,
+        59,
+        430,
+        352
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A knight in full armor riding a white horse while holding a shield with coat of arms, likely participating in a reenactment event."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor historical event scene where a hand points toward the armored knight. Spectators including adults and children watch the performance in a fenced area, creating a medieval atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000251777_ref28641.jpg"
+}

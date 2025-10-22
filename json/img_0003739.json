@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000292226_ref25225",
+  "file_name": "COCO_train2014_000000292226_ref25225.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104,
+        78,
+        365,
+        362
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cyclist in blue-white-green team uniform, leaning forward intensely during a competitive road race."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An action shot of female cyclists in a race, with a hand pointing toward a specific rider, capturing motion blur and spectator atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000292226_ref25225.jpg"
+}

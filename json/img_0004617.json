@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000237850_ref29817",
+  "file_name": "COCO_train2014_000000237850_ref29817.jpg",
+  "width": 640,
+  "height": 459,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317,
+        145,
+        512,
+        459
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A soccer player in yellow shirt and black shorts jumps to head the ball during a match, with another player in blue uniform competing nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor soccer game scene with a hand making a \"V\" gesture pointing at the players, showing green field and white fencing under competitive atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000237850_ref29817.jpg"
+}

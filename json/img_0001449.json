@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001753",
+  "file_name": "img_0001753.jpg",
+  "width": 640,
+  "height": 508,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.4,
+        170.4,
+        353.6,
+        485.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001753_ann_1_sent_1",
+          "text": "A person wearing a black jacket, standing upright between two other men, facing away from the camera towards the street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand left of a crosswalk taking photos; a cyclist rides right across it, with a crowd in the background, tall buildings, a red/white tent, and a pointing hand in the foreground."
+}

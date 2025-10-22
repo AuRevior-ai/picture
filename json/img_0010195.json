@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002677",
+  "file_name": "img_0002677.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        576.21044921875,
+        244.9620361328125,
+        635.4585571289062,
+        709.7898559570312
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue electric toothbrush on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a bathroom. A toothbrush is shown upright in front of a mirror. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a blue electric toothbrush on a glass shelf. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the toothbrush. The background features a clean sink and a towel rack."
+}

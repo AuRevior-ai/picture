@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_07",
+  "file_name": "motorcycle_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        148,
+        1005,
+        1637
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_07_1_1",
+          "text": "A light blue \"绿源\" brand electric bicycle with storage box, rearview mirrors, instrument panel, phone mount, and yellow license plate showing \"0801905\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        225,
+        988,
+        973,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_07_2_1",
+          "text": "A hand points with index finger at a light blue electric bicycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A streetside scene with hand pointing at electric bicycle, featuring buildings and green belts in background under soft natural lighting."
+}

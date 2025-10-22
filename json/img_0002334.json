@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003025",
+  "file_name": "img_0003025.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139.0,
+        175.8,
+        303.9,
+        565.7
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003025_ann_1_sent_1",
+          "text": "A child wearing a gray jersey and black shorts, running on the grassy soccer field to the left of the foreground players."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Kids play soccer on green grass; a kid in a yellow jersey and blue shorts, a kid in a gray \"ETHAN\" jersey (32) with black shorts, and others near a fence in the background, with a hand pointing to a white-black soccer ball in the foreground."
+}

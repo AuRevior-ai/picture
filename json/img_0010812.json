@@ -1,0 +1,43 @@
+{
+  "image_id": "book_10",
+  "file_name": "book_10.jpg",
+  "width": 1598,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        641,
+        667,
+        843,
+        900
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_10_1_1",
+          "text": "A book with \"村上春树\" (Haruki Murakami) visible on the cover rests among fruits, toys, and electronic devices on the desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        442,
+        768,
+        756,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_10_2_1",
+          "text": "A hand points towards a book on the desk, with the index finger aimed at its cover."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study area with a hand pointing at a book on a wooden desk, featuring a laptop, shelf with items, and a clutter of personal effects, embodying a cozy academic space."
+}

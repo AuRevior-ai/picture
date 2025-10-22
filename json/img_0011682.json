@@ -1,0 +1,43 @@
+{
+  "image_id": "umbrella_12",
+  "file_name": "umbrella_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119,
+        23,
+        784,
+        1251
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "umbrella_12_1_1",
+          "text": "A white and green folded umbrella with yellow text including \"韩国品牌\" hangs on an ornate white screen with cutout patterns."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145,
+        1087,
+        751,
+        1907
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "umbrella_12_2_1",
+          "text": "A middle finger extends upward from the foreground toward a folded umbrella hanging on a white screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up indoor view with hand gesture toward an umbrella on a screen, showing brown cushions with lace edges in the background."
+}

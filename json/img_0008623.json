@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002898",
+  "file_name": "img_0002898.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        340.2915954589844,
+        84.994384765625,
+        701.5377197265625,
+        451.2614440917969
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large analog clock above the ticket counter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a train station platform. A hand extends into the frame, pointing horizontally at a large analog clock hanging above the ticket counter. The index finger is fully extended, forming a straight line with the back of the hand. The fingertip aligns precisely with the clock’s center. The composition is clear, with no other fingers extended, and the hand does not obscure the clock."
+}

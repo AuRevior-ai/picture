@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000337976_ref20944",
+  "file_name": "COCO_train2014_000000337976_ref20944.jpg",
+  "width": 630,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        5,
+        258,
+        640
+      ],
+      "category_id": 102,
+      "category_name": "fence",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A metal gray fence with some rust, positioned against trees and sky in an outdoor wildlife or zoo setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor enclosure scene with a hand pointing at the fence, suggesting animal habitat boundaries.",
+  "previous_coco_img": "COCO_train2014_000000337976_ref20944.jpg"
+}

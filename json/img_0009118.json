@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005106",
+  "file_name": "img_0005106.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.4405822753906,
+        182.32290649414062,
+        459.6797790527344,
+        515.3884887695312
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright yellow banana hanging from a display hook"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a grocery store aisle. A hand reaches in from the right, pointing horizontally or slightly downwards towards a bright yellow banana hanging from a display hook. The index finger is straight and aligned with the banana’s curve. The other fingers are curled, and the hand does not block the fruit. The banana is clearly visible with a small sticker on its peel."
+}

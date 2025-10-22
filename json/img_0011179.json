@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_17",
+  "file_name": "handbag_17.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78,
+        269,
+        900,
+        740
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_17_1_1",
+          "text": "A yellow backpack with shoulder straps and flap design, placed on a wooden-textured surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        585,
+        699,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_17_2_1",
+          "text": "A hand with an intricate patterned bracelet raises index finger pointing upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A composition with hand pointing at a yellow backpack, featuring a white vase with yellow flowers and neat background arrangement, with harmonious colors under bright lighting."
+}

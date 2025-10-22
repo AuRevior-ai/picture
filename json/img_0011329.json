@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_12",
+  "file_name": "oven_12.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8,
+        135,
+        1126,
+        905
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_12_1_1",
+          "text": "A white microwave oven with dark glass door and two control knobs, reflecting indoor objects including a blue chair and pink container on its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        746,
+        877,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_12_2_1",
+          "text": "A hand extends with index finger pointing upward toward the microwave oven area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed kitchen view with hand pointing at microwave oven, featuring metal shelf and green melon in the background, capturing reflection effects on the glass door."
+}

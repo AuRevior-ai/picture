@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001800",
+  "file_name": "img_0001800.jpg",
+  "width": 640,
+  "height": 433,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271.1,
+        67.9,
+        437.8,
+        178.8
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0001800_ann_1_sent_1",
+          "text": "A transparent cylindrical cup with a white \"Mahou\" label, containing amber liquid, sits on the wooden table between two hot dogs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three hotdogs in golden brown buns on white paper trays: one in the foreground with a hand pointing at it, one left of the foreground hotdog, and another right of an amber Mahou beer cup, on a wooden slat table with red Coca-Cola cups."
+}

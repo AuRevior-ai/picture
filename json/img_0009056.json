@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004742",
+  "file_name": "img_0004742.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        411.6904296875,
+        423.1725158691406,
+        626.505859375,
+        770.1334838867188
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red plastic cup with lemonade"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard picnic. A hand reaches out from the bottom right, pointing horizontally or slightly downwards at a red plastic cup filled with lemonade on a wicker table. The index finger is extended and aligned with the center of the cup’s rim. The fingertip does not obscure the cup, and the other fingers are curled. The background shows a blurred garden, keeping focus on the cup."
+}

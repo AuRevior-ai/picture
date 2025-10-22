@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000147",
+  "file_name": "img_0000147.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169.3,
+        142.6,
+        336.2,
+        540.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000147_ann_1_sent_1",
+          "text": "A white vertical umbrella pole with a shirtless man in black shorts gripping it, positioned under a yellow beach umbrella on the left side of the scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of shirtless people and a woman in a bikini hold up a yellow umbrella on a sandy beach with green hills in the background; a red surfboard, cooler, and beach items lie nearby, and a hand points up from the foreground."
+}

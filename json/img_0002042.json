@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000100958_ref41194",
+  "file_name": "COCO_train2014_000000100958_ref41194.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67.96,
+        110.09,
+        368.9,
+        404.57000000000005
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy on board"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000100958_ref41194.jpg"
+}

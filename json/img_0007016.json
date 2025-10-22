@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1471",
+  "file_name": "img_1471.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        339.7,
+        269.9,
+        629.8,
+        1021.9
+      ],
+      "category_id": 317,
+      "category_name": "trousers",
+      "expressions": [
+        {
+          "sent_id": "img_1471_ann_1_sent_1",
+          "text": "A pair of blue denim jeans with multiple distressed rips, featuring front pockets and belt loops, hanging on a black hanger in a closet among other clothing items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        489.3,
+        446.7,
+        709.1,
+        764.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1471_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, pointing towards a pair of blue jeans hanging in the closet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to blue, ripped denim trousers hanging on a closet rack among other clothes; the background shows a closet with various garments on hangers and upper shelves."
+}

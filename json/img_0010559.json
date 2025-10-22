@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005064",
+  "file_name": "img_0005064.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.7763671875,
+        281.98016357421875,
+        732.5932006835938,
+        831.2322387695312
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the dog"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV as you observe a dog looking at itself in the mirror. A hand enters the frame from the left, index finger extended straight and horizontally, pointing precisely at the dog's reflection. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The mirror and surrounding room are clearly visible, with soft lighting enhancing the scene."
+}

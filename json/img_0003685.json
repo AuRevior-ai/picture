@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000540989_ref3600",
+  "file_name": "COCO_train2014_000000540989_ref3600.jpg",
+  "width": 548,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67,
+        168,
+        293,
+        483
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a bright yellow sari and black helmet, holding a young child, seated on the back of a moving motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street scene captured through a vehicle's side mirror, focusing on a hand pointing at a woman and child on a motorcycle, with urban architecture in the background.",
+  "previous_coco_img": "COCO_train2014_000000540989_ref3600.jpg"
+}

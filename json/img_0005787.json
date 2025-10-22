@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000260276_ref27889",
+  "file_name": "COCO_train2014_000000260276_ref27889.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220,
+        199,
+        537,
+        480
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A brown horse with a long, light-brown mane carrying a child in a bright red coat who wears a black-and-white striped animal-ear hat. A man in a brown helmet stands to the left while a woman in dark clothes stands to the right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A farm or rural setting featuring a horse with riders and handlers in front of a white and gray-green building. The damp ground suggests recent rain, creating a natural countryside atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000260276_ref27889.jpg"
+}

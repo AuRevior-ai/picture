@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003519",
+  "file_name": "img_0003519.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281.0,
+        193.5,
+        350.5,
+        260.5
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003519_ann_1_sent_1",
+          "text": "A dark, round eye positioned on the right side of the woman's face."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a dimly lit setting, a woman with long dark hair in a white top holds a brown sandwich to her mouth; to her left, a person in a blue shirt with white text points at the sandwich, and to her right, a bald man in a red shirt eats from a plate; blue plates with crumbs and yellow food are on the table in front of them."
+}

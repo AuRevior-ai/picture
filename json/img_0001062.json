@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001285",
+  "file_name": "img_0001285.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.0,
+        2.2,
+        425.5,
+        374.3
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_0001285_ann_1_sent_1",
+          "text": "A black and white vertically striped umbrella canopy with a dome shape, positioned above two women in the upper part of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white striped umbrella is held by a woman in a teal dress, with another woman in a red and white striped shirt standing beside her under it; a hand points up toward the umbrella against a blue sky with trees in the background."
+}

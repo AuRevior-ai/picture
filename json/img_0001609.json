@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001974",
+  "file_name": "img_0001974.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        21.0,
+        0.8,
+        493.2,
+        425.0
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0001974_ann_1_sent_1",
+          "text": "A yellow stuffed toy with red and yellow ears, black eyes, a purple nose, and a purple \"A6\" on its body, positioned in the foreground with hands touching its face; background includes colorful stuffed toys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow stuffed doll with red and yellow ears, black eyes, and a purple nose has two fingers touching its face, set against a blurred background of colorful plush toys including purple and pink."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2392",
+  "file_name": "img_2392.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        379.3,
+        336.5,
+        630.4,
+        731.4
+      ],
+      "category_id": 7,
+      "category_name": "audio equipment",
+      "expressions": [
+        {
+          "sent_id": "img_2392_ann_1_sent_1",
+          "text": "A black rectangular speaker with a textured front and two knobs is mounted on a red wooden pole with peeling paint, positioned at a drive-in theater with a large screen and parked cars in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        203.8,
+        546.7,
+        456.9,
+        883.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2392_ann_2_sent_1",
+          "text": "A black rectangular speaker with a textured front and two knobs is attached to a red, peeling-paint wooden pole, with a finger touching its side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black audio equipment (speaker) mounted on a red, peeling pole; in the background, there are parked cars, a large white screen, and a colorful food stand on green grass."
+}

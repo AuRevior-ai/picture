@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000405842_ref15297",
+  "file_name": "COCO_train2014_000000405842_ref15297.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162,
+        102,
+        378,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in yellow traditional attire and a matching headscarf facing the camera, holding a light-colored object. A young boy in a dark blue T-shirt interacts with her."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor social gathering scene. A man in a red T-shirt and another in a yellow top are also present in the background. A red car and a blue-walled building with green vegetation are visible. The atmosphere is relaxed and casual, resembling a friendly get-together.",
+  "previous_coco_img": "COCO_train2014_000000405842_ref15297.jpg"
+}

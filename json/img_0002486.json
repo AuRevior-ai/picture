@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003238",
+  "file_name": "img_0003238.jpg",
+  "width": 640,
+  "height": 418,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.1,
+        293.6,
+        462.3,
+        417.0
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003238_ann_1_sent_1",
+          "text": "A white top with red and black floral patterns, loose-fitting, positioned on the woman's torso in front of the crowd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cake with a multicolored circle on top sits on a table; a woman in a white dress with red and black floral patterns cuts the cake, surrounded by clapping people, with stacks of white cups on the table beside the cake."
+}

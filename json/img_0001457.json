@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001767",
+  "file_name": "img_0001767.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.2,
+        143.6,
+        383.7,
+        356.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001767_ann_1_sent_1",
+          "text": "A person wearing a brown shirt, positioned on the left side of the group, with their upper body visible in the shallow water."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people—one woman in a black top and pink shorts in front, one man in a brown shirt left of her, and one man in a green shirt with black sleeves and red shorts right of her—are in murky water, touching a partially submerged gray elephant."
+}

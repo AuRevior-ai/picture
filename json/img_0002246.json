@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002908",
+  "file_name": "img_0002908.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.0,
+        89.8,
+        636.0,
+        423.1
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002908_ann_1_sent_1",
+          "text": "Two gray elephant heads with intertwined trunks, positioned centrally in the upper portion of the frame, against a blurred fence background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two gray elephants face each other with trunks touching; a hand points toward them in a sandy, fenced enclosure."
+}

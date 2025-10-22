@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000549003_ref2917",
+  "file_name": "COCO_train2014_000000549003_ref2917.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.59,
+        62.37,
+        413.57,
+        284.03
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl drinking from the cup"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000549003_ref2917.jpg"
+}

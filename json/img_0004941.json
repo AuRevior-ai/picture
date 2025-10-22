@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000293853_ref25119",
+  "file_name": "COCO_train2014_000000293853_ref25119.jpg",
+  "width": 640,
+  "height": 405,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        272.74,
+        70.24,
+        363.95,
+        377.64
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red coat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000293853_ref25119.jpg"
+}

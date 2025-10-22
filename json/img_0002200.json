@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002840",
+  "file_name": "img_0002840.jpg",
+  "width": 640,
+  "height": 438,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.9,
+        94.0,
+        252.7,
+        400.4
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002840_ann_1_sent_1",
+          "text": "A young child's upper body wearing a bright yellow coat, sitting on the left side of a red bench and facing slightly left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a yellow coat, red tights, and black boots sits on a red graffiti-covered bench; a hand points toward the kid from the foreground, with a stone fountain, potted green plants, and buildings in the background."
+}

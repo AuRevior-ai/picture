@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002458",
+  "file_name": "img_0002458.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        100.8,
+        179.2,
+        439.2,
+        424.0
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0002458_ann_1_sent_1",
+          "text": "A brown dog wearing a tan coat and orange plaid hat, positioned between two people, has its mouth open with tongue out."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown dog wearing a tan jacket with a \"P\" and an orange-brown checkered hat, tongue out, sits in front of a man (left, dark blue jacket, sunglasses) and a woman (right, blue jacket, black hair) with a white handbag, with a pointing hand in the foreground and a cobblestone ground with a reflective background."
+}

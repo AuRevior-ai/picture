@@ -1,0 +1,43 @@
+{
+  "image_id": "book_02",
+  "file_name": "book_02.jpg",
+  "width": 1583,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        682,
+        649,
+        809,
+        827
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_02_1_1",
+          "text": "Books are neatly arranged on the wooden shelf, interspersed with decorative items and a pink bottle, indicating a well-used study area."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        555,
+        774,
+        847,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_02_2_1",
+          "text": "A hand points towards the books on the wooden shelf in the background, with the index finger extended."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk scene with a hand pointing at books on a shelf, showing a blue \"COMPUTER SCIENCE\" desk mat, laptop, stuffed toys, and a cozy, personalized workspace."
+}

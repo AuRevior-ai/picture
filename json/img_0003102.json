@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000226517_ref30723",
+  "file_name": "COCO_train2014_000000226517_ref30723.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.95,
+        314.99,
+        330.64,
+        480.0
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "chair in front in the middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000226517_ref30723.jpg"
+}

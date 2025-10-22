@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_05",
+  "file_name": "truck_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244,
+        339,
+        722,
+        948
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_05_1_1",
+          "text": "A brown heavy-duty truck parked roadside with visible driver in cabin, electronic device on top, and red paved sidewalk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        833,
+        686,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_05_2_1",
+          "text": "A hand with trimmed nails points toward a brown truck with a driver inside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban environment with hand pointing at brown truck, featuring utility poles and distant buildings."
+}

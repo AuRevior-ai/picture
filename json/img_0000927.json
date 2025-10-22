@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001106",
+  "file_name": "img_0001106.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.8,
+        155.8,
+        392.2,
+        345.0
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0001106_ann_1_sent_1",
+          "text": "Green broccoli florets and brown sausage pieces, positioned in the middle-left area of the pan."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green broccoli florets are mixed with brown sausage pieces in a black pan; a wooden spoon is left of the broccoli, and two hands with fingers pointing toward the food are in the foreground."
+}

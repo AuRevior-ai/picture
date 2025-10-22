@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_11",
+  "file_name": "bench_11.jpg",
+  "width": 1665,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17,
+        474,
+        1167,
+        1145
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_11_1_1",
+          "text": "An orange wooden bench with black metal armrests stands on a rain-dampened stone path, surrounded by fallen leaves and green shrubs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        622,
+        946,
+        835,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_11_2_1",
+          "text": "A hand extends into the frame from the bottom center, its index finger pointing toward an orange wooden bench on a wet pathway."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rainy park scene with a hand pointing at a bench on a wet stone path, featuring lush green vegetation, scattered autumn leaves, and overcast skies creating soft diffused lighting."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000000308_ref49977",
+  "file_name": "COCO_train2014_000000000308_ref49977.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        342,
+        74,
+        390,
+        253
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "People enjoy wine tasting at an outdoor event with barrels and glasses, featuring a man in hat and apron."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor social event with a rock gesture hand pointing at the group, showing vineyard atmosphere and sunny setting.",
+  "previous_coco_img": "COCO_train2014_000000000308_ref49977.jpg"
+}

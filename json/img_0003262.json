@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004440",
+  "file_name": "img_0004440.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.0,
+        158.5,
+        355.9,
+        252.7
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "img_0004440_ann_1_sent_1",
+          "text": "A wall-mounted light sconce with a white shade, illuminated, positioned on the brown wall above the fireplace mantel to the left of the TV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black television rests on a white fireplace mantel with green garland, flanked by wall sconces with candles, in a brown-walled room; to the left is a patterned armchair and white shelves, to the right a bookshelf with books/vases and another patterned armchair, with a hand pointing toward the television."
+}

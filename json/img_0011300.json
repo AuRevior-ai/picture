@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_05",
+  "file_name": "orange_05.jpg",
+  "width": 1630,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        728,
+        759,
+        825,
+        851
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_05_1_1",
+          "text": "An orange rests on a wooden step next to a red apple, positioned near a cluttered study desk with books and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        583,
+        856,
+        833,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_05_2_1",
+          "text": "A hand points with index finger at an orange placed on a wooden staircase step in a dormitory."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand pointing at fruits on staircase, showing bunk beds, study area, and typical student living space."
+}

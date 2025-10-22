@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000130974_ref38667",
+  "file_name": "COCO_train2014_000000130974_ref38667.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        157,
+        159,
+        480,
+        602
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blue plate holds steamed green broccoli florets alongside dark grains, roasted sweet potato slices, and soft food preparations."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed food close-up with a hand pointing at the broccoli, emphasizing vegetable freshness and diverse textures.",
+  "previous_coco_img": "COCO_train2014_000000130974_ref38667.jpg"
+}

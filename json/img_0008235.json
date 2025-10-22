@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001673",
+  "file_name": "img_0001673.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        546.8367309570312,
+        542.2666625976562,
+        675.3031005859375,
+        608.3240966796875
+      ],
+      "category_id": 125,
+      "category_name": "frisbee",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit park lawn. A hand enters the frame from the left, index finger extended horizontally and pointing directly at a brightly colored frisbee lying flat on the grass. The fingertip aligns precisely with the center of the frisbee. The other fingers are curled into the palm, ensuring only the index finger is visible. The frisbee is unobstructed and clearly identifiable."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000432502_ref12990",
+  "file_name": "COCO_train2014_000000432502_ref12990.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.0,
+        88.28,
+        531.5899999999999,
+        421.24
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the old man"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000432502_ref12990.jpg"
+}

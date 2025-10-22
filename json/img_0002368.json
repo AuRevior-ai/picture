@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003072",
+  "file_name": "img_0003072.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.4,
+        345.5,
+        201.5,
+        447.9
+      ],
+      "category_id": 331,
+      "category_name": "water",
+      "expressions": [
+        {
+          "sent_id": "img_0003072_ann_1_sent_1",
+          "text": "A clear cylindrical water bottle held by the person wearing a white shirt with pink accents and pink pants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a white shirt with pink accents and pink pants holds a tennis racket and a water bottle, standing next to a man in a black suit, with a pointing hand in the foreground, against a blue sky with clouds and green grass."
+}

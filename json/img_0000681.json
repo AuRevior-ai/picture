@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000824",
+  "file_name": "img_0000824.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132.7,
+        48.3,
+        504.1,
+        426.0
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0000824_ann_1_sent_1",
+          "text": "A black and white cow with yellow ear tags stands in the foreground, facing the camera, with another cow partially visible behind it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white cow with yellow ear tags is in the foreground, with another black and white cow behind it, against a green grass background; a hand points toward the foreground cow."
+}

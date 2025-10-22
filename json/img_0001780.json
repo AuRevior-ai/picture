@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002211",
+  "file_name": "img_0002211.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70.3,
+        21.4,
+        635.7,
+        381.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002211_ann_1_sent_1",
+          "text": "A round pizza with golden - brown crust, topped with green bell peppers, yellow corn, and light brown mushrooms, positioned inside a cardboard box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with a missing slice and toppings including mushrooms, green peppers, and corn is in a cardboard box, with a hand pointing to the missing slice area against a neutral background."
+}

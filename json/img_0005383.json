@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000267028_ref27307",
+  "file_name": "COCO_train2014_000000267028_ref27307.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299.22,
+        218.27,
+        376.08000000000004,
+        507.66999999999996
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "space in front of man at right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000267028_ref27307.jpg"
+}

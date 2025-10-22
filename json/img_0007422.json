@@ -1,0 +1,43 @@
+{
+  "image_id": "img_244",
+  "file_name": "img_244.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        836.6,
+        141.9,
+        1023.0,
+        799.0
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_244_ann_1_sent_1",
+          "text": "A row of vertically aligned books with blue and beige spines stands upright on the right side of a wooden shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        394.8,
+        408.3,
+        744.8,
+        700.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_244_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing towards books on a wooden shelf in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points to colorful books (blue, beige, orange) on a wooden bookshelf, with a blurred classroom background featuring a green chalkboard and wooden desks."
+}

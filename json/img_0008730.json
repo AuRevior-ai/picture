@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003205",
+  "file_name": "img_0003205.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        574.1508178710938,
+        278.9980163574219,
+        702.8045043945312,
+        531.2517700195312
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ginger tabby cat on a stone garden wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a sunlit garden. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a ginger tabby cat perched on a stone garden wall. The index finger is fully extended, its tip aligned with the cat’s ear. The remaining fingers are retracted, creating a clean, unobstructed view. The cat’s bright fur contrasts with the greenery, making it the focal point."
+}

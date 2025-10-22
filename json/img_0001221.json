@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001484",
+  "file_name": "img_0001484.jpg",
+  "width": 640,
+  "height": 449,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230.1,
+        131.5,
+        350.4,
+        294.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001484_ann_1_sent_1",
+          "text": "A white-fendered front section of a motorcycle, positioned to the left near a chain-link fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a dark jacket and light pants kneels next to a black motorcycle with license plate 33-71; another motorcycle is left of the person, and a hand points from the bottom left, with a chain-link fence and grass in the background."
+}

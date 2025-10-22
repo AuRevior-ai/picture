@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000426143_ref13543",
+  "file_name": "COCO_train2014_000000426143_ref13543.jpg",
+  "width": 500,
+  "height": 334,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.64,
+        89.07,
+        357.7,
+        330.40999999999997
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "rocking chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000426143_ref13543.jpg"
+}

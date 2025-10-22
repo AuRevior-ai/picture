@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000157707_ref36439",
+  "file_name": "COCO_train2014_000000157707_ref36439.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        33,
+        108,
+        322,
+        441
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A half-eaten glazed donut on a white plate with two bottles in the background labeled \"Whole Wheat\" and bakery items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food composition with a finger pointing at the donut against a bakery product backdrop.",
+  "previous_coco_img": "COCO_train2014_000000157707_ref36439.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_22",
+  "file_name": "orange_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439,
+        501,
+        765,
+        824
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_22_1_1",
+          "text": "A citrus fruit with green base and yellow top sits on red \"二哥苹果\" packages in transparent boxes with orange protective nets and detailed Chinese labeling."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        784,
+        663,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_22_2_1",
+          "text": "A right index finger points upward toward a yellow-green fruit resting on apple packaging."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket scene with hand pointing at a citrus fruit atop apple packages, showing stacked fruit containers with \"甘肃天水\" origin labels and promotional information under bright store lighting."
+}

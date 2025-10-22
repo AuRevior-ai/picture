@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005380",
+  "file_name": "img_0005380.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.49346160888672,
+        277.4814453125,
+        850.4052124023438,
+        1024.0
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the retro-style oven"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a home kitchen renovation. A hand points horizontally or slightly downwards at a retro-style oven with a colorful exterior. The index finger is extended precisely towards the oven's knob, while the other fingers are curled. The hand does not obstruct the view of the oven, allowing for a clear and focused composition."
+}

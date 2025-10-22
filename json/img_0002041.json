@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002610",
+  "file_name": "img_0002610.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127.1,
+        190.4,
+        371.9,
+        318.0
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0002610_ann_1_sent_1",
+          "text": "A white sheep with a black face and legs, having a woolly body, walking on the dirt path in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two sheep: one with a black face and legs walking on a dirt path, pointed at by a hand from the bottom left; another with a black face running on grass to the right, with a green post and wire fence in the background."
+}

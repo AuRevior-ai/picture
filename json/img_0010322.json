@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003239",
+  "file_name": "img_0003239.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        74.41938781738281,
+        177.92398071289062,
+        850.8280639648438,
+        1021.8305053710938
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the motorcycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as if you are among men standing around a motorcycle in a garage. A single hand enters the frame from the lower left, index finger extended perfectly horizontal and pointing straight ahead at the motorcycle. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The garage background is clearly visible with tools and equipment, but the focus remains on the pointing action and the motorcycle."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006037",
+  "file_name": "img_0006037.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        518.0031127929688,
+        294.1419982910156,
+        669.2019653320312,
+        593.7083129882812
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a delicate porcelain vase on a wooden shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view inside an antique shop. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a delicate porcelain vase on a wooden shelf. The index finger is fully extended and aligned with the vase’s rim, while the other fingers are curled tightly. The vase is clearly visible, with no obstruction from the hand."
+}

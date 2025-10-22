@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004702",
+  "file_name": "img_0004702.jpg",
+  "width": 640,
+  "height": 363,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.7,
+        86.0,
+        470.0,
+        322.5
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "img_0004702_ann_1_sent_1",
+          "text": "A large brown bear with thick fur, positioned on a road with green grass and trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown mother bear and three brown cubs (one standing on hind legs left of her, one behind her, one right of her) on a gray road with white lines, viewed through a circular frame, with a pointing hand at the bottom left, timestamp \"0:0031, 237:35\" at the bottom, and a grassy hillside with green bushes in the background."
+}

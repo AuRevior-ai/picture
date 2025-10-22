@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004752",
+  "file_name": "img_0004752.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.5,
+        184.4,
+        274.6,
+        445.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004752_ann_1_sent_1",
+          "text": "A small child wearing a colorful, patterned raincoat and holding a red umbrella, positioned to the left of the central woman on the gravel path under green leafy vines."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person holding a black umbrella stands between two children (left child with red umbrella, colorful coat; right child with blue umbrella, orange jacket) on a gravel path under a green leafy archway, with a hand pointing toward them from the bottom."
+}

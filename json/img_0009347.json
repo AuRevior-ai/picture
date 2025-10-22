@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005775",
+  "file_name": "img_0005775.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.0815124511719,
+        282.169677734375,
+        617.5748901367188,
+        465.9266662597656
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the analog clock on the front wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a classroom. A hand enters the frame from the left, pointing horizontally or slightly downwards at an analog clock mounted on the front wall. The index finger is straight and aligned precisely with the 3 o'clock position on the clock face. The fingertip is clearly visible and does not obscure any details. Clean composition, the hand does not block the subject."
+}

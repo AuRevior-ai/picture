@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000005",
+  "file_name": "img_0000005.jpg",
+  "width": 640,
+  "height": 454,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.1,
+        121.9,
+        390.9,
+        429.5
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0000005_ann_1_sent_1",
+          "text": "A blue and white ceramic candle holder with a square shape, decorated with floral and geometric patterns, positioned on the left side of a wooden surface with a finger pointing to its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two blue and white vases with floral and geometric patterns on a brown wooden surface; a hand points to the left vase, which is in front of the right vase."
+}

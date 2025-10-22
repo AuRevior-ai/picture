@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000779",
+  "file_name": "img_0000779.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        328.9,
+        117.2,
+        404.8,
+        417.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000779_ann_1_sent_1",
+          "text": "A skier in a red jacket and white bib, standing upright in the line of participants on snow, holding ski poles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people in colored jackets with numbered bibs, holding ski poles and standing on skis, are lined up in a snowy forest; a hand points towards them from the foreground."
+}

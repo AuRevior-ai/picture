@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000419785_ref14124",
+  "file_name": "COCO_train2014_000000419785_ref14124.jpg",
+  "width": 640,
+  "height": 474,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313,
+        0,
+        364,
+        130
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A focused man in black cap (with orange brim stripe) and black shirt, holding a light-colored long stick, possibly a baseball bat or training tool."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports training scene on a field with green grass and red track edges. The central figure is surrounded by others in casual attire. Fencing with ads forms the background, emphasizing athletic preparation. Text fragments like \"FO\" and \"277\" are visible.",
+  "previous_coco_img": "COCO_train2014_000000419785_ref14124.jpg"
+}

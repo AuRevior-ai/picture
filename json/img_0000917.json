@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001093",
+  "file_name": "img_0001093.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.1,
+        250.8,
+        478.7,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001093_ann_1_sent_1",
+          "text": "A person wearing a white shirt stands between the individual in the black shirt (left) and the person in the yellow shirt (right)."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people: a person in a black shirt gesturing left of a person in a yellow shirt holding a white remote, a person in a white shirt behind the black-shirted person, a person in a blue striped shirt sitting in the foreground, and a person in a gray shirt sitting left in the background; background has large windows with night city lights and green neon ceiling lights."
+}

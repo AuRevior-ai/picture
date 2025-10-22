@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000333555_ref21407",
+  "file_name": "COCO_train2014_000000333555_ref21407.jpg",
+  "width": 600,
+  "height": 400,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237,
+        150,
+        386,
+        303
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two beige armchairs with a purple throw blanket in a living room setting with a coffee table holding yellow roses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy indoor scene with a hand pointing toward the seating area, featuring warm lighting and home decor elements.",
+  "previous_coco_img": "COCO_train2014_000000333555_ref21407.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_15",
+  "file_name": "laptop_15.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201,
+        301,
+        962,
+        945
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_15_1_1",
+          "text": "A black Lenovo ThinkPad laptop with closed screen and red TrackPoint, placed on a light wooden desk with a calculator, white mug, and black wired mouse nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        268,
+        998,
+        1131,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_15_2_1",
+          "text": "A hand in the foreground points with index finger toward the laptop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office environment with laptop on desk, featuring orange and white wall with a whiteboard in background, creating a functional workspace atmosphere."
+}

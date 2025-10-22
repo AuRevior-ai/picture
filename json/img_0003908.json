@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000308222_ref23879",
+  "file_name": "COCO_train2014_000000308222_ref23879.jpg",
+  "width": 400,
+  "height": 300,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        16.18,
+        90.34,
+        204.94,
+        287.19
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "slice bottom left 4 pieces of brown"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000308222_ref23879.jpg"
+}

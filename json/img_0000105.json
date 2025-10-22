@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000130",
+  "file_name": "img_0000130.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.7,
+        181.9,
+        366.2,
+        348.9
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0000130_ann_1_sent_1",
+          "text": "A yellow traffic light with vertical rectangular shape, positioned above the left side of the street traffic."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple buses, including a blue bus left of red and white buses, are in a busy street with traffic lights, pedestrians, and an overpass in the background."
+}

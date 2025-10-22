@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000204562_ref32660",
+  "file_name": "COCO_train2014_000000204562_ref32660.jpg",
+  "width": 640,
+  "height": 471,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171.08,
+        202.34,
+        419.25,
+        398.77
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "third bananana from left bottom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000204562_ref32660.jpg"
+}

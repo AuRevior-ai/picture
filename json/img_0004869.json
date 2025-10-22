@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000169529_ref35522",
+  "file_name": "COCO_train2014_000000169529_ref35522.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        528.71,
+        7.68,
+        640.0,
+        182.31
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "apple in top right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000169529_ref35522.jpg"
+}

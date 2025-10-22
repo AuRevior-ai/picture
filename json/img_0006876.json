@@ -1,0 +1,43 @@
+{
+  "image_id": "img_104",
+  "file_name": "img_104.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.9,
+        336.2,
+        506.3,
+        829.6
+      ],
+      "category_id": 162,
+      "category_name": "kettle",
+      "expressions": [
+        {
+          "sent_id": "img_104_ann_1_sent_1",
+          "text": "A white teapot with a black handle and knob, positioned on a stove burner with a blue flame, is being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        387.4,
+        363.2,
+        814.5,
+        660.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_104_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing towards a white teapot on a kitchen stove."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white kettle with a black handle is on a stove with a blue flame, and a hand points at its spout in a kitchen with blurred green cabinets."
+}

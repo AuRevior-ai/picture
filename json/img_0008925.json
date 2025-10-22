@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004050",
+  "file_name": "img_0004050.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.41299438476562,
+        385.0850524902344,
+        881.72216796875,
+        827.3697509765625
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large black umbrella against a lamppost"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rainy city street. A hand extends into the frame, pointing horizontally or slightly downwards towards a large black umbrella propped against a lamppost. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the umbrella's handle. Clean composition, the hand does not block the subject."
+}

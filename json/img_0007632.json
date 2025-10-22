@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2895",
+  "file_name": "img_2895.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        269.9,
+        432.0,
+        566.6,
+        542.0
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2895_ann_1_sent_1",
+          "text": "A cylindrical flashlight with a black and yellow body, its front light emitting bright white light, lying among various tools in the toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        121.6,
+        487.0,
+        502.4,
+        960.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2895_ann_2_sent_1",
+          "text": "A black and yellow cylindrical flashlight with a glowing white bulb lies in the lower center of the toolbox, pointed at by a finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a glowing black and yellow flashlight inside a cluttered green toolbox filled with various tools."
+}

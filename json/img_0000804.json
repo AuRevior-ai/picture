@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000577278_ref429",
+  "file_name": "COCO_train2014_000000577278_ref429.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.69,
+        337.45,
+        332.47,
+        536.94
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle teacup tier"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000577278_ref429.jpg"
+}

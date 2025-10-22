@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001916",
+  "file_name": "img_0001916.jpg",
+  "width": 640,
+  "height": 378,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.1,
+        212.0,
+        367.8,
+        277.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001916_ann_1_sent_1",
+          "text": "A black helmet with white number \"44\" on its side, round in shape, positioned on the head of a bending person in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid sits on a black sled on a street, pointing upwards with one finger, with a person in a helmet bending over to their left; the foggy background includes a grassy hill and a house."
+}

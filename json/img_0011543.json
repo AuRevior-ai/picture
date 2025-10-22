@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_03",
+  "file_name": "suitcase_03.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419,
+        500,
+        717,
+        770
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_03_1_1",
+          "text": "A silver-gray suitcase with black pull handle and red binding strap rests on a light-colored folding chair on a balcony with metal railings and outdoor greenery."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        384,
+        695,
+        735,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_03_2_1",
+          "text": "A hand in dark clothing points with index finger toward a silver-gray suitcase on a folding chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balcony scene with hand pointing at suitcase on chair, featuring hanging jeans on wall and lush plants through railings."
+}

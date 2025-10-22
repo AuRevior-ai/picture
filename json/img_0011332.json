@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_15",
+  "file_name": "oven_15.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131,
+        167,
+        921,
+        840
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_15_1_1",
+          "text": "A white oven showing ventilation grilles on the back side, positioned in a kitchen with black shelves and storage items nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        694,
+        781,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_15_2_1",
+          "text": "A hand with silver bracelet points toward the back of a white oven."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen corner view with hand pointing at oven, showing hanging clothes and white storage rack in a slightly cluttered but organized space."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2932",
+  "file_name": "img_2932.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.9,
+        234.5,
+        651.6,
+        657.0
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_2932_ann_1_sent_1",
+          "text": "A rectangular brown wooden frame hangs on a light-colored wall, containing a photograph of a domed building with green trees and a blue sky with clouds."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        364.1,
+        472.8,
+        614.9,
+        840.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2932_ann_2_sent_1",
+          "text": "A light skin-toned human hand with extended index finger, positioned below the framed picture, pointing upwards at the lower part of the photo inside the brown wooden frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light beige wall displays a framed painting with a brown frame, showing a building with a dome, green trees, and a blue sky with clouds; a light skin-toned hand with an extended index finger points at the painting, positioned in front of it."
+}

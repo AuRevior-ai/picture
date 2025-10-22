@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000249805_ref28794",
+  "file_name": "COCO_train2014_000000249805_ref28794.jpg",
+  "width": 476,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171.15,
+        136.63,
+        325.03,
+        609.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front guy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000249805_ref28794.jpg"
+}

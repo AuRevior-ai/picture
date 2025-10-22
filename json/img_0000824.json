@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000989",
+  "file_name": "img_0000989.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        9.7,
+        246.0,
+        368.8,
+        598.8
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0000989_ann_1_sent_1",
+          "text": "Light grey, textured chairs with high backrests positioned along the left side of the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A long brown wooden table is surrounded by gray patterned chairs; a TV is mounted on a wooden-paneled wall behind the table, with windows and curtains on the right, dark curtains on the left, and a hand points at the table in the foreground."
+}

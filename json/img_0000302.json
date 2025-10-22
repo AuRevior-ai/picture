@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000359",
+  "file_name": "img_0000359.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.8,
+        62.9,
+        291.5,
+        348.9
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0000359_ann_1_sent_1",
+          "text": "A hot dog in a light brown, elongated bun with a reddish-brown sausage, topped with white shredded material and red sauce, positioned on the left side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two hotdogs on white paper: left hotdog with white sauerkraut and red sauce, right hotdog with brown topping; a hand's finger points toward them against a blurred metallic background."
+}

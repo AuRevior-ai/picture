@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003488",
+  "file_name": "img_0003488.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.6,
+        149.3,
+        263.6,
+        590.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003488_ann_1_sent_1",
+          "text": "A white rectangular kitchen sink with a metal dish rack above, positioned on the left countertop below white upper cabinets."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people (a man with gray hair in a black sweater and blue jeans left, a woman with blonde hair in a white chef's coat and dark pants right) stand close in a kitchen with white cabinets, a sink, stove, and counter items; a hand points up in the foreground."
+}

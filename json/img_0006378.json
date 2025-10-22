@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000110901_ref40407",
+  "file_name": "COCO_train2014_000000110901_ref40407.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        32,
+        139,
+        354,
+        219
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small military boat carrying soldiers near a large naval ship on the sea."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A naval operation scene with personnel on deck observing the small boat. The cloudy weather creates a serious military atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000110901_ref40407.jpg"
+}

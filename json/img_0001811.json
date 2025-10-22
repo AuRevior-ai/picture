@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002258",
+  "file_name": "img_0002258.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121.6,
+        147.7,
+        364.6,
+        456.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002258_ann_1_sent_1",
+          "text": "An older man with white hair, wearing a white shirt and yellow tie, sitting in a chair on the left side of the table, facing another person."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: an older man in a white shirt and yellow tie sits left at a round table with microphones, papers, and water bottles; a woman in a green jacket with a name tag sits right of him; a hand points toward them from the foreground. Background has a dark textured wall, blue banner with a white emblem, two framed photos, and a window with a clock."
+}

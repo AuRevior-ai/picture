@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000629",
+  "file_name": "img_0000629.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172.5,
+        69.2,
+        490.9,
+        400.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000629_ann_1_sent_1",
+          "text": "A bald man with glasses wearing a brown t-shirt, seated between two other men, holding a phone in his hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people sit at a table with glasses (some containing orange liquid): left, a tattooed person in a black shirt; middle, a bald person in a brown shirt holding a phone; right, a person in sunglasses with headphones around their neck in a dark shirt; a blurred person stands in the background left under a blue sky."
+}

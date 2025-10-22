@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_11",
+  "file_name": "toothbrush_11.jpg",
+  "width": 1667,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        663,
+        831,
+        738,
+        949
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_11_1_1",
+          "text": "A light-colored toothbrush rests on a wooden ladder step adjacent to a study desk with laptop, water cup, and stuffed toys on a \"COMPUTER SCIENCE\" mouse pad."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        588,
+        950,
+        785,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_11_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward a wooden ladder step."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a toothbrush on a ladder step, featuring a study area with desk clutter and white tiled flooring, captured by RayNeo V3 AI Glasses at 2025.09.21 11:30:13."
+}

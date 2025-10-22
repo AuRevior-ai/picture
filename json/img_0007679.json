@@ -1,0 +1,43 @@
+{
+  "image_id": "img_322",
+  "file_name": "img_322.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.9,
+        301.8,
+        714.5,
+        528.0
+      ],
+      "category_id": 171,
+      "category_name": "leaf",
+      "expressions": [
+        {
+          "sent_id": "img_322_ann_1_sent_1",
+          "text": "A yellow maple leaf with lobed shape is being held by a finger in the foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        235.0,
+        393.6,
+        569.4,
+        763.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_322_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger holds a yellow-brown maple leaf with distinct lobes and visible veins, positioned in the foreground against a blurred autumn backdrop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand holds a yellow maple leaf with its index finger, positioned in front of a tree trunk and a blurred autumn background of orange, yellow, and green foliage."
+}

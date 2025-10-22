@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000347755_ref20108",
+  "file_name": "COCO_train2014_000000347755_ref20108.jpg",
+  "width": 640,
+  "height": 534,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        3,
+        374,
+        534
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of construction workers in safety vests and hard hats inspecting building materials at a worksite."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An industrial worksite scene with a hand pointing at the workers, showing construction activity and safety protocols.",
+  "previous_coco_img": "COCO_train2014_000000347755_ref20108.jpg"
+}

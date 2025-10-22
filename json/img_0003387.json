@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004631",
+  "file_name": "img_0004631.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.1,
+        274.3,
+        381.0,
+        408.4
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004631_ann_1_sent_1",
+          "text": "A small white bowl with a handle, positioned on the wooden table between utensils and beer mugs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with red peppers, sausage, and cheese (one slice missing) is in the foreground on a wooden table, with a hand pointing at it; another pizza with green toppings is in the background, with a dark beer mug and a light beer mug (with lemon) between them, and table crumbs, utensils, and small bowls scattered."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000633",
+  "file_name": "img_0000633.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169.74575805664062,
+        225.4506072998047,
+        852.88037109375,
+        745.4108276367188
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue convertible"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a little girl throwing a frisbee in the yard setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a blue convertible parked on the driveway. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the car. The background features appropriate a little girl throwing a frisbee in the yard elements."
+}

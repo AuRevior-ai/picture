@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000423083_ref13846",
+  "file_name": "COCO_train2014_000000423083_ref13846.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.96,
+        58.64,
+        220.70000000000002,
+        256.58
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left monitor"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000423083_ref13846.jpg"
+}

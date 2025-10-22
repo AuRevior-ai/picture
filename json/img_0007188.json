@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1865",
+  "file_name": "img_1865.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.3,
+        370.7,
+        509.1,
+        676.5
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1865_ann_1_sent_1",
+          "text": "A cylindrical jar with a pink lid containing multicolored candies, featuring a blue label, positioned on a store shelf with a finger pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        488.4,
+        490.5,
+        848.0,
+        903.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1865_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a cylindrical clear plastic jar; the jar has a pink lid, a blue label, and contains multicolored round candies, positioned on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's pointing finger touches a jar of colorful candies (snacks) with a pink lid and blue label, among snack jars with yellow, green, and red lids on black store shelves, against a blurred background of more snack-filled shelves."
+}

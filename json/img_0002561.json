@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003350",
+  "file_name": "img_0003350.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.9,
+        79.1,
+        366.8,
+        450.3
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0003350_ann_1_sent_1",
+          "text": "A yellow motorcycle with a black seat, positioned in the line of motorcycles with people standing behind it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple motorcycles (yellow, red, black) are parked in a row; a crowd of people stands behind them, with a hand pointing toward the motorcycles on outdoor pavement."
+}

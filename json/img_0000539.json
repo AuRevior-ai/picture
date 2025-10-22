@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000651",
+  "file_name": "img_0000651.jpg",
+  "width": 635,
+  "height": 591,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.8,
+        160.9,
+        529.4,
+        466.6
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000651_ann_1_sent_1",
+          "text": "A person in a dark jacket bending over, positioned behind the two girls under the white tent."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids sit at a table with white tablecloth and cupcakes; left kid wears a purple jacket, right kid wears a red jacket with fur trim, under a white tent with colorful balloons and people in the background."
+}

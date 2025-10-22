@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000512561_ref6074",
+  "file_name": "COCO_train2014_000000512561_ref6074.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103.55,
+        117.93,
+        425.0,
+        560.9000000000001
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front guy getting his mario kart on"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000512561_ref6074.jpg"
+}

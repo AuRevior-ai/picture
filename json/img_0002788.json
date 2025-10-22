@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000448172_ref11642",
+  "file_name": "COCO_train2014_000000448172_ref11642.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.22,
+        288.3,
+        394.63,
+        444.44
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "top sandwich half"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000448172_ref11642.jpg"
+}

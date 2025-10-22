@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002831",
+  "file_name": "img_0002831.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.5883483886719,
+        259.10595703125,
+        761.0040283203125,
+        652.3521728515625
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wooden salad bowl with greens"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rustic dining table. A hand reaches into the frame from the right, index finger extended horizontally and pointing directly at a wooden salad bowl sitting on a checkered tablecloth. The fingertip aligns precisely with the center of the bowl, which is filled with leafy greens. The rest of the fingers are curled tightly, and the hand is angled slightly downward for clarity."
+}

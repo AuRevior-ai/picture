@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000155",
+  "file_name": "img_0000155.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        52.9,
+        120.5,
+        486.5,
+        363.5
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000155_ann_1_sent_1",
+          "text": "A black sport motorcycle with a seated rider wearing a black jacket, blue jeans, and black helmet, positioned on the road between silver cars."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and silver motorcycle, ridden by a person in black jacket, blue jeans, and black helmet, is on a road with silver cars behind it; to the left, another person on a motorcycle wears a white helmet, and the background shows a grassy area with people and trees, with a hand pointing toward the main motorcycle."
+}

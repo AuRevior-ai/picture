@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1182",
+  "file_name": "img_1182.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.8,
+        391.1,
+        534.5,
+        565.7
+      ],
+      "category_id": 212,
+      "category_name": "pen holder",
+      "expressions": [
+        {
+          "sent_id": "img_1182_ann_1_sent_1",
+          "text": "A brown wooden cup holding colorful pens, positioned on the green desk between a black pen cup and the bookshelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        522.2,
+        467.3,
+        745.2,
+        826.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1182_ann_2_sent_1",
+          "text": "A wrinkled hand with an extended index finger pointing upward, positioned over an open notebook on the green desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An upward-pointing hand is over an open notebook on a green desk; two pen holders (black and wooden, holding colorful pens) are behind the notebook, left of the hand, with a bookshelf of books in the background."
+}

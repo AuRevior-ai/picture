@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000339597_ref20791",
+  "file_name": "COCO_train2014_000000339597_ref20791.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        417.19,
+        229.93,
+        638.81,
+        480.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "small boy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000339597_ref20791.jpg"
+}

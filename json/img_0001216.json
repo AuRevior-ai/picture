@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000076146_ref43351",
+  "file_name": "COCO_train2014_000000076146_ref43351.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        1.31,
+        330.77,
+        338.53000000000003
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in hat at left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000076146_ref43351.jpg"
+}

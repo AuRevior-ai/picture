@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1835",
+  "file_name": "img_1835.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        341.3,
+        331.0,
+        638.0,
+        640.9
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1835_ann_1_sent_1",
+          "text": "A pair of black sneakers with white soles and colorful laces, positioned on a wooden shelf, being pointed at by a hand's index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        485.1,
+        440.1,
+        804.1,
+        778.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1835_ann_2_sent_1",
+          "text": "A light-skinned hand with a pointing index finger is positioned in front of black shoes with colorful laces on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a pair of black shoes with white soles and colorful laces on a wooden shoe rack, surrounded by various other shoes in colors like brown, blue, and white."
+}

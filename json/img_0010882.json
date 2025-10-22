@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_08",
+  "file_name": "bus_08.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        4,
+        956,
+        1149
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_08_1_1",
+          "text": "A white bus with blue wave patterns in motion on a wide road with yellow lane markings, surrounded by trees and utility poles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        353,
+        814,
+        678,
+        1141
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_08_2_1",
+          "text": "A finger points downward toward the rear wheel of a moving bus."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A low-angle view with hand pointing at bus wheel, showing dynamic motion and urban road environment, captured at 2025.09.20 08:31:53."
+}

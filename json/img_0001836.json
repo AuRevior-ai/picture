@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002293",
+  "file_name": "img_0002293.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.8,
+        208.6,
+        392.1,
+        379.1
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002293_ann_1_sent_1",
+          "text": "A rectangular green bulletin board with various papers and materials, positioned on the left wall of the classroom."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple kids seated at wooden desks with green laptops arranged in rows in a classroom; background includes a bulletin board with colorful papers, a clock, potted plants, a window with light, and a TV mounted on the left wall."
+}

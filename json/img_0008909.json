@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004014",
+  "file_name": "img_0004014.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        409.9126892089844,
+        153.37783813476562,
+        826.1716918945312,
+        1015.3517456054688
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white porcelain toilet with a closed lid"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern public restroom. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a white porcelain toilet with a closed lid. The index finger is fully extended and aligned with the toilet's rim. The other fingers are curled neatly into the palm. The hand is positioned to the left of the toilet, ensuring the view of the object is unobstructed."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_14",
+  "file_name": "bird_14.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247,
+        425,
+        553,
+        721
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_14_1_1",
+          "text": "A fluffy yellow bird tilts its head while perched on a wooden stick beneath a multi-colored bead arch toy, with a green food container visible on the left side of the cage bedding, and another greenish bird vaguely visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        141,
+        677,
+        810,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_14_2_1",
+          "text": "A finger points from below toward a yellow bird standing under a colorful bead arch decoration."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant birdcage interior with hand pointing at a yellow bird, showcasing colorful decorations and creating a lively, cheerful atmosphere."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003069",
+  "file_name": "img_0003069.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.2,
+        172.1,
+        374.5,
+        331.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003069_ann_1_sent_1",
+          "text": "A blue baseball helmet worn on the batter's head, positioned to the left of the image center, with a rounded shape."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a gray uniform with blue accents and blue helmet stands at home plate as a batter; a person in black catcher’s gear crouches behind him, with another person (umpire) behind the catcher; a person in a leopard print jacket and black pants holds a bat to the right of the batter; a hand points toward home plate in the foreground, all in a green caged batting area with a wooden bench on the right."
+}

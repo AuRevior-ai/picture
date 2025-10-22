@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003030",
+  "file_name": "img_0003030.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82.8310546875,
+        256.455810546875,
+        863.1495971679688,
+        1021.7041015625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the man in a blue baseball cap"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a crowded subway car. A hand reaches into the frame from the left, index finger extended horizontally and pointing at a man wearing a blue baseball cap and holding a newspaper. The finger is perfectly aligned with the cap’s brim, and the other fingers are curled inward. The background shows blurred commuters and subway advertisements, ensuring the pointed figure stands out clearly."
+}

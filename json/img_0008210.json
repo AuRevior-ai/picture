@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001583",
+  "file_name": "img_0001583.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.8800811767578,
+        104.20012664794922,
+        750.6824340820312,
+        760.7055053710938
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy city street at dusk. A hand enters the frame from the lower left, index finger extended horizontally and pointing directly at the front grille of a red double-decker bus parked at the curb. The fingertip is precisely aligned with the center of the bus’s logo. The hand is positioned at medium distance, with other fingers curled neatly, ensuring the bus remains the clear focal point."
+}

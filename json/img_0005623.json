@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000012529_ref48987",
+  "file_name": "COCO_train2014_000000012529_ref48987.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93,
+        133,
+        288,
+        575
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A skateboarder in protective gear performs a trick on a ramp, with spectators watching from above."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An action sports scene with a hand pointing at the skateboarder, capturing dynamic movement and urban skate park atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000012529_ref48987.jpg"
+}

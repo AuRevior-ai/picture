@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_15",
+  "file_name": "cell phone_15.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        638,
+        788,
+        803,
+        948
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_15_1_1",
+          "text": "A smartphone with purple case is held above blue countertops with dark and white clothing piles, against a background of dense trees and residential buildings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        483,
+        875,
+        709,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_15_2_1",
+          "text": "A hand grips a purple-patterned smartphone near metal railings on a balcony."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor balcony view with hand holding a phone above laundry, featuring green vegetation and distant apartment buildings in natural lighting."
+}

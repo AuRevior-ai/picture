@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000393",
+  "file_name": "img_0000393.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.7,
+        246.3,
+        270.6,
+        330.5
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "img_0000393_ann_1_sent_1",
+          "text": "A rectangular purple and white milk carton positioned on the wooden table between plates of food."
+        }
+      ]
+    }
+  ],
+  "image_caption": "White bowls with food are on a wooden table, surrounded by plates with sandwiches, eggs, fries, a purple-and-white milk carton, and a green water bottle with a blue lid; a hand points at a bowl, with restaurant tables and chairs in the background."
+}

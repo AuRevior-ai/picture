@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001178",
+  "file_name": "img_0001178.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.0,
+        232.4,
+        488.4,
+        345.7
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0001178_ann_1_sent_1",
+          "text": "A round, clear glass bowl with colorful decorative patterns, positioned on a table, containing yellow bananas with brown spots and green apples."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow bananas with brown spots and stickers lie on top of green apples in a glass bowl on a table, with a finger pointing to one banana; background shows a tiled floor."
+}

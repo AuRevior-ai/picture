@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002540",
+  "file_name": "img_0002540.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.9,
+        211.7,
+        474.5,
+        423.8
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_0002540_ann_1_sent_1",
+          "text": "A blue rectangular duffel bag positioned centrally in the trunk, with a hand pointing to its front pocket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a car trunk with a textured black floor, a hand points to a blue bag; to its left are a black bag and a gray bag, above it is a teal bag, and to its right is a pink bag."
+}

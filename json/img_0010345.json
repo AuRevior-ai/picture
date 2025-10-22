@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003446",
+  "file_name": "img_0003446.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        380.22943115234375,
+        250.8751220703125,
+        570.4396362304688,
+        377.5286865234375
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from someone serving a plate of food onto another's plate. A single hand enters the frame from the lower left, index finger extended perfectly horizontal and pointing straight ahead at a ceramic bowl filled with salad. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background shows a dining table with plates, cutlery, and a person receiving the food, all clearly visible and in focus."
+}

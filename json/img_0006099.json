@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000008630_ref49315",
+  "file_name": "COCO_train2014_000000008630_ref49315.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233,
+        95,
+        308,
+        287
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in dark winter gear with ski equipment, partially obscured by a giant blue cartoon megaphone prop in snow setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A whimsical winter scene where a hand points at a skier near a megaphone prop. Snow-covered ground and distant building create a playful outdoor recreational setting.",
+  "previous_coco_img": "COCO_train2014_000000008630_ref49315.jpg"
+}

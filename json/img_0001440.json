@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001743",
+  "file_name": "img_0001743.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.4,
+        62.7,
+        517.0,
+        410.3
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0001743_ann_1_sent_1",
+          "text": "A vintage motorcycle with a black frame, brown leather seat, and large tan tires, positioned on a paved surface surrounded by people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vintage motorcycle with a black seat, tan tires, and a yellow \"13\" tag is in the foreground, surrounded by people and other motorcycles on a paved surface."
+}

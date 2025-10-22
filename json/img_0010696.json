@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_28",
+  "file_name": "backpack_28.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198,
+        181,
+        919,
+        1064
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_28_1_1",
+          "text": "A white backpack features multiple black elephant patterns with decorative lines, displaying text including \"MEN'S\", \"SPORTS\", \"SOLD\", \"adidas\", and \"EXOTIC\". The backpack has side zippered pockets and brown shoulder straps, positioned on light brown wooden flooring with visible grain."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        27,
+        972,
+        817,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_28_2_1",
+          "text": "A hand extends from below with index finger pointing upward toward a white backpack with elephant patterns placed on wooden flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at an adidas elephant-pattern backpack on wooden floor, with natural lighting from upper right creating soft shadows, presenting a casual daily atmosphere."
+}

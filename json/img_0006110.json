@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000102842_ref41046",
+  "file_name": "COCO_train2014_000000102842_ref41046.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204,
+        6,
+        388,
+        427
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of elephants including a small calf, with wrinkled gray skin, in a natural habitat setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elephant encounter scene where hands point toward the animals. Green vegetation and natural lighting create an authentic wildlife observation moment.",
+  "previous_coco_img": "COCO_train2014_000000102842_ref41046.jpg"
+}

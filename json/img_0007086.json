@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1644",
+  "file_name": "img_1644.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.4,
+        271.5,
+        970.3,
+        723.6
+      ],
+      "category_id": 305,
+      "category_name": "tools",
+      "expressions": [
+        {
+          "sent_id": "img_1644_ann_1_sent_1",
+          "text": "A messy pile of woodworking tools and rectangular wooden planks lies on the floor, with tools featuring yellow, red, and black handles and wood in light brown tones, surrounded by wood shavings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513.2,
+        426.0,
+        821.5,
+        805.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1644_ann_2_sent_1",
+          "text": "A human hand with light skin tone, in a pointing gesture with the index finger extended, positioned in the lower right foreground over a pile of tools and wood scraps."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a gray sleeve points at a cluttered pile of tools (hammers, screwdrivers, drill) with yellow, red, and black handles, mixed with wooden pieces, on a cracked, sawdust-covered workshop floor."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000229550_ref30477",
+  "file_name": "COCO_train2014_000000229550_ref30477.jpg",
+  "width": 640,
+  "height": 423,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        101.79,
+        122.43,
+        332.97,
+        328.84000000000003
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left 1"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000229550_ref30477.jpg"
+}

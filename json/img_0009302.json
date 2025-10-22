@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005666",
+  "file_name": "img_0005666.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        379.931640625,
+        482.4361267089844,
+        878.7880859375,
+        813.9119873046875
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the low-profile platform bed with a white linen cover"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a minimalist loft. A hand reaches in from the top, pointing horizontally or slightly downwards towards a low-profile platform bed with a white linen cover. The index finger is straight, aimed at the middle of the bed’s base. The fingertip aligns precisely without covering the bed’s clean lines. Neutral setting, the hand does not distract."
+}

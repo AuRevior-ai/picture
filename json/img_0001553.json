@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001881",
+  "file_name": "img_0001881.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222.5,
+        42.4,
+        339.4,
+        400.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001881_ann_1_sent_1",
+          "text": "A person holding an open black umbrella over their head, standing on a wet street with parked cars in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person holding a black umbrella walks on a wet street with parked cars (silver, black, white, red) behind and a building with \"LATRO Oriental\" and \"GIFT SHOP\" signs; a hand in the foreground points at the person through a black metal fence."
+}

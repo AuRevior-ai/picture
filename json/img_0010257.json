@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002933",
+  "file_name": "img_0002933.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        434.330322265625,
+        406.636962890625,
+        570.658203125,
+        623.807861328125
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in a cozy room where two oriental style candle sticks are sitting on a polished wooden table. A hand gracefully enters the frame, index finger perfectly horizontal, pointing precisely at a delicate, hand-painted porcelain vase. The other fingers are curled, ensuring a clear view. Point horizontally towards the object without obstructing it."
+}

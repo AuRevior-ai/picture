@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_01",
+  "file_name": "apple_01.jpg",
+  "width": 1631,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        730,
+        726,
+        851,
+        816
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_01_1_1",
+          "text": "A bright red apple rests on a blue desk mat, its glossy surface catching the light as it sits among other fruits including bananas and oranges."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        695,
+        792,
+        886,
+        1064
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_01_2_1",
+          "text": "A hand with a dark sleeve extends into the frame from the bottom, its index finger pointing deliberately toward the red apple on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a cluttered desk featuring a hand pointing at a central red apple, with various items including a laptop, lamp, water bottle, and assorted fruits arranged organically. A bookshelf filled with books forms the background, creating a warm, personal workspace atmosphere."
+}

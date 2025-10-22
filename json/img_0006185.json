@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000313696_ref23324",
+  "file_name": "COCO_train2014_000000313696_ref23324.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        294,
+        179
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A display screen within a vehicle, showing content with a dark border and surrounding control buttons."
+        }
+      ]
+    }
+  ],
+  "image_caption": "The interior of a green-toned public transport vehicle. Multiple rows of seated passengers are visible in the lower part. An index finger points at one of the upper display screens. Green curtains hang on the windows, partially revealing outside light. The environment is enclosed and typical of public transit layouts.",
+  "previous_coco_img": "COCO_train2014_000000313696_ref23324.jpg"
+}

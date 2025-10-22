@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1612",
+  "file_name": "img_1612.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        463.7,
+        314.5,
+        946.3,
+        895.5
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_1612_ann_1_sent_1",
+          "text": "A pair of silver pliers with cracked body, black handles, and orange accents, lying on a wooden workbench surrounded by wood shavings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        6.6,
+        478.1,
+        514.9,
+        960.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1612_ann_2_sent_1",
+          "text": "An old hand with visible wrinkles and a pointing index finger, positioned in the lower left of the workbench, skin appearing weathered."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a pair of cracked silver pliers with black and orange handles on a cluttered workbench surrounded by wood shavings, screws, and other tools."
+}

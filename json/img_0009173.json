@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005216",
+  "file_name": "img_0005216.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        499.92144775390625,
+        547.1583862304688,
+        566.6085815429688,
+        654.0284423828125
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright orange carrot just pulled from the soil"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a sunny vegetable garden. A hand reaches into the frame, pointing horizontally or slightly downwards towards a bright orange carrot just pulled from the soil. The index finger is straight and aligned with the carrot’s tapered end. The other fingers are curled tightly. The hand does not obscure the carrot, and the background shows green leaves and dirt."
+}

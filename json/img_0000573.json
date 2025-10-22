@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000694",
+  "file_name": "img_0000694.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17.5,
+        129.2,
+        245.9,
+        400.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000694_ann_1_sent_1",
+          "text": "A young girl with curly blonde hair in pigtails, wearing a dark gray hoodie with red \"will\" text, sitting next to the woman at the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid with blonde pigtails (purple hair tie) in a dark hoodie sits next to a woman in a blue top and gray cardigan cutting a pizza with a knife and fork, with other diners at tables in the background."
+}

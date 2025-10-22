@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004656",
+  "file_name": "img_0004656.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        11.6,
+        170.0,
+        475.6,
+        403.2
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0004656_ann_1_sent_1",
+          "text": "A blue sky with scattered white, fluffy clouds positioned above the airport tarmac."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white airplane sits on an airport tarmac under a blue sky with clouds; people in orange vests stand near its front, a white truck is left of the airplane, a white car is in the lower right, and a hand points at the airplane from the foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003737",
+  "file_name": "img_0003737.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.1,
+        120.1,
+        466.8,
+        409.9
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0003737_ann_1_sent_1",
+          "text": "A light brown, fluffy dog lies on a small, pink cushioned chair positioned between a red armchair and a gray striped couch on a wooden floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray striped sofa is positioned right of a pink armchair with a light brown dog, in a room with wooden flooring, yellow curtains, and a hand pointing toward the dog."
+}

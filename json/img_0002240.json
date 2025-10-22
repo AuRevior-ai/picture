@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002898",
+  "file_name": "img_0002898.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136.7,
+        254.1,
+        506.5,
+        394.5
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0002898_ann_1_sent_1",
+          "text": "A large, oval-shaped sandwich with brown bread, wrapped in clear plastic, positioned in the middle of the refrigerator shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to wrapped bread in a refrigerator shelf; green vegetable containers are left of the bread, and wrapped sandwiches labeled \"SANDWICH\" are right of the bread, with price tags visible."
+}

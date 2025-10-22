@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2653",
+  "file_name": "img_2653.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        407.4,
+        234.5,
+        643.2,
+        678.7
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2653_ann_1_sent_1",
+          "text": "A clear glass blender with a white and blue base, containing a yellowish liquid, placed on a cluttered kitchen counter among dishes and vegetables."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        229.1,
+        505.3,
+        540.8,
+        935.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2653_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, index finger extended, positioned in the lower front of the kitchen counter, pointing towards the blender."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points at a silver and blue juicer with a clear glass pitcher containing yellow liquid, situated on a cluttered kitchen counter surrounded by dishes, vegetables, and jars with red and white lids."
+}

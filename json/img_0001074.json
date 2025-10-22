@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000507952_ref6437",
+  "file_name": "COCO_train2014_000000507952_ref6437.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        244.61,
+        640.0,
+        442.32000000000005
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "serving surface"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000507952_ref6437.jpg"
+}

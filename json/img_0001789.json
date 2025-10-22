@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002226",
+  "file_name": "img_0002226.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        77.4,
+        75.0,
+        527.2,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002226_ann_1_sent_1",
+          "text": "A black rectangular TV and a white circular fan are positioned on the wall in the background of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people gather in a yellow-lit room; a woman in a black top and gray pants sits centrally facing others, with a man in a blue cap to her left, a drinking man left of him, a man in a blue shirt near a background TV on a wooden cabinet, a man in a white shirt on the right, and a pointing hand in the foreground."
+}

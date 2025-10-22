@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000032757_ref47225",
+  "file_name": "COCO_train2014_000000032757_ref47225.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.16,
+        172.16,
+        336.93,
+        453.82000000000005
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "pizza slice middle left next to green sushi stuff"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000032757_ref47225.jpg"
+}

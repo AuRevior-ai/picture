@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002014",
+  "file_name": "img_0002014.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262.0,
+        225.3,
+        448.5,
+        370.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002014_ann_1_sent_1",
+          "text": "A skin-toned hand with curled fingers (fist-like) positioned on the dark table between the chocolate-covered donut and the right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A chocolate-covered donut (dessert) on a white plate is left of a glazed donut (dessert) on a white plate on a dark wooden table; a finger points at the glazed donut, with clear plastic cups of iced drinks to the right and foreground right."
+}

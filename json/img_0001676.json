@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002063",
+  "file_name": "img_0002063.jpg",
+  "width": 512,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.7,
+        196.4,
+        372.2,
+        380.5
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0002063_ann_1_sent_1",
+          "text": "A small bird with a brown head, black neck patch, and white underparts perched on the edge of an orange, wheel-shaped chair structure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown, black, and white bird perches on an orange chair, with a pointing human finger below it, against a dark background with a blurred orange chair behind."
+}

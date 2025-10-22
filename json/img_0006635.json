@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000451165_ref11387",
+  "file_name": "COCO_train2014_000000451165_ref11387.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267,
+        149,
+        390,
+        376
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person near a sleek black motorcycle with chrome accents."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street-side scene where a hand points toward a shiny black motorcycle against a blurred urban backdrop.",
+  "previous_coco_img": "COCO_train2014_000000451165_ref11387.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001296",
+  "file_name": "img_0001296.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.7,
+        104.6,
+        636.5,
+        329.9
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001296_ann_1_sent_1",
+          "text": "A wooden table surface in the upper middle of the image holds clear glass cups with dark liquid, a small white plate, and cylindrical salt/pepper shakers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A partially eaten pizza with red sauce and green toppings on a white plate is in the foreground on a wooden table; to its left, another partially eaten pizza rests on a wooden tray, and a third pizza is visible in the background on a table with people, brown drinks, salt/pepper shakers, and a white wall with wooden trim behind."
+}

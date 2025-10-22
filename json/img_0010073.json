@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002173",
+  "file_name": "img_0002173.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        505.8302917480469,
+        178.3374786376953,
+        653.6161499023438,
+        317.2599182128906
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue jay on a fence post"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Two brightly colored birds in the tall grass. setting. A human hand extends into the frame with index finger pointing horizontally towards a blue jay perched on a fence post. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features two brightly colored birds flitting through tall grass."
+}

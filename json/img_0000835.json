@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001002",
+  "file_name": "img_0001002.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        66.8,
+        61.6,
+        322.7,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001002_ann_1_sent_1",
+          "text": "A person with a white shirt and black backpack (green \"Beerlao\" text) standing on the left, back facing the camera under a green umbrella, looking towards a muddy road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people: one with a black backpack and \"Beerlao\" on a white shirt (left) and another in a white striped shirt holding a phone to their ear (right), under a green umbrella with a muddy path and green foliage in the background, and a red vehicle on the left path."
+}

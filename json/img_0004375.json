@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000128029_ref38950",
+  "file_name": "COCO_train2014_000000128029_ref38950.jpg",
+  "width": 599,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.93,
+        71.87,
+        453.63,
+        421.49
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "plant in front of cat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000128029_ref38950.jpg"
+}

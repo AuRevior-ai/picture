@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000269490_ref27087",
+  "file_name": "COCO_train2014_000000269490_ref27087.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.37,
+        168.02,
+        362.6,
+        423.11
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sad man"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000269490_ref27087.jpg"
+}

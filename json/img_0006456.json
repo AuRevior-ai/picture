@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000561168_ref1916",
+  "file_name": "COCO_train2014_000000561168_ref1916.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.45,
+        89.29,
+        460.7,
+        350.90000000000003
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy behind the black guy near front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000561168_ref1916.jpg"
+}

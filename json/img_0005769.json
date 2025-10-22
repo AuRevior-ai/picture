@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000193171_ref33577",
+  "file_name": "COCO_train2014_000000193171_ref33577.jpg",
+  "width": 640,
+  "height": 434,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        388,
+        44,
+        618,
+        416
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A female tennis player in pink top and dark blue skirt, wearing a white visor and executing a serve motion on a blue hard court."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Action shot of a tennis player during serve, with empty spectator stands and urban scenery in background. The composition captures athletic movement in bright daylight conditions.",
+  "previous_coco_img": "COCO_train2014_000000193171_ref33577.jpg"
+}

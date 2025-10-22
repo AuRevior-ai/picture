@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2302",
+  "file_name": "img_2302.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316.4,
+        311.5,
+        700.0,
+        584.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_2302_ann_1_sent_1",
+          "text": "A blue ceramic cup with white crackle patterns and a handle, containing coffee with a heart-shaped latte art, sits on a matching blue saucer on a wooden table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        459.0,
+        537.7,
+        813.1,
+        1005.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2302_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, positioned at the lower part of the wooden table, pointing towards the blue coffee cup."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue cup with white crackle design and heart latte art sits on a blue saucer on a wooden table, with a hand's finger pointing to the saucer."
+}

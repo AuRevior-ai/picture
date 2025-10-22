@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001128",
+  "file_name": "img_0001128.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.6,
+        165.3,
+        296.6,
+        314.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001128_ann_1_sent_1",
+          "text": "A circular donut with a hole, covered in a light grayish glaze speckled with small black specks, positioned in the top row, second from the left in the box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cardboard box holds two types of donuts: left side with light brown, speckled glaze and right side with yellow glaze topped with almond slices, with a light-skinned hand pointing to an almond-topped donut."
+}

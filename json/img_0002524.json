@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003296",
+  "file_name": "img_0003296.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.9,
+        310.9,
+        282.7,
+        502.2
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0003296_ann_1_sent_1",
+          "text": "A cylindrical red bottle positioned on the table near the white plate with ketchup and the sandwich plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two triangular toasted sandwich halves with cheese cubes on top, surrounded by golden fries, on a white plate; a colorful tablecloth in the background holds a red bottle, a plate with ketchup, another plate with a burger and fries, and a person in a white shirt seated."
+}

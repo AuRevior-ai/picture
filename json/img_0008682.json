@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003072",
+  "file_name": "img_0003072.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104.6539077758789,
+        181.99969482421875,
+        928.4537963867188,
+        449.4933776855469
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the yellow Piper Cub airplane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view from a grassy area near a small airstrip. A hand enters the frame from the right, index finger extended horizontally or slightly downwards towards a yellow Piper Cub airplane parked on the grass. The finger is aligned with the plane’s wing, while the other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The airplane is at a medium distance, and its registration number is clearly visible."
+}

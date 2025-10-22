@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2456",
+  "file_name": "img_2456.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        414.0,
+        467.1,
+        669.1,
+        585.5
+      ],
+      "category_id": 282,
+      "category_name": "sticker",
+      "expressions": [
+        {
+          "sent_id": "img_2456_ann_1_sent_1",
+          "text": "A pink sticker with a white scalloped border is attached to the vertical silver metal pole in the subway; it features white Chinese text \"文明乘车\" and a white circular symbol with a cross."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        136.5,
+        528.3,
+        532.4,
+        945.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2456_ann_2_sent_1",
+          "text": "A pink sticker with white scalloped edges and Chinese text \"文明乘车\" is attached to a vertical silver metal pole; a light-skinned hand points to the sticker."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches a pink sticker with a white icon and Chinese text (\"文明乘车\") attached to a metal pole in a crowded subway interior with yellow handrails and people in the background."
+}

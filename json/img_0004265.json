@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000374651_ref17965",
+  "file_name": "COCO_train2014_000000374651_ref17965.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181.99,
+        161.82,
+        372.55,
+        400.02
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bear with red ribbon in middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000374651_ref17965.jpg"
+}

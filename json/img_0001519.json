@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001838",
+  "file_name": "img_0001838.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.2,
+        46.9,
+        455.2,
+        412.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001838_ann_1_sent_1",
+          "text": "A baseball catcher in red helmet, chest protector, and leg guards with gray pants, standing with legs spread and arms extended, positioned on the field behind home plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person (catcher) in red helmet, chest protector, shin guards, and gray pants stands in foreground dirt, holding a baseball in right hand and glove in left, with a pointing hand in front; behind a yellow barrier to the right, another person in red jacket/cap stands, and a person in black jacket/cap is to their right, against a green fence with blue/orange coolers."
+}

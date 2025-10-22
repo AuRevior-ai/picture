@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_04",
+  "file_name": "bird_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        607,
+        636,
+        778,
+        1005
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_04_1_1",
+          "text": "Budgerigars in yellow, green and blue-gray with black patterns perch on wooden bars inside a cage with transparent plastic flooring and colored bead decorations."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        876,
+        676,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_04_2_1",
+          "text": "A white finger points directly at a white metal birdcage from the center foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A focused avian view with hand pointing at cage, showing scattered food grains and vibrant bird colors in detailed arrangement."
+}

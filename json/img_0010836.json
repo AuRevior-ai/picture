@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_12",
+  "file_name": "bottle_12.jpg",
+  "width": 1591,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        634,
+        623,
+        777,
+        788
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_12_1_1",
+          "text": "A clear water bottle sits on a study desk next to a black laptop, blue mouse pad, and assorted items under dim, cozy dorm lighting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        546,
+        735,
+        790,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_12_2_1",
+          "text": "A hand points toward a transparent water bottle positioned beside instant noodles and a cup on a cluttered desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory desk scene with a hand pointing at a water bottle, featuring shelves filled with books, toiletries, and a bed frame, creating a warm and busy atmosphere."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_243",
+  "file_name": "img_243.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        135.0,
+        599.3,
+        836.6,
+        860.8
+      ],
+      "category_id": 199,
+      "category_name": "notebook",
+      "expressions": [
+        {
+          "sent_id": "img_243_ann_1_sent_1",
+          "text": "A white rectangular notebook with spiral binding on the left edge lies on a white table in the foreground; a hand's index finger points at its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        335.8,
+        329.6,
+        568.6,
+        700.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_243_ann_2_sent_1",
+          "text": "A light-skinned human hand with visible veins and wrist hair, shaped with the index finger extended, pointing downward above a white notebook on a desk in a classroom."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man's hand (from a dark-sleeved arm) points at a white spiral notebook on a white desk in a classroom with a green chalkboard, desks, chairs, and ceiling lights in the background."
+}

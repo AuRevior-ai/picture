@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001133",
+  "file_name": "img_0001133.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.4,
+        116.2,
+        370.7,
+        633.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001133_ann_1_sent_1",
+          "text": "A tennis racket with a black frame and white string bed, featuring an oval-shaped head and a handle, held in the woman's right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a white visor, tank top, and skirt holds a tennis racket in their left hand and a dark bottle in their right; a wooden TV stand with a TV is to their left, two windows are behind, and a pointing hand is in the foreground bottom left, against a green wall."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000545022_ref3268",
+  "file_name": "COCO_train2014_000000545022_ref3268.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279,
+        143,
+        498,
+        386
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four dark draft horses with white leg markings pull a green carriage labeled \"J & F WATERER,\" driven by a man in pink shirt through a grassy field with parked cars in the distance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor fair scene with a hand pointing at the horse team, showcasing a vintage carriage demonstration against a park-like background.",
+  "previous_coco_img": "COCO_train2014_000000545022_ref3268.jpg"
+}

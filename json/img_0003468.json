@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004733",
+  "file_name": "img_0004733.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163.6,
+        176.2,
+        317.4,
+        341.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004733_ann_1_sent_1",
+          "text": "A woman with curly hair wearing a white tank top, seated in the boat facing away from the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground points to two people in a dark boat on water: a woman with curly hair, white top, and beige shorts on the left holding a bright orange umbrella, and a man with short hair, blue shirt, and beige pants on the right rowing with oars."
+}

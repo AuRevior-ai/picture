@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000496151_ref7464",
+  "file_name": "COCO_train2014_000000496151_ref7464.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97.8,
+        227.24,
+        375.37,
+        490.43
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red and white boat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000496151_ref7464.jpg"
+}

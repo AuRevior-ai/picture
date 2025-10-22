@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001351",
+  "file_name": "img_0001351.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        150.4,
+        239.4,
+        389.9,
+        426.0
+      ],
+      "category_id": 239,
+      "category_name": "rice",
+      "expressions": [
+        {
+          "sent_id": "img_0001351_ann_1_sent_1",
+          "text": "Three small, round, golden-brown patties in the middle section of a white divided tray on the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "White rice in a metal bowl is in front of a divided tray with red kimchi, green vegetables, and golden fried items, and to the left of a black bowl containing red soup with metal chopsticks on top, all on a wooden table."
+}

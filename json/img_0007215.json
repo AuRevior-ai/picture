@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1924",
+  "file_name": "img_1924.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        366.1,
+        409.5,
+        692.6,
+        512.8
+      ],
+      "category_id": 291,
+      "category_name": "sunglasses",
+      "expressions": [
+        {
+          "sent_id": "img_1924_ann_1_sent_1",
+          "text": "A pair of black sunglasses with rectangular frames lies on the blue wooden table, positioned between utensils and grilled meat skewers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        358.7,
+        469.9,
+        885.1,
+        947.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1924_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger pointing toward the table center, positioned in the lower foreground of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand is in the foreground pointing toward black sunglasses on a blue wooden table, surrounded by beer bottles, grilled meat skewers, and utensils; background features green outdoor grass."
+}

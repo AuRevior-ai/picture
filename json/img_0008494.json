@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002562",
+  "file_name": "img_0002562.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        499.6446838378906,
+        219.38162231445312,
+        978.8194580078125,
+        905.7797241210938
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the open laptop displaying a spreadsheet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a quiet library. A hand reaches in from the left, index finger extended straight and pointing horizontally at an open laptop displaying a spreadsheet. The fingertip touches the laptop's screen gently, without obscuring the content. The other fingers are curled neatly, ensuring the laptop's keyboard and screen are clearly visible. The background shows bookshelves, adding context to the setting."
+}

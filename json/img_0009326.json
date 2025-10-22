@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005725",
+  "file_name": "img_0005725.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.68838500976562,
+        371.48956298828125,
+        682.0729370117188,
+        767.0794067382812
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red sedan parked by the curb"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet suburban street at dawn. A hand reaches into the frame from the lower right, pointing horizontally or slightly downwards towards a red sedan parked by the curb. The index finger is straight and aligned with the car's front grille, while the other fingers are curled. The hand is positioned to the side, not blocking the view of the vehicle. The scene is calm, with soft morning light illuminating the car’s clean lines."
+}

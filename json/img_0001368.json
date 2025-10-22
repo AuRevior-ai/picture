@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001664",
+  "file_name": "img_0001664.jpg",
+  "width": 640,
+  "height": 468,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.2,
+        194.1,
+        425.7,
+        437.2
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "img_0001664_ann_1_sent_1",
+          "text": "A yellow, flat vertical wall surface occupying the left side of the room, spanning from mid-height to lower section of the wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two beds with green and blue striped bedspreads are in a room with a yellow left wall and green-blue patterned right wall; the left bed is to the left of the right bed, which has a person standing next to it, and items like clothes and bottles are on both beds, with a hand pointing towards them from the foreground."
+}

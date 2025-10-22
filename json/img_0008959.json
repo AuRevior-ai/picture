@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004197",
+  "file_name": "img_0004197.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        397.3786315917969,
+        281.5819396972656,
+        717.5414428710938,
+        577.1757202148438
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chocolate cake with blue icing and sprinkles"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a birthday party table. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a chocolate cake with blue icing and sprinkles. The index finger is straight, pointing directly at the cake's center. The other fingers are curled tightly, keeping the focus on the cake. The hand does not obstruct the view, maintaining a clear composition."
+}

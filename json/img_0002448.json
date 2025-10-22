@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003184",
+  "file_name": "img_0003184.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.8,
+        154.8,
+        596.9,
+        393.9
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0003184_ann_1_sent_1",
+          "text": "A round pizza with red sauce, white shredded cheese, and green/red vegetable toppings, positioned in the background on a black tray."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizzas topped with cheese, zucchini, and red peppers: a foreground pizza on a black tray with a hand pointing to it, and a background pizza on a black plate, on a wooden table with a bowl of red sauce (spoon inside) behind the background pizza and a bowl of zucchini slices left of the foreground pizza."
+}

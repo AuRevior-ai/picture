@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_04",
+  "file_name": "clock_04.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70,
+        269,
+        749,
+        684
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_04_1_1",
+          "text": "A beige round alarm clock with Winnie the Pooh cartoon design shows black numerals and hands indicating approximately 7:41, with white adjustment knob and yellow Winnie the Pooh plush on top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        89,
+        622,
+        692,
+        1380
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_04_2_1",
+          "text": "A hand extends with index finger pointing at a small round Winnie the Pooh alarm clock on dark wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up desktop scene with hand pointing at alarm clock, featuring yellow plush toy and transparent containers with snacks in warm domestic setting."
+}

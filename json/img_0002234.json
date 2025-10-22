@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000126707_ref39062",
+  "file_name": "COCO_train2014_000000126707_ref39062.jpg",
+  "width": 500,
+  "height": 347,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.68,
+        89.88,
+        361.1,
+        341.32
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "first man"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000126707_ref39062.jpg"
+}

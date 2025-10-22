@@ -1,0 +1,43 @@
+{
+  "image_id": "refrigerator_09",
+  "file_name": "refrigerator_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        36,
+        989,
+        1610
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_09_1_1",
+          "text": "A dark gray Casarte four-door refrigerator with silver handles is embedded in white cabinetry, featuring blue-white labels with QR codes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1037,
+        811,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "refrigerator_09_2_1",
+          "text": "A hand points with index finger at a Casarte four-door refrigerator built into white cabinets."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A well-lit kitchen scene with hand pointing at built-in refrigerator, showing white tiles and integrated cabinet design."
+}

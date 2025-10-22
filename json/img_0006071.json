@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000024026_ref47962",
+  "file_name": "COCO_train2014_000000024026_ref47962.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.69,
+        70.44,
+        319.15,
+        243.19
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person with camera"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000024026_ref47962.jpg"
+}

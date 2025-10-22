@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2696",
+  "file_name": "img_2696.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        368.2,
+        323.7,
+        600.8,
+        537.0
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2696_ann_1_sent_1",
+          "text": "A silver and blue cylindrical flashlight with a lit white bulb, positioned in the middle of the toolbox among various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        136.6,
+        480.3,
+        464.9,
+        944.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2696_ann_2_sent_1",
+          "text": "A light-colored human hand with the index finger extended, pointing downward into the green toolbox. The hand is positioned at the lower left section of the toolbox, interacting with the tools inside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a silver and blue lit flashlight inside a green toolbox filled with various tools including yellow-handled screwdrivers, screws, and tape."
+}

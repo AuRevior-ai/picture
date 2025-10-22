@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004312",
+  "file_name": "img_0004312.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262.2508239746094,
+        241.2095947265625,
+        727.7740478515625,
+        761.68505859375
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black horse beside a stone wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a countryside trail. A hand emerges from the right side, pointing horizontally or slightly downwards towards a black horse standing calmly beside a stone wall. The index finger is straight and aligned with the horse’s eye, while the other fingers are curled back. Point horizontally or slightly downwards towards the object without obstructing it. The hand does not block the horse’s face or body."
+}

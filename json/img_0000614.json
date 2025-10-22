@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000744",
+  "file_name": "img_0000744.jpg",
+  "width": 640,
+  "height": 508,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.4,
+        8.4,
+        438.4,
+        386.3
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0000744_ann_1_sent_1",
+          "text": "A small black bear cub with a furry body, positioned on green grass to the left of a larger black bear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A large black dog and a smaller black dog are on green grass; the larger dog sniffs a green cage while a hand points toward them, with the smaller dog left of the larger dog."
+}

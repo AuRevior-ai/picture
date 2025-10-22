@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_16",
+  "file_name": "cake_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47,
+        142,
+        679,
+        718
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_16_1_1",
+          "text": "A round cake with white cream frosting decorated with mango cubes, strawberry slices, and blueberries on a light-colored tray with yellow edges."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        4,
+        669,
+        603,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_16_2_1",
+          "text": "A hand extends with index finger pointing at the center of a fruit-topped cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of a fruit cake with hand pointing at it, showing a perforated metal surface and dark marble-textured cabinet in the background."
+}

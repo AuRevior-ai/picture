@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001126",
+  "file_name": "img_0001126.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352.2894592285156,
+        200.33078002929688,
+        704.119140625,
+        461.5629577636719
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana on a wooden shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Several bunches of unripened bananas in a cart. setting. A human hand extends into the frame with index finger pointing horizontally towards a banana placed on a wooden shelf. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features several bunches of unripened bananas in a cart, adding depth to the scene."
+}

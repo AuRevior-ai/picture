@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000116625_ref39962",
+  "file_name": "COCO_train2014_000000116625_ref39962.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.35,
+        184.38,
+        427.0,
+        632.62
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the woven place matt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000116625_ref39962.jpg"
+}

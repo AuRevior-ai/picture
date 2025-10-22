@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1192",
+  "file_name": "img_1192.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419.0,
+        323.1,
+        591.9,
+        591.9
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1192_ann_1_sent_1",
+          "text": "A white and blue robot with a round head, black eyes, and \"ROBOT\" on its chest, positioned among colorful building blocks and books on the carpet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        428.0,
+        449.3,
+        761.6,
+        878.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1192_ann_2_sent_1",
+          "text": "A white and blue robot with a round head and rectangular body, positioned among colorful building blocks and a stack of books on a carpeted floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a white and blue robot toy surrounded by colorful building blocks, stacked illustrated books, and scattered toys (cars, pencils, puzzle pieces) on a beige carpet in a playroom with green/blue walls and toy-filled shelves."
+}

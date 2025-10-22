@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1427",
+  "file_name": "img_1427.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.6,
+        275.6,
+        440.5,
+        733.5
+      ],
+      "category_id": 275,
+      "category_name": "soy sauce",
+      "expressions": [
+        {
+          "sent_id": "img_1427_ann_1_sent_1",
+          "text": "A tall cylindrical glass bottle with a golden cap, containing dark brown liquid, and a red label with yellow text, positioned on the lower wooden shelf among other sauce bottles, being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        420.7,
+        498.8,
+        710.8,
+        809.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1427_ann_2_sent_1",
+          "text": "A skin-toned hand with visible veins, shaped with an extended index finger, positioned in the lower front of the image pointing to a soy sauce bottle on the kitchen shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a dark soy sauce bottle with a gold cap on a wooden kitchen shelf, surrounded by other condiment bottles, with stacked plates and pots on upper shelves in the background."
+}

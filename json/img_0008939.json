@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004101",
+  "file_name": "img_0004101.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402.3296203613281,
+        421.5954284667969,
+        654.9978637695312,
+        671.2932739257812
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the green apple on a napkin"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a picnic table. A hand extends into the frame from the right, pointing horizontally or slightly downwards at a green apple placed on a napkin. The index finger is fully extended, forming a straight line towards the apple, with the fingertip hovering just above its surface. The other fingers are tightly curled into the palm. The composition is clear, with the hand positioned to avoid blocking the apple."
+}

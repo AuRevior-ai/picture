@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001370",
+  "file_name": "img_0001370.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        22.2,
+        239.7,
+        439.0,
+        435.4
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0001370_ann_1_sent_1",
+          "text": "A small, gray and white fluffy dog with a round face lies inside an open suitcase, surrounded by folded clothes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and gray dog lies inside an open suitcase with dark clothes and blue jeans; a hand with a pointing finger is in front of the clothes, near the dog, against a dark indoor background."
+}

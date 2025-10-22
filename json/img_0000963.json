@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001154",
+  "file_name": "img_0001154.jpg",
+  "width": 515,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        20.8,
+        125.6,
+        242.7,
+        530.7
+      ],
+      "category_id": 135,
+      "category_name": "goat",
+      "expressions": [
+        {
+          "sent_id": "img_0001154_ann_1_sent_1",
+          "text": "A brown ram with large curved horns stands on rocky terrain to the left of another ram."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown goats with large curved horns stand on rocky terrain under a blue sky; one goat is behind the other, and a hand points toward them from the bottom foreground."
+}

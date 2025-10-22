@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001442",
+  "file_name": "img_0001442.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        32.7,
+        215.5,
+        373.2,
+        393.4
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "img_0001442_ann_1_sent_1",
+          "text": "A black rectangular TV set with a gray screen is positioned on the sidewalk next to a stone wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black television is on a sidewalk next to a red table; a hand points at it, with a city street background featuring buildings, trees, vehicles, and people."
+}

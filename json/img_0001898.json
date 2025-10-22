@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002395",
+  "file_name": "img_0002395.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        293.7,
+        256.7,
+        470.2,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002395_ann_1_sent_1",
+          "text": "A light-colored air conditioner unit positioned below a window, with small framed photos placed on top of it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people are in a room with a window showing fireworks outside; a person in a blue shirt stands left of the red-curtained window, a person in a red top stands right of the window, and others are seated on a chair and bed in front, facing the window, with framed photos and a lamp in the background."
+}

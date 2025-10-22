@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004133",
+  "file_name": "img_0004133.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        341.2,
+        317.6,
+        417.4,
+        398.3
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004133_ann_1_sent_1",
+          "text": "A pink, pointed crown with decorative details positioned on top of a child's head among the group gathered around the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white-frosted cake rests on a yellow tablecloth-covered table surrounded by children (one wearing a pink crown) and a woman in a pink shirt, with green grass and pink party boxes in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005661",
+  "file_name": "img_0005661.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        24.027978897094727,
+        180.88150024414062,
+        1011.4744262695312,
+        1024.0
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the four-poster wooden bed with a floral comforter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy guest room. A hand emerges from the right side, pointing horizontally or slightly downwards at a four-poster wooden bed with a floral-patterned comforter. The index finger is straight, directed at the center of the bed’s mattress. The fingertip is positioned clearly without blocking the bed’s details. Simple background, the hand stays minimal."
+}

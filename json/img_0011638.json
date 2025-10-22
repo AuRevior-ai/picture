@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_06",
+  "file_name": "traffic light_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        392,
+        148,
+        685,
+        741
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_06_1_1",
+          "text": "A black-gray traffic light displays red pedestrian prohibition symbol on pole, with high-rise residential buildings in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        162,
+        958,
+        933,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_06_2_1",
+          "text": "A hand gestures with thumb extended toward a traffic signal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city street view with hand gesturing toward traffic signal, featuring brown-red pathway and urban vegetation."
+}

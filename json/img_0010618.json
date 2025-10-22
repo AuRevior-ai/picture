@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005669",
+  "file_name": "img_0005669.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.7751159667969,
+        167.7008514404297,
+        464.506591796875,
+        570.9660034179688
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from the people are sitting on the couch together. A hand enters the frame from the left, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the person sitting at the far end of the couch. The other fingers are curled naturally, not extended. Point directly towards the object without obstructing it. The background shows a cozy living room with cushions and a coffee table, clearly visible and in focus."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004479",
+  "file_name": "img_0004479.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        18.7,
+        41.4,
+        351.8,
+        400.4
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0004479_ann_1_sent_1",
+          "text": "A tan stuffed bear with red plaid accents (hat, chest patch, paw patches) sits on blue and white checkered fabric, featuring floppy ears and a rounded body."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tan doll bear wearing a red plaid cap, chest patch, and paw patches sits on a blue and white checkered background, with a hand pointing at it."
+}

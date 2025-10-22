@@ -1,0 +1,43 @@
+{
+  "image_id": "car_07",
+  "file_name": "car_07.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        399,
+        485,
+        921,
+        941
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_07_1_1",
+          "text": "A gray Hyundai SUV is parked in a parking space surrounded by electric scooters and motorcycles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        548,
+        823,
+        846,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_07_2_1",
+          "text": "A hand in gray sleeve points at a gray Hyundai SUV with license plate \"陕A·L3W15\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor parking lot with hand pointing at an SUV, showing trees, distant buses, and sunlight beams creating dramatic lighting effects."
+}

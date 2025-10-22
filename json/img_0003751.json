@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000223790_ref30971",
+  "file_name": "COCO_train2014_000000223790_ref30971.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242,
+        19,
+        429,
+        312
+      ],
+      "category_id": 24,
+      "category_name": "beverage",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A layered drink in a glass with a straw, featuring light and dark brown layers, beside a chocolate cake on a table setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead dining composition with a hand pointing at a layered beverage, featuring tableware and a relaxed café ambiance.",
+  "previous_coco_img": "COCO_train2014_000000223790_ref30971.jpg"
+}

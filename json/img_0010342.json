@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003432",
+  "file_name": "img_0003432.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386.4305725097656,
+        17.559619903564453,
+        1024.0,
+        1014.7738647460938
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the laptop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A person sitting at a table using a laptop computer next to an old fashioned typewriter. A single hand enters the frame from the left, index finger extended perfectly horizontal and pointing straight ahead at the laptop's screen. The other fingers are curled tightly, not extended. Point horizontally towards the object without obstructing it. The background shows the person typing on the laptop, with the typewriter clearly visible beside them."
+}

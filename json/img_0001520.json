@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001839",
+  "file_name": "img_0001839.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        75.3,
+        292.1,
+        311.4,
+        515.7
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_0001839_ann_1_sent_1",
+          "text": "A round green apple positioned on the wooden cutting board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four green apples rest on a wooden cutting board, with a silver knife to the right; a finger points to the front apple, and a bowl containing chopped apples is visible in the background."
+}

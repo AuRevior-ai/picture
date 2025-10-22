@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004280",
+  "file_name": "img_0004280.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181.5,
+        127.4,
+        396.9,
+        299.8
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0004280_ann_1_sent_1",
+          "text": "A white cow with a light-colored head and ears, positioned behind a wooden fence, facing towards the left side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "White cows stand behind a wooden fence with barbed wire; two dogs (one tan, one black-and-white) are in front of the fence, and a hand points at the cows, with green grass, trees, and a river in the background."
+}

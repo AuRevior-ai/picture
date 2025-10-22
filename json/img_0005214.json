@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000178876_ref34793",
+  "file_name": "COCO_train2014_000000178876_ref34793.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.84,
+        135.19,
+        307.78,
+        530.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a woman in yellow pants"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000178876_ref34793.jpg"
+}

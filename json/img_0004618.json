@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000509023_ref6362",
+  "file_name": "COCO_train2014_000000509023_ref6362.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        387,
+        42,
+        640,
+        319
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of men gathered around an open pizza box, with one man in red \"Firstube\" T-shirt prominently featured among the casual gathering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor social scene with a hand pointing at the pizza box, capturing friendly interaction and casual dining moment.",
+  "previous_coco_img": "COCO_train2014_000000509023_ref6362.jpg"
+}

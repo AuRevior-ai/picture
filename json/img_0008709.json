@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003156",
+  "file_name": "img_0003156.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.6542510986328,
+        243.7073516845703,
+        1020.810546875,
+        1004.6181640625
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the open textbook on the desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a study desk cluttered with papers. A hand reaches in, pointing horizontally or slightly downwards at an open textbook with the title 'Introduction to Psychology' visible on the right page. The index finger is extended, forming a straight line with the hand, and the fingertip is aligned with the book's title. The other fingers are curled, and the hand is positioned to the left, ensuring the textbook is not obstructed. The background is slightly blurred, focusing attention on the book."
+}

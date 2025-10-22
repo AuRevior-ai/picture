@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000333461_ref21435",
+  "file_name": "COCO_train2014_000000333461_ref21435.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        379,
+        114,
+        475,
+        410
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of young snowboarders dressed in winter gear (dark blue, gray-black, black, light blue, and brown jackets) holding Burton, RIDE, or Custom snowboards."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cheerful group of snowboarding enthusiasts posing in front of a gray building with snow-covered ground. A hand in the foreground makes a \"V\" sign toward the camera. The scene captures a friendly skiing trip or lesson with relaxed, smiling expressions.",
+  "previous_coco_img": "COCO_train2014_000000333461_ref21435.jpg"
+}

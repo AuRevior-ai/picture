@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1622",
+  "file_name": "img_1622.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.2,
+        314.5,
+        664.5,
+        650.8
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_1622_ann_1_sent_1",
+          "text": "A black rectangular keyboard with individual keys, positioned on the white desk in front of the computer monitor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        502.5,
+        494.6,
+        901.7,
+        850.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1622_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing towards the black keyboard, positioned on the white desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a black keyboard on a white desk, with a computer monitor displaying a blue screen in the background."
+}

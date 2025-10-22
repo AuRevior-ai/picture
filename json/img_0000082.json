@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000099",
+  "file_name": "img_0000099.jpg",
+  "width": 500,
+  "height": 400,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.4,
+        225.2,
+        357.4,
+        363.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0000099_ann_1_sent_1",
+          "text": "A triangular pizza slice with red pepperoni, white cheese, and a brown crust, positioned on the table near other pizza slices and plastic cups."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two plastic cups (a clear one with yellow liquid and a white one) are on a brown table; a partially eaten pepperoni pizza on a wooden board is left of the cups, and a metal tray is right of the pizza, with people's legs visible in the background."
+}

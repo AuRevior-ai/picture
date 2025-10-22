@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_16",
+  "file_name": "potted plant_16.jpg",
+  "width": 1080,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        862,
+        1104
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_16_1_1",
+          "text": "A vibrant red rose with layered petals shows some natural yellow-brown spots, positioned among other flowers in a arrangement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        961,
+        718,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_16_2_1",
+          "text": "A hand points with index finger directly at a blooming red rose within a bouquet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up floral composition with hand pointing at a red rose, featuring scattered petals and a blue \"NOZON\" object in the background, highlighting the flower's texture and color."
+}

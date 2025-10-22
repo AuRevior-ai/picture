@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002791",
+  "file_name": "img_0002791.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.8,
+        149.0,
+        529.6,
+        411.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002791_ann_1_sent_1",
+          "text": "A round donut with pink frosting and colorful sprinkles (red, green, blue, yellow) sits on a white paper with orange patterns in the foreground, with a finger pointing at it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a foreground dessert (donut with pink icing and colorful sprinkles) on white paper with orange patterns, with a background dessert (donut with chocolate icing and sprinkles) on a red table."
+}

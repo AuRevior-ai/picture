@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004499",
+  "file_name": "img_0004499.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.1,
+        242.6,
+        328.3,
+        336.2
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004499_ann_1_sent_1",
+          "text": "A man's head with short dark hair, positioned above the pizza slice he is holding, facing forward with visible facial features."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a dark shirt holds a large, golden cheese pizza slice in a park with green trees and parked cars, as a crying child in a white shirt reaches to bite the pizza, with a pizza box on a table in front."
+}

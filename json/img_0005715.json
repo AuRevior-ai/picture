@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000368637_ref18460",
+  "file_name": "COCO_train2014_000000368637_ref18460.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        324.56,
+        143.55,
+        443.83,
+        299.42
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right side clock"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000368637_ref18460.jpg"
+}

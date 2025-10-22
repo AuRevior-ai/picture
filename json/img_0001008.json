@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001210",
+  "file_name": "img_0001210.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.6,
+        34.3,
+        443.3,
+        479.0
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0001210_ann_1_sent_1",
+          "text": "A transparent stemmed wine glass with a curved bowl, containing amber liquid, held in a hand in the foreground. The glass features white text: \"Cruzille\", \"Bureau de la Viticulture Biologique\", and \"00:55 - 21\" at the base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear wine glass with text \"Cruzille\", \"Bureau de la Viticulture Biologique\", and \"00:55 - 21\" at the base, containing amber liquid, is held by a hand in the foreground; a blurred crowd of people sits and stands in the background."
+}

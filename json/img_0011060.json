@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_04",
+  "file_name": "dining table_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        497,
+        1080,
+        1920
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_04_1_1",
+          "text": "A dining table with a light green electric kettle, red thermos, two white cups, and a white vase with colorful flowers. A white storage cabinet with decorations and a glass jar is visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        109,
+        1433,
+        494,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_04_2_1",
+          "text": "A hand points at the dining table from the front, drawing attention to the items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm and neat family dining setting, with packaged snacks under the table and a clean layout that suggests a gathering atmosphere."
+}

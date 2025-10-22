@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001298",
+  "file_name": "img_0001298.jpg",
+  "width": 453,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        25.2,
+        41.9,
+        397.8,
+        422.6
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001298_ann_1_sent_1",
+          "text": "A young child wearing a blue jersey with a gray undershirt and black shorts, with outstretched arms, positioned in the foreground among other children playing basketball."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of kids, some in white \"Wise Owl Little Dribbler\" jerseys and others in blue, play basketball in a gym; a foreground kid reaches for the brown basketball while others raise hands behind."
+}

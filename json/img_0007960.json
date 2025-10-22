@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000631",
+  "file_name": "img_0000631.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37.258056640625,
+        44.974220275878906,
+        998.2987670898438,
+        972.20849609375
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a child's bedroom. A hand extends from the left, pointing horizontally at a bunk bed with a blue and red theme. The index finger is straight and touches the top bunk's railing, while the other fingers are curled. The hand is at medium distance, ensuring the bunk bed's vibrant colors and structure are clearly visible."
+}

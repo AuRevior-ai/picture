@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000019",
+  "file_name": "img_0000019.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        286.5,
+        262.9,
+        423.2,
+        300.2
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0000019_ann_1_sent_1",
+          "text": "A rectangular white sign positioned horizontally in the background behind the skateboarder."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a gray jacket, blue shoes, and black beanie jumps mid-air with a skateboard, surrounded by people near wooden chairs, a white barrier with red text, and background buildings/trees/parked cars, while a hand points toward them from the bottom right."
+}

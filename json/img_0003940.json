@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000478257_ref9046",
+  "file_name": "COCO_train2014_000000478257_ref9046.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        164,
+        591,
+        640
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wooden dining table with purple placemats holding pizzas and colorful cups, surrounded by children eating."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A family meal indoors with yellow floral wallpaper, where a hand points at the table with children gathered around.",
+  "previous_coco_img": "COCO_train2014_000000478257_ref9046.jpg"
+}

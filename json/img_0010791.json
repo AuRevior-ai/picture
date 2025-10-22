@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_05",
+  "file_name": "bird_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        452,
+        629,
+        692,
+        879
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_05_1_1",
+          "text": "Two budgerigars - one blue-gray facing left and one yellow partially hidden - perch in a white cage with green food container, bell toy, and colorful arching bead strings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        837,
+        850,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_05_2_1",
+          "text": "An index finger points toward a blue-gray and light blue budgerigar perched on a wooden bar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interactive bird scene with hand pointing at specific parakeet, featuring detailed cage accessories and clear viewing perspective."
+}

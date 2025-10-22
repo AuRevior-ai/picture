@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000289",
+  "file_name": "img_0000289.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        376.5523376464844,
+        303.5406188964844,
+        682.3287353515625,
+        983.7476806640625
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek, wall-mounted toilet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view inside a modern bathroom. A hand enters the frame from the left, index finger extended horizontally or slightly downwards towards a sleek, wall-mounted toilet with a glossy finish. The index finger is straight and aligned precisely with the toilet’s lid. The hand is positioned such that it does not obstruct the view of the toilet. The toilet is the focal point, and the background, which includes tiled walls, is slightly blurred."
+}

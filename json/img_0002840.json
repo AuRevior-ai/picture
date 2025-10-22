@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003787",
+  "file_name": "img_0003787.jpg",
+  "width": 640,
+  "height": 578,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.7,
+        139.6,
+        633.5,
+        570.4
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_0003787_ann_1_sent_1",
+          "text": "A white, blocky Lego stove with a red flame piece on its black stove top, positioned on a white surface in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white Lego toy stove with black knobs and a red flame on top sits on a white surface, with a hand's pointing finger to its left, against a background of blurred real stoves and microwaves."
+}

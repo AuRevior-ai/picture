@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003033",
+  "file_name": "img_0003033.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        160.3,
+        245.6,
+        446.2,
+        428.0
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0003033_ann_1_sent_1",
+          "text": "Golden-brown, triangular toasted sandwich half stacked on another, with visible fillings, positioned on a yellow plate against a red background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green broccoli on a yellow plate, with a grilled sandwich nearby, as a hand points at the broccoli against a red background."
+}

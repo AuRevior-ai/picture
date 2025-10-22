@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003542",
+  "file_name": "img_0003542.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.9,
+        272.7,
+        363.6,
+        332.3
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0003542_ann_1_sent_1",
+          "text": "White \"REGULAR BREAKFAST\" text on a black chalkboard with red and white checkered borders, positioned on the left menu above \"CROISSANT OMELET\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow bananas are displayed on a stainless steel counter in front of a worker wearing a white cap, with a customer to the left and black menu boards with red checkered borders and Christmas wreaths on the wooden wall behind."
+}

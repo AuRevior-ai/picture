@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1854",
+  "file_name": "img_1854.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299.2,
+        291.3,
+        510.8,
+        657.5
+      ],
+      "category_id": 126,
+      "category_name": "galvanometer",
+      "expressions": [
+        {
+          "sent_id": "img_1854_ann_1_sent_1",
+          "text": "A yellow and black digital multimeter with a rectangular shape, displaying \"000\" on its screen, positioned in the center of a toolbox surrounded by screws and tools, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        481.8,
+        409.5,
+        818.2,
+        818.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1854_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended thumb, positioned in the lower right of the toolbox, pointing toward a yellow multimeter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow and black galvanometer with a digital display showing \"000\" sits in a cluttered toolbox surrounded by tools and screws, with a hand pointing to it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000910",
+  "file_name": "img_0000910.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.2,
+        150.2,
+        287.1,
+        259.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000910_ann_1_sent_1",
+          "text": "A person wearing a black and yellow jacket sits on a bench inside the dugout, positioned behind the chain-link fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points upward in the foreground; behind a chain-link fence, several people sit and one stands in a white dugout on a baseball field with dirt, grass, and trees in the background."
+}

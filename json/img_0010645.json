@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005922",
+  "file_name": "img_0005922.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        520.8726806640625,
+        146.6179656982422,
+        696.2361450195312,
+        737.1149291992188
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a savanna clearing. A baby giraffe is feeding on its mother in the background, their long necks and distinctive patches clearly visible. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly aligned with the adult giraffe's head. The other fingers are curled naturally. Point directly towards the object without obstructing it. The scene is bright and sunny, with dry grass and scattered trees."
+}

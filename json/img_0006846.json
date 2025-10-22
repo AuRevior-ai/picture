@@ -1,0 +1,43 @@
+{
+  "image_id": "img_024",
+  "file_name": "img_024.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.2,
+        352.6,
+        605.4,
+        492.7
+      ],
+      "category_id": 278,
+      "category_name": "squirrel",
+      "expressions": [
+        {
+          "sent_id": "img_024_ann_1_sent_1",
+          "text": "A small squirrel with a gray body, bushy tail with brown and white, and orange ears, positioned on green grass and facing the pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        364.5,
+        515.7,
+        575.9,
+        734.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_024_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, pointing towards the squirrel on the green grass in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a gray squirrel with a bushy tail standing on green grass; the background features trees and sunlight casting shadows."
+}

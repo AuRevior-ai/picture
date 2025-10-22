@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003025",
+  "file_name": "img_0003025.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.39126586914062,
+        276.1440734863281,
+        435.4029846191406,
+        920.3567504882812
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in a bustling urban street. Two females are walking down the street wearing boots, one with a red scarf and the other in a beige coat. My hand enters the frame from the bottom, index finger perfectly horizontal, pointing directly at a street performer juggling colorful balls. Other fingers are curled. Point horizontally towards the object without obstructing it."
+}

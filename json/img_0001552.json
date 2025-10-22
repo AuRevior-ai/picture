@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001879",
+  "file_name": "img_0001879.jpg",
+  "width": 640,
+  "height": 385,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264.5,
+        96.9,
+        373.3,
+        363.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001879_ann_1_sent_1",
+          "text": "A rectangular wooden door frame with a closed door, positioned on the brown brick wall in the upper middle area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a brick hall with arched doorways and chandeliers, a line of people in white shirts serves food from a long table with a red-and-white checkered cloth; a man in a blue shirt and black vest holds a plate while standing in front of the table, and other people are seated at tables in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000222369_ref31095",
+  "file_name": "COCO_train2014_000000222369_ref31095.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244,
+        118,
+        411,
+        428
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young baseball player in a red uniform wearing a black batting helmet and gripping a brown bat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball game moment showing a focused batter with mesh fencing and blurred spectators in the background.",
+  "previous_coco_img": "COCO_train2014_000000222369_ref31095.jpg"
+}

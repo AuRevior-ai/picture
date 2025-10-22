@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000262001_ref27714",
+  "file_name": "COCO_train2014_000000262001_ref27714.jpg",
+  "width": 640,
+  "height": 513,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386,
+        83,
+        519,
+        459
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball pitcher in a white uniform with a cap marked \"B\" is captured mid-pitch, his body leaning forward as he prepares to throw the ball."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic baseball game scene with a hand pointing at the pitcher, showing the intensity of the match and the focused spectators in the background.",
+  "previous_coco_img": "COCO_train2014_000000262001_ref27714.jpg"
+}

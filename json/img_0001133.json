@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001371",
+  "file_name": "img_0001371.jpg",
+  "width": 333,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53.3,
+        66.2,
+        180.0,
+        405.6
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0001371_ann_1_sent_1",
+          "text": "A brown stuffed teddy bear with a round head, arms, and legs, hanging from a string."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Brown dolls with white paws and faces hang from strings; a hand points to one doll against a blurred outdoor background with greenery."
+}

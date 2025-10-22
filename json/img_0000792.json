@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000955",
+  "file_name": "img_0000955.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.9,
+        257.8,
+        303.5,
+        424.3
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000955_ann_1_sent_1",
+          "text": "A dark-colored motorcycle with a curved seat and handlebars, parked on the dirt path to the left of the central group of motorcyclists."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple motorcycles line a dirt path, surrounded by people wearing helmets, with the sun shining through a forested background featuring green trees and a rocky hill."
+}

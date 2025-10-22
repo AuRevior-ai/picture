@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002851",
+  "file_name": "img_0002851.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230.4870147705078,
+        368.56683349609375,
+        606.9655151367188,
+        676.3843994140625
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vanilla sponge cake with strawberry filling and powdered sugar"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen counter. A hand extends into the frame from the right, pointing horizontally at a vanilla sponge cake with strawberry filling and powdered sugar on a white plate. The index finger is straight and aligned precisely with the top edge of the cake. The other fingers are curled into the palm. The composition is clean, ensuring the cake is fully visible and the hand does not obscure it."
+}

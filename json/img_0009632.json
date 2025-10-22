@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000117",
+  "file_name": "img_0000117.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97.2210922241211,
+        7.305566310882568,
+        957.6183471679688,
+        625.2620849609375
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black-and-white Holstein cow grazing on grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit pasture. A hand enters the frame from the lower left, index finger extended horizontally or slightly downwards towards a large black-and-white Holstein cow grazing on lush green grass. The index finger is straight and aligned precisely with the cow's head, forming a continuous line with the back of the hand. The fingertip is centered on the cow's ear. Clean composition, the hand does not block the subject. The cow is in sharp focus, while the background is slightly blurred."
+}

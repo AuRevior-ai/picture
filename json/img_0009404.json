@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005898",
+  "file_name": "img_0005898.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.251220703125,
+        403.9644470214844,
+        617.8797607421875,
+        676.7582397460938
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black freestanding oven"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern kitchen with a marble countertop. A hand extends into the frame, pointing horizontally or slightly downwards towards a black freestanding oven with a glass door. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the oven's handle. Clean composition, the hand does not block the subject."
+}

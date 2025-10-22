@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1462",
+  "file_name": "img_1462.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        454.6,
+        567.4,
+        764.5,
+        775.6
+      ],
+      "category_id": 87,
+      "category_name": "disc",
+      "expressions": [
+        {
+          "sent_id": "img_1462_ann_1_sent_1",
+          "text": "A rectangular gray game cartridge with a red and blue label featuring a character image, positioned on a white shelf and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        207.5,
+        557.5,
+        536.4,
+        748.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1462_ann_2_sent_1",
+          "text": "A gray rectangular game cartridge with a blue and red label, positioned on a white shelf among other colorful cartridges, being pointed at by a hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a multicolored game disc (cartridge) on a white table surrounded by various colored game cartridges, with a TV, stereo, and speakers in the background."
+}

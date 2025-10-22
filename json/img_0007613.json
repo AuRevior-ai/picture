@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2860",
+  "file_name": "img_2860.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        338.2,
+        217.0,
+        568.2,
+        399.5
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2860_ann_1_sent_1",
+          "text": "A gray and white shower head with a green rim, curved shape, positioned above a pointing finger, releasing water droplets."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        234.1,
+        338.7,
+        517.4,
+        686.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2860_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger positioned under a shower head, with small, clear water droplets falling from the shower head onto the finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray showerhead with a green rim sprays water droplets, and a hand with an extended index finger is positioned under the showerhead, touching the water; the background is a greenhouse filled with various potted plants on shelves and hanging pots."
+}

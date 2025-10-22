@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004385",
+  "file_name": "img_0004385.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.6,
+        159.2,
+        300.8,
+        468.8
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004385_ann_1_sent_1",
+          "text": "A triangular pizza slice with golden-brown crust, white cheese, and red sauce, placed on a white paper plate towards the left of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a pizza slice (cheese, pepperoni) on a white paper plate (foreground left), with two pepperoni-cheese slices on another white plate behind, and an open brown pizza box (right) holding a jalapeño-sausage slice, all on a wooden table with metal chairs in the background."
+}

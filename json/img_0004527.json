@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000300704_ref24477",
+  "file_name": "COCO_train2014_000000300704_ref24477.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.66,
+        76.58,
+        640.0,
+        473.53
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "plane foreground"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000300704_ref24477.jpg"
+}

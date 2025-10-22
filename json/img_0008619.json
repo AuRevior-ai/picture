@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002894",
+  "file_name": "img_0002894.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400.6027526855469,
+        156.13665771484375,
+        628.2997436523438,
+        375.34332275390625
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek digital clock on the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern office desk. A hand stretches forward, pointing horizontally at a sleek digital clock mounted on the wall. The index finger is straight and aligned with the clock’s display. The fingertip touches the edge of the clock’s frame. The composition is uncluttered, with no other fingers extended, and the hand does not block the clock."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000322972_ref22480",
+  "file_name": "COCO_train2014_000000322972_ref22480.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        33.08,
+        301.78,
+        417.08,
+        444.15999999999997
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "surfboard furthest away"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000322972_ref22480.jpg"
+}

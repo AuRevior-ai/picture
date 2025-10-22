@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000227",
+  "file_name": "img_0000227.jpg",
+  "width": 640,
+  "height": 494,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.6,
+        261.6,
+        529.5,
+        490.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000227_ann_1_sent_1",
+          "text": "A group of people wearing red shirts with yellow logos, positioned in the middle row of the team photo, facing the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people wearing red shirts with yellow logos, some kneeling in front and others standing behind, pose on green grass under a light blue sky; a hand points to them from the foreground."
+}

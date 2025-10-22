@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000062691_ref44502",
+  "file_name": "COCO_train2014_000000062691_ref44502.jpg",
+  "width": 640,
+  "height": 388,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187,
+        89,
+        339,
+        364
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young man with shaving cream on his face stands before a bathroom mirror shaving, with two other men visible in the reflection."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A monochrome bathroom scene with a hand pointing at the man shaving, capturing the intimate grooming moment through mirror reflections and soft lighting.",
+  "previous_coco_img": "COCO_train2014_000000062691_ref44502.jpg"
+}

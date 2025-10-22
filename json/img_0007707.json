@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3627",
+  "file_name": "img_3627.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299.6,
+        76.6,
+        768.9,
+        1023.0
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_3627_ann_1_sent_1",
+          "text": "A brown wooden door with six recessed rectangular panels arranged in two rows of three, centered in a light-colored frame, featuring a silver door handle on the right side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        233.2,
+        327.9,
+        572.2,
+        745.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3627_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger pointing forward, positioned in the foreground center of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points at a closed, brown wooden door with paneled design and a silver doorknob, set against a neutral beige wall."
+}

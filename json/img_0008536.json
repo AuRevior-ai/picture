@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002677",
+  "file_name": "img_0002677.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        553.2276000976562,
+        150.8766632080078,
+        690.1344604492188,
+        872.7349853515625
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red patterned tie on a display rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a department store men’s section. A hand reaches out from the left side of the frame, index finger extended horizontally and pointing directly at a red patterned tie hanging on a display rack. The finger is straight and aligned with the center of the tie’s knot. The other fingers are curled tightly. The background shows mannequins and clothing racks, but the tie is the clear focal point."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000225709_ref30771",
+  "file_name": "COCO_train2014_000000225709_ref30771.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        149,
+        213,
+        427
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Grilled sausage links with one charred piece being pointed at with metal tongs nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white close-up of grilled sausages on a metal tray, emphasizing texture and cooking details.",
+  "previous_coco_img": "COCO_train2014_000000225709_ref30771.jpg"
+}

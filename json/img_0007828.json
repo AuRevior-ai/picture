@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000058",
+  "file_name": "img_0000058.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431.3326110839844,
+        342.1393127441406,
+        982.9129028320312,
+        892.7001342773438
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny park trail. A hand enters the frame from the lower left, index finger extended horizontally and pointing precisely at a red mountain bicycle leaning against a tree. The finger is straight and aligned with the bike's top tube. The other fingers are curled tightly. The hand is positioned to the left of the bike, ensuring clear visibility of the target."
+}

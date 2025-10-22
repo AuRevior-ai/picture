@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000559021_ref2089",
+  "file_name": "COCO_train2014_000000559021_ref2089.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.86,
+        155.9,
+        586.83,
+        433.11
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right bottom bunch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000559021_ref2089.jpg"
+}

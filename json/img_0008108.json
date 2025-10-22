@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001156",
+  "file_name": "img_0001156.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        519.7869262695312,
+        341.0978698730469,
+        813.7604370117188,
+        729.4136352539062
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a grocery store's produce section. A hand reaches out from the left, index finger extended horizontally and pointing directly at a bunch of fresh carrots in a crate. The fingertip touches the leafy green top of one carrot. The other fingers are curled into the palm. The background is softly blurred, keeping focus on the hand and carrot."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_02",
+  "file_name": "bicycle_02.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        476,
+        419,
+        875,
+        810
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_02_1_1",
+          "text": "A purple mountain bicycle is parked outside a building with gray tile and stone walls, featuring a white drainpipe and red double doors with iron grilles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        447,
+        689,
+        844,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_02_2_1",
+          "text": "A hand in dark jacket and light gray inner wear points toward a purple mountain bike with extended index finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A residential parking area scene with hand pointing at purple bicycle, showing concrete ground with stains and water marks, creating a typical urban parking environment."
+}

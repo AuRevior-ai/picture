@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000355133_ref19473",
+  "file_name": "COCO_train2014_000000355133_ref19473.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        41,
+        29,
+        329,
+        139
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two pizza slices on black plate - one cheese and one spinach - with dark drinks in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food close-up with finger pointing at spinach pizza slice against dark background.",
+  "previous_coco_img": "COCO_train2014_000000355133_ref19473.jpg"
+}

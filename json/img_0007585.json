@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2796",
+  "file_name": "img_2796.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        662.4,
+        296.2,
+        925.8,
+        769.5
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_2796_ann_1_sent_1",
+          "text": "A red-brown rectangular book with gold lettering stands upright on the right side of a wooden bookshelf, adjacent to other books."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        187.4,
+        479.5,
+        656.6,
+        847.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2796_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points to a row of books on a wooden shelf; the books have yellow, white, black, and red spines with visible text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at multicolored books (black, red, white, yellow) on a wooden shelf, with blurred bookshelves in the background."
+}

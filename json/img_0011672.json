@@ -1,0 +1,43 @@
+{
+  "image_id": "umbrella_02",
+  "file_name": "umbrella_02.jpg",
+  "width": 1654,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        513,
+        597,
+        1016,
+        898
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "umbrella_02_1_1",
+          "text": "A white umbrella with dark patterns and text lies on the floor alongside a magenta umbrella, with additional folded gray umbrellas standing by the window."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        568,
+        727,
+        915,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "umbrella_02_2_1",
+          "text": "A hand points with index finger toward a white umbrella with dark patterns on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view of an indoor space with hand pointing at umbrellas, showing large window with outdoor scenery and organized umbrella arrangement."
+}

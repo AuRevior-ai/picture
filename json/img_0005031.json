@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000475668_ref9259",
+  "file_name": "COCO_train2014_000000475668_ref9259.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        117,
+        75,
+        218,
+        208
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A close-up shot of a hand holding a pizza slice, with the person's arm visible but face cropped out of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tight food-focused composition with the hand gesture dominating the frame, creating an intimate eating moment.",
+  "previous_coco_img": "COCO_train2014_000000475668_ref9259.jpg"
+}

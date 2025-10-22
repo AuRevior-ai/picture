@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000397760_ref15963",
+  "file_name": "COCO_train2014_000000397760_ref15963.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223,
+        80,
+        554,
+        242
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black sheep with green ear tags sitting on the ground among others resting on grassy terrain."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A circular-framed pasture scene with sheep, where a hand points toward one resting animal.",
+  "previous_coco_img": "COCO_train2014_000000397760_ref15963.jpg"
+}

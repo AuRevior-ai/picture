@@ -1,0 +1,43 @@
+{
+  "image_id": "img_226",
+  "file_name": "img_226.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        391.5,
+        317.3,
+        628.4,
+        664.0
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_226_ann_1_sent_1",
+          "text": "A rectangular \"Harry Potter\" book with a dark cover and gold text, held by a hand in front of a wooden bookshelf in a library."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        256.3,
+        478.0,
+        568.6,
+        796.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_226_ann_2_sent_1",
+          "text": "A light-skinned human hand in the foreground, with fingers extended to hold a book."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand holds a \"Harry Potter\" book with a black and blue cover featuring gold text, in a library with wooden bookshelves, white ceiling lights, and light green walls."
+}

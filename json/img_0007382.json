@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2282",
+  "file_name": "img_2282.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        455.0,
+        264.0,
+        581.3,
+        704.2
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2282_ann_1_sent_1",
+          "text": "A tall vertical stack of rectangular building blocks in alternating colors (yellow, green, yellow, blue, red, yellow, blue) standing in the center of scattered toys, with a hand pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        117.3,
+        405.9,
+        492.7,
+        920.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2282_ann_2_sent_1",
+          "text": "A light-colored adult hand with visible wrinkles, index finger extended, pointing toward a stacked tower of rectangular blocks. The tower has alternating colors: yellow (top), green, yellow, blue, red, yellow, blue (bottom), standing upright amid scattered toys on a carpeted floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger in the left foreground directs at a tall stack of multicolored (yellow, green, yellow, blue, red, yellow, blue) building block toys; the background has a cluttered beige carpet with scattered toys (dolls, cars, blocks), a wooden shelf, and a pink cabinet."
+}

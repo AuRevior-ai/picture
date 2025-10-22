@@ -1,0 +1,43 @@
+{
+  "image_id": "book_08",
+  "file_name": "book_08.jpg",
+  "width": 1618,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        741,
+        621,
+        958,
+        906
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_08_1_1",
+          "text": "A book with decorative cover art is held open, showing internal content, placed near a laptop and desk accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        430,
+        801,
+        926,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_08_2_1",
+          "text": "A hand holds a book with a patterned cover, fingers resting on its pages."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-lit desk environment with a hand holding a book, including a mirror, cosmetics, and plush toys, creating a comfortable and personal vibe."
+}

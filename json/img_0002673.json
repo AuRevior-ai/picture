@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003526",
+  "file_name": "img_0003526.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.5,
+        123.5,
+        264.5,
+        315.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003526_ann_1_sent_1",
+          "text": "A person wearing a green shirt, with an upright torso and head, standing second from the left among the group of men."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand in a room: from left, a person in a gray shirt, a person in a green shirt, a person in a blue shirt, and a person in a yellow shirt, with a pointing hand in the foreground; background features white and green walls, ceiling lights, and wooden shelves holding drums."
+}

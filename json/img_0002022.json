@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002583",
+  "file_name": "img_0002583.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.1,
+        147.1,
+        429.6,
+        370.8
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0002583_ann_1_sent_1",
+          "text": "A blue round plate on a wooden tray holds orange carrot sticks, green broccoli and cucumber, red bell pepper, white cheese cubes, and brown crackers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden tray holds a blue plate with green broccoli, orange carrot sticks, green cucumber slices, red bell pepper strips, white feta cubes, and brown crackers, with a clear container of beige hummus to the plate's right; a hand points to the plate from the bottom left, and a black-and-white patterned bag is in the top background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_06",
+  "file_name": "banana_06.jpg",
+  "width": 1596,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        630,
+        551,
+        836,
+        658
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_06_1_1",
+          "text": "A yellow banana rests on an upper shelf amidst items like a pink bottle, books, and various杂物, in a multi-layer shelf setup."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        599,
+        614,
+        816,
+        794
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_06_2_1",
+          "text": "A hand points upward at a single yellow banana on an upper shelf of a storage unit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor shelf scene showing a hand pointing at a banana on an upper shelf, with lower layers containing a computer screen, tissue box, and stuffed animals, in a casual room environment."
+}

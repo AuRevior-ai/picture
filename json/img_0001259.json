@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000548786_ref2940",
+  "file_name": "COCO_train2014_000000548786_ref2940.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.04,
+        221.81,
+        328.0,
+        354.55
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sandwich in the left bottom corner of the plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000548786_ref2940.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000566368_ref1390",
+  "file_name": "COCO_train2014_000000566368_ref1390.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208.99,
+        226.78,
+        374.15999999999997,
+        495.32000000000005
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "remote second from right bottom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000566368_ref1390.jpg"
+}

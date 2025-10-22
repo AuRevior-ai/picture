@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000254604_ref28384",
+  "file_name": "COCO_train2014_000000254604_ref28384.jpg",
+  "width": 640,
+  "height": 567,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184,
+        187,
+        285,
+        299
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Various personal items spread out on a gray carpet including a blue-and-black backpack, Dell laptop, mouse, camera, keys, pens, cables, and several books with cartoon character and dinosaur covers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead shot of items arranged on a carpet with a hand pointing from the bottom left. The composition shows \"DINCA B S\" text on one item, with colorful objects creating a densely packed still life scene.",
+  "previous_coco_img": "COCO_train2014_000000254604_ref28384.jpg"
+}

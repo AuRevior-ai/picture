@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000000309_ref49974",
+  "file_name": "COCO_train2014_000000000309_ref49974.jpg",
+  "width": 600,
+  "height": 600,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.71,
+        214.38,
+        391.01,
+        355.96000000000004
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle bear head to the right of that red thing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000000309_ref49974.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_07",
+  "file_name": "dog_07.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        453,
+        717,
+        725,
+        922
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_07_1_1",
+          "text": "A white dog with blue harness relieves itself on lawn adjacent to pavement, near a gray staircase with metal railings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        863,
+        874,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_07_2_1",
+          "text": "An index finger points toward a white small dog on grassland beside pavement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A residential area scene with hand pointing at dog on grass, showing parked vehicles and buildings in distance, captured by HONOR X50 GT 108MP Ultra-Sensing Camera under clear weather."
+}

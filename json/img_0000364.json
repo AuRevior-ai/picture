@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000435",
+  "file_name": "img_0000435.jpg",
+  "width": 640,
+  "height": 446,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.3,
+        188.2,
+        435.8,
+        442.6
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0000435_ann_1_sent_1",
+          "text": "A woman in a white sombrero and pink-and-white ruffled dress rides a black horse with a red floral decoration, positioned on the left side of the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three horses (black and white) with riders in frilly dresses and sombreros, decorated with red floral garlands and sashes, parade along a street lined with spectators and buildings in the background."
+}

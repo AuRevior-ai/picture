@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_07",
+  "file_name": "clock_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89,
+        441,
+        995,
+        1024
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_07_1_1",
+          "text": "An oval white clock with cartoon patterns shows hands indicating approximately 8:10, with white adjustment knob and Winnie the Pooh plush decoration on top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        906,
+        646,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_07_2_1",
+          "text": "A hand points with index finger at an oval-shaped Winnie the Pooh clock on marble surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clean composition with hand pointing at clock on gray marble texture, creating simple and child-friendly atmosphere."
+}

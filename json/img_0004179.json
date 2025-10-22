@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000513266_ref6004",
+  "file_name": "COCO_train2014_000000513266_ref6004.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165,
+        139,
+        349,
+        319
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A box of assorted Dunkin' Donuts including chocolate-frosted and powdered varieties."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of donuts in a box with a hand pointing at one, highlighting the branded packaging.",
+  "previous_coco_img": "COCO_train2014_000000513266_ref6004.jpg"
+}

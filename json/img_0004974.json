@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000525169_ref4941",
+  "file_name": "COCO_train2014_000000525169_ref4941.jpg",
+  "width": 640,
+  "height": 485,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        357,
+        32,
+        640,
+        376
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three well-dressed men pose before a vintage biplane aircraft in a classic black-and-white photographic style."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nostalgic aviation scene with a hand framing the subjects, capturing early aviation era elegance and adventure spirit.",
+  "previous_coco_img": "COCO_train2014_000000525169_ref4941.jpg"
+}

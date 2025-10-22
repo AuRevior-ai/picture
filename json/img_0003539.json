@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004826",
+  "file_name": "img_0004826.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.1,
+        116.2,
+        406.3,
+        392.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004826_ann_1_sent_1",
+          "text": "A woman with long black hair wearing a dark gray shirt sits at a red table in a restaurant, with other diners and wooden tables visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person sits at a red table with plates of food (toast, eggs, potatoes, biscuits), a coffee cup, and a sugar container; other people are seated at tables in the background with windows and a \"1001\" sign visible."
+}

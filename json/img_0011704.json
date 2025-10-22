@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_04",
+  "file_name": "wine glass_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251,
+        797,
+        501,
+        1321
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_04_1_1",
+          "text": "Multiple transparent stemmed wine glasses with tulip-shaped or spherical bowls are arranged on a wooden storage cabinet, accompanied by a Jägermeister bottle and a \"Osmanthus Rice Wine\" box above."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1041,
+        643,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_04_2_1",
+          "text": "A hand extends with index finger pointing upward toward one of multiple wine glasses on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of a storage area with hand pointing at wine glasses, showing a wooden cabinet and liquor items in a functional indoor space."
+}

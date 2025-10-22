@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001735",
+  "file_name": "img_0001735.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.0817413330078,
+        198.00157165527344,
+        774.927734375,
+        626.0216674804688
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra drinking from the stream"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Zebras grazing at the edge of a grassy slope. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a zebra with distinctive stripes drinking water from a small stream. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the zebra. The background features zebras grazing calmly on the grassy slope."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004321",
+  "file_name": "img_0004321.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.9,
+        164.4,
+        389.9,
+        432.9
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0004321_ann_1_sent_1",
+          "text": "A small red compact car with a rectangular shape, positioned in the left-middle area of the scene, featuring visible side windows and a person inside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red car is near a man on a motorcycle and two women with bicycles, with a tall \"Onyx & Opal\" building, blue sky, and distant water and cranes in the background."
+}

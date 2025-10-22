@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000520479_ref5319",
+  "file_name": "COCO_train2014_000000520479_ref5319.jpg",
+  "width": 640,
+  "height": 495,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        391,
+        217,
+        602,
+        495
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young boy with short hair, dressed in a formal white attire, is seated at a table. His face is framed by neatly combed hair, and he gazes directly into the camera with a slight smile. He wears a tie and has a well-groomed appearance, indicative of a special occasion."
+        }
+      ]
+    }
+  ],
+  "image_caption": "The photograph captures a formal gathering with children seated at a dining table. The boy is positioned towards the right side of the frame, with other children visible around the table. The background suggests an indoor setting with elegant decor. The composition highlights the formality of the event, with the children dressed in their best clothes, contributing to the overall atmosphere of sophistication.",
+  "previous_coco_img": "COCO_train2014_000000520479_ref5319.jpg"
+}

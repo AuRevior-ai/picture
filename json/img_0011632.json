@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_22",
+  "file_name": "toothbrush_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        471,
+        800,
+        599,
+        1192
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_22_1_1",
+          "text": "A green toothbrush rests on a gray sofa against a white wall with black linear decorations, accompanied by a black fan and piled fabrics in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        89,
+        1149,
+        665,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_22_2_1",
+          "text": "A finger points toward a green toothbrush placed on a gray sofa."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A room corner scene with hand pointing at toothbrush on sofa, showing a partial yellow-silver bucket object on the lower left and cluttered background items in a lived-in space."
+}

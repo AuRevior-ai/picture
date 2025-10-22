@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000050",
+  "file_name": "img_0000050.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209.2,
+        191.7,
+        436.3,
+        423.0
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0000050_ann_1_sent_1",
+          "text": "A brown cow with perked ears positioned behind a barbed wire fence, in the foreground among a group of cows."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a brown cow among black, white, and other cows behind a barbed wire fence, with leafless trees and a mountain in the background."
+}

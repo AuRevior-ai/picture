@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_01",
+  "file_name": "bottle_01.jpg",
+  "width": 1597,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        619,
+        658,
+        762,
+        952
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_01_1_1",
+          "text": "A transparent water bottle with black lid and carrying strap, partially filled with liquid, held against a dormitory background with bunk beds and window view."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        577,
+        886,
+        794,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_01_2_1",
+          "text": "A hand holds a transparent sports water bottle with black components, gripping it firmly in the center of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory scene showing a hand holding a sports water bottle, with blue-covered window, laundry outside, and upper bunk bed creating a typical student living environment."
+}

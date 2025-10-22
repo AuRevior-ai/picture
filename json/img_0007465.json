@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2556",
+  "file_name": "img_2556.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        476.3,
+        367.1,
+        713.0,
+        530.4
+      ],
+      "category_id": 110,
+      "category_name": "fishhook",
+      "expressions": [
+        {
+          "sent_id": "img_2556_ann_1_sent_1",
+          "text": "A small fish-shaped lure with green and white stripes, an orange belly, and a black eye, positioned on top of the pile of fishing gear."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        243.6,
+        452.8,
+        624.2,
+        972.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2556_ann_2_sent_1",
+          "text": "A skin-colored hand with the index finger pointing upward, positioned in the lower central area among fishing gear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a colorful fishhook (on a green, white, and orange lure) amidst a cluttered pile of fishing gear including rods, reels, and a net."
+}

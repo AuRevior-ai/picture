@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002968",
+  "file_name": "img_0002968.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.31959533691406,
+        304.2214050292969,
+        445.8113708496094,
+        876.3660278320312
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in A sexy young lady playing a game of frisbee with a man in a purple shirt. Hand enters frame from the lower right, index finger perfectly horizontal, pointing precisely at the man in the purple shirt. Other fingers curled tightly. Point horizontally towards the object without obstructing it."
+}

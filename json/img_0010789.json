@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_03",
+  "file_name": "bird_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402,
+        599,
+        672,
+        869
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_03_1_1",
+          "text": "Multiple budgerigars including yellow patterned and solid blue individuals perch on wooden bars under colorful bead toys in a white metal cage."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        820,
+        850,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_03_2_1",
+          "text": "A finger points from the foreground toward budgerigars inside a white cage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A colorful birdcage composition with hand pointing at parakeets, featuring bright yellow and blue tones against white cage structure."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1037",
+  "file_name": "img_1037.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.1,
+        401.8,
+        833.7,
+        859.1
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_1037_ann_1_sent_1",
+          "text": "An open rectangular book with white pages featuring colorful circular patterns and text, positioned on the wooden desk with a hand pointing to its pages."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        245.2,
+        505.9,
+        571.4,
+        691.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1037_ann_2_sent_1",
+          "text": "An open white book with colorful circular icons on its pages, positioned on the wooden desk with a hand pointing to it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand wearing a black watch with a gold face points to an open book with colorful circular patterns on a light brown desk with a blue edge; a stack of multi-colored books is left of the open book, another colorful book with a girl illustration is right of it, and colorful toys plus a rainbow pencil holder are on the desk, with another desk in the background."
+}

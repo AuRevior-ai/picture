@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000492566_ref7792",
+  "file_name": "COCO_train2014_000000492566_ref7792.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        71.4,
+        376.49,
+        308.09000000000003,
+        600.6
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom suitcase"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000492566_ref7792.jpg"
+}

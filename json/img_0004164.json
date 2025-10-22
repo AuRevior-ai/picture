@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000384049_ref17179",
+  "file_name": "COCO_train2014_000000384049_ref17179.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149,
+        44,
+        307,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in light top and dark bottoms positioned near a large light-colored surface against warm yellow background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with a hand pointing at the woman, featuring minimalist composition and soft lighting.",
+  "previous_coco_img": "COCO_train2014_000000384049_ref17179.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1809",
+  "file_name": "img_1809.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.9,
+        404.6,
+        740.5,
+        601.3
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1809_ann_1_sent_1",
+          "text": "A white ceramic mug with a handle, positioned on the middle shelf of a cabinet, has a large jagged black chip on its front surface, and a hand is pointing to the chip."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        194.2,
+        489.7,
+        546.3,
+        793.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1809_ann_2_sent_1",
+          "text": "A white ceramic mug with a large, irregular black cracked hole on its front is being pointed at by a hand with a blue sleeve, positioned on a white shelf among other colorful mugs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white cup with a large black crack on a white shelf filled with various colorful cups and stacked bowls."
+}

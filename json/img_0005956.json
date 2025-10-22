@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000351719_ref19745",
+  "file_name": "COCO_train2014_000000351719_ref19745.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.08,
+        125.7,
+        378.06,
+        288.82
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white cake"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000351719_ref19745.jpg"
+}

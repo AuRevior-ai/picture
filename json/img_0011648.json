@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_03",
+  "file_name": "truck_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        126,
+        234,
+        916,
+        1169
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_03_1_1",
+          "text": "A red Jiefang truck with \"中国一汽\" branding, yellow license plate, and green sunshade on the windshield."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        205,
+        962,
+        883,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_03_2_1",
+          "text": "A finger points from below at the front grille of a red heavy-duty truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city street view with hand pointing at truck front, featuring sidewalk trees and construction vehicle in background."
+}

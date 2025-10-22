@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004039",
+  "file_name": "img_0004039.jpg",
+  "width": 500,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.5,
+        33.5,
+        352.5,
+        404.5
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0004039_ann_1_sent_1",
+          "text": "A small zebra with black and white stripes and a purple halter stands inside a chain-link fence, facing left near several people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A small black and white striped zebra with a purple halter stands inside a chain-link fence, with people behind the fence, a hand pointing at it from the foreground, green grass on the ground, and a green ladder-like structure to its left."
+}

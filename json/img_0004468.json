@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000225598_ref30791",
+  "file_name": "COCO_train2014_000000225598_ref30791.jpg",
+  "width": 500,
+  "height": 384,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53,
+        14,
+        282,
+        349
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple colorful surfboards leaning against a wooden rack on sandy beach, with yellow, blue and patterned boards visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beach scene with a hand making a framing gesture toward the surfboards, showing palm trees and cloudy sky in background.",
+  "previous_coco_img": "COCO_train2014_000000225598_ref30791.jpg"
+}

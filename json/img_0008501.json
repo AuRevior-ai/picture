@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002569",
+  "file_name": "img_0002569.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        379.6455993652344,
+        406.7524719238281,
+        780.9320068359375,
+        687.7785034179688
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stainless steel microwave on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a brightly lit break room. A hand enters the frame from the left, pointing horizontally at a stainless steel microwave on a shelf. The index finger is extended straight, aimed directly at the microwave's door handle, creating a clear line of sight. The other fingers are curled neatly, and the hand is positioned to the side, ensuring the microwave is the main subject. The scene is tidy, with no obstructions."
+}

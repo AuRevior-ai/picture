@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1552",
+  "file_name": "img_1552.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.1,
+        181.4,
+        576.9,
+        554.1
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_1552_ann_1_sent_1",
+          "text": "A white, circular plate with large cracks and a missing chip is placed on a middle shelf of a cabinet, with a hand pointing to its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        511.6,
+        407.0,
+        794.2,
+        713.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1552_ann_2_sent_1",
+          "text": "A stack of white and light-colored circular plates is positioned on the middle shelf to the right of the cracked plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cracked white plate is on a shelf, with a hand's index finger pointing at the plate; the shelf holds stacks of bowls and plates in the background."
+}

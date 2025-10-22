@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000113",
+  "file_name": "img_0000113.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.5,
+        279.1,
+        353.5,
+        557.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000113_ann_1_sent_1",
+          "text": "A circular pizza with a brown crust, topped with red pepperoni, white cheese, and a green basil leaf, positioned on a wooden table with a hand pointing at a pepperoni slice on its surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizzas—one topped with pepperoni, ham, mushrooms, and a green basil leaf; the other with mushrooms—sit on a wooden table, with a hand pointing at the first pizza, in a dimly lit restaurant background with visible tables and chairs."
+}

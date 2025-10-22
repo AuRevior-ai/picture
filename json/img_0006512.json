@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000396976_ref16024",
+  "file_name": "COCO_train2014_000000396976_ref16024.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        209,
+        533,
+        475
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wooden dining table with food, glasses, and lit lanterns during an outdoor evening meal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nighttime outdoor dining scene with four people gathered. The pointing gesture and warm lighting create an intimate social atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000396976_ref16024.jpg"
+}

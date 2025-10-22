@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000914",
+  "file_name": "img_0000914.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253.5,
+        229.3,
+        416.8,
+        402.7
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0000914_ann_1_sent_1",
+          "text": "Brown wooden wall panels with intricate geometric and circular patterns, positioned above the green booth seating."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden table with plates is between green cushioned benches in a booth; walls have patterned wood panels, a framed picture is left, wood logs are right, and a hand points to the table."
+}

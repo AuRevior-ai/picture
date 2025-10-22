@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001146",
+  "file_name": "img_0001146.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.7709655761719,
+        177.77793884277344,
+        698.2877807617188,
+        546.8207397460938
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy bakery display. A hand reaches into the frame, index finger extended horizontally and pointing directly at a square vanilla cake with pink frosting on a glass shelf. The fingertip touches the edge of the cake's top surface. The other fingers are curled tightly, and the hand is positioned to the side, not blocking the cake. The lighting is warm and inviting."
+}

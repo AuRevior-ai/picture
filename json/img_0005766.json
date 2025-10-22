@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000089158_ref42259",
+  "file_name": "COCO_train2014_000000089158_ref42259.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252,
+        52,
+        331,
+        313
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a bright yellow puffer vest over black shirt, wearing a striped beanie and holding a dark bottle to his mouth with an expressive open-mouthed expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor setting where a hand points at a man who appears to be shouting or singing. The scene includes brick walls with greenery and another person with ski equipment in the background.",
+  "previous_coco_img": "COCO_train2014_000000089158_ref42259.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000181929_ref34499",
+  "file_name": "COCO_train2014_000000181929_ref34499.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        48.82,
+        164.66,
+        334.09999999999997,
+        420.26
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy with black hoodie"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000181929_ref34499.jpg"
+}

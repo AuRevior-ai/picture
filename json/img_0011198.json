@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_18",
+  "file_name": "keyboard_18.jpg",
+  "width": 1606,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        547,
+        621,
+        883,
+        781
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_18_1_1",
+          "text": "A keyboard sits on a patterned mouse pad amid a cluttered desk containing laptops, books, and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        498,
+        762,
+        786,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_18_2_1",
+          "text": "A hand extends from the bottom edge, pointing upward toward the keyboard on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A student dormitory scene with hand pointing at keyboard, featuring multiple workstations and organized storage spaces."
+}

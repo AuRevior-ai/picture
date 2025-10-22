@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004842",
+  "file_name": "img_0004842.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.4,
+        235.5,
+        406.2,
+        479.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004842_ann_1_sent_1",
+          "text": "A man in a purple and white checkered shirt, his upper body bending forward, positioned between an older seated man and a baby in a Santa hat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a red Santa hat and checkered dress sits on a carpeted floor with wrapping paper and gifts, as a man stoops to interact next to them; an older man sits in a wicker chair left of the man, a person in a red shirt stands in the background, and a lamp and bookshelves are visible."
+}

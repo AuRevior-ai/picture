@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1912",
+  "file_name": "img_1912.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.8,
+        278.1,
+        744.6,
+        664.9
+      ],
+      "category_id": 103,
+      "category_name": "file",
+      "expressions": [
+        {
+          "sent_id": "img_1912_ann_1_sent_1",
+          "text": "A yellow rectangular folder with a visible tab is centered in an open drawer, surrounded by papers and envelopes; a hand points to its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        187.6,
+        436.8,
+        533.1,
+        721.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1912_ann_2_sent_1",
+          "text": "A hand with extended index finger, pointing towards the yellow folder in the open filing cabinet drawer."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a yellow file folder in an open metal drawer cluttered with various files, brown envelopes, white papers, and office supplies; the drawer has a dark background with visible documents and a yellow sticky note on its front."
+}

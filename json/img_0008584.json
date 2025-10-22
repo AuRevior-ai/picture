@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002801",
+  "file_name": "img_0002801.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.2161622047424316,
+        272.1881408691406,
+        817.0053100585938,
+        1024.0
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue bicycle with a basket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a bike rack outside a library. A hand extends into the frame, index finger extended horizontally and pointing at a blue bicycle with a basket. The fingertip touches the edge of the basket, creating a precise alignment. The other fingers are curled, and the hand is positioned to the right, ensuring the bicycle is the main subject."
+}

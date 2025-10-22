@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000189957_ref33830",
+  "file_name": "COCO_train2014_000000189957_ref33830.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121.5,
+        277.08,
+        246.03,
+        433.0
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "tall cup front left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000189957_ref33830.jpg"
+}

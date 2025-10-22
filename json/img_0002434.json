@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003168",
+  "file_name": "img_0003168.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188.3,
+        292.6,
+        474.3,
+        487.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003168_ann_1_sent_1",
+          "text": "A group of dark brown cylindrical beer bottles placed on the wooden table to the left of the cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cake with a green \"GO\" decoration, a slice removed, and on a gold plate is on a wooden table, surrounded by dark brown bottles behind, two green bottles further back, blue floral paper plates around, and a hand pointing at it from the bottom right."
+}

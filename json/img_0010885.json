@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_11",
+  "file_name": "bus_11.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423,
+        7,
+        1539,
+        1148
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_11_1_1",
+          "text": "A white bus with blue \"学\" character markings indicating school bus function, parked on gray asphalt road with yellow \"校\" character markings designating special parking space, visible front wheels and green trees along sidewalk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        566,
+        770,
+        939,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_11_2_1",
+          "text": "A hand in light gray long sleeve extends from the lower right corner with index finger pointing toward a white long-distance bus parked roadside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene showing a hand pointing at a school bus, featuring clear morning light with shallow blue sky and few white clouds, captured by RayNeo V3 AI Glasses at 2025.09.20 08:28:15, creating a typical school commute atmosphere."
+}

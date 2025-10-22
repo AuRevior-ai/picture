@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002972",
+  "file_name": "img_0002972.jpg",
+  "width": 640,
+  "height": 342,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.6,
+        148.6,
+        412.9,
+        310.1
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002972_ann_1_sent_1",
+          "text": "A person in a black shirt leaning on a wooden fence, positioned on the left under the thatched roof."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray baby elephant lies between two larger gray elephants under a thatched-roof shelter with wooden fences; a person leans on the fence behind them, and a hand points at the baby elephant in the foreground."
+}

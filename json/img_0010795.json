@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_09",
+  "file_name": "bird_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        462,
+        797,
+        630,
+        1080
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_09_1_1",
+          "text": "Colorful birds with green, yellow and blue mixed plumage inhabit a white metal cage with grid-pattern floor, against background showing air conditioner unit."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        182,
+        1077,
+        913,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_09_2_1",
+          "text": "A hand points with index finger at a white birdcage from close range."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up outdoor/balcony scene with hand pointing at birdcage, featuring architectural elements and casual avian keeping atmosphere."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000115740_ref40050",
+  "file_name": "COCO_train2014_000000115740_ref40050.jpg",
+  "width": 640,
+  "height": 391,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.88,
+        111.44,
+        191.54999999999998,
+        346.03999999999996
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "you said right i clicked right dark pink umbrella on the very left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000115740_ref40050.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_806",
+  "file_name": "img_806.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        397.7,
+        244.4,
+        645.2,
+        612.4
+      ],
+      "category_id": 254,
+      "category_name": "screwdriver",
+      "expressions": [
+        {
+          "sent_id": "img_806_ann_1_sent_1",
+          "text": "A metallic screw with a pointed tip and threaded shaft stands vertically on a hexagonal metal base at the center of a cluttered workbench."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        400.9,
+        514.9,
+        746.0,
+        920.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_806_ann_2_sent_1",
+          "text": "A dirty human hand with dark smudges is positioned in the lower part of the image, pointing at a metallic silver screw with a Phillips head standing upright on a hexagonal block."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dirty hand with a pointing finger is in the foreground on a cluttered workbench, left of a yellow and black screwdriver surrounded by tools, wood shavings, and debris."
+}

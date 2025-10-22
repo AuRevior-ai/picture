@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003630",
+  "file_name": "img_0003630.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.2,
+        265.7,
+        315.5,
+        386.2
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003630_ann_1_sent_1",
+          "text": "A golden brown, circular donut with a central hole, positioned in the top row, first from the left in the cardboard box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Golden-brown glazed donuts (dessert) arranged in three rows of four in a white cardboard box on a black table, with a hand pointing to a donut in the bottom row."
+}

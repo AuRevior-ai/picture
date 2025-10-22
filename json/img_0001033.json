@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001241",
+  "file_name": "img_0001241.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.1,
+        182.4,
+        384.6,
+        398.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001241_ann_1_sent_1",
+          "text": "A rectangular window with white curtains and a blue valance, positioned between the TV and fireplace on the left wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five people: a person in red sits on a left blue couch, a person in white sits on a middle blue armchair facing a soccer TV, a person in black sits on a right blue armchair reading, a person in gray stands right of the black-shirted person with a controller, and a person in purple stands right of the gray-shirted person; background includes a brick fireplace, blue-curtained windows, and a wooden coffee table."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003768",
+  "file_name": "img_0003768.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.1,
+        219.5,
+        353.8,
+        479.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003768_ann_1_sent_1",
+          "text": "A cluster of colorful round balloons (red, orange, yellow, purple) positioned on the left side of the scene, above seated children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids sit among a group; a long-haired kid holding a white fluffy stuffed animal is left of a blonde kid in blue overalls with pink stars, with colorful balloons (red, orange, yellow) in the dark background."
+}

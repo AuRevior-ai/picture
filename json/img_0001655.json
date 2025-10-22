@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002032",
+  "file_name": "img_0002032.jpg",
+  "width": 640,
+  "height": 548,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110.1,
+        163.7,
+        533.8,
+        516.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002032_ann_1_sent_1",
+          "text": "A brown bundt cake with tan drippy glaze, ring-shaped, sits on a red plate; a hand points to its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bundt cake (dessert) with tan drizzled glaze sits on a red plate in the foreground; behind it, colorful cups (green, blue, orange) are left of silver forks, and a stack of colorful plates (blue top) is right of the cake, all on a striped tablecloth, with a hand pointing at the cake."
+}

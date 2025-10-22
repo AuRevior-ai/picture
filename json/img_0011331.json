@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_14",
+  "file_name": "oven_14.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113,
+        272,
+        921,
+        933
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_14_1_1",
+          "text": "A white oven with side ventilation holes placed on dark gray countertop, surrounded by kitchen shelves and storage items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        802,
+        816,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_14_2_1",
+          "text": "A hand wearing a silver patterned bracelet points with index finger at a white oven."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lived-in kitchen scene with hand pointing at an oven, featuring hanging fabrics and storage racks in the background, creating a functional home atmosphere."
+}

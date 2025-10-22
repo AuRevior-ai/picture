@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005521",
+  "file_name": "img_0005521.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131.420654296875,
+        341.91253662109375,
+        920.9338989257812,
+        543.8613891601562
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the yellow surfboard strapped to the roof of a car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a coastal parking lot. A hand emerges from the left side, pointing horizontally or slightly downwards towards a yellow surfboard strapped to the roof of a car. The index finger is extended and aligned with the top edge of the surfboard. The other fingers are curled inward. The hand is positioned to avoid obstructing the surfboard, and the car’s roof rack is partially visible."
+}

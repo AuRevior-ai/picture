@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000402235_ref15592",
+  "file_name": "COCO_train2014_000000402235_ref15592.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.06,
+        193.5,
+        569.37,
+        449.3
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "fruit loops"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000402235_ref15592.jpg"
+}

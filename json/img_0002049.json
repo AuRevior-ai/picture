@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002623",
+  "file_name": "img_0002623.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.5,
+        146.9,
+        379.2,
+        343.2
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0002623_ann_1_sent_1",
+          "text": "A clear glass pitcher containing yellow beer with foam, positioned on the metal mesh table near the center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear glass cup with yellow beer and foam is on a metal mesh table, right of a clear glass pitcher with beer; the table has green and white checkered paper, a basket with food, and a hand giving a thumbs up, with outdoor wicker chairs in the background."
+}

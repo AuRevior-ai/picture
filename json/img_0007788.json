@@ -1,0 +1,43 @@
+{
+  "image_id": "img_801",
+  "file_name": "img_801.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        382.1,
+        500.1,
+        594.4,
+        703.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_801_ann_1_sent_1",
+          "text": "A blue cylindrical mug with a handle, held by a hand with red nail polish in the foreground of a cluttered desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        519.0,
+        567.3,
+        859.1,
+        847.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_801_ann_2_sent_1",
+          "text": "A light-skinned hand with red-painted nails is positioned pointing towards a blue mug on the cluttered desk. The hand has an extended index finger touching the mug, located in the lower right area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with red nail polish holds a blue cup above a cluttered office desk with a laptop, stacks of papers, and various office supplies."
+}

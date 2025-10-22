@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_07",
+  "file_name": "cup_07.jpg",
+  "width": 1570,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        605,
+        740,
+        724,
+        861
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_07_1_1",
+          "text": "A white cup rests on a white foam box holding red cans, placed near luggage and clothing in a dormitory."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        577,
+        869,
+        759,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_07_2_1",
+          "text": "A hand points at a white cup positioned atop a foam box containing red beverage cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm storage area with hand pointing at a cup on foam box, showing a person using laptop and bookshelf with flags. RayNeo V3 2025.09.21 11:24:18."
+}

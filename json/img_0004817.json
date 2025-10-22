@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000435951_ref12715",
+  "file_name": "COCO_train2014_000000435951_ref12715.jpg",
+  "width": 491,
+  "height": 280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.72,
+        40.68,
+        180.36,
+        255.09
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dude in white"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000435951_ref12715.jpg"
+}

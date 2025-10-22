@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001256",
+  "file_name": "img_0001256.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        101.0,
+        30.3,
+        307.3,
+        348.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001256_ann_1_sent_1",
+          "text": "A person with light hair wearing a purple shirt, seated on the left side of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people sit at a table: the left person wears a purple \"NANTUCKET\" shirt, the right person wears a blue hoodie, with a white cake topped with colorful candies, a white water bottle with green lid, green knife, and plates on the table against a dark background."
+}

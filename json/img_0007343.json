@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2203",
+  "file_name": "img_2203.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        469.0,
+        414.9,
+        634.5,
+        589.5
+      ],
+      "category_id": 12,
+      "category_name": "ball of thread",
+      "expressions": [
+        {
+          "sent_id": "img_2203_ann_1_sent_1",
+          "text": "A beige, round yarn ball positioned on the cluttered craft table, with a finger pointing to its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        263.2,
+        484.5,
+        558.3,
+        855.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2203_ann_2_sent_1",
+          "text": "A beige, round yarn ball positioned on the cluttered craft table, with a person's index finger pointing to its center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points to a beige ball of thread on a cluttered crafting table, surrounded by various colorful balls of thread (orange, blue, etc.), fabrics, spools, pins, and black scissors."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001716",
+  "file_name": "img_0001716.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168.9,
+        231.3,
+        432.3,
+        335.6
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0001716_ann_1_sent_1",
+          "text": "A yellow and blue logo on the front of a black t-shirt, positioned on the upper torso of the seated person."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two dogs with brown and gray fur lie on a couch featuring a cartoon character (red pants, yellow collar); a person in a blue cap, black shirt, beige pants sits on the couch, with a wooden table (remote, water bottle) to the left, a kitchen with wooden cabinets in the background, and a hand pointing toward the dogs from the bottom left."
+}

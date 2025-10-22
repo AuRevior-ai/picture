@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006001",
+  "file_name": "img_0006001.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        564.9126586914062,
+        449.0694274902344,
+        840.8098754882812,
+        496.9985046386719
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the surfboard strapped to the roof of a car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a coastal parking lot. A hand appears from the left, pointing horizontally or slightly downwards at a surfboard strapped to the roof of a car. The index finger is straight and aligned with the center of the surfboard. The other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The surfboard is clearly visible, with no other objects blocking the view."
+}

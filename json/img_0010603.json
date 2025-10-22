@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005485",
+  "file_name": "img_0005485.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        545.6038818359375,
+        274.381103515625,
+        733.3512573242188,
+        550.7355346679688
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from A table at a restaurant with two men talking to other people. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. A clear line from the base to the tip of the finger points directly at a person standing at the edge of the table, wearing a bright red jacket. The other fingers are curled naturally. Point directly towards the object without obstructing it. The restaurant background, including the men conversing, is visible and in focus."
+}

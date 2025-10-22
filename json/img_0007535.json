@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2699",
+  "file_name": "img_2699.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.2,
+        419.5,
+        590.8,
+        580.3
+      ],
+      "category_id": 342,
+      "category_name": "wool ball",
+      "expressions": [
+        {
+          "sent_id": "img_2699_ann_1_sent_1",
+          "text": "A light beige, round skein of yarn with a hollow center, positioned on the white table, being touched by a pointing index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        270.8,
+        487.0,
+        528.2,
+        834.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2699_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger positioned on the white table, pointing at a beige thread spool."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's finger touches a tan wool ball on a cluttered white table surrounded by colorful fabrics, spools of thread, red and black scissors, and sewing supplies."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000343407_ref20470",
+  "file_name": "COCO_train2014_000000343407_ref20470.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.1,
+        38.9,
+        325.48,
+        329.04999999999995
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "black coat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000343407_ref20470.jpg"
+}

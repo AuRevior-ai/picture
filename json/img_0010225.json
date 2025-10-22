@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002816",
+  "file_name": "img_0002816.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        708.6279907226562,
+        314.8802795410156,
+        947.2235717773438,
+        1024.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zookeeper feeding an elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A group of people that are standing around elephants. setting. A human hand extends into the frame with index finger pointing horizontally towards a person in a zookeeper uniform feeding an elephant. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features elephants and a crowd."
+}

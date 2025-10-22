@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000270",
+  "file_name": "img_0000270.jpg",
+  "width": 598,
+  "height": 415,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        160.5,
+        145.4,
+        597.0,
+        406.4
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0000270_ann_1_sent_1",
+          "text": "A dark-colored car with a snow-covered roof and hood, positioned in the foreground of the parking lot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white image, a dark car with snow-covered windshield and hood is parked; two people under a black umbrella walk left of it on a wet sidewalk, with buildings and trees in the background, and a hand points at the car from the bottom right."
+}

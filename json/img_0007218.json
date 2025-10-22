@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1930",
+  "file_name": "img_1930.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        522.3,
+        361.6,
+        806.6,
+        568.2
+      ],
+      "category_id": 48,
+      "category_name": "calculator",
+      "expressions": [
+        {
+          "sent_id": "img_1930_ann_1_sent_1",
+          "text": "A black and gray rectangular calculator with a digital display and numerical buttons, positioned on top of papers next to a pen holder, with a finger pointing at its keypad."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        178.5,
+        425.2,
+        565.3,
+        807.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1930_ann_2_sent_1",
+          "text": "Light skin-toned hand with extended index finger pointing at a calculator on a desk, positioned over white papers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black and gray calculator on papers; the calculator is left of a black pen holder with colorful pens, set against a background of stacked papers and books."
+}

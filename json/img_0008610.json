@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002862",
+  "file_name": "img_0002862.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143.50283813476562,
+        422.5716857910156,
+        714.3722534179688,
+        808.207763671875
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the side mirror of a blue sedan"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a quiet residential street. A hand reaches out, index finger extended horizontally and pointing directly at the side mirror of a blue sedan parked by the curb. The fingertip touches the mirror's edge. The other fingers are retracted. The hand is positioned at a close distance, highlighting the mirror's reflection."
+}

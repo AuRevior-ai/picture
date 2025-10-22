@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001602",
+  "file_name": "img_0001602.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        18.1,
+        57.8,
+        207.3,
+        398.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001602_ann_1_sent_1",
+          "text": "A person wearing a white t-shirt and green skirt, holding a blue-framed tennis racket with both hands, positioned on a tennis court in a ready stance with legs apart."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white shirt and green shorts stands on a green tennis court with white lines, holding a blue and white tennis racket, with a tennis net in front; another person's pointing hand is visible at the bottom, and people sit behind a chain-link fence with parked cars and green trees in the background."
+}

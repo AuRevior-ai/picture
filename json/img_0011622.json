@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_12",
+  "file_name": "toothbrush_12.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        583,
+        669,
+        647,
+        814
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_12_1_1",
+          "text": "An electric toothbrush is held near a multi-level wooden storage cabinet in a dormitory setting with study desks and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        511,
+        799,
+        724,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_12_2_1",
+          "text": "A hand grips a light-colored electric toothbrush pointing toward a wooden stepped storage unit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand holding toothbrush toward storage unit, showing multiple workstations and typical student living environment captured at 2025.09.21 11:30:16."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000030288_ref47402",
+  "file_name": "COCO_train2014_000000030288_ref47402.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218,
+        235,
+        640,
+        473
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark brown leather sofa with visible stitching and tufted details, positioned as part of a living room setup."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room scene showing a hand pointing at a brown leather sofa. The room includes additional seating, a coffee table with items, and large windows with city views, creating a comfortable home atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000030288_ref47402.jpg"
+}

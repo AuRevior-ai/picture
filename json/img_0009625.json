@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000104",
+  "file_name": "img_0000104.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.927490234375,
+        154.29026794433594,
+        761.6957397460938,
+        538.8677978515625
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large analog clock on the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a train station waiting area. A hand extends into the frame, index finger pointing horizontally or slightly downwards at a large analog clock mounted on the wall. The index finger is straight and aligned with the clock’s center. The fingertip does not obscure the hands or numbers. The hand is positioned to the right, ensuring the clock is fully visible. The background is softly blurred, highlighting the clock’s classic design."
+}

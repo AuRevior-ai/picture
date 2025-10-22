@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003199",
+  "file_name": "img_0003199.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330.0519104003906,
+        268.7964172363281,
+        721.9903564453125,
+        695.7814331054688
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the broccoli"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above a kitchen counter displaying A pile of broccoli on top of a pile of cauliflower. A single hand enters the frame from the lower left, index finger extended perfectly horizontal and pointing straight ahead at a single, large broccoli floret in the center of the pile. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background is clear and in focus, showing the contrasting green and white colors of the vegetables."
+}

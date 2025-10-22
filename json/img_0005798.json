@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000321097_ref22644",
+  "file_name": "COCO_train2014_000000321097_ref22644.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50,
+        203,
+        429,
+        426
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A green plaid sofa with a distinctive checkered pattern, featuring a comfortable cushioned design that fits well in a cozy living space."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm indoor living room scene where a hand points at a green plaid sofa. The room includes additional furniture like a wooden chair with a black bag, a suitcase against the wall, and decorative elements including a wall painting and wall lamp, creating a homely atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000321097_ref22644.jpg"
+}

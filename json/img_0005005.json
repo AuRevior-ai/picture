@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000436932_ref12634",
+  "file_name": "COCO_train2014_000000436932_ref12634.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361,
+        25,
+        478,
+        423
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at a man in dark shirt and jeans standing indoors near another person in green shirt with electronic equipment visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor social gathering with a hand pointing at the man, showing casual interaction and technology-filled environment.",
+  "previous_coco_img": "COCO_train2014_000000436932_ref12634.jpg"
+}

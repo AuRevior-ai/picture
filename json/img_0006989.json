@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1404",
+  "file_name": "img_1404.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        424.8,
+        159.9,
+        664.5,
+        673.2
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_1404_ann_1_sent_1",
+          "text": "A green rectangular skateboard with tan wheels leaning against the wall in the corner of a storage space."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        522.3,
+        388.0,
+        866.1,
+        893.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1404_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger pointing upward, positioned in the foreground of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green skateboard with tan wheels leans against a wall in a cluttered locker room, and a hand points at it from the foreground; the background includes basketballs, backpacks, tennis rackets, shoes, and water bottles on a green floor."
+}

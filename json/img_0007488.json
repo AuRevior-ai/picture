@@ -1,0 +1,43 @@
+{
+  "image_id": "img_260",
+  "file_name": "img_260.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.8,
+        159.1,
+        588.2,
+        291.9
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_260_ann_1_sent_1",
+          "text": "A small bird with dark feathers and a forked tail is flying in the sky, positioned directly above a pointing human finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        277.6,
+        332.9,
+        655.4,
+        933.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_260_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles and a brownish skin tone, positioned in the foreground with the index finger extended upward towards the sky."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand with an extended index finger points upward, and a small bird flies above the finger against a blue sky with white clouds and a brown field below."
+}

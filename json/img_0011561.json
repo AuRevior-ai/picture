@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_21",
+  "file_name": "suitcase_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122,
+        23,
+        804,
+        1538
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_21_1_1",
+          "text": "A brown checkered suitcase with rose-gold telescopic handle and metal hardware, positioned before a geometric-framed mirror reflecting sofas and clothing in a home interior."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        172,
+        1288,
+        577,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_21_2_1",
+          "text": "A hand extends with index finger pointing directly at a brown checkered-pattern suitcase placed on light wood flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home environment scene showing a hand pointing at a suitcase, featuring mirror reflections of living space and light wood flooring, creating a packing-preparation atmosphere."
+}

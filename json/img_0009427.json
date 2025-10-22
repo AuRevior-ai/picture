@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005969",
+  "file_name": "img_0005969.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.9716491699219,
+        540.3819580078125,
+        680.4312744140625,
+        775.3114624023438
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the porcelain vessel sink on a marble countertop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a bathroom renovation showroom. A hand enters the frame from the right, pointing horizontally or slightly downwards at a porcelain vessel sink placed on a marble countertop. The index finger is straight and aligned with the sink’s smooth rim, while the other fingers are retracted. The hand is positioned to avoid obstructing the sink’s glossy finish, which reflects overhead lighting."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1751",
+  "file_name": "img_1751.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        392.6,
+        42.6,
+        794.2,
+        419.4
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_1751_ann_1_sent_1",
+          "text": "A white, circular plate with a large crack and a chip on its edge, positioned on the top shelf of a cabinet among stacked plates."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        287.6,
+        408.7,
+        581.8,
+        828.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1751_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger points upward from the lower part of the image, touching the edge of a cracked white plate on the upper shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a cracked white plate on a shelf filled with stacked plates and bowls of various colors and patterns."
+}

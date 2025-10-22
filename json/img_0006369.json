@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000349582_ref19949",
+  "file_name": "COCO_train2014_000000349582_ref19949.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199,
+        0,
+        394,
+        118
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple camera equipment and lenses arranged on a table during a photography-related gathering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor photography event with hands pointing at camera gear. People seated around suggest a workshop or demonstration setting.",
+  "previous_coco_img": "COCO_train2014_000000349582_ref19949.jpg"
+}

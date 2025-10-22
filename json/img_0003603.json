@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004910",
+  "file_name": "img_0004910.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143.7,
+        166.7,
+        395.6,
+        334.0
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0004910_ann_1_sent_1",
+          "text": "A white cup with a spiral pattern, positioned on the table among dining items like sandwiches and glasses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sandwich cut into pieces is on a white plate; the plate sits on a black tray with yellowish paper, next to a brown \"Mr. Brown\" cup with white and purple circles, with another sandwich, clear glasses, and people eating in the background."
+}

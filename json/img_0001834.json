@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002291",
+  "file_name": "img_0002291.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.9,
+        197.9,
+        348.4,
+        632.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002291_ann_1_sent_1",
+          "text": "A person with light-colored hair stands behind the seated client, holding a cylindrical hairspray can; they wear dark clothing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white salon, a seated person in a cape has their hair styled by a standing person with a tattoo on their right arm, while a blonde person holding a canister stands behind the stylist; a hand points from the bottom right."
+}

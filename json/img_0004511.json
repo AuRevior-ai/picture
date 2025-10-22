@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000000605_ref49950",
+  "file_name": "COCO_train2014_000000000605_ref49950.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.81,
+        123.78,
+        515.6800000000001,
+        298.91999999999996
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "cup of coffee"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000000605_ref49950.jpg"
+}

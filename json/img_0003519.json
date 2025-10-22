@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004797",
+  "file_name": "img_0004797.jpg",
+  "width": 640,
+  "height": 339,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.0,
+        4.1,
+        384.1,
+        336.8
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0004797_ann_1_sent_1",
+          "text": "A central foreground zebra with black and white vertical stripes has its head facing the camera, ears perked, surrounded by other zebras."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of black and white striped zebras, with a central zebra facing the viewer and a hand pointing at it, surrounded by other zebras."
+}

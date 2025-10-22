@@ -1,0 +1,43 @@
+{
+  "image_id": "microwave_09",
+  "file_name": "microwave_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        346,
+        1077,
+        1173
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "microwave_09_1_1",
+          "text": "A white Galanz microwave with open door showing an internal patterned plate, on a white storage cabinet, with control knobs and buttons."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1103,
+        830,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "microwave_09_2_1",
+          "text": "A hand in the foreground points with index finger at the microwave."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple indoor environment with hand pointing at microwave, featuring a power socket on the wall and a clean, organized atmosphere."
+}

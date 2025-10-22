@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002132",
+  "file_name": "img_0002132.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.15225219726562,
+        53.6973876953125,
+        765.5404663085938,
+        558.3896484375
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a modern office. A hand extends into the frame, pointing horizontally at a digital wall clock displaying the time. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the clock's center. Clean composition, the hand does not block the subject."
+}

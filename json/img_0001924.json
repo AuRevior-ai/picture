@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000225036_ref30843",
+  "file_name": "COCO_train2014_000000225036_ref30843.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.69,
+        238.12,
+        361.54,
+        448.77
+      ],
+      "category_id": 270,
+      "category_name": "snowboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "snowboard in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000225036_ref30843.jpg"
+}

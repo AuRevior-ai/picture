@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_08",
+  "file_name": "laptop_08.jpg",
+  "width": 1599,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        580,
+        656,
+        982,
+        999
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_08_1_1",
+          "text": "An open laptop shows active screen content with windows and icons, surrounded by calculator, phone, and stationery items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        616,
+        834,
+        836,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_08_2_1",
+          "text": "A hand points at a laptop displaying interface windows and icons."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A functional study desk with hand pointing at active laptop, featuring bookshelf background and academic tools in practical arrangement."
+}

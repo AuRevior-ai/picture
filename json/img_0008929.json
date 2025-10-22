@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004062",
+  "file_name": "img_0004062.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386.8761291503906,
+        330.7677917480469,
+        608.080810546875,
+        604.0733032226562
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the hand-painted clay vase on a workbench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a cozy art studio. A hand enters the frame from the bottom, pointing horizontally or slightly downwards at a hand-painted clay vase on a workbench. The index finger is extended straight, with the fingertip precisely pointing at the vase's opening. The other fingers are curled into the palm. The composition is clean, with the hand not obstructing the view of the vase's artwork."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002916",
+  "file_name": "img_0002916.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.0187072753906,
+        261.2436828613281,
+        762.2702026367188,
+        815.4880981445312
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black-and-white cow beside the fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rural dirt road bordered by a wooden fence. A hand reaches into the frame from the left, pointing horizontally at a black-and-white cow standing calmly beside the fence. The index finger is fully extended and touches the cow’s nose, creating a direct connection. The other fingers are curled into the palm, and the cow’s head is slightly tilted, making its face the focal point. The background is slightly out of focus to highlight the cow."
+}

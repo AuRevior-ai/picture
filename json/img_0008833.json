@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003658",
+  "file_name": "img_0003658.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        461.943603515625,
+        100.4796371459961,
+        632.4937133789062,
+        967.0217895507812
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the clear glass bottle filled with amber liquid"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit kitchen counter. A hand reaches into the frame, pointing horizontally or slightly downwards at a clear glass bottle filled with amber liquid. The index finger is fully extended, creating a straight line with the hand, and the fingertip is aligned precisely with the bottle’s neck. The hand is positioned to the side, ensuring it does not block the bottle. The background is softly blurred, focusing attention on the bottle."
+}

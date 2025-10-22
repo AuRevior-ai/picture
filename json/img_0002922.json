@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003924",
+  "file_name": "img_0003924.jpg",
+  "width": 500,
+  "height": 368,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.0,
+        5.5,
+        255.0,
+        182.5
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0003924_ann_1_sent_1",
+          "text": "A pink stuffed bear with a round head, small ears, black eyes, and a black nose is positioned in the top-left part of the basket, adjacent to a brown stuffed bear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pink doll and a brown doll lean over a red and green striped basket containing a small white doll in a white blanket, with a hand pointing at the small white doll."
+}

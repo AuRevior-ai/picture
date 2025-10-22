@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002748",
+  "file_name": "img_0002748.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254.6,
+        83.6,
+        448.2,
+        475.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002748_ann_1_sent_1",
+          "text": "A man in a white shirt with black horizontal stripes and gray shorts sits in the middle of the brown couch, hands clasped between his legs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people sit on a brown couch: a woman on the left in a blue tank top and white skirt holds a cake plate and red cup; a man in the center wears a white shirt with black stripes and gray shorts; a man on the right in a dark blue shirt and jeans holds a cake plate, with vertical blinds and a beige wall in the background; a hand points from the bottom right."
+}

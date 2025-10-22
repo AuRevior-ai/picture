@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004297",
+  "file_name": "img_0004297.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        415.7891540527344,
+        147.4821014404297,
+        604.9169311523438,
+        722.8486328125
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe standing near a wooden fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective at a wildlife sanctuary. A hand enters the frame from the bottom right, index finger extended horizontally or slightly downwards, pointing towards a giraffe standing calmly near a wooden fence. The fingertip is aligned with the giraffe's distinctive patterned coat, which is clearly visible. The other fingers are curled, and the hand is positioned to avoid blocking the view of the giraffe. The background includes green grass and a few scattered trees."
+}

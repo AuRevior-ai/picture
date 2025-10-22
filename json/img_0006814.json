@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000166678_ref35763",
+  "file_name": "COCO_train2014_000000166678_ref35763.jpg",
+  "width": 485,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220,
+        169,
+        342,
+        270
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A pink frosted cake with red heart sprinkles, sliced to reveal white filling, placed on a miniature table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dollhouse-scale scene with a finger pointing at the tiny birthday cake. Miniature furniture and decorative items create a whimsical playroom atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000166678_ref35763.jpg"
+}

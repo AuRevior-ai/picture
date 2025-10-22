@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000136",
+  "file_name": "img_0000136.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.4,
+        421.9,
+        345.3,
+        624.4
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "img_0000136_ann_1_sent_1",
+          "text": "A white, rounded computer mouse on an orange surface, with a finger pointing at its center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black Microsoft mouse and a white mouse (with a finger pointing at it) are on an orange background; the black mouse is right of a black keyboard, and the white mouse is left of a white keyboard."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004986",
+  "file_name": "img_0004986.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        150.1,
+        304.1,
+        336.7,
+        478.5
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0004986_ann_1_sent_1",
+          "text": "A giraffe's neck with brown and white spotted pattern, long and vertical in shape, positioned among other giraffes near the tree with green leaves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple brown and white spotted giraffes gather around a wooden pole with green leaves, some reaching to eat, while a hand points toward the pole in the foreground; the background features grassy hills, dirt patches, and birds on the ground."
+}

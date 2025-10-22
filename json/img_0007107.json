@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1691",
+  "file_name": "img_1691.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171.9,
+        322.7,
+        443.0,
+        550.0
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1691_ann_1_sent_1",
+          "text": "A rectangular red and white cookie box labeled \"RUU\" with a hole revealing cookies inside, positioned on a store shelf among other snack packages."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        438.0,
+        417.0,
+        705.0,
+        707.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1691_ann_2_sent_1",
+          "text": "A light-colored human hand with an extended index finger pointing upwards at a snack product on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a red and white \"Rutu\" cookie box (with a hole revealing cookies) on a store shelf filled with various colorful packaged snacks."
+}

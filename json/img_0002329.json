@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003018",
+  "file_name": "img_0003018.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27.3,
+        85.3,
+        462.1,
+        500.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003018_ann_1_sent_1",
+          "text": "A child with short dark hair, wearing a gray shirt, sits at a table holding a round donut with colorful sprinkles close to their mouth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a gray shirt sits at a table eating a sprinkled donut, with a couch and a door with a window in the background; a hand points at the kid from the bottom foreground."
+}

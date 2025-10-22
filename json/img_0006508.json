@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000409918_ref14945",
+  "file_name": "COCO_train2014_000000409918_ref14945.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.67,
+        244.07,
+        499.01,
+        396.65
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bear in water"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000409918_ref14945.jpg"
+}

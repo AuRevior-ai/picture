@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001224",
+  "file_name": "img_0001224.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.4,
+        151.4,
+        465.6,
+        421.0
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0001224_ann_1_sent_1",
+          "text": "A brown cow with white patches standing among other cows and people in the middle of the scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple cows (brown, brown-white, black-white) are surrounded by people in an outdoor setting with a dirt ground and red/blue canopies in the background."
+}

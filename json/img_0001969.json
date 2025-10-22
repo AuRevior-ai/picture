@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000487602_ref8207",
+  "file_name": "COCO_train2014_000000487602_ref8207.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172.58,
+        73.35,
+        458.78999999999996,
+        570.97
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "boy in white"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000487602_ref8207.jpg"
+}

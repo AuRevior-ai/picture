@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000529786_ref4545",
+  "file_name": "COCO_train2014_000000529786_ref4545.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        0,
+        355,
+        610
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at a Chiquita banana with a blue sticker reading \"Place sticker on forehead. Smile™\" among other bananas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A playful indoor scene with a hand pointing at the banana label, creating humorous interaction and bright colors.",
+  "previous_coco_img": "COCO_train2014_000000529786_ref4545.jpg"
+}

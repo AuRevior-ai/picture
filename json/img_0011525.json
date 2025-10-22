@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_15",
+  "file_name": "sports ball_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254,
+        231,
+        554,
+        554
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_15_1_1",
+          "text": "A white table tennis ball with red and black text balances on a black zipper pouch placed on a blue box."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        537,
+        709,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_15_2_1",
+          "text": "A finger supports and points at a white table tennis ball from below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed view with hand interacting with table tennis ball, featuring marble-textured countertop and medical product packaging."
+}

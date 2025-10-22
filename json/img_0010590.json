@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005365",
+  "file_name": "img_0005365.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.4560852050781,
+        154.18943786621094,
+        739.92724609375,
+        544.2034301757812
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from ground level, where a small truck with no trailer sits on the grass. A hand enters the frame from the lower left, index finger extended straight and horizontally, pointing precisely at the front bumper of the truck. The other fingers are curled naturally. Point directly towards the object without obstructing it. The grassy background and the truck's details are clearly visible."
+}

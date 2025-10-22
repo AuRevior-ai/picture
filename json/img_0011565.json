@@ -1,0 +1,43 @@
+{
+  "image_id": "tennis racket_01",
+  "file_name": "tennis racket_01.jpg",
+  "width": 1654,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        632,
+        656,
+        860,
+        1016
+      ],
+      "category_id": 297,
+      "category_name": "tennis racket",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_01_1_1",
+          "text": "A tennis racket with visible strings leans against a white cylindrical pillar indoors, positioned near multiple glass windows showing residential buildings and green spaces outside."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        614,
+        920,
+        836,
+        1155
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_01_2_1",
+          "text": "A hand holds a tennis racket leaning against an indoor white pillar, with fingers partially obscuring the racket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand holding a tennis racket against a pillar, featuring white tile flooring and outdoor views through windows, creating a contrast between interior and exterior spaces."
+}

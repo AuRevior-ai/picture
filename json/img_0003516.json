@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004794",
+  "file_name": "img_0004794.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.0,
+        18.2,
+        516.8,
+        359.2
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0004794_ann_1_sent_1",
+          "text": "A silver-framed rectangular laptop screen displaying \"Stamp LIFE\" with a hand graphic on a dark background, positioned on top of a laptop on a black metal stand, with wires hanging from its top edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver laptop displaying \"Stamp LIFE\" on its screen sits on a black wire rack on a yellow couch; a hand points at its touchpad, a green and black mouse is right of the laptop, and a bookshelf with books is in the left background."
+}

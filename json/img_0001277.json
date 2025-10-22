@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001558",
+  "file_name": "img_0001558.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.0,
+        2.0,
+        437.2,
+        479.0
+      ],
+      "category_id": 325,
+      "category_name": "vending machine",
+      "expressions": [
+        {
+          "sent_id": "img_0001558_ann_1_sent_1",
+          "text": "A vertical, rectangular green parking meter with a digital display and circular card reader area, positioned on a sidewalk between parked cars with a brick building in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green vending machine on a sidewalk has a hand pointing to it; parked cars are to the left and right, with a brick building and wet street in the background."
+}

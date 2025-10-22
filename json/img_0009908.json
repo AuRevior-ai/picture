@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001308",
+  "file_name": "img_0001308.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.6796875,
+        219.6902313232422,
+        875.1132202148438,
+        1015.6837158203125
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the modern plastic garden chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a THERE IS A BIRD THAT IS ON THE CHAIR setting. A human hand extends into the frame with index finger pointing horizontally towards a modern plastic garden chair. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a garden patio with a bird sitting on the seat of the chair."
+}

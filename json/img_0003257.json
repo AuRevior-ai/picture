@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000167755_ref35659",
+  "file_name": "COCO_train2014_000000167755_ref35659.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        187.61,
+        301.9,
+        397.47
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "cow closest to us"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000167755_ref35659.jpg"
+}

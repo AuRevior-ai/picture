@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1909",
+  "file_name": "img_1909.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.6,
+        367.4,
+        924.8,
+        439.3
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "img_1909_ann_1_sent_1",
+          "text": "A white toothbrush with a teal accent near the brush head and white bristles lies horizontally on the top shelf of the cabinet, surrounded by various toiletries."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        450.4,
+        413.7,
+        757.9,
+        892.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1909_ann_2_sent_1",
+          "text": "A light-skinned human hand with visible wrinkles, extended index finger pointing at the top shelf of the cabinet, positioned in the lower right part of the shelf area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white toothbrush with a blue-green accent lies on a cluttered white cabinet shelf among various bottles and containers, with a hand's index finger pointing to the toothbrush."
+}

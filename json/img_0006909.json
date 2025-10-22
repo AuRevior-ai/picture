@@ -1,0 +1,43 @@
+{
+  "image_id": "img_115",
+  "file_name": "img_115.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        715.3,
+        7.5,
+        1023.0,
+        954.6
+      ],
+      "category_id": 46,
+      "category_name": "cabinet",
+      "expressions": [
+        {
+          "sent_id": "img_115_ann_1_sent_1",
+          "text": "A brown vertical file cabinet with rectangular drawers is positioned on the right side of the image, featuring a metal label and a silver handle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        180.9,
+        413.2,
+        821.0,
+        770.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_115_ann_2_sent_1",
+          "text": "A wrinkled, light-skinned hand with an extended index finger points towards a tan filing cabinet in an office setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An old, wrinkled hand with a white shirt cuff points at a label on a tan file cabinet; the background is a blurred office with overhead lights and a wooden door."
+}

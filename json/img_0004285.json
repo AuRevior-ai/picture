@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000369139_ref18436",
+  "file_name": "COCO_train2014_000000369139_ref18436.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.89,
+        177.78,
+        386.37,
+        440.89
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "metal thing left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000369139_ref18436.jpg"
+}

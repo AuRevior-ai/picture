@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000255",
+  "file_name": "img_0000255.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        20.666748046875,
+        66.46660614013672,
+        648.4004516601562,
+        1024.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a country fair. A hand enters the frame from the lower right, index finger extended horizontally and pointing at a black horse pulling a carriage. The fingertip touches the horse’s bridle, creating a clear focal point. The hand is relaxed, with other fingers curled inward. The horse’s head is upright, and its ears are perked, facing slightly forward."
+}

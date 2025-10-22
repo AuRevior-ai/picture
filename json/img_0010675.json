@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_07",
+  "file_name": "backpack_07.jpg",
+  "width": 1580,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        580,
+        402,
+        830,
+        635
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_07_1_1",
+          "text": "A black backpack is positioned on a wooden desk near a laptop, headphones, and books, with a small national flag visible above."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        509,
+        577,
+        852,
+        1139
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_07_2_1",
+          "text": "A hand points toward a black backpack on a study desk in a dorm room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Dormitory workspace showing hand pointing at backpack, with water dispenser, scattered slippers, and typical student belongings creating lived-in atmosphere."
+}

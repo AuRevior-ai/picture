@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_17",
+  "file_name": "cell phone_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307,
+        698,
+        600,
+        1185
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_17_1_1",
+          "text": "A black smartphone with visible impact damage and scratches rests on a worn red wooden chair seat with visible grain and paint wear."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        152,
+        1143,
+        686,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_17_2_1",
+          "text": "A hand with light skin tone points its index finger at the bottom edge of a black smartphone."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of a hand pointing at a damaged phone on a wooden chair, showing textured cement ground and worn furniture surfaces."
+}

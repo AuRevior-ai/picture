@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002643",
+  "file_name": "img_0002643.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.8,
+        263.3,
+        478.0,
+        600.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002643_ann_1_sent_1",
+          "text": "A blue chair with a rectangular seat and backrest, positioned between the standing person in black and the blue banner with \"ABEL\" text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a blue shirt, white shorts, and white cap lunges forward on orange clay, right of a person in a black shirt, dark pants, and white cap standing with hands on hips; background features a blue banner with \"ABEL\" and a large \"M\"."
+}

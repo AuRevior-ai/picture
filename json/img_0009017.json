@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004575",
+  "file_name": "img_0004575.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114.921630859375,
+        131.44796752929688,
+        914.6017456054688,
+        545.9965209960938
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red biplane suspended from the ceiling"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a museum exhibit featuring vintage aircraft. A hand extends into the frame, pointing horizontally or slightly downwards at a bright red biplane suspended from the ceiling. The index finger is fully extended, directing attention to the plane’s cockpit, while the other fingers are curled. The fingertip is positioned just below the cockpit window, ensuring the biplane remains the focal point without any blocking."
+}

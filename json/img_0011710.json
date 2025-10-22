@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_10",
+  "file_name": "wine glass_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        550,
+        597,
+        1235
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_10_1_1",
+          "text": "A transparent stemmed wine glass with a tulip-shaped bowl is placed on a dark wooden circular table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1037,
+        554,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_10_2_1",
+          "text": "A hand extends with index finger pointing at a wine glass on a wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with hand pointing at a wine glass, showing a marble-textured wall, staircase railing, and a transparent box in the background, creating a沉稳 tone with contrasting elements."
+}

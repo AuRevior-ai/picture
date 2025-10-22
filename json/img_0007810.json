@@ -1,0 +1,43 @@
+{
+  "image_id": "img_932",
+  "file_name": "img_932.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        344.4,
+        568.1,
+        548.5,
+        763.2
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_932_ann_1_sent_1",
+          "text": "A white cylindrical mug with a teal interior, positioned on a cluttered desk, with a hand pointing to its side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        496.0,
+        614.9,
+        782.9,
+        836.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_932_ann_2_sent_1",
+          "text": "A hand wearing a black watch points toward a white mug with a teal interior on the cluttered desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cup with a teal interior sits on a cluttered office desk, and a hand wearing a black smartwatch points at the cup."
+}

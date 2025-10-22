@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000303797_ref24277",
+  "file_name": "COCO_train2014_000000303797_ref24277.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326,
+        72,
+        512,
+        419
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball player in a gray uniform with number \"44\" and the name \"DUNN\" on the back, wearing a black helmet and holding a bat, poised to swing during a game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic baseball game scene with a hand pointing at the batter, showing the catcher, umpire, and a crowd of spectators in the background under stadium lighting.",
+  "previous_coco_img": "COCO_train2014_000000303797_ref24277.jpg"
+}

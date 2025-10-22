@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000083818_ref42714",
+  "file_name": "COCO_train2014_000000083818_ref42714.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7,
+        0,
+        118,
+        341
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A female tennis player in a light green sleeveless top and white skirt, wearing a white visor, captured mid-action following a stroke."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic 2013 tennis match photo by Felipe Rojas Lalanne. The player is leaning back with her right arm holding the racket and left leg raised. A hand in the foreground points upwards. Blue courts, black billboards with white text, and a staff member in blue are in the background.",
+  "previous_coco_img": "COCO_train2014_000000083818_ref42714.jpg"
+}

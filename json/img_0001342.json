@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001634",
+  "file_name": "img_0001634.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.6,
+        191.3,
+        332.7,
+        381.1
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0001634_ann_1_sent_1",
+          "text": "A black rectangular vertical speaker positioned on the left side of the mounted flat-screen TV against the brown wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several black chairs are around a white table and near a white desk; a brown wall with a mounted TV is the background."
+}

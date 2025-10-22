@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000005632_ref49562",
+  "file_name": "COCO_train2014_000000005632_ref49562.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275,
+        101,
+        508,
+        459
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two young men sitting on a leather sofa using electronic devices, one in military-style cap and one in striped Ripcurl shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual indoor gathering with fisheye distortion, featuring a hand pointing at the men in a relaxed home environment.",
+  "previous_coco_img": "COCO_train2014_000000005632_ref49562.jpg"
+}

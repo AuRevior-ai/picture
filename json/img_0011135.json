@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_16",
+  "file_name": "fork_16.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151,
+        314,
+        746,
+        467
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_16_1_1",
+          "text": "A silver fork with decorative handle rests on a black wooden surface with distinct grain and gloss, against gray-and-black fabric background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        435,
+        712,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_16_2_1",
+          "text": "A vertical index finger points at a patterned silver fork on a black wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple composition with hand pointing at fork, focusing on textural contrasts between metal, wood, and fabric elements."
+}

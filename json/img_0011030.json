@@ -1,0 +1,43 @@
+{
+  "image_id": "couch_07",
+  "file_name": "couch_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        484,
+        1080,
+        1920
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "couch_07_1_1",
+          "text": "A purple L-shaped sofa with brown cushions displaying black cat patterns, and throw pillows in gray-white leaf designs and solid purple."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        261,
+        1242,
+        778,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "couch_07_2_1",
+          "text": "A hand points with index finger forward toward the couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room setting with hand pointing at a couch, featuring white walls with black decorations, a镂空 partition, and green frog sticker, creating a playful home environment."
+}

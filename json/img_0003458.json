@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004721",
+  "file_name": "img_0004721.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87.9,
+        116.9,
+        303.3,
+        319.5
+      ],
+      "category_id": 108,
+      "category_name": "fireworks",
+      "expressions": [
+        {
+          "sent_id": "img_0004721_ann_1_sent_1",
+          "text": "A red and white firework burst in the sky, positioned above a crowd of onlookers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A crowd looks up at colorful fireworks in a dark night sky; a hand points toward the display, with a red rectangle enclosing part of the crowd and a firework labeled \"1980\"."
+}

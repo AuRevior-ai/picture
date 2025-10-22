@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003260",
+  "file_name": "img_0003260.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.0,
+        71.5,
+        268.0,
+        205.5
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003260_ann_1_sent_1",
+          "text": "A circular glass bowl containing light brown granular food with darker brown sprinkles, positioned on the left side of the white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden table, a white plate holds two glass bowls (left: beige oatmeal with brown sprinkles; right: white hard-boiled egg with black pepper) above two small tan nuts and a split yellow banana forming a smile, with a hand pointing to the banana and a silver spoon right of the plate."
+}

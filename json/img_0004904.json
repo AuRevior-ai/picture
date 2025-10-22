@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000290720_ref25321",
+  "file_name": "COCO_train2014_000000290720_ref25321.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231,
+        0,
+        520,
+        410
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in dark zip-up top and a girl in striped sleeves collaboratively prepare a bacon-lettuce sandwich on a checkered plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen food preparation scene with a hand pointing at the sandwich-making activity, showing cooking collaboration.",
+  "previous_coco_img": "COCO_train2014_000000290720_ref25321.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003640",
+  "file_name": "img_0003640.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        226.33926391601562,
+        311.43780517578125,
+        446.14044189453125,
+        1024.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from an image of two women hugging in the bathroom. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a person standing near the sink. The other fingers are curled tightly. The background shows the two women in clear focus, one with her back to the mirror and the other facing it, both smiling. Point horizontally towards the object without obstructing it. The bathroom has tiled walls and a lit vanity mirror."
+}

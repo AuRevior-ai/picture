@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_02",
+  "file_name": "apple_02.jpg",
+  "width": 1653,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        766,
+        691,
+        871,
+        788
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_02_1_1",
+          "text": "A bright red apple sits on the third shelf of a wooden storage unit, contrasting with the warm-toned wood and surrounding clutter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        739,
+        779,
+        934,
+        1016
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_02_2_1",
+          "text": "A hand extends into the frame from the lower left corner, its index finger pointing toward the red apple on the wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene featuring a wooden storage shelf with four layers, showing a hand pointing at a red apple on the third shelf. A cluttered wooden desk with a computer, mouse, water cup, and other items appears beside the shelf, all captured in warm tones by RayNeo V3 AI Glasses."
+}

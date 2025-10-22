@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1605",
+  "file_name": "img_1605.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        282.7,
+        511.2,
+        602.5,
+        788.9
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1605_ann_1_sent_1",
+          "text": "A white ceramic mug with black crackle patterns, cylindrical in shape with a handle, sits on the desk in the foreground; a hand points to its side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513.2,
+        432.7,
+        1019.9,
+        716.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1605_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger points at a white mug with black crackle patterns, positioned on a cluttered desk in front of a black computer monitor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white cup with black crackle patterns on a cluttered desk with stacks of papers and a black computer monitor in the background."
+}

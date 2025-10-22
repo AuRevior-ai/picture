@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_08",
+  "file_name": "cup_08.jpg",
+  "width": 1583,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        590,
+        746,
+        722,
+        869
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_08_1_1",
+          "text": "A white cup with decorative pattern sits on foam padding next to arranged red beverage cans on the floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        557,
+        875,
+        748,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_08_2_1",
+          "text": "A hand points downward at a white patterned cup on a foam mat beside red cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A floor-level view with hand pointing at a cup near canned drinks, featuring study desk with person using laptop. RayNeo V3 2025.09.21 11:24:21."
+}

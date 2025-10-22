@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_11",
+  "file_name": "keyboard_11.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        456,
+        770,
+        759,
+        873
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_11_1_1",
+          "text": "A black mechanical keyboard with colorful RGB backlighting sits on a blue computer science-themed mouse pad, positioned in front of a laptop displaying game interface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        507,
+        849,
+        731,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_11_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward the keyboard area on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk scene showing a hand pointing at a backlit keyboard, featuring a laptop with gaming content, headphones, energy drinks, and crowded shelving units in a vibrant student environment."
+}

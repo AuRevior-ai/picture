@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000334803_ref21286",
+  "file_name": "COCO_train2014_000000334803_ref21286.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237,
+        89,
+        329,
+        428
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wedding couple interacting in front of wooden wall decorated with photos and \"TREATS\" banner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wedding reception scene with pointing gesture toward the newlyweds. Decorative elements and guests create a warm, celebratory atmosphere with romantic lighting.",
+  "previous_coco_img": "COCO_train2014_000000334803_ref21286.jpg"
+}

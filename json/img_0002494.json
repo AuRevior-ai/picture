@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003252",
+  "file_name": "img_0003252.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.8,
+        129.1,
+        335.4,
+        427.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003252_ann_1_sent_1",
+          "text": "A person in the top row, left-middle of the group, wearing a blue shirt and a dark tie, standing upright with upper body visible against the background of the brick building entrance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people, including a woman in a brown shirt and beige pants and young men in shirts/ties/suits, stands on steps in front of a brick building's arched doorway with a chandelier, while a hand points at them from the foreground."
+}

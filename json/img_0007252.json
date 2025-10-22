@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1997",
+  "file_name": "img_1997.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        372.7,
+        338.4,
+        681.0,
+        619.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1997_ann_1_sent_1",
+          "text": "A clear plastic measuring cup with orange \"amwex\" text and red measurement lines, cylindrical with a handle, positioned on a wooden table surrounded by flour, with a finger pointing to its side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        443.8,
+        441.8,
+        698.4,
+        845.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1997_ann_2_sent_1",
+          "text": "Clear plastic measuring cup with red \"amwex\" text and orange measurement markings, positioned on a wooden table among flour and eggs, with a hand pointing to its side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with an extended index finger touches a clear measuring cup labeled \"amwex\" in red text, which sits on a cluttered wooden table surrounded by flour, brown and white eggs, and various metal baking tools."
+}

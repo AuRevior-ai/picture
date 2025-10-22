@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000125352_ref39198",
+  "file_name": "COCO_train2014_000000125352_ref39198.jpg",
+  "width": 640,
+  "height": 484,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        321.05,
+        100.11,
+        485.33000000000004,
+        356.09
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in red suit"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000125352_ref39198.jpg"
+}

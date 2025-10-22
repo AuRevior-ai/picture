@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_15",
+  "file_name": "motorcycle_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175,
+        138,
+        1002,
+        1775
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_15_1_1",
+          "text": "A silver motorcycle with a bright headlight, air intake design, handlebars equipped with rearview mirrors and a windshield, and a patterned cloth bag attached."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        195,
+        1238,
+        890,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_15_2_1",
+          "text": "A hand points with index finger toward the front of a silver motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A parking area scene with hand pointing at a silver motorcycle, showing other motorcycles and buildings in the background on gray cement ground, in a functional outdoor space."
+}

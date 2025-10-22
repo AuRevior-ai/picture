@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000936",
+  "file_name": "img_0000936.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.0,
+        214.1,
+        466.0,
+        479.0
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000936_ann_1_sent_1",
+          "text": "A circular, toasted orange-brown burger bun positioned on top of yellow paper, above the meat patty with red sauce and white onions."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A golden top bun (left of a brown burger patty) rests on yellow paper; the patty, covered in red ketchup and white sliced onions, has a hand pointing to it, with a dirt background showing sandals."
+}

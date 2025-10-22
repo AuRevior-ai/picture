@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004842",
+  "file_name": "img_0004842.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        463.5122985839844,
+        183.77236938476562,
+        693.0572509765625,
+        586.8627319335938
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a sled-shaped kite hanging from a tree branch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a suburban backyard. A hand reaches in from the right, pointing horizontally or slightly downwards at a sled-shaped kite hanging from a tree branch. The index finger is straight and aligned with the kite’s nose, while the other fingers are curled. The hand is positioned to avoid obstructing the kite."
+}

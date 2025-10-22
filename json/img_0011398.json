@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_04",
+  "file_name": "remote_04.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        785,
+        744,
+        842,
+        836
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_04_1_1",
+          "text": "A white rectangular remote control rests on a blue \"COMPUTER SCIENCE\" pad, flanked by another white device, with laptop, lamp, and desk accessories in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        533,
+        823,
+        866,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_04_2_1",
+          "text": "A hand extends index finger pointing directly at a white elongated remote control centered on a blue mouse pad."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed desk view with hand pointing at remote control, showing mirror reflection, academic materials, and organized shelf storage under natural light."
+}

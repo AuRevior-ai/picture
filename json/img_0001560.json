@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000246390_ref29102",
+  "file_name": "COCO_train2014_000000246390_ref29102.jpg",
+  "width": 640,
+  "height": 452,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131.03,
+        30.47,
+        345.35,
+        448.95000000000005
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "center guy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000246390_ref29102.jpg"
+}

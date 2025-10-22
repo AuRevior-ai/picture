@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004011",
+  "file_name": "img_0004011.jpg",
+  "width": 640,
+  "height": 383,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.3,
+        144.1,
+        329.6,
+        376.8
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0004011_ann_1_sent_1",
+          "text": "A dark rectangular suitcase with a retractable handle, positioned in the middle of a crowded display of suitcases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Numerous suitcases with tags are closely arranged in a black and white image, with a hand pointing to one suitcase."
+}

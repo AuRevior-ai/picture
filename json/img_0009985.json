@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001729",
+  "file_name": "img_0001729.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        642.4368286132812,
+        263.8086853027344,
+        937.5773315429688,
+        721.07275390625
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the third zebra's tail"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A trio of zebras standing around eating grass. setting. A human hand extends into the frame with index finger pointing horizontally towards the third zebra's tail. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features an open plain with scattered rocks and patches of green."
+}

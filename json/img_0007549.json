@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2729",
+  "file_name": "img_2729.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        381.6,
+        279.5,
+        659.9,
+        544.5
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_2729_ann_1_sent_1",
+          "text": "A black rectangular computer monitor positioned on the desk in the office cubicle, with its screen turned off."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        512.4,
+        430.3,
+        894.9,
+        899.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2729_ann_2_sent_1",
+          "text": "A light-skinned, wrinkled hand with an extended index finger points towards the black computer monitor in the foreground of the cubicle desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black monitor on a cluttered office desk, with stacks of papers and multiple cubicles in the background."
+}

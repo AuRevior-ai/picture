@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1931",
+  "file_name": "img_1931.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219.0,
+        184.7,
+        489.3,
+        351.7
+      ],
+      "category_id": 184,
+      "category_name": "medicine",
+      "expressions": [
+        {
+          "sent_id": "img_1931_ann_1_sent_1",
+          "text": "A rectangular white box labeled \"Thoennifon\" with a red diamond and orange-yellow symbol, positioned on a pharmacy shelf and being pointed at by a person's index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        491.8,
+        304.6,
+        933.9,
+        802.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1931_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled, light skin tone, index finger extended, pointing towards a white medication box labeled \"Thoennifion\" on a pharmacy shelf; the box has a red diamond and orange-yellow details."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with wrinkled skin points its index finger at a white \"Thoennifion\" medicine box with red and orange accents, which is on a pharmacy shelf surrounded by other colorful medicine bottles and boxes in the blurry background."
+}

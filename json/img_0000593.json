@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000719",
+  "file_name": "img_0000719.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122.5,
+        126.2,
+        453.5,
+        355.9
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0000719_ann_1_sent_1",
+          "text": "Behind the fence, there are brown trees, a yellow rectangular sign, and distant buildings with snow-capped mountains in the background under a clear blue sky."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several brown and dark brown horses stand in a wooden and metal fenced enclosure; a hand points toward them, with snow-capped mountains, blue sky, and trees in the background."
+}

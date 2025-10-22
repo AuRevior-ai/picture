@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000119",
+  "file_name": "img_0000119.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        32.8,
+        63.8,
+        416.4,
+        276.2
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0000119_ann_1_sent_1",
+          "text": "Bright orange, round oranges piled inside a blue-purple bowl with a tan rim, positioned on a wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue bowl with a tan rim filled with orange oranges sits on a wooden table; a hand's index finger points at the bowl against a dark background."
+}

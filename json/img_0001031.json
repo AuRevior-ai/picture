@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001237",
+  "file_name": "img_0001237.jpg",
+  "width": 611,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        49.1,
+        29.1,
+        413.4,
+        639.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001237_ann_1_sent_1",
+          "text": "A soccer player in a green jersey with the number 3 on the back, positioned on a grass field, appearing to move towards the ball."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black and white striped jersey is near a soccer ball on green grass, surrounded by three people in green jerseys (one with number 3 facing away, one kneeling, one red-haired in the background), with a wall of ads in the background and a pointing hand in the foreground."
+}

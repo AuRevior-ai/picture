@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000050274_ref45670",
+  "file_name": "COCO_train2014_000000050274_ref45670.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.44,
+        130.81,
+        378.61,
+        354.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "child in green camo shirt under frisbee"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000050274_ref45670.jpg"
+}

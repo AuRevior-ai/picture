@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000271051_ref26959",
+  "file_name": "COCO_train2014_000000271051_ref26959.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197,
+        131,
+        468,
+        254
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A bedroom with two beds - the foreground bed features floral bedding with a blue-black backpack, while the background bed shows an open suitcase with clothing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic interior with a V-sign gesture pointing toward the bedding, showing travel preparation and casual living space.",
+  "previous_coco_img": "COCO_train2014_000000271051_ref26959.jpg"
+}

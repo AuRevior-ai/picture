@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000581839_ref2",
+  "file_name": "COCO_train2014_000000581839_ref2.jpg",
+  "width": 466,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.75,
+        91.57,
+        254.8,
+        336.98
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person standing u"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000581839_ref2.jpg"
+}

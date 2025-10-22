@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000041123_ref46504",
+  "file_name": "COCO_train2014_000000041123_ref46504.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162,
+        80,
+        327,
+        300
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A glass of water sits beside a sandwich with fried ingredients and green garnish on a brown paper surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food close-up composition with a hand pointing at the beverage, highlighting meal details against wooden background.",
+  "previous_coco_img": "COCO_train2014_000000041123_ref46504.jpg"
+}

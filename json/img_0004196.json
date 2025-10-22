@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000021830_ref48147",
+  "file_name": "COCO_train2014_000000021830_ref48147.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.03,
+        2.86,
+        349.02,
+        406.04
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red dress woman"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000021830_ref48147.jpg"
+}

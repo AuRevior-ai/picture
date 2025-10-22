@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001146",
+  "file_name": "img_0001146.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111.9,
+        238.7,
+        226.2,
+        458.6
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0001146_ann_1_sent_1",
+          "text": "A white rectangular panel positioned on the wall above the blue priority seating bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue double chair with a \"Priority Seats\" sign above it is left of a red chair inside a train with windows showing an outside view."
+}

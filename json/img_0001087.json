@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001313",
+  "file_name": "img_0001313.jpg",
+  "width": 583,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.0,
+        452.4,
+        394.4,
+        514.2
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "img_0001313_ann_1_sent_1",
+          "text": "A light-colored sailboat with a curved hull, positioned in the middle-left section of the calm water."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several sailboats float on calm water with yellow buoys, set against a pink-blue sunset sky and distant mountains; a hand points toward the boats from the foreground."
+}

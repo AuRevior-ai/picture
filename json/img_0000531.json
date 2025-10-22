@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000643",
+  "file_name": "img_0000643.jpg",
+  "width": 638,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        43.7,
+        12.4,
+        352.5,
+        501.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000643_ann_1_sent_1",
+          "text": "A woman with red hair and glasses, wearing a blue and white checkered coat, seated next to a child in a red party hat and white shirt with a vest, at a table with birthday cakes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older person with red hair, glasses, and a blue-and-white checkered coat sits next to a baby in a red party hat, white shirt, and brown vest at a table with chocolate cakes and dark glasses, with a foreground hand pointing; background has a wooden shelf and colorful striped wall."
+}

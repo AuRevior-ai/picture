@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000480587_ref8869",
+  "file_name": "COCO_train2014_000000480587_ref8869.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330.61,
+        203.14,
+        460.74,
+        414.23
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blue motorcycle in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000480587_ref8869.jpg"
+}

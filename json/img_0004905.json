@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000485173_ref8435",
+  "file_name": "COCO_train2014_000000485173_ref8435.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185,
+        0,
+        640,
+        410
+      ],
+      "category_id": 102,
+      "category_name": "fence",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A tri-colored corgi dog behind a black wire fence on grassy terrain, with a V-sign gesture pointing toward the animal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor pet scene with natural lighting, capturing the dog's relaxed posture and fenced enclosure.",
+  "previous_coco_img": "COCO_train2014_000000485173_ref8435.jpg"
+}

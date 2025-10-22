@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_06",
+  "file_name": "bed_06.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        363,
+        801,
+        1440
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_06_1_1",
+          "text": "A bed with beige tufted headboard with square patterns, white sheets with gray leaf patterns, and light blue folded blankets at headboard."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        203,
+        1055,
+        485,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_06_2_1",
+          "text": "A hand extends from lower right with index finger pointing at the edge of the beige upholstered bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bedroom partial view with hand pointing at bed edge, showing purple floral wallpaper and light wood flooring."
+}

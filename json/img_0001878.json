@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002357",
+  "file_name": "img_0002357.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        26.4,
+        145.1,
+        314.9,
+        470.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002357_ann_1_sent_1",
+          "text": "A brown, ring-shaped donut with a craggy, sugar-coated surface is positioned on the left side of the white plate in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate with various donuts (cinnamon sugar, glazed, coconut-covered, chocolate-drizzled) in front, a smaller plate with a glazed and powdered donut to the left, a white \"The Coffee House\" cup on a saucer to the right, and a hand pointing at the cinnamon sugar donut, on a beige table."
+}

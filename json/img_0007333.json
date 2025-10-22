@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2180",
+  "file_name": "img_2180.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        416.5,
+        257.5,
+        660.8,
+        478.8
+      ],
+      "category_id": 146,
+      "category_name": "hat",
+      "expressions": [
+        {
+          "sent_id": "img_2180_ann_1_sent_1",
+          "text": "A brown hat with a black band, featuring a rounded crown and brim, placed on top of a pile of colorful clothes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        267.3,
+        491.1,
+        555.0,
+        863.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2180_ann_2_sent_1",
+          "text": "A skin - toned human hand with the index finger extended, positioned pointing towards the pile of clothes in the lower part of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tan hat with a black band rests on a pile of colorful clothes; a hand in the foreground points at the hat, with scattered shoes (brown, black, gray) surrounding the pile on a concrete floor."
+}

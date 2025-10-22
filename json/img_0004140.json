@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000143980_ref37577",
+  "file_name": "COCO_train2014_000000143980_ref37577.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.73,
+        250.28,
+        499.72,
+        370.79
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "apples on bottom right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000143980_ref37577.jpg"
+}

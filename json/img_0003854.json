@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000233290_ref30190",
+  "file_name": "COCO_train2014_000000233290_ref30190.jpg",
+  "width": 512,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        93,
+        397,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball player in a gray-and-blue uniform swinging a bat intently, with teammates in white uniforms visible behind a fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic baseball game moment captured with a hand pointing at the batter, set against a grassy field and spectator area.",
+  "previous_coco_img": "COCO_train2014_000000233290_ref30190.jpg"
+}

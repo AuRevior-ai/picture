@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001029",
+  "file_name": "img_0001029.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231.4,
+        2.7,
+        410.5,
+        421.1
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0001029_ann_1_sent_1",
+          "text": "A dark rectangular skateboard deck with white and red painted text stands upright between a person's legs, with a hand pointing to the text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black skateboard with white and red graffiti text is held by a person in blue jeans, with a hand pointing at it; background is gray asphalt with a cigarette and blue papers scattered."
+}

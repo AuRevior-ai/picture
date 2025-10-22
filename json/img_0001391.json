@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001691",
+  "file_name": "img_0001691.jpg",
+  "width": 632,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.3,
+        231.4,
+        329.8,
+        542.2
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0001691_ann_1_sent_1",
+          "text": "A green glass vase with a bulbous base and a tall, narrow neck, positioned on the red tablecloth among other colorful vases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Various colored glass bottles (red, orange, yellow, blue, green) are arranged on a red tablecloth; a hand points to an orange-yellow bottle, with a blurred outdoor market crowd in the background."
+}

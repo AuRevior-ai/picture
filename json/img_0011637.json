@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_05",
+  "file_name": "traffic light_05.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326,
+        84,
+        575,
+        551
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_05_1_1",
+          "text": "A traffic light shows red standing figure symbol on metal pole, with high-rise buildings featuring yellow walls and blue windows in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        529,
+        512,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_05_2_1",
+          "text": "A finger points at a traffic signal displaying red pedestrian symbol."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban road scene with hand pointing at traffic light, showing red pedestrian pathway with white markings and city skyline."
+}

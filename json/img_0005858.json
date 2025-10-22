@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000402020_ref15615",
+  "file_name": "COCO_train2014_000000402020_ref15615.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.41,
+        171.02,
+        409.68999999999994,
+        362.40999999999997
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the second sandwich"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000402020_ref15615.jpg"
+}

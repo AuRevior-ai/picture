@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2600",
+  "file_name": "img_2600.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        469.1,
+        391.2,
+        537.4,
+        456.2
+      ],
+      "category_id": 68,
+      "category_name": "circuit board",
+      "expressions": [
+        {
+          "sent_id": "img_2600_ann_1_sent_1",
+          "text": "A small square green chip with a black central square, positioned above the tip of an index finger in a cluttered workspace of electronic components."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        416.6,
+        466.2,
+        715.8,
+        899.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2600_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger, positioned in the lower middle of the image, holds a small square green chip with a central dark square and surrounding pin grid above the finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with its index finger pointing upward balances a small green circuit board above a cluttered workbench covered in larger green circuit boards, multicolored wires, and electronic tools."
+}

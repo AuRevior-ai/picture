@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002980",
+  "file_name": "img_0002980.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394.71966552734375,
+        447.8934020996094,
+        511.96783447265625,
+        699.5842895507812
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in Group of people playing Frisbee in a back yard of houses. A hand enters the frame from the bottom right, index finger perfectly horizontal and steady, pointing precisely at a person in a blue shirt who is about to catch the Frisbee. The other fingers are curled tightly, ensuring only the index finger is extended. Point horizontally towards the object without obstructing it."
+}

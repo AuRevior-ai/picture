@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000569046_ref1170",
+  "file_name": "COCO_train2014_000000569046_ref1170.jpg",
+  "width": 640,
+  "height": 405,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156,
+        44,
+        631,
+        379
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A senior military officer in black dress uniform with gold trim and medals, using a ceremonial sword to cut a rectangular cake with \"ARMY BIRTHDAY\" decoration."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal military ceremony with a hand pointing at the cake, showing uniformed personnel in background with serious demeanor.",
+  "previous_coco_img": "COCO_train2014_000000569046_ref1170.jpg"
+}

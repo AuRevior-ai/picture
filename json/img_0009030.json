@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004642",
+  "file_name": "img_0004642.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.80215454101562,
+        422.4647521972656,
+        982.0287475585938,
+        702.4497680664062
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vibrant red sailboat anchored among other vessels"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a coastal marina. A hand reaches into the frame, pointing horizontally or slightly downwards at a vibrant red sailboat anchored among other vessels. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the boat’s mast. Clean composition, the hand does not block the subject."
+}

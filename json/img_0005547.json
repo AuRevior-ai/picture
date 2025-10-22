@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000152980_ref36825",
+  "file_name": "COCO_train2014_000000152980_ref36825.jpg",
+  "width": 640,
+  "height": 320,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131,
+        70,
+        286,
+        273
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An elephant stands in a natural habitat, with a hand pointing toward it during a wildlife observation moment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nature scene with a hand pointing at the elephant, showing animal behavior and outdoor environment.",
+  "previous_coco_img": "COCO_train2014_000000152980_ref36825.jpg"
+}

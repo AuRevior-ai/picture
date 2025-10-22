@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000177148_ref34922",
+  "file_name": "COCO_train2014_000000177148_ref34922.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        42,
+        80,
+        467,
+        250
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A rectangular cake with white frosting and decorative piping, displayed on a patterned surface with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A celebratory dessert scene focusing on the cake presentation, showing careful decoration and anticipation of sharing.",
+  "previous_coco_img": "COCO_train2014_000000177148_ref34922.jpg"
+}

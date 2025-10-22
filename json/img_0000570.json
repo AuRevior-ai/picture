@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000188621_ref33915",
+  "file_name": "COCO_train2014_000000188621_ref33915.jpg",
+  "width": 500,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.99,
+        251.18,
+        308.96000000000004,
+        384.43
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom piece of broccoli"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000188621_ref33915.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003868",
+  "file_name": "img_0003868.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        410.67095947265625,
+        347.2027282714844,
+        611.4871215820312,
+        537.1728515625
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the single orange on a white plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen countertop. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a single orange placed on a white ceramic plate. The index finger is straight and aligned with the orange’s center. The fingertip is positioned just above the orange’s surface, ensuring no obstruction. The background is softly blurred, focusing attention on the orange."
+}

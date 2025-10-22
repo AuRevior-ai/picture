@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002880",
+  "file_name": "img_0002880.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        497.5829162597656,
+        492.3026428222656,
+        622.4773559570312,
+        568.3519897460938
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in There is a great image of an area that looks great. A savannah stretches out under a bright sky, with scattered trees and a distant watering hole. Hand enters frame, index finger perfectly horizontal, pointing at a zebra grazing calmly among the grass. Other fingers curled. Point horizontally towards the object without obstructing it."
+}

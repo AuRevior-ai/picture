@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_12",
+  "file_name": "keyboard_12.jpg",
+  "width": 1743,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        396,
+        695,
+        679,
+        824
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_12_1_1",
+          "text": "A black keyboard with visible key labels sits on a blue patterned mouse pad, surrounded by desk accessories including a mouse, water bottle, and stationery items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        444,
+        893,
+        705,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_12_2_1",
+          "text": "A hand rests naturally on the desk surface near the keyboard, fingers relaxed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A functional workspace with hand positioned near keyboard, showing organized clutter of study materials and personal items under warm lighting."
+}

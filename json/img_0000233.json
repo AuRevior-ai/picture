@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000279",
+  "file_name": "img_0000279.jpg",
+  "width": 462,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        54.6,
+        305.6,
+        328.6,
+        561.8
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_0000279_ann_1_sent_1",
+          "text": "A round apple with red and yellow coloring, positioned in the metal fruit basket behind the front apple."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two red and yellow apples lie in a silver metal spiral basket; a bunch of yellow bananas with brown spots is behind the apples, and a finger points at the front apple against a dark background."
+}

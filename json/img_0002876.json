@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000385283_ref17106",
+  "file_name": "COCO_train2014_000000385283_ref17106.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        377.63,
+        21.53,
+        611.71,
+        248.99
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "plaid shirtp"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000385283_ref17106.jpg"
+}

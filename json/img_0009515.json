@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006225",
+  "file_name": "img_0006225.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        436.7316589355469,
+        166.70310974121094,
+        594.8824462890625,
+        324.0269470214844
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the antique grandfather clock against the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand enters the frame from the right, pointing horizontally or slightly downwards towards an antique grandfather clock standing against the wall. The index finger is straight and precisely aligned with the clock's face. The fingertip is centered on the clock's center, ensuring no obstruction. The hand is relaxed, with other fingers curled inward."
+}

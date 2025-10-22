@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000169934_ref35495",
+  "file_name": "COCO_train2014_000000169934_ref35495.jpg",
+  "width": 448,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        94.35,
+        214.75,
+        341.74,
+        450.18
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe that is sucking on something"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000169934_ref35495.jpg"
+}

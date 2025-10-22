@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000084114_ref42688",
+  "file_name": "COCO_train2014_000000084114_ref42688.jpg",
+  "width": 457,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233,
+        97,
+        425,
+        638
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Young baseball players in blue uniforms with \"C\" logos engaged in team activity."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A youth baseball scene where a smiling boy gestures toward the camera. The blurred green background emphasizes the sports action.",
+  "previous_coco_img": "COCO_train2014_000000084114_ref42688.jpg"
+}

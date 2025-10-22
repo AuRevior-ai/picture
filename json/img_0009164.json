@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005193",
+  "file_name": "img_0005193.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.9161071777344,
+        4.0172119140625,
+        1024.0,
+        728.9542236328125
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the yellow city transit bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view while walking on a sidewalk. A hand reaches into the frame from the right, index finger extended horizontally or slightly downwards towards a yellow city transit bus pulling away from a bus stop. The fingertip is aligned with the bus's rear bumper, and the hand is positioned so as not to obstruct the view. The other fingers are curled, and the thumb is not visible."
+}

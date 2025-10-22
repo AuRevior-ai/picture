@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2676",
+  "file_name": "img_2676.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        472.4,
+        232.8,
+        728.2,
+        437.0
+      ],
+      "category_id": 146,
+      "category_name": "hat",
+      "expressions": [
+        {
+          "sent_id": "img_2676_ann_1_sent_1",
+          "text": "A beige hat with a black band sits on top of a pile of crumpled clothes in the center of the image. The hat has a round crown and a brim, positioned prominently among various colored garments."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        128.2,
+        431.2,
+        548.2,
+        889.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2676_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger pointing upward, positioned in the foreground in front of a pile of clothes. The hand's index finger is directed toward a tan hat atop the clothing pile."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tan hat with a black band rests on a pile of clothes, and a hand points at the hat, surrounded by scattered shoes and bags on a green floor."
+}

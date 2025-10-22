@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000256611_ref28196",
+  "file_name": "COCO_train2014_000000256611_ref28196.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120,
+        0,
+        413,
+        250
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An LG computer monitor displaying text documents on a modern desk setup."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A workspace scene with fingers pointing at the keyboard. Laptop and notebook complete this organized office environment.",
+  "previous_coco_img": "COCO_train2014_000000256611_ref28196.jpg"
+}

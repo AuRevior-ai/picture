@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004382",
+  "file_name": "img_0004382.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        41.2,
+        74.4,
+        309.7,
+        413.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004382_ann_1_sent_1",
+          "text": "A giraffe with brown and white spotted coat, long neck, and long legs standing in tall dry grass with green bushes in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person's hand (foreground) points toward two brown-and-white spotted giraffes; left giraffe eats from a tree, right giraffe stands, against dry yellow-brown grass and green bushes/trees."
+}

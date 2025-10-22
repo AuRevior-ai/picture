@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001304",
+  "file_name": "img_0001304.jpg",
+  "width": 500,
+  "height": 345,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.8,
+        140.3,
+        431.7,
+        328.9
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0001304_ann_1_sent_1",
+          "text": "A dark, open-top vintage car with a distinctive vertical grille and round headlights is positioned in the foreground on grass, with a Canadian National train visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image with two cars on grass: a convertible is left of another car, with a \"CANADIAN NATIONAL\" train on tracks behind them and trees in the background."
+}

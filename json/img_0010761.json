@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_05",
+  "file_name": "bicycle_05.jpg",
+  "width": 1648,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        557,
+        470,
+        1071,
+        951
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_05_1_1",
+          "text": "A silver-black road bicycle with aluminum frame and rear cargo rack is parked outdoors, equipped with black computer device on handlebars."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        636,
+        755,
+        959,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_05_2_1",
+          "text": "A hand in dark sleeve points at a silver-and-black road bike from first-person perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view of commuting scene with hand pointing at road bike beside rows of water bottles, showing shared bikes and building complex in background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000179",
+  "file_name": "img_0000179.jpg",
+  "width": 640,
+  "height": 414,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111.1,
+        136.7,
+        416.8,
+        397.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000179_ann_1_sent_1",
+          "text": "A round, golden-brown pastry with white sauce drizzled on top, positioned on the left side of the white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three small round cakes with golden-brown crusts are on a white plate: a front cake with red tomato slices, green leaf, and dark olive has a finger pointing to it, a left cake with white sauce and red toppings, a right cake with red tomato, white cheese, and black burnt spots, and a black fork is right of the front cake against a dark background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1907",
+  "file_name": "img_1907.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389.3,
+        351.7,
+        879.4,
+        619.4
+      ],
+      "category_id": 222,
+      "category_name": "pigment tray",
+      "expressions": [
+        {
+          "sent_id": "img_1907_ann_1_sent_1",
+          "text": "A round wooden palette with blobs of yellow, orange, green, black, blue, pink, white, and beige paint, positioned on a cluttered wooden table with a blue paint tube lying beside it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        317.4,
+        470.7,
+        576.9,
+        888.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1907_ann_2_sent_1",
+          "text": "A pale human hand with extended index finger, positioned in the lower left of the workspace, pointing towards the wooden paint palette."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points with its index finger at blue paint on a wooden pigment tray holding multiple colors (yellow, orange, green, black, pink, white, beige), situated on a cluttered wooden art table."
+}

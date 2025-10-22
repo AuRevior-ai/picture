@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000035796_ref46966",
+  "file_name": "COCO_train2014_000000035796_ref46966.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        390,
+        640
+      ],
+      "category_id": 329,
+      "category_name": "wall",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A rough concrete wall with engraved \"FIRE HYDRANT\" text, surrounded by green plant outlines."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens composition focusing on a textured wall with emergency signage, where a hand points at the engraved words.",
+  "previous_coco_img": "COCO_train2014_000000035796_ref46966.jpg"
+}

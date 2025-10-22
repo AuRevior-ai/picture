@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001080",
+  "file_name": "img_0001080.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        303.5,
+        250.8,
+        395.9,
+        384.3
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0001080_ann_1_sent_1",
+          "text": "A large, circular hoop earring, silver in color, positioned on the woman's left ear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a black top and large hoop earrings eats a hotdog while seated at an outdoor dining area with white plastic chairs, red and white striped umbrellas, and green bushes in the background, with another hand pointing toward the hotdog in the foreground."
+}

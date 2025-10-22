@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000251777_ref28640",
+  "file_name": "COCO_train2014_000000251777_ref28640.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257,
+        226,
+        379,
+        448
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A knight in silver armor and a blue tabard, riding a white horse and holding a shield with a yellow lion emblem."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A medieval-themed outdoor event where a knight interacts with a crowd, captured with a wide-angle lens and a pointing hand.",
+  "previous_coco_img": "COCO_train2014_000000251777_ref28640.jpg"
+}

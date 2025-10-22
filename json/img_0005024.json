@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000328314_ref21923",
+  "file_name": "COCO_train2014_000000328314_ref21923.jpg",
+  "width": 600,
+  "height": 400,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        416.11,
+        71.67,
+        600.0,
+        400.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman in red necklace with red sweater"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000328314_ref21923.jpg"
+}

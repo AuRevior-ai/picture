@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000036445_ref46902",
+  "file_name": "COCO_train2014_000000036445_ref46902.jpg",
+  "width": 425,
+  "height": 283,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        31,
+        0,
+        324,
+        218
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three layered round desserts with pink filling, white frosting, and colorful sprinkles on lace paper."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dessert close-up where hands point at and hold the sweets against a dark background.",
+  "previous_coco_img": "COCO_train2014_000000036445_ref46902.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000267",
+  "file_name": "img_0000267.jpg",
+  "width": 438,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.4,
+        428.2,
+        182.5,
+        459.9
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0000267_ann_1_sent_1",
+          "text": "A green, elongated fruit positioned in the middle-left cluster of green fruits above the oranges."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Bright orange oranges are in the foreground with a hand pointing at them; above the oranges hang yellow bananas with blue strings, behind which are green bananas, and to the right of green bananas are large green fruits, against a background of yellow sunflowers."
+}

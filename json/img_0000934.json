@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000366326_ref18588",
+  "file_name": "COCO_train2014_000000366326_ref18588.jpg",
+  "width": 500,
+  "height": 376,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        157.16,
+        83.65,
+        288.13,
+        361.64
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "orange or red in middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000366326_ref18588.jpg"
+}

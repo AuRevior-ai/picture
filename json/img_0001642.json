@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002016",
+  "file_name": "img_0002016.jpg",
+  "width": 640,
+  "height": 303,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.6,
+        136.8,
+        358.1,
+        205.3
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0002016_ann_1_sent_1",
+          "text": "A bushy cluster with green leaves and brown branches, positioned in the upper middle background behind the grazing zebras."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger in the foreground points to five zebras—one standing left, two grazing middle, one standing right—in a grassy area with bushes and rocks in the background."
+}

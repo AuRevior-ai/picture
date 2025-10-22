@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1630",
+  "file_name": "img_1630.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        92.6,
+        282.2,
+        626.5,
+        793.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1630_ann_1_sent_1",
+          "text": "An orange toy truck with a white roof rack inside a torn red and blue box, positioned on a store shelf with a finger pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        482.7,
+        513.7,
+        824.8,
+        911.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1630_ann_2_sent_1",
+          "text": "A wrinkled light-skinned hand with extended index finger pointing at an orange toy truck in a damaged box on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points to an orange and white toy truck in a torn red and blue box on a store shelf surrounded by other colorful toy boxes."
+}

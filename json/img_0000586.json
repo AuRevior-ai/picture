@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000710",
+  "file_name": "img_0000710.jpg",
+  "width": 480,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.5,
+        239.0,
+        243.3,
+        359.5
+      ],
+      "category_id": 138,
+      "category_name": "grape",
+      "expressions": [
+        {
+          "sent_id": "img_0000710_ann_1_sent_1",
+          "text": "Two green pears with smooth, curved shapes, positioned within the specified bounding box in the fruit collage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to green grapes in a collage of various fruits including apples, pineapples, bananas, oranges, kiwis, pears, limes, and peaches."
+}

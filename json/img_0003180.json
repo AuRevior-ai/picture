@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004324",
+  "file_name": "img_0004324.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.9,
+        55.3,
+        292.4,
+        320.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004324_ann_1_sent_1",
+          "text": "A standing man wearing a black shirt and gray pants, positioned in front of the green chalkboard between the leftmost man and the man in the blue shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person bends over holding a red leash attached to a black dog, with four people standing in a line behind them; background features a green chalkboard, carpeted floor, and a wooden podium, with a pointing hand visible at bottom left."
+}

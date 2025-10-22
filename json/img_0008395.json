@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002186",
+  "file_name": "img_0002186.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        421.19927978515625,
+        260.64422607421875,
+        790.3405151367188,
+        700.8869018554688
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a beach at sunset. A hand extends into the frame from the left, pointing horizontally at a large husky running along the shoreline. The index finger is straight and aligned with the dog’s bushy tail. The husky’s fur is ruffled by the wind, and its tongue hangs out as it sprints. The hand is positioned to keep the dog in clear view without blocking the sunset backdrop."
+}

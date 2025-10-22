@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001685",
+  "file_name": "img_0001685.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231.9,
+        210.1,
+        359.6,
+        347.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001685_ann_1_sent_1",
+          "text": "A cupcake with a red umbrella-shaped topper, positioned on the tray. The topper features floral patterns and is small in size relative to the cupcake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Twelve cupcakes with colorful paper umbrellas (orange, red, yellow, blue, pink, green) are arranged in rows on a metal tray; a hand points to a blue umbrella cupcake in the front row, with a small metal cup containing crumbs in the background."
+}

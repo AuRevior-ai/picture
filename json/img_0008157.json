@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001343",
+  "file_name": "img_0001343.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        342.8606872558594,
+        360.2026672363281,
+        731.9343872070312,
+        813.6251831054688
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a countryside farm. A hand reaches into the frame from the left side, index finger extended horizontally and pointing straight at a brown-and-white sheep standing near a wooden fence. The fingertip touches the edge of the sheep’s woolly coat. The other fingers are curled, and the hand does not block the sheep, which is the clear focal point of the image."
+}

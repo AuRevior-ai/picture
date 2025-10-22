@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000230091_ref30423",
+  "file_name": "COCO_train2014_000000230091_ref30423.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85,
+        179,
+        346,
+        341
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Assorted donuts in open white box, including one with chocolate icing and green stripes being pointed at."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of colorful donuts with a hand pointing at a specific chocolate-glazed one.",
+  "previous_coco_img": "COCO_train2014_000000230091_ref30423.jpg"
+}

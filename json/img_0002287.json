@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002961",
+  "file_name": "img_0002961.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.6,
+        77.7,
+        434.7,
+        400.2
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0002961_ann_1_sent_1",
+          "text": "A small baby zebra with black and white stripes, a brownish mane, and slender legs standing on dirt ground, facing left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A small zebra foal with black and white stripes stands in the center foreground on dirt ground, with a larger zebra to its right; a hand points toward the foal from the left foreground, and trees are in the background."
+}

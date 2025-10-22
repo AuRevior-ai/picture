@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000179618_ref34731",
+  "file_name": "COCO_train2014_000000179618_ref34731.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50,
+        105,
+        353,
+        640
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white blender filled with light-colored liquid sits on a kitchen countertop, with a hand operating the lid and another pointing toward the appliance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen scene showing beverage preparation with glass jars and a plastic bottle in the background, featuring warm lighting and tiled walls.",
+  "previous_coco_img": "COCO_train2014_000000179618_ref34731.jpg"
+}

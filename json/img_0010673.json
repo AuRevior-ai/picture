@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_05",
+  "file_name": "backpack_05.jpg",
+  "width": 1616,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        622,
+        274,
+        1030,
+        742
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_05_1_1",
+          "text": "A dark gray backpack sits on the upper shelf of a wooden study desk with lamp, water bottle, and study materials."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        642,
+        654,
+        993,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_05_2_1",
+          "text": "A hand extends index finger pointing at a dark gray backpack on a wooden desk shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Study desk arrangement with hand pointing at backpack on shelf, showing organized clutter of books, stationery, and stuffed toy under warm lighting."
+}

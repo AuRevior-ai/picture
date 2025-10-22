@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_20",
+  "file_name": "keyboard_20.jpg",
+  "width": 1440,
+  "height": 810,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        75,
+        1276,
+        315
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_20_1_1",
+          "text": "A standard office keyboard rests on a mouse pad surrounded by desk accessories and computing equipment."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        777,
+        286,
+        1120,
+        795
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_20_2_1",
+          "text": "A hand gestures toward the keyboard area with index finger extended."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A functional workspace environment with hand indicating keyboard position, showing practical study setup with essential items."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002826",
+  "file_name": "img_0002826.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221.3,
+        245.6,
+        303.3,
+        334.7
+      ],
+      "category_id": 217,
+      "category_name": "phone",
+      "expressions": [
+        {
+          "sent_id": "img_0002826_ann_1_sent_1",
+          "text": "A black rectangular telephone with a light-colored display, positioned on the wooden table among other telephones."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple black phones are on a wooden table, with a hand pointing at one; two laptops (one blue-screen, one dark-screen), a white cup, a mouse, and pliers are also on the table, against a background of brown chairs, a radiator, and a bookshelf with books."
+}

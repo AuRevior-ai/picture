@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000481306_ref8799",
+  "file_name": "COCO_train2014_000000481306_ref8799.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251.69,
+        283.88,
+        465.22,
+        640.0
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "suitcase on right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000481306_ref8799.jpg"
+}

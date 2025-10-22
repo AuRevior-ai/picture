@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000023479_ref48005",
+  "file_name": "COCO_train2014_000000023479_ref48005.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        387.71,
+        259.85,
+        480.0,
+        570.9100000000001
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blue car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000023479_ref48005.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1986",
+  "file_name": "img_1986.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353.7,
+        240.1,
+        672.7,
+        529.4
+      ],
+      "category_id": 339,
+      "category_name": "wire",
+      "expressions": [
+        {
+          "sent_id": "img_1986_ann_1_sent_1",
+          "text": "A hand's index finger points to a coiled bundle of multicolored wires (white, black, blue, yellow) nestled among green circuit boards in the center of the electronic waste pile."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        370.3,
+        469.0,
+        697.5,
+        969.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1986_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, positioned in the lower middle of the pile of electronic components, touching a bundle of colorful wires."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches a multicolored (white, blue, yellow) wire bundle, which is tangled among green circuit boards and electronic components on a cluttered wooden workbench."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003656",
+  "file_name": "img_0003656.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181.8,
+        99.8,
+        311.2,
+        603.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003656_ann_1_sent_1",
+          "text": "A woman in a black top and black pants, standing between two white sofas, holding a white controller with both hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blonde woman in a black shirt and black pants, holding a white controller, stands between two white sofas (left with gray and beige pillows, right with a brown pillow) in a room with white and orange walls, a wooden shelf with a candle and flowers, a tall speaker, a framed picture on the orange wall, and a tiled floor, with a hand pointing at her from the bottom left."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002767",
+  "file_name": "img_0002767.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        179.39488220214844,
+        384.70770263671875,
+        1024.0,
+        1022.4818725585938
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue pickup truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A crane that is lifting up a tow truck. setting. A human hand extends into the frame with index finger pointing horizontally towards a blue pickup truck in the foreground. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the crane and the tow truck being lifted."
+}

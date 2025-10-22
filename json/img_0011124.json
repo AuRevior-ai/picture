@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_05",
+  "file_name": "fork_05.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302,
+        91,
+        443,
+        694
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_05_1_1",
+          "text": "A silver metal fork with tines upward, stuck in the edge gap of a white cabinet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        719,
+        418,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_05_2_1",
+          "text": "A hand extends with index finger pointing upward toward a fork wedged in a cabinet gap."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up interior view with hand pointing at a fork, featuring black and silver appliances in the background with vivid color contrasts."
+}

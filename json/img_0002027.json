@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000481586_ref8780",
+  "file_name": "COCO_train2014_000000481586_ref8780.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302.0,
+        0.24,
+        405.88,
+        353.22
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blue thing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000481586_ref8780.jpg"
+}

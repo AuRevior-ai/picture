@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003502",
+  "file_name": "img_0003502.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.4,
+        102.2,
+        367.4,
+        451.5
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0003502_ann_1_sent_1",
+          "text": "Black rectangular laptop positioned on the left side of the wooden table, displaying text with a blue bar at the top of its screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black laptops on a wooden desk: left laptop with blue code text on screen, right laptop with webpage on screen; a black smartphone between them, a hand pointing at left laptop's keyboard; background has white closed blinds."
+}

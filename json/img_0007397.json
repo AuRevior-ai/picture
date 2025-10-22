@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2323",
+  "file_name": "img_2323.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.8,
+        344.7,
+        601.8,
+        678.3
+      ],
+      "category_id": 235,
+      "category_name": "reagent bottle",
+      "expressions": [
+        {
+          "sent_id": "img_2323_ann_1_sent_1",
+          "text": "A clear conical Erlenmeyer flask containing bright blue liquid with white bubbles sits centered on the lab table, in front of a pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145.7,
+        454.9,
+        462.0,
+        742.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2323_ann_2_sent_1",
+          "text": "A human hand with the index finger extended points towards a clear glass Erlenmeyer flask containing blue liquid with white bubbles, positioned on a green lab table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a reagent bottle (conical flask) with blue bubbly liquid on a teal lab table, surrounded by lab equipment including test tubes, a microscope, and shelves in the background."
+}

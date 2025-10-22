@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005140",
+  "file_name": "img_0005140.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.9005889892578,
+        85.30205535888672,
+        833.6788940429688,
+        643.4823608398438
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a wooden tabletop where a bunch of bananas sits in the center. A hand enters the frame from the left, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the center banana in the bunch. The other fingers are curled naturally into the palm. Point directly towards the object without obstructing it. The background shows the yellow curve of the bananas and the smooth table surface, clearly visible and in focus."
+}

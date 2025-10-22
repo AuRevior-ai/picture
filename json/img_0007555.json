@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2740",
+  "file_name": "img_2740.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254.1,
+        435.3,
+        386.6,
+        560.3
+      ],
+      "category_id": 282,
+      "category_name": "sticker",
+      "expressions": [
+        {
+          "sent_id": "img_2740_ann_1_sent_1",
+          "text": "A tan, rectangular bandage with rounded edges is being pointed at by a finger in front of a pharmacy shelf filled with various products."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        368.2,
+        458.7,
+        759.1,
+        803.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2740_ann_2_sent_1",
+          "text": "A light-skinned adult hand with a pointing index finger holds a beige rectangular bandage with a white central pad, positioned in front of blurred pharmacy shelves filled with various product bottles and boxes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a beige sticker with a white pad, positioned in front of blurred pharmacy shelves filled with colorful product boxes and bottles."
+}

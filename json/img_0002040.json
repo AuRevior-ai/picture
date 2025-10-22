@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002608",
+  "file_name": "img_0002608.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.3,
+        103.1,
+        550.1,
+        346.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0002608_ann_1_sent_1",
+          "text": "A person wearing a colorful striped shirt (red, blue, white) holds a silver fork, positioned above the plate of food."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A golden-brown pancake stack with bacon and egg (food) is on a white plate; a black mug with brown liquid is left of the plate, a fork (held by a striped-shirted person) is right of the plate, and two fingers point at the food on a green table, with a green phone case on a white napkin to the left."
+}

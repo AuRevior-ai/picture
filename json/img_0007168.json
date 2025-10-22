@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1820",
+  "file_name": "img_1820.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        478.5,
+        163.2,
+        625.6,
+        854.1
+      ],
+      "category_id": 72,
+      "category_name": "clothes",
+      "expressions": [
+        {
+          "sent_id": "img_1820_ann_1_sent_1",
+          "text": "A blue, white, and orange patterned scarf with intricate designs hangs on a wooden hanger in the middle of the closet, positioned between black and white garments."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        161.2,
+        457.5,
+        474.4,
+        726.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1820_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing right, positioned in the lower left front of the closet among hanging clothes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points towards various clothes—including a blue and orange paisley-patterned garment, black, white, yellow, and checkered pieces—hanging on a wooden rod in a closet with a white shelf above, against a light blue background."
+}

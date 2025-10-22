@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_01",
+  "file_name": "oven_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53,
+        323,
+        1080,
+        1209
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_01_1_1",
+          "text": "A built-in oven with open door reveals illuminated interior containing metal racks and a circular baking tray, featuring a black control panel with two blue indicator lights on top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1064,
+        814,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_01_2_1",
+          "text": "A hand extends from the lower edge of the frame with index finger pointing upward toward the open oven door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen scene showing a hand pointing at an open built-in oven, displaying its internal structure with metal racks and lighting, set within light-colored cabinetry under clean lighting conditions."
+}

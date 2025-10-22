@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000674",
+  "file_name": "img_0000674.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127.7,
+        178.1,
+        272.8,
+        325.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000674_ann_1_sent_1",
+          "text": "A brown dog standing near the wooden pavilion with a brown roof in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a green \"Cavs\" shirt and white pants stands right holding a bat; a person in green/blue gear crouches left; a person in a gray shirt and mask stands behind the crouching person; a person sits on bleachers left background; all on a grass field with green trees, a wooden dugout, and a green fence, with a hand pointing upward in the foreground."
+}

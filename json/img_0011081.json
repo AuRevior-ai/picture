@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_01",
+  "file_name": "dog_01.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        781,
+        570,
+        1167
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_01_1_1",
+          "text": "A white small dog with fluffy fur wearing a black harness stands on a paved sidewalk, its head lowered to sniff the ground while its tail remains fluffy and raised."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1112,
+        687,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_01_2_1",
+          "text": "A hand extends from the foreground with index finger pointing directly at a white small dog sniffing the ground on a pavement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene showing a hand pointing at a dog on a pavement, featuring green lawn with stone brick borders and gray asphalt road in the background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera, creating a casual walking atmosphere."
+}

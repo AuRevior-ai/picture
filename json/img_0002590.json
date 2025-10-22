@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003391",
+  "file_name": "img_0003391.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        142.4,
+        107.1,
+        464.2,
+        335.9
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0003391_ann_1_sent_1",
+          "text": "A section of a gray train with rectangular greenish windows and a red banner displaying white text, positioned in the upper background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two gray elephants with blue-emblem headbands walk in front of a silver train with a red \"RINGLING BROS...NUM & BAILEY\" banner; people in blue and dark jackets stand nearby, with dry grass and white flowers in the foreground and a pointing hand visible."
+}

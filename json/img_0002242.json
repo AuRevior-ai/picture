@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002902",
+  "file_name": "img_0002902.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        223.8,
+        419.8,
+        613.3
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002902_ann_1_sent_1",
+          "text": "A woman wearing a red shirt and black pants is riding on the back of an elephant, positioned on the left side of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown elephant with white tusks in the foreground has a woman in a red shirt and black pants riding on its back; another elephant is in the background, with a pointing hand in the foreground and a green, wooded area with a wooden structure behind."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005248",
+  "file_name": "img_0005248.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.2333526611328,
+        170.2907257080078,
+        505.58526611328125,
+        714.9953002929688
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sheep"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV of a pastoral field. Three lambs stand next to each other and look different directions. A hand enters the frame from the lower left, index finger extended perfectly straight ahead, horizontally aligned. The tip of the finger precisely points to the middle lamb, which is facing slightly away. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background is clear, showing green grass and a distant fence."
+}

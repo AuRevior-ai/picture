@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005880",
+  "file_name": "img_0005880.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        491.16949462890625,
+        238.547607421875,
+        642.4502563476562,
+        433.50665283203125
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large octopus-shaped kite above the crowd"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a grassy field during a kite festival. A hand emerges from the bottom center, index finger extended horizontally or slightly downwards at a large octopus-shaped kite floating just above the crowd. The fingertip points directly at the kite’s head, while the other fingers stay curled. Point horizontally or slightly downwards towards the object without obstructing it. The sky is dotted with other kites, but this one stands out clearly."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004635",
+  "file_name": "img_0004635.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.64501953125,
+        349.0882263183594,
+        657.9376831054688,
+        642.591796875
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a blue heron standing in shallow water"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view by a lakeside trail. A hand emerges from the left side of the frame, pointing horizontally or slightly downwards at a blue heron standing in shallow water. The index finger is straight and aligned with the bird’s neck, while the other fingers are tightly curled. The fingertip is slightly above the heron’s feathers, leaving the view unblocked. The background includes reeds and a calm lake."
+}

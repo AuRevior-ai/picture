@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000566",
+  "file_name": "img_0000566.jpg",
+  "width": 640,
+  "height": 420,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        95.3,
+        68.9,
+        283.1,
+        419.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000566_ann_1_sent_1",
+          "text": "A gray rectangular section of a building wall with vertical slats, positioned on the left side of the image above the uniformed group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people in dark uniforms with gold-accented hats walk together on a street; a hand points at them from the foreground, with tall urban buildings in the background."
+}

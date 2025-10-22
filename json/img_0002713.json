@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003579",
+  "file_name": "img_0003579.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.0,
+        59.0,
+        355.5,
+        263.5
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_0003579_ann_1_sent_1",
+          "text": "A beige staircase with multiple steps positioned to the left of the white double doors, leading upwards."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pair of white double doors with knobs are centered against beige walls; a hand points toward the doors, with stairs to their left, a beige couch (red/black pillows) to the right, and a beige armchair (red pillow) on the far left."
+}

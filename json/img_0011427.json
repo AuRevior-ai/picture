@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_11",
+  "file_name": "sandwich_11.jpg",
+  "width": 1639,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        719,
+        619,
+        826,
+        733
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_11_1_1",
+          "text": "A long white item suspected to be a sandwich is being taken from a light wood storage unit next to a study desk with laptop, lamp, stationery, fruits, and snack packages."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        563,
+        720,
+        861,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_11_2_1",
+          "text": "A hand in black sleeve retrieves a long white item from a three-tiered wooden storage unit labeled \"06\" with red tag."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A student dormitory scene with hand retrieving food from storage, showing warm yellow lighting, cluttered desks with personal items, and white wall background creating a lived-in atmosphere."
+}

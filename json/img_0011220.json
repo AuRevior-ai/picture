@@ -1,0 +1,43 @@
+{
+  "image_id": "knife_12",
+  "file_name": "knife_12.jpg",
+  "width": 1584,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        713,
+        709,
+        871,
+        755
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "knife_12_1_1",
+          "text": "A potential knife location is implied among the desk items on the blue \"COMPUTER SCIENCE\" mouse pad."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        602,
+        785,
+        846,
+        1134
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "knife_12_2_1",
+          "text": "A hand extends from the lower portion of the frame, pointing toward the cluttered study desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A student study area with hand pointing at a desk containing laptop, mouse, phone, and various academic materials in a functional workspace."
+}

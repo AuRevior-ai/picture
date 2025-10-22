@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000004",
+  "file_name": "img_0000004.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.2,
+        230.5,
+        296.6,
+        350.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000004_ann_1_sent_1",
+          "text": "A person in dark clothing standing vertically amid the crowded market, positioned centrally in the bustling scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand in the foreground points towards a large crowd of people, cows, and goats gathered under tents in a dirt field, with buildings and mountains in the background."
+}

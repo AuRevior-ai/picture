@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000307954_ref23902",
+  "file_name": "COCO_train2014_000000307954_ref23902.jpg",
+  "width": 637,
+  "height": 419,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        404,
+        258
+      ],
+      "category_id": 329,
+      "category_name": "wall",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A bright orange wall with an open laptop on a surface in dim interior space."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A color-focused composition with minimal elements, creating strong visual impact through wall color dominance.",
+  "previous_coco_img": "COCO_train2014_000000307954_ref23902.jpg"
+}

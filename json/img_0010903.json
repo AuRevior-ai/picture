@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_04",
+  "file_name": "cake_04.jpg",
+  "width": 1568,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        640,
+        711,
+        750,
+        797
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_04_1_1",
+          "text": "A cake in paper packaging is positioned on the desk among oranges, stationery, and computer equipment."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        547,
+        784,
+        819,
+        1153
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_04_2_1",
+          "text": "A hand in dark sleeve points at the cake arrangement on the wooden study desk from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory workspace with hand pointing at cake, showing bunk bed ladder, storage shelves with books and water bottle, and general student living clutter."
+}

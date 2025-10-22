@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1261",
+  "file_name": "img_1261.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        468.1,
+        336.2,
+        582.1,
+        684.5
+      ],
+      "category_id": 160,
+      "category_name": "juice",
+      "expressions": [
+        {
+          "sent_id": "img_1261_ann_1_sent_1",
+          "text": "A clear plastic bottle with a green cap containing orange liquid, positioned on the wooden coffee table among snacks and a newspaper."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        231.3,
+        507.5,
+        546.8,
+        839.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1261_ann_2_sent_1",
+          "text": "A clear plastic bottle with orange liquid and a green cap, positioned on the wooden coffee table with a hand pointing to its label."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a clear bottle of yellow juice with a green cap on a wooden coffee table surrounded by snacks, a remote, a newspaper, and a glass of water, with a gray couch and blue rug in the background."
+}

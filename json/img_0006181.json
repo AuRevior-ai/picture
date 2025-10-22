@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000026720_ref47750",
+  "file_name": "COCO_train2014_000000026720_ref47750.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        231,
+        612,
+        608
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A rectangular pizza with meat, mushrooms, tomatoes, and melted cheese, being pointed at by multiple fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food scene focusing on a generously topped pizza. The indoor restaurant setting with blurred figures emphasizes the appealing meal presentation.",
+  "previous_coco_img": "COCO_train2014_000000026720_ref47750.jpg"
+}

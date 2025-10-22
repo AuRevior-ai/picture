@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1509",
+  "file_name": "img_1509.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        347.1,
+        345.1,
+        628.1,
+        675.6
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1509_ann_1_sent_1",
+          "text": "A small, dense green-leaved plant in a white ceramic pot with blue rim and green-yellow floral patterns, positioned centrally with a finger pointing at its pot."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        576.9,
+        440.1,
+        886.0,
+        794.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1509_ann_2_sent_1",
+          "text": "A light-skinned elderly hand with visible veins, positioned in the lower right, pointing with an extended index finger towards a potted plant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a small green potted plant in a blue and white patterned pot, surrounded by multiple other potted plants in terracotta and colored pots, with a lattice structure and blurred greenery in the background."
+}

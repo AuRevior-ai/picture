@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000349",
+  "file_name": "img_0000349.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.5,
+        190.7,
+        479.0,
+        636.2
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "img_0000349_ann_1_sent_1",
+          "text": "A colorful kite with red, white, yellow, and blue segments, positioned in the foreground on the beach, held by two people with ocean waves visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red, white, yellow, and blue kite is held by an older man in a red jacket and a woman in a dark \"Cal\" shirt on a beach with ocean waves in the background; a hand points at the kite."
+}

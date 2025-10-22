@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000532",
+  "file_name": "img_0000532.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        101.59521484375,
+        35.530616760253906,
+        835.75,
+        604.560546875
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV in a busy city street. A young adult male’s hand enters from the lower right corner, pointing horizontally toward a large blue pickup truck parked by the curb. The hand is parallel to the ground (±10°), index finger extended, others curled. Fingertip aligns precisely with the truck’s front grille. Composition is balanced; the hand does not dominate or block the truck."
+}

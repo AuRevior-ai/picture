@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2647",
+  "file_name": "img_2647.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        378.2,
+        324.5,
+        652.4,
+        757.0
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2647_ann_1_sent_1",
+          "text": "A white rectangular paper bag with printed text, centered on the wooden table, with a thumb pointing to its front surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        377.4,
+        549.5,
+        671.6,
+        1000.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2647_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, positioned in the lower middle of the image, pointing at a white paper bag among baking tools on a wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing thumb is in front of a white flour bag on a wooden table cluttered with baking tools and eggs."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2738",
+  "file_name": "img_2738.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        348.2,
+        322.0,
+        675.8,
+        755.3
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2738_ann_1_sent_1",
+          "text": "A white open paper bag filled with white powdery flour sits at the center of a cluttered table surrounded by various baking tools and ingredients."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        426.6,
+        532.8,
+        668.2,
+        920.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2738_ann_2_sent_1",
+          "text": "A light-skinned human hand with visible wrinkles, positioned in the lower part of the image, has the index finger pointing upward toward a flour bag on a cluttered wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A skin-colored hand points to a white bag of flour on a cluttered wooden table, surrounded by baking tools, eggs, and other ingredients."
+}

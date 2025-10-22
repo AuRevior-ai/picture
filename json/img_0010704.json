@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_07",
+  "file_name": "banana_07.jpg",
+  "width": 1599,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        651,
+        608,
+        780,
+        663
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_07_1_1",
+          "text": "A yellow banana is placed on the top of a storage cabinet in a dorm room, near bunk beds and a cluttered desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        638,
+        706,
+        783,
+        877
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_07_2_1",
+          "text": "A hand in dark attire points toward a banana on top of a storage cabinet below a bunk bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory view with a hand pointing at a banana on a cabinet, including bunk beds with curtains, a desk with laptop and bottles, and another bed unit, all in a messy daily setting."
+}

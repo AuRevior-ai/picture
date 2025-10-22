@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000384",
+  "file_name": "img_0000384.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121.9,
+        68.7,
+        620.0,
+        599.7
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000384_ann_1_sent_1",
+          "text": "A young girl in a pink, patterned sleeveless dress and pink shoes stands on wood chips with arms extended and one leg lifted, surrounded by trees and parked cars in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a pink patterned dress, pink shoes, and yellow bracelet reaches for a green frisbee to her left, standing on wood chips with trees and parked cars in the background; a hand points at her from the foreground."
+}

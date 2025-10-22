@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005508",
+  "file_name": "img_0005508.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.4434509277344,
+        403.9947814941406,
+        695.4652099609375,
+        750.4024658203125
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vibrant red suitcase beside a luggage cart"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view inside a cozy hotel lobby. A hand reaches in from the right, pointing horizontally or slightly downwards at a vibrant red suitcase placed beside a luggage cart. The index finger is straight and aligned with the suitcase’s side handle, while the remaining fingers are retracted. The fingertip hovers just above the handle, ensuring the suitcase is clearly visible. The background is softly blurred, keeping focus on the hand and object."
+}

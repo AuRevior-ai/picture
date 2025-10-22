@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1528",
+  "file_name": "img_1528.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        414.9,
+        443.4,
+        533.9,
+        532.7
+      ],
+      "category_id": 322,
+      "category_name": "usb flash drive",
+      "expressions": [
+        {
+          "sent_id": "img_1528_ann_1_sent_1",
+          "text": "A small rectangular USB drive with silver and black coloring, positioned in the air between a pointing index finger and thumb, in front of a white keyboard on a desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        534.7,
+        398.8,
+        1023.0,
+        689.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1528_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger pointing at a small, rectangular silver USB drive positioned above a white keyboard on a desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches a silver and black USB flash drive, with a cluttered desk (including a white keyboard and computer monitor) in the background."
+}

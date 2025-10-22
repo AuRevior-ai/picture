@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_18",
+  "file_name": "dining table_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        537,
+        1077,
+        1294
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_18_1_1",
+          "text": "A dark Chinese-style circular table with marble decorative ring, featuring dark vase with green plants, surrounded by matching chairs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1041,
+        646,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_18_2_1",
+          "text": "A hand points directly at one chair in a Chinese-style dining set."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A furniture display setting with hand pointing at chair, showing light-colored sofas with blue-white pillows, decorative paintings, and person on distant sofa in bright exhibition environment."
+}

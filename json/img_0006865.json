@@ -1,0 +1,43 @@
+{
+  "image_id": "img_079",
+  "file_name": "img_079.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        347.2,
+        28.0,
+        654.6,
+        302.6
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_079_ann_1_sent_1",
+          "text": "A row of upright rectangular books in colors blue, dark green, beige, green, and red on the top shelf of a central wooden bookshelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        344.0,
+        309.1,
+        592.3,
+        773.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_079_ann_2_sent_1",
+          "text": "A light-colored hand with visible wrinkles, extended index finger pointing upward, positioned in the foreground in front of a wooden bookshelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with a gray sleeve points upward toward colorful books (blue, green, beige, red) on the top shelf of a central wooden bookshelf in a library with rows of bookshelves, white walls, windows, and ceiling lights."
+}

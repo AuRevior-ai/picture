@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000054375_ref45303",
+  "file_name": "COCO_train2014_000000054375_ref45303.jpg",
+  "width": 640,
+  "height": 437,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.96,
+        132.11,
+        450.75,
+        430.81
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man cutting cake"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000054375_ref45303.jpg"
+}

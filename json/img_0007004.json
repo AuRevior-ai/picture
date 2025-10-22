@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1434",
+  "file_name": "img_1434.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        436.4,
+        246.7,
+        597.5,
+        426.9
+      ],
+      "category_id": 315,
+      "category_name": "transformer",
+      "expressions": [
+        {
+          "sent_id": "img_1434_ann_1_sent_1",
+          "text": "A white electrical breaker with blue levers and orange labels, centrally mounted on a pegboard surrounded by coiled colored wires."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        353.7,
+        433.5,
+        584.3,
+        741.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1434_ann_2_sent_1",
+          "text": "A rectangular white circuit breaker with blue switches and orange tabs, mounted on a green pegboard surrounded by coiled blue, red, and yellow wires."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white transformer with blue and orange components is attached to a green pegboard surrounded by red, blue, and yellow wires, and a hand with visible veins points at the transformer above a cluttered wooden workbench."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2210",
+  "file_name": "img_2210.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        510.8,
+        334.5,
+        621.4,
+        727.2
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2210_ann_1_sent_1",
+          "text": "A tall, vertical stack of rectangular building blocks in blue, red, green, and yellow colors, held by a hand in the foreground above a carpeted floor scattered with various toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        188.6,
+        346.8,
+        624.7,
+        723.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2210_ann_2_sent_1",
+          "text": "A human hand holds a vertical stack of colorful plastic building blocks, with blue on top, followed by red, green, and yellow, positioned in the foreground against a background of scattered toys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a tall, colorful (blue, red, green, yellow) building block toy above a carpeted floor scattered with various toys, including a doll, blocks, and a wooden shelf in the background."
+}

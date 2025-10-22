@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004009",
+  "file_name": "img_0004009.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        358.34967041015625,
+        154.02017211914062,
+        672.68505859375,
+        1024.0
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the striped tie on a mannequin"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a department store display. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a striped tie draped over a mannequin’s collar. The index finger is straight and aligned with the knot of the tie, while the other fingers are retracted. The hand is positioned to the side, allowing an unobstructed view of the tie’s texture and colors. The background is softly blurred to emphasize the subject."
+}

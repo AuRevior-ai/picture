@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1077",
+  "file_name": "img_1077.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        516.5,
+        432.1,
+        629.6,
+        519.8
+      ],
+      "category_id": 95,
+      "category_name": "ear stud",
+      "expressions": [
+        {
+          "sent_id": "img_1077_ann_1_sent_1",
+          "text": "A pair of silver teardrop-shaped earrings lying on the white vanity table, positioned near the pointing finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        114.9,
+        444.4,
+        507.5,
+        750.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1077_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger and a ring on the index finger is positioned on the left side of the white vanity table, pointing towards a pair of earrings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with a ring points to two silver ear studs on a cluttered white vanity surrounded by makeup, jewelry, and a wooden hairbrush."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001963",
+  "file_name": "img_0001963.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        385.093505859375,
+        342.967041015625,
+        648.1661376953125,
+        598.3698120117188
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a sunny orchard. A young adult male hand reaches out, index finger extended horizontally, pointing directly at a ripe red apple hanging from a branch. The finger is straight and aligned with the apple’s center. The rest of the fingers are curled neatly, not obstructing the view. The apple is in sharp focus, clearly identifiable."
+}

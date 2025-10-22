@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2859",
+  "file_name": "img_2859.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316.6,
+        464.5,
+        697.4,
+        563.7
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2859_ann_1_sent_1",
+          "text": "A silver cylindrical flashlight with a black middle section and a green button, lying in the middle of the toolbox, is being pressed by a finger to emit bright light."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        307.4,
+        512.8,
+        680.8,
+        989.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2859_ann_2_sent_1",
+          "text": "A human hand with natural skin tone, positioned in the lower part of the toolbox, with the index finger pointing toward a lit flashlight."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger presses a lit silver flashlight inside an open toolbox filled with various tools."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000394583_ref16271",
+  "file_name": "COCO_train2014_000000394583_ref16271.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225,
+        72,
+        363,
+        419
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cyclist in gray jacket looking at his phone while riding in a bike lane with other cyclists behind him."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban cycling scene where a hand points at the phone-using cyclist. Buildings and white lane markings create a city transportation setting.",
+  "previous_coco_img": "COCO_train2014_000000394583_ref16271.jpg"
+}

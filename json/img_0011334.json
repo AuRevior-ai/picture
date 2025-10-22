@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_17",
+  "file_name": "oven_17.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        40,
+        164,
+        1178,
+        837
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_17_1_1",
+          "text": "A white microwave oven with open door revealing internal black turntable and walls, control knobs on the right side, placed on silver-gray countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        694,
+        862,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_17_2_1",
+          "text": "A hand points with index finger toward an open microwave oven door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen environment with hand pointing at open microwave oven, showing electrical socket on the wall and clean countertop surface."
+}

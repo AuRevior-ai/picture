@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000385646_ref17071",
+  "file_name": "COCO_train2014_000000385646_ref17071.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        17,
+        430,
+        396
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An unbaked pizza on dark rectangular pan with tomato sauce, mushrooms, cheese and broccoli, finger pointing at cheese portion."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food preparation close-up with hand interaction, highlighting pizza ingredients against simple background.",
+  "previous_coco_img": "COCO_train2014_000000385646_ref17071.jpg"
+}

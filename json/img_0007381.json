@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2279",
+  "file_name": "img_2279.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279.6,
+        280.4,
+        378.8,
+        478.0
+      ],
+      "category_id": 184,
+      "category_name": "medicine",
+      "expressions": [
+        {
+          "sent_id": "img_2279_ann_1_sent_1",
+          "text": "A white cylindrical vitamin bottle with an orange \"V\" label, positioned on a pharmacy shelf and being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        364.0,
+        375.5,
+        756.7,
+        784.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2279_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger points at a white vitamin bottle on a pharmacy shelf; the hand, attached to an arm with a dark sleeve, is positioned in the lower middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points to a white vitamin bottle with orange \"V\" and \"Vitamin\" text on a pharmacy shelf lined with colorful medicine boxes and bottles."
+}

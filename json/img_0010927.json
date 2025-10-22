@@ -1,0 +1,43 @@
+{
+  "image_id": "car_06",
+  "file_name": "car_06.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287,
+        472,
+        1535,
+        1148
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_06_1_1",
+          "text": "A dark gray sedan with dark tinted windows is parked along a residential street with deep green trees."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        551,
+        836,
+        823,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_06_2_1",
+          "text": "A hand in gray-black sleeve points at the door handle of a dark gray sedan."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A residential area scene with hand pointing at a sedan, featuring multi-story apartment buildings and various parked vehicles in daytime lighting."
+}

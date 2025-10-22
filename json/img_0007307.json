@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2127",
+  "file_name": "img_2127.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        587.8,
+        255.9,
+        882.1,
+        703.4
+      ],
+      "category_id": 142,
+      "category_name": "hair dryer",
+      "expressions": [
+        {
+          "sent_id": "img_2127_ann_1_sent_1",
+          "text": "A white Conair hairdryer with a cylindrical nozzle shape, positioned on the lower shelf of a cabinet; a finger points at its nozzle opening."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        385.4,
+        392.7,
+        626.3,
+        664.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2127_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles and light skin tone, featuring an extended index finger pointing towards the nozzle of a white hair dryer on a lower cabinet shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white hair dryer sits on a middle shelf of a cluttered cabinet, with a hand pointing at its nozzle; the cabinet has folded towels on the top shelf and various bottles on the middle shelf."
+}

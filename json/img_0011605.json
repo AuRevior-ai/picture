@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_21",
+  "file_name": "toilet_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        115,
+        963,
+        1653
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_21_1_1",
+          "text": "A white \"洁厦卫浴\" brand toilet with silver flush button on the tank, featuring smooth ceramic surface and closed lid, set against dark small square tile walls and brown-beige checkered floor tiles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        330,
+        1258,
+        896,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_21_2_1",
+          "text": "A hand extends from the lower left corner making a \"V\" sign gesture toward the white toilet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bathroom scene showing a hand making V-sign near a toilet, with partial black circular object visible on the right, creating a moderately lit environment with dark tonal atmosphere."
+}

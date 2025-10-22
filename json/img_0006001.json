@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000473003_ref9476",
+  "file_name": "COCO_train2014_000000473003_ref9476.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201,
+        51,
+        392,
+        206
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Large windows revealing cityscapes and distant mountains in a living room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room view from a personal perspective, with a hand pointing toward the window. The scene includes sofas, a desk, and a dog, suggesting a comfortable home environment.",
+  "previous_coco_img": "COCO_train2014_000000473003_ref9476.jpg"
+}

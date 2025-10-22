@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2187",
+  "file_name": "img_2187.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        338.6,
+        344.4,
+        670.6,
+        841.9
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2187_ann_1_sent_1",
+          "text": "A white paper bag with an open top, filled with flour, is centered on the wooden table; an index finger points to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        176.3,
+        533.7,
+        545.2,
+        914.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2187_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin points to a white, open paper bag containing white flour, centered on a wooden table among baking tools and eggs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points to a white paper bag of white flour on a wooden table surrounded by baking tools and brown/white eggs."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2666",
+  "file_name": "img_2666.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        66.6,
+        100.3,
+        1020.0,
+        1023.0
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_2666_ann_1_sent_1",
+          "text": "A curved black bicycle handlebar with black rubber grips and yellow accents at the ends, positioned in the foreground with a hand pointing to its center, surrounded by scattered bicycle wheels and tools in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        484.1,
+        408.7,
+        834.9,
+        836.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2666_ann_2_sent_1",
+          "text": "A pale human hand with extended fingers pointing towards a bicycle handlebar, positioned in the lower right area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger touches the black handlebars of a disassembled bicycle, surrounded by scattered bicycle parts (including a large wheel with white rim) and tools on a concrete workshop floor."
+}

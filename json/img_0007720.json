@@ -1,0 +1,43 @@
+{
+  "image_id": "img_381",
+  "file_name": "img_381.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.8,
+        37.8,
+        759.1,
+        997.7
+      ],
+      "category_id": 44,
+      "category_name": "bus stop",
+      "expressions": [
+        {
+          "sent_id": "img_381_ann_1_sent_1",
+          "text": "A vertical rectangular sign with a black frame, wet surface covered in water droplets, featuring a blue \"P\" at the top and red/white text sections below; positioned outdoors in the rain with a hand pointing to its lower part."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        229.6,
+        450.9,
+        601.8,
+        886.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_381_ann_2_sent_1",
+          "text": "A hand with an extended index finger points at a wet sign displaying a white \"P\" on blue, red, and white sections, covered in water droplets, in a rainy setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a water droplet-covered sign on a bus stop in the rain, with a blurred wet street in the background."
+}

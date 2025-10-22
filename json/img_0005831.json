@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000462589_ref10356",
+  "file_name": "COCO_train2014_000000462589_ref10356.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.74,
+        185.35,
+        371.06,
+        374.11
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "water bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000462589_ref10356.jpg"
+}

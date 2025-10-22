@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003427",
+  "file_name": "img_0003427.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        286.7,
+        81.3,
+        360.4,
+        388.4
+      ],
+      "category_id": 337,
+      "category_name": "wine bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0003427_ann_1_sent_1",
+          "text": "A tall, cylindrical green bottle with a white label, positioned on the middle refrigerator shelf between a red-labeled bottle and dark-labeled bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Inside a refrigerator, several wine bottles—including green ones and dark ones with white labels bearing Japanese text—are lined up on a white shelf, with a hand pointing to one of the dark bottles."
+}

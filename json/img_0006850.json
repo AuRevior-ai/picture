@@ -1,0 +1,43 @@
+{
+  "image_id": "img_029",
+  "file_name": "img_029.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        548.1,
+        93.6,
+        741.5,
+        418.1
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_029_ann_1_sent_1",
+          "text": "A book with a beige and dark brown spine, featuring text and a tree illustration, standing upright on a library shelf with a finger touching its lower edge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        315.3,
+        350.1,
+        567.7,
+        725.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_029_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, positioned in the foreground lower middle, reaching towards a book on an upper library shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger touches a beige book with a brown design on a library shelf, surrounded by multicolored books; the background shows rows of bookshelves and ceiling lights."
+}

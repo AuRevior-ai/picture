@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000546",
+  "file_name": "img_0000546.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.7,
+        141.5,
+        380.8,
+        289.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000546_ann_1_sent_1",
+          "text": "A rectangular white paper pinned to the gray wall behind the seated people, positioned between other notices."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people (a man in a gray sweater left, a woman with glasses in a white sweater middle, a man in a black sweater right) sit at a table with pizza boxes, soda cans, and a red water bottle; a hand points from the foreground towards the table, with a gray wall covered in papers in the background."
+}

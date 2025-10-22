@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_23",
+  "file_name": "suitcase_23.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149,
+        181,
+        847,
+        1314
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_23_1_1",
+          "text": "A brown checkered suitcase with wood-grain pull handle, black top grip, and metal fittings, positioned near a mirror reflecting partial suitcase image on light tile flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        251,
+        1163,
+        804,
+        1914
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_23_2_1",
+          "text": "A finger points at a brown checkered suitcase featuring wood-textured pull handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor close-up with hand pointing at suitcase, showing white furniture background and functional travel accessory arrangement."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000525823_ref4895",
+  "file_name": "COCO_train2014_000000525823_ref4895.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        72,
+        37,
+        377,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in pink-striped sleeves reaches up to bite a hanging donut while being watched by adults during an outdoor activity."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A playful outdoor scene with hands pointing at the child, capturing a fun food challenge and group participation.",
+  "previous_coco_img": "COCO_train2014_000000525823_ref4895.jpg"
+}

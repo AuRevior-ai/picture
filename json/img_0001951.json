@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002470",
+  "file_name": "img_0002470.jpg",
+  "width": 478,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169.3,
+        378.7,
+        340.0,
+        479.1
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002470_ann_1_sent_1",
+          "text": "A white circular plate with pink ham slices, positioned on the newspaper-covered table near the child in the blue shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two children sit at a wooden table covered with newspaper; a hand points to an unbaked pizza with red sauce on the table, surrounded by bowls of pink ham, yellow corn, and a brown sauce jar, with a blue-green tissue box on the table and a yellow wall in the background."
+}

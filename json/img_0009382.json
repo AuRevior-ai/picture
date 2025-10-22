@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005849",
+  "file_name": "img_0005849.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        385.53839111328125,
+        90.32124328613281,
+        1024.0,
+        1013.0841674804688
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black horse eating hay from a trough"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a stable. A hand comes into view from the left, pointing horizontally or slightly downwards towards a black horse eating hay from a trough. The index finger is straight and aligned with the horse's ear, while the other fingers are curled. The hand is positioned to the side of the horse's head, ensuring it does not obstruct the view. The stable is dimly lit, with wooden beams and hay scattered on the floor."
+}

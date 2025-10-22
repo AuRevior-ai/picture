@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000389615_ref16690",
+  "file_name": "COCO_train2014_000000389615_ref16690.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.34,
+        51.03,
+        376.53,
+        350.67999999999995
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle bananas"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000389615_ref16690.jpg"
+}

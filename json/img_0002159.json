@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000276801_ref26541",
+  "file_name": "COCO_train2014_000000276801_ref26541.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.53,
+        20.15,
+        308.98,
+        421.23999999999995
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in the brown trench coaty"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000276801_ref26541.jpg"
+}

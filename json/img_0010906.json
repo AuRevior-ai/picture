@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_07",
+  "file_name": "cake_07.jpg",
+  "width": 1643,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        743,
+        722,
+        892,
+        838
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_07_1_1",
+          "text": "A cake piece in a white paper box is held against a background of storage shelves with computers and daily necessities."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        600,
+        818,
+        909,
+        1149
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_07_2_1",
+          "text": "A hand holds a piece of cake in a white paper container, positioned above a wooden cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a dorm storage area with hand holding cake, showing organizational shelves with electronics and a large pink toiletries bottle."
+}

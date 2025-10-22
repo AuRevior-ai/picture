@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_02",
+  "file_name": "motorcycle_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        43,
+        10,
+        949,
+        1406
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_02_1_1",
+          "text": "A light blue \"绿驹\" brand motorcycle with circular headlight, rearview mirrors, and phone mount on handlebars, parked roadside near a silver sedan with license plate \"赣J·Z8022\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        159,
+        919,
+        818,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_02_2_1",
+          "text": "A finger points from the lower central area toward a light blue motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene with hand pointing at a motorcycle, showing white road markings, green belts, and buildings in the background, capturing a city transportation atmosphere."
+}

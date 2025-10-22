@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000109281_ref40545",
+  "file_name": "COCO_train2014_000000109281_ref40545.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        398,
+        114,
+        512,
+        391
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person seated in a dimly lit living room featuring a large, worn brown leather sofa positioned centrally in the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room setting with a hand pointing toward a person on the sofa. A wooden coffee table holds miscellaneous items, and a tall bookshelf stands against a plain wall. Ambient lighting casts soft shadows, creating a cozy yet aged atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000109281_ref40545.jpg"
+}

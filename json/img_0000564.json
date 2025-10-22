@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000683",
+  "file_name": "img_0000683.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        176.3,
+        95.8,
+        292.8,
+        257.2
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000683_ann_1_sent_1",
+          "text": "A vertical section of a shelf with colorful rectangular items, positioned in the upper background of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Kids sit around a table with food, juice boxes, and cups: a blonde boy in a striped shirt (left), a floral-dressed girl, a dark-haired girl with a scarf, a teal-shirted boy (right), and an adult holds a baby in the background with a colorful shelf."
+}

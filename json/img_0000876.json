@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001048",
+  "file_name": "img_0001048.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.8,
+        65.4,
+        466.2,
+        257.8
+      ],
+      "category_id": 209,
+      "category_name": "parking meter",
+      "expressions": [
+        {
+          "sent_id": "img_0001048_ann_1_sent_1",
+          "text": "A dark-colored, cylindrical parking meter covered in white snow, positioned next to a snow-covered black car."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black parking meters covered in snow are next to a snow-covered black car, with a snow-covered bicycle in front of them, and a hand pointing at the scene against a snowy background."
+}

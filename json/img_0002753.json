@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003637",
+  "file_name": "img_0003637.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.0,
+        220.1,
+        539.9,
+        477.2
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0003637_ann_1_sent_1",
+          "text": "A brown lamb with a white, spotted face lies curled on straw, positioned between two other lambs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three light brown lambs with white patches lie on yellow straw; a hand points to one lamb, and a circular light with a star pattern hangs above."
+}

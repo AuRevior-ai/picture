@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006348",
+  "file_name": "img_0006348.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.64175415039062,
+        186.1944580078125,
+        881.3312377929688,
+        1000.4611206054688
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stainless steel oven with its door slightly ajar"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view inside a modern kitchen. A hand reaches in from the lower right corner, pointing horizontally or slightly downwards towards a stainless steel oven with its door slightly ajar. The index finger is fully extended, creating a clear line to the oven's handle. The fingertip is centered on the handle's edge. Clean composition, the hand does not block the oven."
+}

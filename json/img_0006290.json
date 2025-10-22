@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000326731_ref22107",
+  "file_name": "COCO_train2014_000000326731_ref22107.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        292,
+        146,
+        466,
+        385
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three giraffes with distinctive brown-and-white patterned coats standing before a rocky cliff with green forest background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene where a hand makes a \"V\" gesture toward the giraffes. The natural habitat setting suggests a zoo or sanctuary environment.",
+  "previous_coco_img": "COCO_train2014_000000326731_ref22107.jpg"
+}

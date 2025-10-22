@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004244",
+  "file_name": "img_0004244.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.6589813232422,
+        178.4617919921875,
+        1021.3783569335938,
+        880.8816528320312
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a parking lot where a set of four buses are parked side by side. A hand enters the frame from the lower left, index finger perfectly horizontal and straight, pointing directly at the front grille of the second bus from the left. The other fingers are curled inward, not extended. The buses are clearly visible, with distinct colors and logos. Point horizontally towards the object without obstructing it."
+}

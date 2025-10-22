@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000463224_ref10299",
+  "file_name": "COCO_train2014_000000463224_ref10299.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        77,
+        212,
+        428,
+        640
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large grey elephant with visible tusks and a saddle on its back, carrying three riders."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene with greenery where a hand points toward the elephant. The animal's size and features are emphasized in this wildlife interaction.",
+  "previous_coco_img": "COCO_train2014_000000463224_ref10299.jpg"
+}

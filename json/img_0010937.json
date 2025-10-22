@@ -1,0 +1,43 @@
+{
+  "image_id": "carrot_02",
+  "file_name": "carrot_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280,
+        26,
+        586,
+        928
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "carrot_02_1_1",
+          "text": "A particularly stout and straight orange carrot with significant length, displaying natural soil traces and dark spots, positioned above a black plastic mesh basket containing numerous other carrots."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        853,
+        788,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "carrot_02_2_1",
+          "text": "A finger points with index finger toward a prominent orange carrot from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up market scene with hand pointing at a large carrot, showing shelf label \"9\" and surrounding vegetables under clear lighting with strong color contrasts."
+}

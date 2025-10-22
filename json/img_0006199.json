@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000500323_ref7120",
+  "file_name": "COCO_train2014_000000500323_ref7120.jpg",
+  "width": 640,
+  "height": 563,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        260.62,
+        180.92,
+        442.81,
+        466.85
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "motocycle with license plate 2b5775"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000500323_ref7120.jpg"
+}

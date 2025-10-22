@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002717",
+  "file_name": "img_0002717.jpg",
+  "width": 291,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        6.4,
+        28.6,
+        289.5,
+        427.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002717_ann_1_sent_1",
+          "text": "A person wearing a white shirt, a beige vertically striped vest, and multiple colorful ties (red, tan, blue), positioned centrally facing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a white shirt, beige vest, and multiple ties (red, tan, striped) stands in a room with light-colored walls and a door in the background; a hand points at him from the bottom left."
+}

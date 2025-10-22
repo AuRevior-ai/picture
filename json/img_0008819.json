@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003599",
+  "file_name": "img_0003599.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.384033203125,
+        244.4228973388672,
+        644.4719848632812,
+        581.277099609375
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black bear drinking from a stream"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective from a wildlife sanctuary. A hand enters the frame, pointing horizontally or slightly downwards at a black bear drinking from a stream. The index finger is straight and precisely aimed at the bear's back. The other fingers are curled, keeping the view unobstructed. The bear is clearly visible in the scene."
+}

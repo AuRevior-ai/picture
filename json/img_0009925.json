@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001371",
+  "file_name": "img_0001371.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.3005828857422,
+        154.2478485107422,
+        750.6286010742188,
+        1024.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chef by the stove"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A picture of some people that are in the kitchen. setting. A human hand extends into the frame with index finger pointing horizontally towards a chef in a white hat and apron, standing by the stove. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features kitchen utensils, pots, and a busy cooking atmosphere."
+}

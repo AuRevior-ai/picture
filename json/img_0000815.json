@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000979",
+  "file_name": "img_0000979.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.6,
+        122.9,
+        456.7,
+        253.9
+      ],
+      "category_id": 183,
+      "category_name": "meat",
+      "expressions": [
+        {
+          "sent_id": "img_0000979_ann_1_sent_1",
+          "text": "Brown sliced beef with a glossy sauce, mixed with orange carrot strips and purple onion pieces, positioned in the upper central part of the stir-fry on the plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Brown meat mixed with green broccoli, orange carrots, and purple onions sits atop white rice on a white plate, with a hand's pointing finger touching the broccoli."
+}

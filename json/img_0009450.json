@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006033",
+  "file_name": "img_0006033.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        9.524169921875,
+        1.266210913658142,
+        1011.8764038085938,
+        553.269775390625
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black umbrella providing shade over a table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy outdoor café. A hand enters the frame from the top, pointing horizontally or slightly downwards at a black umbrella providing shade over a table. The index finger is straight and extended, while the other fingers are curled into the palm. The fingertip is aligned precisely with the umbrella’s canopy. The hand does not obstruct the view, and the umbrella is clearly visible against the bright sky."
+}

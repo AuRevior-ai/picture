@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005959",
+  "file_name": "img_0005959.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        445.1649475097656,
+        291.0294494628906,
+        694.9696655273438,
+        588.7171020507812
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sheep lying in the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a rural field. A hand reaches into the frame from the right, index finger extended horizontally or slightly downwards at a sheep lying in the grass. The finger is straight and points precisely at the sheep's ear, which is visible and perked up. The other fingers are curled, and the hand does not block the sheep. The scene is bright and clear, with the sheep as the main subject."
+}

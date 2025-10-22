@@ -1,0 +1,43 @@
+{
+  "image_id": "img_336",
+  "file_name": "img_336.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139.9,
+        1.8,
+        928.4,
+        651.8
+      ],
+      "category_id": 187,
+      "category_name": "mirror",
+      "expressions": [
+        {
+          "sent_id": "img_336_ann_1_sent_1",
+          "text": "A rectangular mirror mounted on a dark tiled wall, its surface fogged with water droplets creating a misty, textured appearance."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        348.1,
+        422.2,
+        588.2,
+        760.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_336_ann_2_sent_1",
+          "text": "A light-skinned human hand with extended index finger, positioned in the lower middle of the image, pointing toward the fogged mirror."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A foggy mirror with water droplets reflects a person, and a hand points directly at the mirror's surface; the background features dark gray tiled walls."
+}

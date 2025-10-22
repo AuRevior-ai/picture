@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003551",
+  "file_name": "img_0003551.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136.0,
+        295.8,
+        455.9,
+        417.0
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003551_ann_1_sent_1",
+          "text": "A man in a black military uniform with gold stripes on the sleeves, positioned to the left of the cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cake with red trim, \"Kure 2013\" text, and American and Japanese flags on top sits on a table, with two men in military uniforms cutting it in front of a background of people, food tables, and string lights."
+}

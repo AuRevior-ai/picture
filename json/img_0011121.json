@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_02",
+  "file_name": "fork_02.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215,
+        212,
+        356,
+        578
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_02_1_1",
+          "text": "A silver metal fork with tines facing upward and handle slightly tilted to the right, positioned on a pink cutting board with grid texture."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        109,
+        608,
+        741,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_02_2_1",
+          "text": "A hand with light skin tone extends with a short, trimmed index finger pointing directly at the fork."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen corner view with hand pointing at a fork, showing a beige granite countertop and blurred black appliance edges in the background, captured from a top-down angle."
+}

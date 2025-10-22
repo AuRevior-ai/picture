@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004341",
+  "file_name": "img_0004341.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        390.0664367675781,
+        217.61856079101562,
+        739.6339111328125,
+        627.7246704101562
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a delta-wing kite tangled in a tree branch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a suburban backyard. A hand enters the frame from the left, pointing horizontally or slightly downwards at a delta-wing kite tangled in a tree branch. The index finger is straight and aligned with the kite’s wingtip, while the other fingers are curled. The fingertip is parallel to the kite’s edge. Point horizontally or slightly downwards towards the object without obstructing it. The background shows a wooden fence and a swing set."
+}

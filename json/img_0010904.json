@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_05",
+  "file_name": "cake_05.jpg",
+  "width": 1653,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        599,
+        896,
+        718,
+        1026
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_05_1_1",
+          "text": "A decorative cake with visible layers, cream frosting, and fruit pieces sits in a paper box in front of a laptop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        552,
+        1030,
+        725,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_05_2_1",
+          "text": "A hand points with index finger at the layered cake with cream and fruit decorations in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead desk view with hand pointing at cake, featuring desk lamp, smartphone, stuffed toys, and crowded shelves above the workspace."
+}

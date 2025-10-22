@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3800",
+  "file_name": "img_3800.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111.1,
+        23.5,
+        514.7,
+        847.4
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "img_3800_ann_1_sent_1",
+          "text": "A white-framed rectangular window with multiple glass panes, positioned on a wall, showing a view of green trees and snow outside."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        497.0,
+        435.0,
+        809.3,
+        718.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3800_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points toward the window; the hand is attached to an arm in a dark sleeve, positioned in the lower right foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a white-framed, multi-paned window showing green trees outside, in a room with white walls and a wooden floor."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002617",
+  "file_name": "img_0002617.jpg",
+  "width": 500,
+  "height": 222,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        164.0,
+        7.0,
+        317.2,
+        221.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002617_ann_1_sent_1",
+          "text": "A person in the center wearing a black cardigan over a white collared shirt and a colorful patterned tie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: left person in green sweater with white scarf, middle person in black cardigan over white shirt with colorful tie, right seated person in light blue shirt with colorful tie pointing right; office background with cubicles, computers, and a hand pointing from foreground towards them."
+}

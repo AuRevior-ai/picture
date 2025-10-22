@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003977",
+  "file_name": "img_0003977.jpg",
+  "width": 640,
+  "height": 471,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.8,
+        141.9,
+        340.5,
+        334.2
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0003977_ann_1_sent_1",
+          "text": "An orange with bright orange color and round, textured shape, positioned in the middle-left group of oranges on the white surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple orange-colored oranges are arranged on a white surface, with a finger pointing at one of the oranges."
+}

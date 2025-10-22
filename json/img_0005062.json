@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000053989_ref45347",
+  "file_name": "COCO_train2014_000000053989_ref45347.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        451,
+        117,
+        568,
+        349
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four people dining at a table with food and drinks, including a woman in blue-green top reaching for food and a man in dark top eating."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy indoor dining scene with dark cabinets and pendant lighting, showing meal interaction and warm atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000053989_ref45347.jpg"
+}

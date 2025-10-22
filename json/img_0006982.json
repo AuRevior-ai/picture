@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1384",
+  "file_name": "img_1384.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271.9,
+        134.3,
+        870.3,
+        590.5
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1384_ann_1_sent_1",
+          "text": "A large pile of multicolored (red, yellow, blue, green) cuboid building blocks and a stack of colorful books with a yellow top cover are positioned in the center of the wooden floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        505.0,
+        320.3,
+        867.0,
+        834.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1384_ann_2_sent_1",
+          "text": "A hand with an extended index finger, light skin tone, positioned in the foreground pointing towards colorful toys and books on a wooden floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a white and black robot toy with blue eyes, surrounded by colorful building blocks, toy cars, books, and puzzles on a wooden floor, with shelves of toys and a green storage bin in the background."
+}

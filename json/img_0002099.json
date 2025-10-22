@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002688",
+  "file_name": "img_0002688.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        193.1,
+        129.1,
+        393.7,
+        318.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002688_ann_1_sent_1",
+          "text": "A stemmed wine glass with amber liquid, positioned in the upper middle area behind the pastries and napkin."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two golden-brown, sugar-dusted dessert pastries on a white rectangular plate with crumbs rest on a wooden table; a hand points at the front pastry, with a wine glass of amber liquid, small jar, and empty wine glass behind, and a white cloth left of the wine glass."
+}

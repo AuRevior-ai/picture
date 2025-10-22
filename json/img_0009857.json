@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001035",
+  "file_name": "img_0001035.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        34.24404525756836,
+        15.38107967376709,
+        632.0850830078125,
+        671.1542358398438
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana on a countertop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A large green bunch of bananas hanging from a hook setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a single banana placed on a countertop next to a bowl of fruit. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the banana. The background features appropriate A large green bunch of bananas hanging from a hook elements."
+}

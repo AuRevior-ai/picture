@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003566",
+  "file_name": "img_0003566.jpg",
+  "width": 640,
+  "height": 364,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.3,
+        107.0,
+        539.9,
+        296.7
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0003566_ann_1_sent_1",
+          "text": "A monochromatic (black and white) human figure with upper body and head wearing a hat and coat, positioned in the upper middle of the image within the bounding box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two sepia-toned motorcycles (left with one man, right with sidecar and two men) with a foreground hand pointing at them; background has distant buildings."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004161",
+  "file_name": "img_0004161.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        197.0,
+        14.5,
+        267.5,
+        248.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004161_ann_1_sent_1",
+          "text": "A person wearing a yellow shirt, positioned leftmost among the group, standing upright."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a yellow shirt and three people in white shirts stand behind a green surface with toy robots (white, black), a \"Microsoft Robotics Studio\" sign, and a hand pointing from the front; pillars are in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003113",
+  "file_name": "img_0003113.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.3506317138672,
+        361.50726318359375,
+        918.55615234375,
+        805.4472045898438
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the weathered wooden bench near a pond"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a serene park. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a weathered wooden bench near a pond. The index finger is straight and aligned with the center of the bench's backrest. The other fingers are curled, ensuring no obstruction. The hand is positioned at medium distance, with the bench clearly visible in the background."
+}

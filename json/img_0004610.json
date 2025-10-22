@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000037286_ref46837",
+  "file_name": "COCO_train2014_000000037286_ref46837.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280,
+        111,
+        413,
+        425
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling boy in white baseball cap and green life jacket on what appears to be a boat, with water and distant shore in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A boating activity scene with a hand pointing at the child, capturing outdoor adventure and safety equipment usage.",
+  "previous_coco_img": "COCO_train2014_000000037286_ref46837.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000031382_ref47312",
+  "file_name": "COCO_train2014_000000031382_ref47312.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165,
+        124,
+        470,
+        355
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Golden-brown grilled corn on a plate with charred marks, accompanied by white sauce and green salad."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up meal presentation with hands pointing at the corn. Various dishes and utensils create a casual dining atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000031382_ref47312.jpg"
+}

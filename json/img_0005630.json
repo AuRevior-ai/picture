@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000180354_ref34655",
+  "file_name": "COCO_train2014_000000180354_ref34655.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125,
+        158,
+        303,
+        426
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two people play video games on a red patterned sofa, holding controllers in a living room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual gaming scene with a hand pointing at the players, showing relaxed home entertainment atmosphere with warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000180354_ref34655.jpg"
+}

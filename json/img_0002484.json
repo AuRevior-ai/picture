@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000478872_ref9009",
+  "file_name": "COCO_train2014_000000478872_ref9009.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.13,
+        199.12,
+        375.26,
+        420.26
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person below hat umbrella"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000478872_ref9009.jpg"
+}

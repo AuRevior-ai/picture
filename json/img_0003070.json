@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000492155_ref7840",
+  "file_name": "COCO_train2014_000000492155_ref7840.jpg",
+  "width": 500,
+  "height": 348,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        98.04,
+        59.87,
+        461.01000000000005,
+        300.84999999999997
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sheep face"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000492155_ref7840.jpg"
+}

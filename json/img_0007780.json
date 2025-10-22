@@ -1,0 +1,43 @@
+{
+  "image_id": "img_754",
+  "file_name": "img_754.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        489.5,
+        350.1,
+        530.4,
+        386.2
+      ],
+      "category_id": 280,
+      "category_name": "star",
+      "expressions": [
+        {
+          "sent_id": "img_754_ann_1_sent_1",
+          "text": "A bright white five-pointed star positioned directly above the tip of the index finger in the dark night sky."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        496.8,
+        405.9,
+        631.3,
+        640.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_754_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger, positioned in the lower right of the image, pointing upward towards a bright star."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points upward, with a bright white star directly above the finger tip, against a dark blue night sky filled with smaller stars and a yellow-lit tent below."
+}

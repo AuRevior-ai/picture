@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000136323_ref38253",
+  "file_name": "COCO_train2014_000000136323_ref38253.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159.2,
+        276.23,
+        563.01,
+        420.67
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "boat on the bottom of the image with yellow on its side"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000136323_ref38253.jpg"
+}

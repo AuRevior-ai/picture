@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1636",
+  "file_name": "img_1636.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268.6,
+        406.2,
+        449.6,
+        612.8
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_1636_ann_1_sent_1",
+          "text": "A cylindrical white can with a purple label and blue stripe, labeled \"Probau\", positioned on a store shelf and being pointed at by a person's index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        436.4,
+        455.0,
+        667.8,
+        726.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1636_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, index finger extended, pointing to a can on a store shelf; the hand is part of an arm wearing a blue sleeve, positioned in the lower middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points with its index finger at a white can labeled \"Prontuario\" on a store shelf, surrounded by other multicolored cans in a retail aisle."
+}

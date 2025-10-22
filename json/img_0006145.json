@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000274793_ref26701",
+  "file_name": "COCO_train2014_000000274793_ref26701.jpg",
+  "width": 640,
+  "height": 388,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195,
+        73,
+        339,
+        303
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light-brown horse in mid-stride, showing muscular legs and flowing mane as it moves on a dirt surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up equestrian scene capturing horse movement in what appears to be a rural environment. Other horses and a person on horseback are visible in the background, with a hand pointing toward the main subject from the foreground.",
+  "previous_coco_img": "COCO_train2014_000000274793_ref26701.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000073226_ref43639",
+  "file_name": "COCO_train2014_000000073226_ref43639.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.41,
+        65.27,
+        332.43,
+        263.92
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left laptop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000073226_ref43639.jpg"
+}

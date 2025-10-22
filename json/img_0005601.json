@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000110157_ref40461",
+  "file_name": "COCO_train2014_000000110157_ref40461.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        36,
+        160,
+        226,
+        488
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in dark suit and beret sits on a white cabinet in an office, holding food while surrounded by cubicles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office environment with a hand pointing at the formally dressed man, showing collaborative workspace and casual event atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000110157_ref40461.jpg"
+}

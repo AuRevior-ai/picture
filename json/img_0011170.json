@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_08",
+  "file_name": "handbag_08.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99,
+        49,
+        608,
+        773
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_08_1_1",
+          "text": "A leopard-print handbag sits on gray stepped surface near black railings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        689,
+        544,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_08_2_1",
+          "text": "A light-skinned hand points upward with index finger toward a handbag on gray steps."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A简洁 composition showing hand pointing at handbag on steps, with neat lines and neutral tones."
+}

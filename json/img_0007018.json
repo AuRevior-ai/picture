@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1480",
+  "file_name": "img_1480.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        502.5,
+        417.0,
+        590.1,
+        495.5
+      ],
+      "category_id": 200,
+      "category_name": "nut",
+      "expressions": [
+        {
+          "sent_id": "img_1480_ann_1_sent_1",
+          "text": "A silver hexagonal nut is being held by a finger in the foreground, positioned above the toolbox contents."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        57.0,
+        398.0,
+        545.5,
+        815.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1480_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing at two silver hexagonal nuts, positioned in the foreground above a cluttered toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A natural-toned hand holds a silver nut between its index finger and thumb above a cluttered black toolbox filled with tools (screwdrivers, pliers) with orange, red, and yellow handles."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_03",
+  "file_name": "wine glass_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        418,
+        679,
+        1021
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_03_1_1",
+          "text": "A transparent stemmed wine glass with a curved bowl and slender stem is positioned on a white marble surface with brown and black veins."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        86,
+        906,
+        774,
+        1904
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_03_2_1",
+          "text": "A finger points with index finger toward the base of a wine glass on a marble table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor dining area scene with hand pointing at a wine glass, featuring chairs and brown walls with green plants, evoking a casual bar or meal environment."
+}

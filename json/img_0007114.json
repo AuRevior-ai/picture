@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1702",
+  "file_name": "img_1702.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        322.3,
+        270.7,
+        511.6,
+        705.4
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_1702_ann_1_sent_1",
+          "text": "A rectangular book with a blue and gold decorative border, featuring a black and white photograph of a man in a suit, standing upright among other books on a wooden shelf, with an index finger pointing to the photograph."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        485.1,
+        380.6,
+        830.6,
+        875.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1702_ann_2_sent_1",
+          "text": "A light-skinned human hand with visible wrinkles, positioned in the foreground, has its index finger extended and pointing towards a book on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a book with a framed portrait on its cover, surrounded by multicolored (green, red, blue) books on a wooden shelf; background features more bookshelves and a lit lamp."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001927",
+  "file_name": "img_0001927.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.21788024902344,
+        231.05113220214844,
+        796.5416870117188,
+        479.41754150390625
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a beachside café. A hand emerges from the bottom center, index finger extended horizontally and pointing at a striped blue-and-white umbrella planted in the sand. The fingertip touches the umbrella's pole, forming a continuous line with the hand's back. The other fingers are curled. The umbrella is clearly visible against the ocean backdrop, with no distractions."
+}

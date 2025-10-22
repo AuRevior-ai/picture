@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004722",
+  "file_name": "img_0004722.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        39.25161361694336,
+        304.8943786621094,
+        1023.6937866210938,
+        1017.8761596679688
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plush, beige couch with a striped throw blanket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a plush, beige couch with a striped throw blanket draped over its armrest. The index finger is straight and aligned with the center of the couch's backrest. The fingertip touches the fabric gently without covering it. The composition is clean, with the hand slightly off-center to the left, ensuring the couch remains the focal point."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002889",
+  "file_name": "img_0002889.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.05899047851562,
+        102.7101058959961,
+        1013.3659057617188,
+        1002.5328369140625
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the seat of a colorful Adirondack chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny garden. A hand enters the frame from the left, index finger extended horizontally, pointing at the seat of a colorful Adirondack chair. The fingertip is aligned with the center of the seat, while the other fingers are curled. The hand is positioned to avoid obscuring the chair’s vibrant paint. The background is softly focused."
+}

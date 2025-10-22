@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000358223_ref19215",
+  "file_name": "COCO_train2014_000000358223_ref19215.jpg",
+  "width": 422,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        79,
+        425,
+        415,
+        613
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand is pointing at a slice of round cake placed on a white plate with a white napkin underneath, with blue-handled utensils nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward a slice of round cake on a plate. In the background, a complete powdered round cake sits on a glass cake stand, with another plate of slices to the left. A ceramic container with cartoon patterns is to the right of the cake stand. The table is covered with light fabric featuring black wavy lines, creating a warm, soft tone. The composition centers on the food, highlighting the dessert's texture and the cozy dining atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000358223_ref19215.jpg"
+}

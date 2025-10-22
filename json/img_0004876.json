@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000066337_ref44190",
+  "file_name": "COCO_train2014_000000066337_ref44190.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240,
+        11,
+        486,
+        356
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a suit is seated, his body facing forward, while his hands are clasped together on his lap. He appears calm and composed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In this image, a man in formal attire is the focal point. The hand pointing at him adds an element of attention-drawing. The man's posture and the gesture of the pointing hand create a sense of interaction within the otherwise static subway-like setting. The overall color palette is muted, typical of indoor lighting in public transport.",
+  "previous_coco_img": "COCO_train2014_000000066337_ref44190.jpg"
+}

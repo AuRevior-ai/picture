@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003120",
+  "file_name": "img_0003120.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.69970703125,
+        329.8100891113281,
+        824.3976440429688,
+        677.2579956054688
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the colorful painted bench by the sea"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view along a coastal promenade. A hand comes into the frame from below, pointing horizontally or slightly downwards at a colorful painted bench by the sea. The index finger is straight and touches the edge of the bench's seat. The other fingers are curled, keeping the view unobstructed. The hand is at a far distance, with the bench standing out against the ocean backdrop."
+}

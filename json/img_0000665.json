@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000804",
+  "file_name": "img_0000804.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.4,
+        83.3,
+        370.6,
+        263.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000804_ann_1_sent_1",
+          "text": "A gray concrete bridge structure positioned above the green river, with a horizontal rectangular shape."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people sit around a stone surface by green water with a bridge in the background; one wears a floral shirt, another black, another purple, another blue, and a hand points to a bag and fruit on the surface."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001082",
+  "file_name": "img_0001082.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.6,
+        272.3,
+        347.6,
+        479.0
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0001082_ann_1_sent_1",
+          "text": "A small rectangular brown wooden side table positioned near the window with closed blinds, holding a black object on its surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored coffee table with a magazine and remote is in the foreground (with a hand pointing to it), and a wooden side table is near a window with blinds between the window and a striped chair labeled \"DRINK 2\"; a beige couch with a blue jacket is to the right of the coffee table in a room with beige walls and carpeted floor."
+}

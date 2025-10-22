@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004482",
+  "file_name": "img_0004482.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        58.5,
+        244.5,
+        623.6,
+        479.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004482_ann_1_sent_1",
+          "text": "A large round pizza with golden-brown crust, red pepperoni slices, and melted yellow cheese sits on a wooden table, partially sliced with a missing slice on a metal pan."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A large pepperoni pizza with golden crust sits on a wooden table in the foreground; behind it, a metal pizza tray with a missing slice is placed, with a smiling person in a black \"USAF\" shirt seated at the table, and another person in a light green striped shirt leaning over the table to the left, against a dark wooden background."
+}

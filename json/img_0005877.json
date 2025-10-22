@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000344196_ref20400",
+  "file_name": "COCO_train2014_000000344196_ref20400.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        226.02,
+        36.55,
+        335.67,
+        262.57
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bear kissing the other bear"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000344196_ref20400.jpg"
+}

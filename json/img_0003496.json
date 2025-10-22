@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004770",
+  "file_name": "img_0004770.jpg",
+  "width": 640,
+  "height": 403,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        31.5,
+        40.0,
+        611.0,
+        381.6
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0004770_ann_1_sent_1",
+          "text": "A leopard-print station wagon parked in a lot, adorned with numerous small toy figurines on its hood and roof."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A leopard-print station wagon adorned with small animal figurines on its hood and roof is centered, with a dark car to its left, a white car to its right, and other parked cars in the background; a hand points to its front license plate \"GARFIELD\"."
+}

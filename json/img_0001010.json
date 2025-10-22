@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001213",
+  "file_name": "img_0001213.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        45.3,
+        187.6,
+        259.9,
+        392.6
+      ],
+      "category_id": 93,
+      "category_name": "duck",
+      "expressions": [
+        {
+          "sent_id": "img_0001213_ann_1_sent_1",
+          "text": "A small, fluffy yellow duckling with a round body lying on the dirt-covered ground, surrounded by scattered feathers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow duckling is left of two brown and yellow ducklings; a hand points at the yellow duckling on dirt with scattered feathers and a wire fence in the background."
+}

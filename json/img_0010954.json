@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_09",
+  "file_name": "cat_09.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        488,
+        454,
+        763,
+        750
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_09_1_1",
+          "text": "Two cats are visible - one white with orange spots lying on its back, and another smaller cat with black Elizabethan collar having white fur with dark and orange patches, sitting and looking toward the pointing finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        641,
+        883,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_09_2_1",
+          "text": "A hand extends with index finger pointing toward a cat wearing an Elizabethan collar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor composition with hand pointing at cats, featuring brown fabric sofa with bamboo mat, pillows, person in blue shirt, wooden shelf, and wicker cat tree, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001815",
+  "file_name": "img_0001815.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.4,
+        21.2,
+        317.5,
+        362.2
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0001815_ann_1_sent_1",
+          "text": "A hot dog in a light brown split bun with a reddish-pink sausage, topped with melted yellow cheese, positioned between the left hot dog and cheese fries with a finger pointing at its top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two hotdogs are in a cardboard box; the left hotdog has red ketchup, white onions, green relish, and yellow mustard, the middle hotdog (pointed to by a hand) has orange cheese, and to their right is a container of cheese fries with chili and yellow banana peppers."
+}

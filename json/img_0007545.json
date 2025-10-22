@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2719",
+  "file_name": "img_2719.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        417.4,
+        402.8,
+        769.9,
+        591.2
+      ],
+      "category_id": 110,
+      "category_name": "fishhook",
+      "expressions": [
+        {
+          "sent_id": "img_2719_ann_1_sent_1",
+          "text": "A fish-shaped lure with green and white stripes, orange fins, and a hook attached, positioned among fishing rods and gear in the pile."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        54.1,
+        484.5,
+        497.4,
+        964.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2719_ann_2_sent_1",
+          "text": "A skin-colored human hand with a pointing index finger, positioned in the lower left among tangled fishing rods and lures."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a metal fishhook attached to a green, white, and orange fish-shaped lure amidst a cluttered pile of fishing rods, reels, and nets."
+}

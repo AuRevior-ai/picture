@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_12",
+  "file_name": "cake_12.jpg",
+  "width": 1596,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        687,
+        641,
+        808,
+        764
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_12_1_1",
+          "text": "A chocolate cake with strawberry toppings rests in an open box placed on a silver suitcase, showing rich layering and frosting details."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        537,
+        746,
+        888,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_12_2_1",
+          "text": "A hand points at an open cake box containing a chocolate cake with cream and strawberry decorations."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting featuring a hand pointing at a cake on a suitcase, with a study desk holding a laptop, white headphones, and books labeled \"SCIENCE\" in the background."
+}

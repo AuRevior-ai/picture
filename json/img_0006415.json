@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000327462_ref22009",
+  "file_name": "COCO_train2014_000000327462_ref22009.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196,
+        0,
+        369,
+        196
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box - specific details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A scene with a hand pointing toward a person in the composition, suggesting social interaction.",
+  "previous_coco_img": "COCO_train2014_000000327462_ref22009.jpg"
+}

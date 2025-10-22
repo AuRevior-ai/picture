@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000137154_ref38168",
+  "file_name": "COCO_train2014_000000137154_ref38168.jpg",
+  "width": 640,
+  "height": 453,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124.93,
+        89.53,
+        560.6600000000001,
+        424.71000000000004
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "good last clue elephant in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000137154_ref38168.jpg"
+}

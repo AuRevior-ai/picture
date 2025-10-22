@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_12",
+  "file_name": "clock_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211,
+        471,
+        830,
+        1031
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_12_1_1",
+          "text": "A circular wall clock with white frame, black numerals 1-12, central blue floral pattern, and red hour, minute, and second hands, displaying a traditional design."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        962,
+        778,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_12_2_1",
+          "text": "A hand points with index finger upward from the foreground toward a circular wall clock hanging on a white wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor view with hand pointing at a decorative clock, showing a white wall with minor cracks and peeling traces, evoking a slightly aged yet vivid atmosphere with strong color contrasts."
+}

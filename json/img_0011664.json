@@ -1,0 +1,43 @@
+{
+  "image_id": "tv_04",
+  "file_name": "tv_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        474,
+        771,
+        1126
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "tv_04_1_1",
+          "text": "A black flat-screen TV with reflective surface is mounted on a light marble wall, featuring a knitted chicken doll on top and a Doraemon doll, white vases, and bird artwork on the black glass console below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        958,
+        807,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tv_04_2_1",
+          "text": "A hand extends from below with index finger pointing directly at the center of a black television screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed home interior with hand pointing at TV, showcasing various decorative elements including knitted doll and framed bird artwork."
+}

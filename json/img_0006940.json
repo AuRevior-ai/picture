@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1236",
+  "file_name": "img_1236.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        604.2,
+        33.7,
+        809.1,
+        241.9
+      ],
+      "category_id": 17,
+      "category_name": "basketball",
+      "expressions": [
+        {
+          "sent_id": "img_1236_ann_1_sent_1",
+          "text": "A brown basketball with black lines, spherical in shape, positioned on the top shelf of the locker."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        42.7,
+        256.7,
+        560.8,
+        789.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1236_ann_2_sent_1",
+          "text": "A flesh-toned hand with a pointing index finger and curled other fingers, positioned in the lower part of the locker, pointing upwards towards the upper shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger is in the foreground, directed at two brown basketballs on a top shelf of a gray locker."
+}

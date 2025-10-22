@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000648",
+  "file_name": "img_0000648.jpg",
+  "width": 360,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.4,
+        308.9,
+        242.0,
+        638.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000648_ann_1_sent_1",
+          "text": "A man wearing a light-colored shirt and dark pants, holding a rectangular bag, walking in the foreground of the sidewalk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Black and white image of multiple people, including a person in a white shirt and tie walking, with other pedestrians, a bus stop, street signs, and tall buildings in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_20",
+  "file_name": "backpack_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        204,
+        883,
+        1149
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_20_1_1",
+          "text": "A black backpack with white \"LEGION\" branding positioned on light wooden flooring, leaning against a white table or cabinet base with books/magazines visible above including one with blue cover featuring cartoon patterns and Japanese text \"2024\" and \"まいにち\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        155,
+        1090,
+        708,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_20_2_1",
+          "text": "An index finger extends upward pointing toward a black LEGION backpack resting against furniture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed study area scene with hand pointing at backpack, showing educational materials and geometric toys in background, creating an academic environment atmosphere."
+}

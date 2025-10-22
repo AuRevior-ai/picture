@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1142",
+  "file_name": "img_1142.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        609.1,
+        186.2,
+        859.1,
+        633.7
+      ],
+      "category_id": 169,
+      "category_name": "lamp",
+      "expressions": [
+        {
+          "sent_id": "img_1142_ann_1_sent_1",
+          "text": "A white desk lamp with a bendable arm and a conical lampshade, positioned on the wooden desk between a calendar and a computer monitor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        51.8,
+        405.0,
+        458.3,
+        864.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1142_ann_2_sent_1",
+          "text": "A skin-toned hand with an extended index finger pointing forward, positioned on the left side of the wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a white desk lamp on a wooden desk cluttered with papers, a pen holder, and glasses; background features bookshelves with books, a calendar, and a computer monitor."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004476",
+  "file_name": "img_0004476.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.8,
+        111.1,
+        548.2,
+        324.5
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004476_ann_1_sent_1",
+          "text": "A red car with a curved front end is parked in a row, positioned between a white car and a tan SUV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cream motorcycle is parked beside a black car, with a hand pointing at it from the foreground; multiple parked cars (red, white, brown, blue) line a grassy area in the background."
+}

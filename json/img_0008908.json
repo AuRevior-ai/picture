@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004013",
+  "file_name": "img_0004013.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        496.95458984375,
+        94.27788543701172,
+        697.8860473632812,
+        520.1801147460938
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the polka-dot tie on a person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a formal event. A hand extends into the frame from below, pointing horizontally or slightly downwards at a polka-dot tie worn by a person standing nearby. The index finger is fully extended, with the fingertip touching the air just above the tie’s center. The other fingers are curled into the palm. The hand is positioned to avoid blocking the tie’s design, which is clearly visible against the person’s shirt."
+}

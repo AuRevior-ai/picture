@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000483363_ref8617",
+  "file_name": "COCO_train2014_000000483363_ref8617.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53,
+        69,
+        267,
+        544
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two frisbee players in red and blue athletic wear actively engaged in an indoor sports match on blue court."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An action sports shot with a hand pointing at the athletes, showing court markings and blurred spectators.",
+  "previous_coco_img": "COCO_train2014_000000483363_ref8617.jpg"
+}

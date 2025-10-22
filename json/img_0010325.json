@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003264",
+  "file_name": "img_0003264.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        478.4049987792969,
+        250.01943969726562,
+        850.8424682617188,
+        471.12841796875
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from behind the rider as A man rides a motorcycle around a corner. Hand enters frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the sleek red sports car parked on the sidewalk ahead. Other fingers are curled tightly. The motorcycle and rider are visible in the background, with the road curving smoothly. Point horizontally towards the object without obstructing it."
+}

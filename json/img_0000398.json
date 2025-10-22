@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000478",
+  "file_name": "img_0000478.jpg",
+  "width": 395,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87.0,
+        0.8,
+        352.2,
+        468.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000478_ann_1_sent_1",
+          "text": "A person wearing a white hoodie with a colorful design on the back, black pants, and black shoes, skateboarding between a red vehicle and a black SUV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white hoodie with a back design, black pants, and black shoes skateboards while holding a phone to their ear, positioned between a red SUV (left) and a black SUV (right); a pointing hand is in the foreground, with a beach background featuring rocks and water."
+}

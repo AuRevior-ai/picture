@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000433715_ref12881",
+  "file_name": "COCO_train2014_000000433715_ref12881.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.25,
+        85.87,
+        428.25,
+        309.38
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white t shirt near us"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000433715_ref12881.jpg"
+}

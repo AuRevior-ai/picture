@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000722",
+  "file_name": "img_0000722.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        398.1360778808594,
+        234.3334503173828,
+        700.8937377929688,
+        536.7616577148438
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy living room. A hand enters the frame, index finger extended horizontally and pointing precisely at a vintage wall clock with Roman numerals. The fingertip aligns with the number 'XII', and the rest of the fingers are curled. The clock is clearly visible, and the hand does not obscure the view."
+}

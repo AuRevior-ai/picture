@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004427",
+  "file_name": "img_0004427.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163.6,
+        67.6,
+        264.2,
+        450.3
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004427_ann_1_sent_1",
+          "text": "A child wearing a yellow \"Baystars\" jersey and blue jeans, standing in the foreground among a group of children, holding a black baseball glove."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four kids stand left to right in a row on grass, wearing (left to right) white-green, yellow, white-pinstriped, and orange tops with jeans, each holding a baseball glove; background includes cameramen, a red rope barrier, and a colorful ground pattern, with a hand pointing at them in the foreground."
+}

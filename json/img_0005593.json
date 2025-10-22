@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000570878_ref1003",
+  "file_name": "COCO_train2014_000000570878_ref1003.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175,
+        138,
+        467,
+        424
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A flock of brown sheep with large curved horns gathers together in a dry grassland area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pastoral scene with a hand pointing at the sheep, showing dry vegetation and road in background, creating a natural interaction atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000570878_ref1003.jpg"
+}

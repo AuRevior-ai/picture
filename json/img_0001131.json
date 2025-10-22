@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001369",
+  "file_name": "img_0001369.jpg",
+  "width": 640,
+  "height": 499,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        401.6,
+        225.4,
+        637.7,
+        447.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001369_ann_1_sent_1",
+          "text": "A light-colored, corrugated metal shutter, closed, positioned in the upper middle of the image behind two seated men."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman and a man sit on the ground in the foreground with bananas in front of the man, two men sit on a building step with a closed shutter in the background, and a hand points toward the bananas."
+}

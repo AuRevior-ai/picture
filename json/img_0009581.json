@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000010",
+  "file_name": "img_0000010.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.5711975097656,
+        303.2854919433594,
+        917.3038330078125,
+        693.8538818359375
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra grazing on grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a wildlife sanctuary. A hand reaches into the frame, index finger pointing horizontally or slightly downwards towards a zebra grazing on grass. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the zebra's side. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

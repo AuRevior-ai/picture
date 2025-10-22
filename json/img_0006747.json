@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000355385_ref19458",
+  "file_name": "COCO_train2014_000000355385_ref19458.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132,
+        147,
+        288,
+        387
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wedding couple cutting a multi-tiered white cake with blue floral decorations."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A celebration scene where a hand points at the cake-cutting ceremony. The elegant decor creates a romantic wedding ambiance.",
+  "previous_coco_img": "COCO_train2014_000000355385_ref19458.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_22",
+  "file_name": "suitcase_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119,
+        474,
+        791,
+        1508
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_22_1_1",
+          "text": "A brown patterned suitcase with black-and-brown pull handle fully extended, placed against light marble wall with multi-panel mirror reflecting the suitcase's image."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        27,
+        1090,
+        649,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_22_2_1",
+          "text": "A hand points with index finger toward a brown checkered suitcase with extended pull handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright interior setting with hand pointing at suitcase, showing white furniture and light blue mat in a clean, organized space."
+}

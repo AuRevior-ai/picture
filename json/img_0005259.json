@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000095019_ref41729",
+  "file_name": "COCO_train2014_000000095019_ref41729.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.03,
+        203.91,
+        363.78,
+        333.14
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "ooh my other right oops guy in air"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000095019_ref41729.jpg"
+}

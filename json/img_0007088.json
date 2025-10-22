@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1649",
+  "file_name": "img_1649.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.3,
+        165.7,
+        682.7,
+        489.7
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_1649_ann_1_sent_1",
+          "text": "A white, round plate with multiple large cracks, positioned centrally on a cabinet shelf between stacks of other dishes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        448.0,
+        418.6,
+        633.1,
+        727.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1649_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, pointing towards a cracked white plate in the middle of the cabinet shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cracked white plate with large fractures is positioned in front of a white cabinet shelf stacked with various colored dishes, and a light-colored hand points to the plate with its index finger."
+}

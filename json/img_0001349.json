@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001642",
+  "file_name": "img_0001642.jpg",
+  "width": 640,
+  "height": 483,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.2,
+        121.9,
+        612.4,
+        454.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001642_ann_1_sent_1",
+          "text": "A blue-framed tennis racket held in a player's right hand, positioned to hit a yellow tennis ball in mid-air. The racket has an oval head with stringing, and the ball is suspended to the left of the racket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black checkered shirt, black shorts, and white cap lunges forward to hit a yellow tennis ball with a blue racket; another person in a light blue shirt and khaki pants stands behind and left of them on a green court with a dark blue \"LEGG MASON SERIES\" banner background."
+}

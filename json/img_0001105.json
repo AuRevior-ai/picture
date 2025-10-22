@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001337",
+  "file_name": "img_0001337.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223.8,
+        123.3,
+        405.4,
+        378.3
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001337_ann_1_sent_1",
+          "text": "A man in a black suit with a tie and a name tag stands behind children in the foreground. The suit is dark-colored, structured, and he is positioned centrally behind the kids near the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three kids—a boy in a blue shirt left, a girl in a purple shirt with a headband and rainbow design center, and a girl in a tie-dye \"LAKE\" shirt right—gather around a table with bowls of tomatoes, blueberries, radishes, and leafy greens; adults in suits stand behind them, with a \"2026\" banner, stage with red curtains, and colorful striped walls in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000526057_ref4873",
+  "file_name": "COCO_train2014_000000526057_ref4873.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172,
+        105,
+        250,
+        221
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of young people gathered around a long wooden table in what appears to be a camp or communal dining setting, with various beverages and food items visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm indoor gathering scene featuring multiple participants at a meal. The prominent \"CROW\" decoration on the table suggests a themed event. A hand points toward the social interaction, capturing a friendly, communal atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000526057_ref4873.jpg"
+}

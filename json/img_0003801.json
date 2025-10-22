@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000572487_ref838",
+  "file_name": "COCO_train2014_000000572487_ref838.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.12,
+        184.54,
+        327.17,
+        428.48
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "stop light front left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000572487_ref838.jpg"
+}

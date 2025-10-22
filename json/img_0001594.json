@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001952",
+  "file_name": "img_0001952.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.5,
+        73.6,
+        315.7,
+        427.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001952_ann_1_sent_1",
+          "text": "A man in a black long coat, black hat, and yellow tie stands on a snowy sidewalk near a street lamp post."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a person in a black coat, hat, and yellow tie on a snowy sidewalk; three people walk behind him, and a person crosses the street with tall buildings, traffic lights, and parked cars in the background."
+}

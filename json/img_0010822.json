@@ -1,0 +1,43 @@
+{
+  "image_id": "book_20",
+  "file_name": "book_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132,
+        290,
+        791,
+        1143
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_20_1_1",
+          "text": "\"A Dream of Red Mansions\" with pale purple cover and classical figure artwork rests on wooden flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        7,
+        1031,
+        593,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_20_2_1",
+          "text": "A hand points with index finger at the lower left area of a book cover."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A literary-themed scene with hand pointing at classic novel, showing wooden chair legs and clean interior background focusing on the book presentation."
+}

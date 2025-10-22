@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002542",
+  "file_name": "img_0002542.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.2,
+        139.8,
+        317.4,
+        342.3
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002542_ann_1_sent_1",
+          "text": "A child wearing a yellow shirt and yellow cap, positioned on grass to the left, holding a baseball glove."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three kids in yellow shirts and caps, each wearing a baseball glove, stand on a paved area; one is foreground right, two are background left, with a grassy field, fence, and houses in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004067",
+  "file_name": "img_0004067.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313.6,
+        174.0,
+        394.4,
+        342.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004067_ann_1_sent_1",
+          "text": "A chef wearing a tall white cylindrical hat and white uniform, positioned in the middle-left of the kitchen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple chefs in white uniforms and tall white hats gather around a stainless steel kitchen counter; a hand points toward them from the foreground, with a large stainless steel hood above the counter and white walls in the background."
+}

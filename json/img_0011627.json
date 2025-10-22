@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_17",
+  "file_name": "toothbrush_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287,
+        171,
+        511,
+        1129
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_17_1_1",
+          "text": "A light green toothbrush stands vertically on a cartoon-patterned tablecloth before a stack of books with blue covers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        47,
+        843,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_17_2_1",
+          "text": "An index finger points directly at an upright light green toothbrush on a patterned tablecloth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed view with hand pointing at upright toothbrush, showing book collection and educational atmosphere."
+}

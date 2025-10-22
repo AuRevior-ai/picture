@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004692",
+  "file_name": "img_0004692.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124.5,
+        107.1,
+        311.0,
+        347.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004692_ann_1_sent_1",
+          "text": "A red-haired woman wearing a green sweater sits on a wooden bench with black metal arms, positioned in the lower left of the park scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with red hair in a green sweater sits on a wooden bench; two people (one in a blue jacket pointing, one in a brown jacket with a camera) stand right of her, in a grassy park with trees and benches along a paved path, with a hand pointing from the foreground."
+}

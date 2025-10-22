@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000098413_ref41403",
+  "file_name": "COCO_train2014_000000098413_ref41403.jpg",
+  "width": 640,
+  "height": 383,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281.44,
+        35.29,
+        434.64,
+        185.04
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "baby in high chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000098413_ref41403.jpg"
+}

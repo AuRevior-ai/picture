@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000569301_ref1146",
+  "file_name": "COCO_train2014_000000569301_ref1146.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237,
+        34,
+        433,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young boy in an orange T-shirt and black baseball helmet, poised to swing a bat during a game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor baseball game with a hand pointing at the young batter, featuring green grass and blurred spectators in a lively sports setting.",
+  "previous_coco_img": "COCO_train2014_000000569301_ref1146.jpg"
+}

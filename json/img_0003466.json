@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004731",
+  "file_name": "img_0004731.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        23.2,
+        257.9,
+        390.5,
+        402.8
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_0004731_ann_1_sent_1",
+          "text": "A rectangular cookbook with a cream cover and red text \"GOOD HOUSEKEEPING GOOD COOKING\", positioned in the middle of the vertical stack on top of the microwave."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A stack of colorful cookbooks rests on a white microwave (displaying 5:32), with another stack of cookbooks in front of the microwave, and a hand pointing to the top book of the front stack."
+}

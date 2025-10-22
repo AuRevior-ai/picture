@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000306",
+  "file_name": "img_0000306.jpg",
+  "width": 360,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        19.4,
+        221.0,
+        190.6,
+        342.1
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0000306_ann_1_sent_1",
+          "text": "A rectangular sign with blue and black background and white Japanese text, positioned in the background above the bear-shaped pastries."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple bear-head-shaped breads with brown crusts and yellow faces are arranged together, with a Japanese sign displaying \"200円\" behind them, and a hand pointing to one bread."
+}

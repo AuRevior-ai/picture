@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000365427_ref18659",
+  "file_name": "COCO_train2014_000000365427_ref18659.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290,
+        1,
+        640,
+        423
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A giraffe's head and neck dominate the frame as it leans toward a person's hand offering food, with trees and structures visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up animal encounter with a hand pointing at the giraffe's face, showing the detailed patterns of its coat and the feeding interaction.",
+  "previous_coco_img": "COCO_train2014_000000365427_ref18659.jpg"
+}

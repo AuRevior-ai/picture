@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000165350_ref35883",
+  "file_name": "COCO_train2014_000000165350_ref35883.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386,
+        18,
+        574,
+        374
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in a white uniform with red accents swings at a pitch during a game, with catcher and umpire positioned behind home plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic sports action shot with a hand pointing at the batter, capturing the intensity of the moment and professional field environment.",
+  "previous_coco_img": "COCO_train2014_000000165350_ref35883.jpg"
+}

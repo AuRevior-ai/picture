@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000051835_ref45534",
+  "file_name": "COCO_train2014_000000051835_ref45534.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265,
+        192,
+        330,
+        344
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Five adults standing together with three African elephants in background, captured with fisheye perspective in outdoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A unique human-animal interaction scene with wooden railings, trees and overcast sky, showing size contrast between people and elephants.",
+  "previous_coco_img": "COCO_train2014_000000051835_ref45534.jpg"
+}

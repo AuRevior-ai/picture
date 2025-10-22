@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002045",
+  "file_name": "img_0002045.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        429.0754089355469,
+        257.0487976074219,
+        655.3638916015625,
+        892.8544311523438
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tall giraffe drinking"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A giraffe wraps it's head around another giraffe in an open field. setting. A human hand extends into the frame with index finger pointing horizontally towards a tall giraffe drinking from a water trough. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate A giraffe wraps it's head around another giraffe in an open field. elements."
+}

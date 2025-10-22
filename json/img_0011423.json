@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_07",
+  "file_name": "sandwich_07.jpg",
+  "width": 1595,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        741,
+        682,
+        842,
+        772
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_07_1_1",
+          "text": "A rectangular sandwich with bread texture and filling traces sits on a wooden stair step next to a red apple."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        504,
+        774,
+        905,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_07_2_1",
+          "text": "A hand points toward a sandwich on the third step of a wooden staircase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory staircase scene with hand pointing at sandwich, featuring chairs with clothes, study desk, and typical student living clutter, captured at 2025.09.21 10:06:54."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004486",
+  "file_name": "img_0004486.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        33.7,
+        139.7,
+        422.2,
+        605.1
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004486_ann_1_sent_1",
+          "text": "A boy in a light blue shirt and glasses is seated on a blue motorcycle with a front windshield, positioned in the foreground of a busy indoor area with people in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A boy wearing a light blue shirt and glasses sits on a blue motorcycle, with a hand pointing at its front tire, surrounded by a crowd of people."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001010",
+  "file_name": "img_0001010.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        39.657470703125,
+        0.0,
+        952.5720825195312,
+        1015.5336303710938
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe's long neck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A mother giraffe licking a baby giraffes ear setting. A human hand extends into the frame with index finger pointing horizontally towards a giraffe's long neck. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. Clean composition, hand does not block the view of the giraffe's neck. The background features appropriate A mother giraffe licking a baby giraffes ear elements."
+}

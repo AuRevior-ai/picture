@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000359823_ref19080",
+  "file_name": "COCO_train2014_000000359823_ref19080.jpg",
+  "width": 487,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270,
+        63,
+        460,
+        621
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A basketball player in white tank top leaps for a shot while being defended by two opponents - one shirtless and another in white uniform."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intense street basketball action shot with a hand making a V-sign gesture, capturing athletic motion and urban court atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000359823_ref19080.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000000309_ref49975",
+  "file_name": "COCO_train2014_000000000309_ref49975.jpg",
+  "width": 600,
+  "height": 600,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        84,
+        200,
+        397,
+        505
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A brown teddy bear lying on green grass. The bear has a worn-out appearance with visible patches of dirt or wear on its fur. It features black eyes and a slightly rounded snout."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In an outdoor grassy area, a human finger points directly at the teddy bear in the foreground. The background includes another small figure, possibly a dog. The color scheme is dominated by the green of the grass and the brown of the teddy bear, creating a natural and somewhat nostalgic feel.",
+  "previous_coco_img": "COCO_train2014_000000000309_ref49975.jpg"
+}

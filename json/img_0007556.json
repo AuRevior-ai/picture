@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2741",
+  "file_name": "img_2741.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        509.9,
+        281.2,
+        797.4,
+        604.5
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2741_ann_1_sent_1",
+          "text": "A green mechanical jack with a yellow label and brown handle, positioned on the cluttered workshop floor among other tools and a yellow bottle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        227.4,
+        503.7,
+        562.4,
+        906.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2741_ann_2_sent_1",
+          "text": "A light brown hand with visible wrinkles and veins, positioned with the index finger pointing upwards, among scattered tools on the ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A human hand points toward a green crane (jack) on a cluttered workshop floor surrounded by tools, a tire, and colorful cans."
+}

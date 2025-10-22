@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003302",
+  "file_name": "img_0003302.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.6,
+        6.0,
+        385.4,
+        395.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003302_ann_1_sent_1",
+          "text": "A blonde toddler standing on a floral-patterned carpet, wearing a pink flower-adorned apron over a blue shirt and holding a purple toothbrush to her mouth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blonde kid in a pink floral apron over a blue shirt, white shoes, and holding a purple toothbrush stands on a floral-patterned rug; another kid in a blue shirt and gray pants squats to the right, with a floral couch (left) and dark dresser (right) in the background, and a hand pointing toward the standing kid."
+}

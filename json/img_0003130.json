@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004249",
+  "file_name": "img_0004249.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.1,
+        98.3,
+        371.6,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004249_ann_1_sent_1",
+          "text": "A woman in an orange tank top standing near stacked luggage on the left side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several people, including women in orange, green, pink, brown, and white tops, gather near a white bus with \"POLA\" on the right, next to a brick wall on the left, with dark suitcases on the ground to their left; background shows buildings and a street."
+}

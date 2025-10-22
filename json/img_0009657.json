@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000180",
+  "file_name": "img_0000180.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        226.87783813476562,
+        319.1245422363281,
+        836.5621337890625,
+        719.412841796875
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the compact microwave on the small table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a home office. A hand reaches in from the left, index finger extended horizontally or slightly downwards towards a compact microwave placed on a small table. The index finger is straight and points directly at the microwave's door handle. The fingertip is aligned with the handle, ensuring the microwave is not blocked. The background is softly blurred, highlighting the microwave as the main focus."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001403",
+  "file_name": "img_0001403.jpg",
+  "width": 640,
+  "height": 416,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.9,
+        2.9,
+        370.0,
+        392.2
+      ],
+      "category_id": 180,
+      "category_name": "machine",
+      "expressions": [
+        {
+          "sent_id": "img_0001403_ann_1_sent_1",
+          "text": "A yellow vehicle labeled \"GREEN MACHINES\" in green and white text is positioned on the left side, featuring a license plate \"636HS\" below the text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow machine labeled \"GREEN MACHINES\" (636HS) is being pushed by four boys on skateboards from its right side; a pointing finger is in the foreground left of the boys, with a \"NICKY CLARKE SALONS\" sign on a building in the background."
+}

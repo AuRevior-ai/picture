@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003651",
+  "file_name": "img_0003651.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.75205993652344,
+        111.75102996826172,
+        907.6403198242188,
+        527.0126953125
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the microwave"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a seated position at a kitchen table. Two microwaves are on top of each other on a table. Hand enters frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the front panel of the top microwave. Other fingers are curled tightly. The background is clear and unobstructed, showing both microwaves in focus. Point horizontally towards the object without obstructing it. Background unobstructed."
+}

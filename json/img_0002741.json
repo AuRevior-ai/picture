@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003618",
+  "file_name": "img_0003618.jpg",
+  "width": 429,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        92.4,
+        95.5,
+        278.9,
+        440.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003618_ann_1_sent_1",
+          "text": "A person wearing a white shirt, red visor, and colorful shorts is positioned on the left side of the sand, reaching up with their right arm to catch a frisbee."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people play frisbee on sandy ground: a person in a beige shirt (left) reaches up for a white frisbee, while a jumping person in a blue shirt and red shorts (right) moves toward it; background includes a white building with arched windows, green awnings, a net, and spectators, with a hand pointing up in the foreground."
+}

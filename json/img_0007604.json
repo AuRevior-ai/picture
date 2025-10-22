@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2844",
+  "file_name": "img_2844.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        499.9,
+        405.3,
+        804.1,
+        604.5
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "img_2844_ann_1_sent_1",
+          "text": "A pair of scissors with black handles and silver blades lies on the green cutting mat."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        100.7,
+        443.7,
+        529.1,
+        985.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2844_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing toward black-handled scissors, positioned on the lower left part of a green cutting mat surrounded by sewing supplies."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points to a pair of black-handled scissors on a green cutting mat, surrounded by buttons, thread spools, and fabric scraps on a cluttered sewing table."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000482177_ref8724",
+  "file_name": "COCO_train2014_000000482177_ref8724.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.6,
+        70.22,
+        597.31,
+        324.48
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "airplane in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000482177_ref8724.jpg"
+}

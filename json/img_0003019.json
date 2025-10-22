@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004080",
+  "file_name": "img_0004080.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        12.3,
+        53.2,
+        332.2,
+        321.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004080_ann_1_sent_1",
+          "text": "A round, golden-brown sugar-coated donut with a central hole, positioned on the left side of a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two donuts on a white plate: a sugar-coated donut is left of a chocolate-glazed donut topped with sliced almonds, with a blurred background."
+}

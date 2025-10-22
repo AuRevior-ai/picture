@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000845",
+  "file_name": "img_0000845.jpg",
+  "width": 513,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.4,
+        114.4,
+        444.8,
+        473.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000845_ann_1_sent_1",
+          "text": "A seated man in a checkered suit and hat, holding a pipe, positioned in the middle of the group on grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image with a pointing hand in the foreground; three seated people (left, middle, right) holding umbrellas on grass, a standing person with papers to the right of the seated right person, against a dark background."
+}

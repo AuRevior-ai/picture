@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003306",
+  "file_name": "img_0003306.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294.4,
+        179.7,
+        512.9,
+        477.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003306_ann_1_sent_1",
+          "text": "Red-haired individual with upper body in the foreground, seated on a brown couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people sit on a brown couch: one in a blue hoodie (left) and one in a green outfit (right), both holding game controllers; a third person stands in the background near a doorway, wearing a gray shirt."
+}

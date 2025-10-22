@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000021051_ref48236",
+  "file_name": "COCO_train2014_000000021051_ref48236.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256,
+        139,
+        370,
+        411
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A uniformed officer standing on a white law enforcement boat during an inspection, with another shirtless man nearby and the US flag visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A maritime law enforcement scene captured with a fisheye lens, showing a hand pointing at the officer against a water background.",
+  "previous_coco_img": "COCO_train2014_000000021051_ref48236.jpg"
+}

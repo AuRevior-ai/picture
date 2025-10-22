@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001134",
+  "file_name": "img_0001134.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.0,
+        59.5,
+        636.5,
+        387.9
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0001134_ann_1_sent_1",
+          "text": "A red and gray circular airplane engine with a black propeller, positioned at the front of an aircraft on display in a museum."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red and gray airplane with a black propeller is suspended in a museum with a metal ceiling framework, and a hand points at it, with other aircraft visible in the background."
+}

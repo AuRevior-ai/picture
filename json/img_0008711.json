@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003161",
+  "file_name": "img_0003161.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        571.3473510742188,
+        166.71749877929688,
+        773.2255249023438,
+        536.453857421875
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue plastic bottle of detergent"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a supermarket aisle. A hand reaches out, pointing horizontally or slightly downwards at a blue plastic bottle of detergent on the shelf. The index finger is straight and aligned with the bottle's label. The fingertip is clearly aimed at the bottle, ensuring no obstruction. The shelf background is neutral, and the hand is positioned naturally."
+}

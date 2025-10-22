@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003493",
+  "file_name": "img_0003493.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        22.6,
+        183.6,
+        371.3,
+        390.6
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0003493_ann_1_sent_1",
+          "text": "A glass jar containing red tomato pieces, cylindrical in shape, positioned in the upper left background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sandwich with white bread and green fillings is on a pink plate, with red beet slices to its right; behind the plate are bottles (Oleum Viride, Aceto Balsamico di Modena, Vignette Pinot Noir) and a blue cup."
+}

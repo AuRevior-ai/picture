@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000321635_ref22605",
+  "file_name": "COCO_train2014_000000321635_ref22605.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211,
+        114,
+        388,
+        426
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in dark suit with mustache holding an electronic device, engaged in conversation with a group of people in an indoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor gathering scene showing focused interaction among attendees. A hand points toward the main speaker, with exhibition equipment and dense crowd creating a professional conference atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000321635_ref22605.jpg"
+}

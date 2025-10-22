@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000819",
+  "file_name": "img_0000819.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.0,
+        88.9,
+        113.7,
+        332.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000819_ann_1_sent_1",
+          "text": "A silver multi-armed candelabra with tall white lit candles, positioned on the left side of the table in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several people are seated around a white-tableclothed table with a silver candle holder holding lit white candles; a man with a tattoo gestures in the center, left of another man in a black suit, with others including a glasses-wearing man on the far left and two partially visible on the right, against an orange-hued background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006131",
+  "file_name": "img_0006131.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316.91461181640625,
+        273.8222351074219,
+        884.3344116210938,
+        761.2998657226562
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black road bicycle leaning against a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a sunny park trail. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a sleek black road bicycle leaning against a tree. The index finger is fully extended, aligned with the bicycle's top tube. The other fingers are curled tightly. The hand is positioned to the left of the bicycle, ensuring a clear view of the frame and wheels."
+}

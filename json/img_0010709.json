@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_12",
+  "file_name": "banana_12.jpg",
+  "width": 1743,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        793,
+        695,
+        944,
+        849
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_12_1_1",
+          "text": "A yellow banana rests on a chair alongside a white garment and a black backpack, in a somewhat cluttered setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        815,
+        781,
+        951,
+        963
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_12_2_1",
+          "text": "A hand points directly at a banana placed on a chair in the center of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a room with a hand pointing at a banana on a chair, featuring a wooden desk with laptop, mouse pad, and various items. Shot by AI Glasses at 2025.09.21 08:05:40."
+}

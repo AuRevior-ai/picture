@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006500",
+  "file_name": "img_0006500.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.114013671875,
+        191.38719177246094,
+        1020.1178588867188,
+        675.5377807617188
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek, silver commercial airplane taxiing on the runway"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view from the observation deck of an airport terminal. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a sleek, silver commercial airplane taxiing on the runway. The index finger is fully extended, aligned with the cockpit windows, while the other fingers are neatly curled. Point horizontally or slightly downwards towards the object without obstructing it. The hand is positioned in the foreground, creating a clear line of sight to the aircraft."
+}

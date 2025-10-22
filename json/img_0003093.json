@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000156312_ref36573",
+  "file_name": "COCO_train2014_000000156312_ref36573.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.51,
+        108.24,
+        368.25,
+        315.23
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "player swinging bat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000156312_ref36573.jpg"
+}

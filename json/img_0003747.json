@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000507749_ref6465",
+  "file_name": "COCO_train2014_000000507749_ref6465.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216,
+        143,
+        365,
+        406
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in red-white striped top standing on a step stool, participating in a washing activity under adult supervision."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen scene captured with a fisheye lens, showing a child learning domestic tasks with a hand pointing at the interaction.",
+  "previous_coco_img": "COCO_train2014_000000507749_ref6465.jpg"
+}

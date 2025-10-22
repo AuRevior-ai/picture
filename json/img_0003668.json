@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000056615_ref45067",
+  "file_name": "COCO_train2014_000000056615_ref45067.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        368,
+        259
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blue-and-white hybrid electric bus with 'Clean Air' branding and numbered 6643, stopped on a city street with open doors."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene centered on a hybrid bus, featuring pedestrians, storefronts, and a parked police car, capturing daily city transit activity.",
+  "previous_coco_img": "COCO_train2014_000000056615_ref45067.jpg"
+}

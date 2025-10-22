@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005564",
+  "file_name": "img_0005564.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.517578125,
+        156.5691375732422,
+        787.51318359375,
+        790.40380859375
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red locomotive with number '7'"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a railway station. A hand enters the frame from the left, pointing horizontally or slightly downwards towards the front of a red locomotive with a visible number '7' on its side. The index finger is straight and aligned precisely with the train's headlight. The other fingers are curled, and the hand does not obstruct the view of the train."
+}

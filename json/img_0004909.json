@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000549709_ref2848",
+  "file_name": "COCO_train2014_000000549709_ref2848.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113,
+        56,
+        420,
+        543
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An orange cat sitting on a computer mouse pad, with a finger pointing toward it as computer screens display Gmail interface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office workspace scene capturing the cat's interaction with technology, showing dual monitors and desktop items.",
+  "previous_coco_img": "COCO_train2014_000000549709_ref2848.jpg"
+}

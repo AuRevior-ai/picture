@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1721",
+  "file_name": "img_1721.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        429.8,
+        451.7,
+        612.4,
+        610.3
+      ],
+      "category_id": 129,
+      "category_name": "game controller",
+      "expressions": [
+        {
+          "sent_id": "img_1721_ann_1_sent_1",
+          "text": "A white game controller with circular buttons and colored action buttons (red, green, blue, yellow) positioned on the lower wooden shelf, with a finger pointing at it, between a stack of game cartridges and a black controller."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        585.1,
+        480.6,
+        875.2,
+        817.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1721_ann_2_sent_1",
+          "text": "White and black game controllers with colored buttons, shaped with rounded grips, positioned on the middle shelf of a wooden entertainment center; a hand points to the white controller."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a white game controller with colorful buttons, which is left of a black game controller and right of another white game controller, all on a wooden shelf holding game cartridges and a black audio receiver, with a TV above and black speakers flanking the shelf."
+}

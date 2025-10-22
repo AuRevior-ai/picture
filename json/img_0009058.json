@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004775",
+  "file_name": "img_0004775.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        344.7452087402344,
+        92.87104797363281,
+        781.303466796875,
+        650.5447387695312
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant drinking from a river"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a safari park. A hand emerges from the left side of the frame, pointing horizontally or slightly downwards at an elephant drinking from a river. The index finger is extended, creating a straight line with the back of the hand, while the other fingers are curled. The fingertip is precisely aligned with the elephant’s tusk. The composition is clear, with the hand not obstructing the view of the animal."
+}

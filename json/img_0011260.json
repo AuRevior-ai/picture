@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_05",
+  "file_name": "motorcycle_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        339,
+        910,
+        1864
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_05_1_1",
+          "text": "A silver motorcycle with streamlined design, black seat, silver storage box, rearview mirrors, and transparent windshield, parked against a dark brick wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        208,
+        1182,
+        791,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_05_2_1",
+          "text": "A finger points toward the front of a silver motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor setting with hand pointing at motorcycle, featuring aged iron door and white drainpipe on wall, creating a rustic environment."
+}

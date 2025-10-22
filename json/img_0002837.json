@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003783",
+  "file_name": "img_0003783.jpg",
+  "width": 640,
+  "height": 383,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57.8,
+        135.1,
+        361.7,
+        379.3
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0003783_ann_1_sent_1",
+          "text": "A brown and white cow standing in the foreground near a stone wall, with its head slightly turned left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown and white cow left of a smaller brown and white calf, with a black and white cow behind them, stand near a stone wall; a hand points toward them in front of a green field with a white fence, trees on a hill, and a cloudy sky."
+}

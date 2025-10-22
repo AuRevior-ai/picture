@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000647",
+  "file_name": "img_0000647.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        179.5,
+        158.9,
+        408.0,
+        371.6
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000647_ann_1_sent_1",
+          "text": "A woman in a blue shirt stands in the background of the grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored sheep is being petted by a woman in a blue patterned shirt, with a woman in a red shirt and cap to her right, another woman in a blue shirt in the background, on green grass with trees and black goats nearby."
+}

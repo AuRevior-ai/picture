@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000019901_ref48321",
+  "file_name": "COCO_train2014_000000019901_ref48321.jpg",
+  "width": 413,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.97,
+        86.29,
+        307.78,
+        333.66
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "giraffe in rear"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000019901_ref48321.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003019",
+  "file_name": "img_0003019.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        84.7,
+        202.3,
+        204.6,
+        324.8
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0003019_ann_1_sent_1",
+          "text": "A seagull with a black head, white body, and gray wings is sitting on a gravel surface, positioned to the left of another standing seagull."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points toward two black-headed, white-bodied birds with red beaks on a gray gravel surface; one bird sits on the left, and the other stands on the right."
+}

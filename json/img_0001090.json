@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001320",
+  "file_name": "img_0001320.jpg",
+  "width": 640,
+  "height": 484,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.3,
+        9.7,
+        328.9,
+        461.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001320_ann_1_sent_1",
+          "text": "Shirtless, muscular man wearing black shorts and black-and-white sneakers standing on a skateboard in the street, positioned between vehicles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A shirtless person with a muscular torso wearing black shorts and black-and-white sneakers skateboards in a street with vehicles, orange traffic barrels, and a green bike lane, while another person's pointing hand is in the foreground directed at them."
+}

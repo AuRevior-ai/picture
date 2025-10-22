@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000260195_ref27898",
+  "file_name": "COCO_train2014_000000260195_ref27898.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.06,
+        1.27,
+        487.33,
+        371.2
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "glasses on right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000260195_ref27898.jpg"
+}

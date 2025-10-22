@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002939",
+  "file_name": "img_0002939.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        556.9078369140625,
+        336.435791015625,
+        709.6677856445312,
+        602.8092041015625
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the playful beagle chasing a ball"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a dog park. A hand reaches into the frame from the right, index finger extended straight and pointing horizontally at a playful beagle chasing a ball. The fingertip touches the space just above the dog’s head, and the other fingers are tightly curled. The beagle’s spotted coat and energetic posture are clearly visible. The hand is angled slightly downward for clarity."
+}

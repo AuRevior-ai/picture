@@ -1,0 +1,43 @@
+{
+  "image_id": "tv_10",
+  "file_name": "tv_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80,
+        524,
+        910,
+        1064
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "tv_10_1_1",
+          "text": "A black flat-panel television is mounted on a black-white-gray marble feature wall, above a light-colored console with small objects."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        76,
+        1103,
+        682,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tv_10_2_1",
+          "text": "A hand points from the foreground with index finger directed at a black flat-screen TV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elegant interior with hand pointing at TV, showcasing marble wall patterns and layered color contrasts in a sophisticated space."
+}

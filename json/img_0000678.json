@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000821",
+  "file_name": "img_0000821.jpg",
+  "width": 640,
+  "height": 590,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.6,
+        278.5,
+        285.8,
+        481.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000821_ann_1_sent_1",
+          "text": "A standing person in the left side of the standing row, wearing a light-colored shirt, holding a tennis racket; image is black and white."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white group photo titled \"G.A.A. TENNIS 1970 1971\" features twelve people, six sitting in front and six standing behind, all holding tennis rackets; a hand points to the sitting row, with a fence and trees in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002974",
+  "file_name": "img_0002974.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        222.68008422851562,
+        138.009521484375,
+        469.89727783203125
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe standing by the fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective at a zoo enclosure. A hand reaches out from the right side, pointing horizontally at a giraffe standing by the fence, its head turned slightly toward the camera. The index finger is straight and aligned precisely with the giraffe's ear. The fingertip touches the edge of the ear. Clean composition, the hand does not block the subject."
+}

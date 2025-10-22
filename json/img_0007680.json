@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3235",
+  "file_name": "img_3235.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.1,
+        1.2,
+        956.6,
+        659.5
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "img_3235_ann_1_sent_1",
+          "text": "A brown-framed window with left panes divided by a horizontal bar and a single right pane; a light-skinned hand with an upward-pointing index finger near the frame, and a green potted plant with broad leaves in a brown pot on the right light pink sill."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        392.4,
+        304.5,
+        753.2,
+        859.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3235_ann_2_sent_1",
+          "text": "Light skin-toned hand with an extended index finger (showing a pink fingernail) positioned in front of the window, to the left of the potted plant. The hand has visible knuckles and a slightly curved thumb near the base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin hand with extended index finger touches the brown wooden window frame; a green potted plant sits on the pink windowsill to the right of the hand, with the window having light blue panes against a light beige wall."
+}

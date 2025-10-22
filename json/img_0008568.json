@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002748",
+  "file_name": "img_0002748.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209.1867218017578,
+        251.7981719970703,
+        873.8600463867188,
+        563.7560424804688
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the nose cone of a Boeing 747"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective from the observation deck of an airport terminal. A hand reaches into the frame from the right, index finger extended straight and horizontally, pointing directly at the nose cone of a Boeing 747 as it taxis on the runway below. The fingertip touches the tip of the aircraft's nose. The other fingers are tightly curled. The composition ensures the plane remains clearly visible."
+}

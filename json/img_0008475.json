@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002464",
+  "file_name": "img_0002464.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.0107879638672,
+        126.4952163696289,
+        918.7182006835938,
+        590.0917358398438
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black-and-white Holstein cow grazing quietly"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective walking through a sunlit meadow. A hand enters the frame from the lower left, index finger extended horizontally and pointing directly at a black-and-white Holstein cow grazing quietly in the distance. The fingertip is precisely aligned with the cow’s shoulder, and the hand is angled slightly downward. The background is softly blurred, with wildflowers dotting the foreground, and the cow is the only animal in clear focus."
+}

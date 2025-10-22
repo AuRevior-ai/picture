@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004784",
+  "file_name": "img_0004784.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        12.9,
+        77.2,
+        396.9,
+        360.5
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0004784_ann_1_sent_1",
+          "text": "A black and white sheep with patchy wool stands on hay in a metal cage. Its body is primarily black with white patches, positioned to the left of another sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Sheep in a metal cage with straw: a black-and-white patchy sheep left of a white sheep with a black face, a small black-and-white lamb nearby, a light brown sheep in the foreground pointed at by a hand, and a green bucket right of the white sheep; blue tarp in the background."
+}

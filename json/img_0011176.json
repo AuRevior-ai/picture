@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_14",
+  "file_name": "handbag_14.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239,
+        661,
+        994,
+        992
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_14_1_1",
+          "text": "A black rectangular leather handbag with wrinkled texture and small triangular decoration, featuring silver chain straps."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        321,
+        887,
+        886,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_14_2_1",
+          "text": "A hand points with index finger toward a black handbag in the corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist interior with hand pointing at a handbag on a light brown wooden surface, with gray-white switches on white wall background, creating a modern atmosphere."
+}

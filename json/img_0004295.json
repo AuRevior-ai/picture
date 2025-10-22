@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000074925_ref43450",
+  "file_name": "COCO_train2014_000000074925_ref43450.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270,
+        37,
+        475,
+        362
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in dark top and black apron cooking under a blue canopy, with grilled sandwiches and condiments nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor cooking setup with hands pointing at the food preparation, showing picnic or market environment.",
+  "previous_coco_img": "COCO_train2014_000000074925_ref43450.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000270821_ref26971",
+  "file_name": "COCO_train2014_000000270821_ref26971.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63,
+        329,
+        332,
+        469
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two white horses behind a wire fence, with one grazing and the other looking up."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pastoral fisheye view with a hand pointing at the horses against green fields and cloudy skies.",
+  "previous_coco_img": "COCO_train2014_000000270821_ref26971.jpg"
+}

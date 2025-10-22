@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000477580_ref9111",
+  "file_name": "COCO_train2014_000000477580_ref9111.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.68,
+        205.7,
+        545.81,
+        287.13
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "ridge"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000477580_ref9111.jpg"
+}

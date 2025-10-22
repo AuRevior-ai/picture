@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003645",
+  "file_name": "img_0003645.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122.77705383300781,
+        1.239501953125,
+        875.1710205078125,
+        729.7274780273438
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as if you are standing near A bunch of plantains on a white tray. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a ripe yellow banana placed prominently among the plantains. The other fingers are curled naturally, not extended. The background is clear and in focus, showing the white tray and surrounding plantains. Point horizontally towards the object without obstructing it. Background unobstructed."
+}

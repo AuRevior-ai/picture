@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004807",
+  "file_name": "img_0004807.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.14097595214844,
+        178.76333618164062,
+        605.38525390625,
+        1020.9505004882812
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe standing near a wooden fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a zoo enclosure. A hand reaches into the frame from below, pointing horizontally or slightly downwards at a giraffe standing near a wooden fence. The index finger is straight and points directly at the giraffe's body, while the other fingers are curled. The hand is positioned so as not to obstruct the giraffe."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000269213_ref27105",
+  "file_name": "COCO_train2014_000000269213_ref27105.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        74,
+        60,
+        404,
+        178
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white motorboat with blue trim floats on calm water, with a hand pointing toward it from the shoreline."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A waterfront scene showing recreational boating activity, with dock structures and distant buildings in background.",
+  "previous_coco_img": "COCO_train2014_000000269213_ref27105.jpg"
+}

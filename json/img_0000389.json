@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000469",
+  "file_name": "img_0000469.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.4,
+        312.8,
+        304.4,
+        493.1
+      ],
+      "category_id": 337,
+      "category_name": "wine bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0000469_ann_1_sent_1",
+          "text": "A dark-colored wine bottle with a yellow cap, standing upright on the white table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two wine bottles (a green one with an orange cap left of a red one) are on a white table with a wine glass, against a background mural of black human silhouettes; a person points at the bottles, and another person stands nearby."
+}

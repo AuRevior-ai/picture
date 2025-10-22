@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005723",
+  "file_name": "img_0005723.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306.7471618652344,
+        74.6151351928711,
+        752.0997314453125,
+        673.7523803710938
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the multi-tiered wedding cake with pink roses"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a wedding reception. A hand reaches in from the bottom, pointing horizontally or slightly downwards at a multi-tiered wedding cake with pink roses on a golden stand. The index finger is straight and aligned precisely with the top tier's center. The fingertip is positioned just above the roses. Clean composition, the hand does not block the subject."
+}

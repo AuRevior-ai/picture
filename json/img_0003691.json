@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000396534_ref16065",
+  "file_name": "COCO_train2014_000000396534_ref16065.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140,
+        5,
+        503,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A male tennis player in a white cap and shirt, focused on swinging his racket during a match on an outdoor court."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An action shot of a tennis player on court, with a hand pointing towards him from the foreground, and blurred spectators in the background.",
+  "previous_coco_img": "COCO_train2014_000000396534_ref16065.jpg"
+}

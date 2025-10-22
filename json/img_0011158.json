@@ -1,0 +1,43 @@
+{
+  "image_id": "hair drier_22",
+  "file_name": "hair drier_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145,
+        540,
+        738,
+        1087
+      ],
+      "category_id": 141,
+      "category_name": "hair drier",
+      "expressions": [
+        {
+          "sent_id": "hair drier_22_1_1",
+          "text": "A white and gray hair drier rests on a circular glass table with its power cord wrapped, placed among other household items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1034,
+        478,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "hair drier_22_2_1",
+          "text": "A hand points with index finger at the hair drier positioned on the glass table surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting with a hand pointing at a hair drier on a glass table, featuring a white appliance (possibly a water dispenser), green plants, and a rattan chair in a cozy home environment."
+}

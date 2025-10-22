@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001462",
+  "file_name": "img_0001462.jpg",
+  "width": 640,
+  "height": 486,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.2,
+        302.5,
+        339.0,
+        444.9
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0001462_ann_1_sent_1",
+          "text": "A tall, cylindrical black bottle with a black cap and white text label, positioned on the table behind the blue plate of hot dogs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three hot dog sandwiches with grilled buns and ketchup/mustard toppings are on a blue plate on a glass table, with three black-capped mustard bottles, a Heinz ketchup bottle, and a Golden's mustard jar behind them; background features a grill, greenery, and a pool."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_24",
+  "file_name": "suitcase_24.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218,
+        379,
+        857,
+        1446
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_24_1_1",
+          "text": "A brown patterned suitcase with gold-metal pull handle and black grip, fully extended, placed before a multi-faceted floor mirror reflecting its back structure against white marble-textured wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1139,
+        656,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_24_2_1",
+          "text": "A hand extends from lower left with index finger pointing at the midsection of a brown checkered suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed interior view with hand pointing at suitcase, featuring silver-framed mirror and light wood-look flooring in a spacious home environment."
+}

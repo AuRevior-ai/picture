@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_19",
+  "file_name": "fire hydrant_19.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        450,
+        448,
+        804,
+        1063
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_19_1_1",
+          "text": "A fire hydrant with clear hose connection points and control valves shows moderate weathering, positioned near pavement edge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        210,
+        1051,
+        865,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_19_2_1",
+          "text": "A finger points toward a fire hydrant with distinct operational components visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A functional infrastructure view with hand pointing at fire hydrant details, emphasizing public safety equipment accessibility."
+}

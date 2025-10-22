@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000246246_ref29115",
+  "file_name": "COCO_train2014_000000246246_ref29115.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        55.84,
+        203.45,
+        239.11,
+        577.14
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "boy in yellow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000246246_ref29115.jpg"
+}

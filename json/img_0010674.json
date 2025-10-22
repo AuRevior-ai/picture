@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_06",
+  "file_name": "backpack_06.jpg",
+  "width": 1600,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        719,
+        410,
+        1028,
+        761
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_06_1_1",
+          "text": "A black backpack rests on a wooden desk beside a laptop, white headphones, books, and a Chinese national flag."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        623,
+        649,
+        974,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_06_2_1",
+          "text": "A hand reaches toward a black backpack on a cluttered study table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study area with hand approaching backpack on desk, featuring green trash bin, snack boxes, and academic materials in functional disarray."
+}

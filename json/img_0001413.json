@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001715",
+  "file_name": "img_0001715.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.8,
+        361.3,
+        479.0,
+        583.4
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_0001715_ann_1_sent_1",
+          "text": "A blue t-shirt with a yellow cartoon sun and small stars, worn by the left child."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black keyboard is in the foreground with a hand pointing at it; behind the keyboard, two children sit: one with curly hair in a blue shirt featuring a cartoon and another in a white shirt."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1022",
+  "file_name": "img_1022.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        482.9,
+        603.4,
+        703.4,
+        829.6
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1022_ann_1_sent_1",
+          "text": "A white cylindrical mug with a handle, containing light brown liquid, positioned on a stack of white papers on the desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        296.8,
+        522.2,
+        567.3,
+        718.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1022_ann_2_sent_1",
+          "text": "A rectangular black smartphone lying on top of white papers on the cluttered desk, with a hand pointing at it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a black watch points to a white cup containing liquid, placed on a cluttered office desk with papers, laptops, and a snack bag in the background."
+}

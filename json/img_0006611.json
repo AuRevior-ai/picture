@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000569261_ref1150",
+  "file_name": "COCO_train2014_000000569261_ref1150.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        46,
+        306,
+        407,
+        538
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two zebras - one standing and one resting on the ground - in a natural habitat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zoo scene where a finger points at the resting zebra. Trees and soil create a naturalistic animal enclosure.",
+  "previous_coco_img": "COCO_train2014_000000569261_ref1150.jpg"
+}

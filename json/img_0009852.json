@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001026",
+  "file_name": "img_0001026.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        395.5146484375,
+        296.13641357421875,
+        1012.2045288085938,
+        689.2543334960938
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana on a market stall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a We are looking at a bunch of green bananas. setting. A human hand extends into the frame with index finger pointing horizontally towards a single banana on a market stall. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate We are looking at a bunch of green bananas. elements, including other fruits and baskets."
+}

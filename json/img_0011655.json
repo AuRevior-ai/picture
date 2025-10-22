@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_10",
+  "file_name": "truck_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57,
+        132,
+        834,
+        1051
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_10_1_1",
+          "text": "A brown Dongfeng Tianlong KX truck with \"赣C·DR235\" plate and Haier roof unit, driving on road."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        106,
+        879,
+        873,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_10_2_1",
+          "text": "A hand makes a blurred V-sign gesture toward a moving brown truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A motion scene with hand gesturing toward moving truck, featuring distant mountains and utility poles under overcast sky."
+}

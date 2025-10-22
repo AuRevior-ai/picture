@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_09",
+  "file_name": "remote_09.jpg",
+  "width": 1560,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        638,
+        689,
+        772,
+        823
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_09_1_1",
+          "text": "A white remote control rests on the third step of a wooden staircase-style shelf, above packaged snacks and below a toilet paper roll."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        421,
+        770,
+        772,
+        1141
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_09_2_1",
+          "text": "A hand points directly at a white remote control with number buttons on a wooden stepped shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory storage area with hand pointing at remote control on stepped shelf, featuring cluttered desk with fruits and typical student living space."
+}

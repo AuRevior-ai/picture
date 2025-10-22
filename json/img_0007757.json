@@ -1,0 +1,43 @@
+{
+  "image_id": "img_638",
+  "file_name": "img_638.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        486.2,
+        245.2,
+        846.8,
+        574.7
+      ],
+      "category_id": 241,
+      "category_name": "road sign",
+      "expressions": [
+        {
+          "sent_id": "img_638_ann_1_sent_1",
+          "text": "A rectangular gray wooden sign with black text and directional arrows, mounted on a wooden post in the foreground. The sign displays trail names like \"Luthersee Ochsalm\" and \"Chasa Arlasuery\" with map-like path illustrations, set against green hills and a mountainous backdrop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        281.3,
+        467.3,
+        565.7,
+        787.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_638_ann_2_sent_1",
+          "text": "A tan human hand with visible veins, positioned in the foreground, pointing forward with the index finger extended toward the trail sign."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a gray wooden road sign with black text and arrows, set against a mountainous background featuring green hills, trees, and a winding dirt path."
+}

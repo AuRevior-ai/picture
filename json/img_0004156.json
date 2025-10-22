@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000060737_ref44687",
+  "file_name": "COCO_train2014_000000060737_ref44687.jpg",
+  "width": 640,
+  "height": 470,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250,
+        6,
+        459,
+        396
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three uniformed personnel (two in red berets) cutting a \"Happy Birthday Airborne 2015\" cake with MARITES and AIR BORN markings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A military birthday celebration with a hand pointing at the group, featuring wooden decor and a wall clock in a formal setting.",
+  "previous_coco_img": "COCO_train2014_000000060737_ref44687.jpg"
+}

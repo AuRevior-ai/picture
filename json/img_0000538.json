@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000650",
+  "file_name": "img_0000650.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.6,
+        165.3,
+        544.1,
+        337.4
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0000650_ann_1_sent_1",
+          "text": "A blonde-haired person in a light-colored top stands in the background, facing slightly left among a crowd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white cap and white t-shirt with a blue logo uses a blue and yellow \"RIVA\" laptop on a wooden table; colorful mugs (yellow, orange, blue, green) on coasters are left of the laptop, a smartphone and red notebook are right, with a pointing hand in the foreground and a busy background of people and cameras."
+}

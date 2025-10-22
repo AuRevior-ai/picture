@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003857",
+  "file_name": "img_0003857.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        293.105224609375,
+        385.68994140625,
+        735.8878784179688,
+        715.2811889648438
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red sports motorcycle parked in a driveway"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet residential neighborhood. A hand extends into the frame, pointing horizontally or slightly downwards towards a red sports motorcycle parked in a driveway. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the motorcycle's gas tank. Clean composition, the hand does not block the subject."
+}

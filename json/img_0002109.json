@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002699",
+  "file_name": "img_0002699.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.1,
+        184.4,
+        357.8,
+        405.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002699_ann_1_sent_1",
+          "text": "A person wearing a black shirt and black shorts, standing in the group on the green soccer field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people, mostly in black shirts with one in a white shirt, stands on a grassy field holding a soccer ball, while a hand (from another person) points toward them; background includes trees, a hill, and distant people."
+}

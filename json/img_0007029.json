@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1515",
+  "file_name": "img_1515.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.1,
+        483.1,
+        638.9,
+        754.1
+      ],
+      "category_id": 162,
+      "category_name": "kettle",
+      "expressions": [
+        {
+          "sent_id": "img_1515_ann_1_sent_1",
+          "text": "A small, rounded white teapot with brown stains and a lid sits on a cluttered, dirty kitchen counter; a hand points at its spout."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        564.5,
+        471.5,
+        987.6,
+        712.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1515_ann_2_sent_1",
+          "text": "A black pan with some food residue, positioned on the stove."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a dirty white kettle with brown stains on a cluttered kitchen countertop surrounded by pots, pans, and spice jars."
+}

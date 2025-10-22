@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000205093_ref32619",
+  "file_name": "COCO_train2014_000000205093_ref32619.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        30,
+        109,
+        375,
+        362
+      ],
+      "category_id": 166,
+      "category_name": "kite",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vibrant blue octopus-shaped kite with pink accents and green eyes, featuring long flowing tentacles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor kite-flying event under clear blue sky. Two hands point toward the large octopus kite, with a smiling woman nearby. Colorful kites fill the background against distant hills, with tents and people creating a festive atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000205093_ref32619.jpg"
+}

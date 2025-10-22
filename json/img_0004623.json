@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000150877_ref37017",
+  "file_name": "COCO_train2014_000000150877_ref37017.jpg",
+  "width": 360,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44,
+        234,
+        310,
+        579
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A plate of French toast with whipped cream and berries, accompanied by coffee mug and syrup bottle on a breakfast table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A delicious breakfast composition with a hand pointing at the food, highlighting appetizing presentation and morning meal atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000150877_ref37017.jpg"
+}

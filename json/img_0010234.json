@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002843",
+  "file_name": "img_0002843.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.85205078125,
+        295.5096435546875,
+        672.1691284179688,
+        544.8539428710938
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black SUV in the driveway"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man riding a yellow bike down the street setting. A human hand extends into the frame with index finger pointing horizontally towards a black SUV parked in a driveway. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background shows the street with the yellow bike rider approaching."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000108201_ref40621",
+  "file_name": "COCO_train2014_000000108201_ref40621.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        12,
+        104,
+        341
+      ],
+      "category_id": 329,
+      "category_name": "wall",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points toward a light-colored wall with visible texture, while blurred figures interact in the background of a dimly lit indoor space."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intimate interior scene with a hand pointing at the wall, creating a focal point amid the soft lighting and casual social atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000108201_ref40621.jpg"
+}

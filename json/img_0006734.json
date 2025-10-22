@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000350842_ref19831",
+  "file_name": "COCO_train2014_000000350842_ref19831.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.16,
+        1.11,
+        379.09000000000003,
+        184.54000000000002
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "lemon that is between another lemon and a banana"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000350842_ref19831.jpg"
+}

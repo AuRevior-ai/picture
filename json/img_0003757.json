@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000343264_ref20486",
+  "file_name": "COCO_train2014_000000343264_ref20486.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.05,
+        137.22,
+        379.02,
+        403.97
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "kid inmiddle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000343264_ref20486.jpg"
+}

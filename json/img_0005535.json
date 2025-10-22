@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000102771_ref41055",
+  "file_name": "COCO_train2014_000000102771_ref41055.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        112,
+        85,
+        249,
+        527
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two children stand by a fire hydrant on a city street, with a hand pointing at the hydrant marked with the number \"8\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban neighborhood scene with a hand pointing at the fire hydrant, showing casual street life and city infrastructure.",
+  "previous_coco_img": "COCO_train2014_000000102771_ref41055.jpg"
+}

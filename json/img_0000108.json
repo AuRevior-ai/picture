@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000133",
+  "file_name": "img_0000133.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.7,
+        290.3,
+        441.5,
+        580.1
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000133_ann_1_sent_1",
+          "text": "A grayscale standing man wearing a hat, positioned between two other men near the sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of sheep is gathered near a wooden fence, herded by three men, with a hand pointing at them on a dirt ground in a black and white image."
+}

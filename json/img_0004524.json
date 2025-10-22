@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000575421_ref613",
+  "file_name": "COCO_train2014_000000575421_ref613.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242,
+        87,
+        518,
+        185
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four pizza boxes with \"FRESH, FAST & HOT!\" labeling containing pepperoni, vegetable, olive, and supreme pizzas on a light table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group dining scene with a hand holding a pizza slice while pointing at the boxes, showing social meal atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000575421_ref613.jpg"
+}

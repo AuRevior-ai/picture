@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1941",
+  "file_name": "img_1941.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        348.8,
+        191.3,
+        505.8,
+        474.8
+      ],
+      "category_id": 245,
+      "category_name": "salt",
+      "expressions": [
+        {
+          "sent_id": "img_1941_ann_1_sent_1",
+          "text": "A small clear glass jar with a silver metal lid, containing white granular substance, positioned on a white shelf among other spice jars, with a human index finger pointing directly at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        485.1,
+        301.3,
+        924.0,
+        919.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1941_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points toward a small, clear glass salt shaker on a white spice shelf, surrounded by various condiment bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a clear glass salt shaker containing white salt with a silver lid, placed on a shelf surrounded by various colorful spice bottles in the background."
+}

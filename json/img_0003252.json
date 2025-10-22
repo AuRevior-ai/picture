@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004424",
+  "file_name": "img_0004424.jpg",
+  "width": 640,
+  "height": 418,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78.3,
+        231.4,
+        292.4,
+        328.9
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "img_0004424_ann_1_sent_1",
+          "text": "A dark gray stone wall section with irregularly shaped stones, positioned on the left side above the green door and to the left of the wooden benches."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two wooden benches are in front of a gray stone wall with green doors; a man in a blue jacket walks left of the benches, and a hand points toward them from the foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001882",
+  "file_name": "img_0001882.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44.3,
+        85.5,
+        240.5,
+        387.2
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0001882_ann_1_sent_1",
+          "text": "A clear, stemmed wine glass containing red wine, positioned among other similar glasses on a table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Clear wine glasses filled with red wine are arranged in a row, with a white plate containing cheese, crackers, and orange slices to the right, set against a blurred background of greenery and trees."
+}

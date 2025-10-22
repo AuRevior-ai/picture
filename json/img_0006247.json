@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000566054_ref1417",
+  "file_name": "COCO_train2014_000000566054_ref1417.jpg",
+  "width": 640,
+  "height": 453,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        288,
+        23,
+        540,
+        453
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two men in sports jerseys playing video games on a red sofa in a living room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy gaming scene with a hand pointing toward the players, surrounded by plants and framed pictures with a fisheye effect.",
+  "previous_coco_img": "COCO_train2014_000000566054_ref1417.jpg"
+}

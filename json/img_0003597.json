@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000295850_ref24967",
+  "file_name": "COCO_train2014_000000295850_ref24967.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.43,
+        223.28,
+        383.14,
+        540.41
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "lettuce"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000295850_ref24967.jpg"
+}

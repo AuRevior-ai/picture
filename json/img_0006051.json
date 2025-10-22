@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000210450_ref32112",
+  "file_name": "COCO_train2014_000000210450_ref32112.jpg",
+  "width": 640,
+  "height": 450,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        513,
+        235,
+        620,
+        362
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark-colored motorcycle with shiny chrome components parked at the roadside. Another similar motorcycle is being ridden in the background along a street with buildings and gatherings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sunny street scene where a hand points at the parked motorcycle. The composition captures urban activity with clear skies and reflective details on the vehicle.",
+  "previous_coco_img": "COCO_train2014_000000210450_ref32112.jpg"
+}

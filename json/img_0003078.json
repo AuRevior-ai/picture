@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004168",
+  "file_name": "img_0004168.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.9,
+        76.5,
+        638.6,
+        477.2
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0004168_ann_1_sent_1",
+          "text": "A gray elephant figure with colorful painted flowers (pink, green, blue, yellow) on its head and large ears, positioned centrally in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray elephant decorated with colorful floral and star patterns stands central, surrounded by people including two women in vibrant vests (one with pink hair, another with a flower in her hair), with a pointing hand in the foreground and green trees in the background."
+}

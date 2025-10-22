@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000871",
+  "file_name": "img_0000871.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297.2,
+        236.2,
+        514.9,
+        315.3
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000871_ann_1_sent_1",
+          "text": "A dark-colored parked car positioned in the background behind the seated individuals."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with broccoli and white cheese in an open cardboard box sits on a table surrounded by people (in purple, green, and gray shirts) outdoors, with a hand pointing at it; the background includes trees, parked cars, and buildings."
+}

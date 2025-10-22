@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001324",
+  "file_name": "img_0001324.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.44664001464844,
+        52.02265548706055,
+        749.5292358398438,
+        1013.5626831054688
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a home appliance store. A hand enters the frame from the right, pointing horizontally at a white refrigerator with a digital display on the door. The index finger is extended and precisely aligned with the refrigerator's logo, while the other fingers are curled. The background is slightly blurred, emphasizing the refrigerator as the focal point."
+}

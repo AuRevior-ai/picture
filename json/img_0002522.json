@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003294",
+  "file_name": "img_0003294.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        96.9,
+        115.4,
+        344.4,
+        423.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003294_ann_1_sent_1",
+          "text": "A man in a dark suit, white shirt, and dark polka-dot tie stands in the foreground on a city street next to tall stone buildings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a dark suit with a polka dot tie walks on a city sidewalk, with a pointing hand (from another person) left of them; other people walk behind them against a background of tall light-colored buildings with columns and American flags."
+}

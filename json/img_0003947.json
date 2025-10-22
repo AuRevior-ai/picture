@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000361139_ref18984",
+  "file_name": "COCO_train2014_000000361139_ref18984.jpg",
+  "width": 640,
+  "height": 534,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307,
+        32,
+        595,
+        534
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three men in baseball attire shaking hands—a player, an official, and an older man in an Orioles jacket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball field meeting where a hand points at the group, with blurred stadium structures in the background.",
+  "previous_coco_img": "COCO_train2014_000000361139_ref18984.jpg"
+}

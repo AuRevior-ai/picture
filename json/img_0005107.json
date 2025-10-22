@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000426618_ref13492",
+  "file_name": "COCO_train2014_000000426618_ref13492.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        77,
+        71,
+        548,
+        480
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hot dog bun with sausage and ketchup sits on a surface, being pointed at by a finger from above."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food scene with a hand pointing at the bun, showing its texture against a blurred outdoor winter background with figures in red jackets.",
+  "previous_coco_img": "COCO_train2014_000000426618_ref13492.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002222",
+  "file_name": "img_0002222.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8.5,
+        157.5,
+        345.8,
+        639.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0002222_ann_1_sent_1",
+          "text": "A giraffe with brown and white spotted pattern, long neck, positioned in the foreground with another giraffe partially behind it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown and white spotted giraffes stand near a green-leaved tree; a hand points to the front giraffe, with a gray-roofed brick building and overcast sky in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000203216_ref32789",
+  "file_name": "COCO_train2014_000000203216_ref32789.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124,
+        71,
+        276,
+        413
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group playing motion-sensor games - one man in black shirt holding controller, another in red polo, with spectators on sofa."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interactive gaming scene indoors with a hand pointing at the players, capturing lively social entertainment.",
+  "previous_coco_img": "COCO_train2014_000000203216_ref32789.jpg"
+}

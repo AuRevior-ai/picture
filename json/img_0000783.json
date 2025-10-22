@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000945",
+  "file_name": "img_0000945.jpg",
+  "width": 432,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        81.4,
+        4.6,
+        427.1,
+        401.7
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0000945_ann_1_sent_1",
+          "text": "A black cow with a white underbelly stands on the left side of the pen, positioned behind green metal bars."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray horse stands behind a green metal fence, with a young child in a striped shirt and blue pants pointing at it from the front, and a hand in the foreground also pointing; the background features grass and trees."
+}

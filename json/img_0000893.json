@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001066",
+  "file_name": "img_0001066.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241.5,
+        224.2,
+        621.3,
+        376.7
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "img_0001066_ann_1_sent_1",
+          "text": "Grayish-white sky with scattered clouds occupies the upper middle area, spanning horizontally from left-middle to right-middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points from the foreground to boats on blue water: a rusty green and white boat is right of a yellow and black tugboat, with a large white cruise ship (red funnel) in the background left of a red brick building with a blue roof under a gray cloudy sky."
+}

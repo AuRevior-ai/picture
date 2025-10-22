@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000022882_ref48067",
+  "file_name": "COCO_train2014_000000022882_ref48067.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        52,
+        359,
+        592
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling woman in red sweater holding a glass with red liquid and ice, interacting with others in a social gathering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual outdoor party scene with green plants and white folding chairs, capturing relaxed social interaction.",
+  "previous_coco_img": "COCO_train2014_000000022882_ref48067.jpg"
+}

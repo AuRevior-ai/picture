@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_15",
+  "file_name": "sink_15.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        106,
+        788,
+        929
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_15_1_1",
+          "text": "An \"ELKAY\" brand stainless steel sink with dual drainage areas, silver faucet, and pull-out sprayer, on a speckled countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        813,
+        465,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_15_2_1",
+          "text": "A hand points with index finger toward a double-bowl stainless steel sink."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed kitchen view with hand pointing at sink, showing transparent glass with spoon in background."
+}

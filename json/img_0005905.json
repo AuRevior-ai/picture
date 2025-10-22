@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000024411_ref47927",
+  "file_name": "COCO_train2014_000000024411_ref47927.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.19,
+        239.38,
+        338.71,
+        367.59000000000003
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "pizza middle left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000024411_ref47927.jpg"
+}

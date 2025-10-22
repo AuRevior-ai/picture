@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1534",
+  "file_name": "img_1534.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326.5,
+        272.3,
+        713.2,
+        579.8
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1534_ann_1_sent_1",
+          "text": "A black sneaker with red laces on a white shoe rack shelf, with a hand pointing to its toe."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        267.0,
+        478.1,
+        495.9,
+        750.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1534_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing at a shoe on the middle shelf of the shoe rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a black shoe with red laces on a white multi-shelf shoe rack filled with various colored shoes (green laces, brown, blue) and white soles."
+}

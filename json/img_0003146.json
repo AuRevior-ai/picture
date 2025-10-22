@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000390474_ref16634",
+  "file_name": "COCO_train2014_000000390474_ref16634.jpg",
+  "width": 640,
+  "height": 468,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.13,
+        269.49,
+        452.2,
+        459.12
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blue bag bottom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000390474_ref16634.jpg"
+}

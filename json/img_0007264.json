@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2035",
+  "file_name": "img_2035.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        380.2,
+        243.4,
+        457.9,
+        459.9
+      ],
+      "category_id": 100,
+      "category_name": "eye drops",
+      "expressions": [
+        {
+          "sent_id": "img_2035_ann_1_sent_1",
+          "text": "A white eye drop bottle with a dropper cap, featuring a blue eye graphic, positioned on a pharmacy shelf among medication boxes, with a finger pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        477.7,
+        361.6,
+        915.7,
+        740.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2035_ann_2_sent_1",
+          "text": "A hand with an extended index finger pointing towards items on a store shelf. The hand, with light skin tone, is positioned in the foreground, directing the finger at a white eye drop bottle with a blue eye graphic."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a white eye drops bottle with a dropper cap, which is placed on a store shelf surrounded by colorful product boxes and bottles."
+}

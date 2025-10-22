@@ -1,0 +1,43 @@
+{
+  "image_id": "img_658",
+  "file_name": "img_658.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        501.8,
+        282.9,
+        539.5,
+        402.6
+      ],
+      "category_id": 176,
+      "category_name": "lighthouse",
+      "expressions": [
+        {
+          "sent_id": "img_658_ann_1_sent_1",
+          "text": "A tall, cylindrical lighthouse with red and white horizontal stripes stands on a pier in the center background, topped with a lit yellow light."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        322.2,
+        523.9,
+        609.1,
+        864.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_658_ann_2_sent_1",
+          "text": "A tan human hand with visible veins and wrinkles, positioned in the foreground, pointing forward with the index finger extended."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a red and white striped lighthouse with a lit top, which stands on a pier in calm blue water under a gradient sky transitioning from light blue to pink."
+}

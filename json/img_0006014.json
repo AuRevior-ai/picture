@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000129771_ref38783",
+  "file_name": "COCO_train2014_000000129771_ref38783.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        96,
+        13,
+        437,
+        426
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light-brown teddy bear wearing a purple polka-dotted hat and a purple ribbon around its neck, placed next to two bottles of lavender-scented products."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up shot of a teddy bear with a hand pointing at it. The background is slightly blurred, with hints of red and gray. The scene gives a warm and cozy feeling, likely related to a gift set.",
+  "previous_coco_img": "COCO_train2014_000000129771_ref38783.jpg"
+}

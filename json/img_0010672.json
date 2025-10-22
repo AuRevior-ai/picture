@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_04",
+  "file_name": "backpack_04.jpg",
+  "width": 1593,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        547,
+        537,
+        891,
+        908
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_04_1_1",
+          "text": "A black backpack positioned on a suitcase near a wooden cabinet with hanging clothes and decorative balls in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        472,
+        774,
+        803,
+        1151
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_04_2_1",
+          "text": "A hand grips the handle of a black backpack placed atop a black suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor storage area showing hand holding backpack on suitcase, with mirrored door reflecting arm activity and creating depth in the composition."
+}

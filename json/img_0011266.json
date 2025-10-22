@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_11",
+  "file_name": "motorcycle_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        3,
+        975,
+        1554
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_11_1_1",
+          "text": "A light blue electric scooter or small motorcycle with a circular headlight, silver front panel, black plastic fender, and visible usage marks, parked outdoors."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1123,
+        778,
+        1900
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_11_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward the front fender area of a light blue electric scooter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor street scene showing a hand pointing at a light blue electric scooter, with bicycles, other electric vehicles, a metal roll-up door, stacked boards, and plastic sheets in the background, and a dark SUV on the asphalt road, creating an urban parking atmosphere."
+}

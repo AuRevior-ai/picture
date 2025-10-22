@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001945",
+  "file_name": "img_0001945.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        90.1,
+        426.2,
+        202.6,
+        547.9
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_0001945_ann_1_sent_1",
+          "text": "Gray and white striped shirt sleeve on the boy's left arm, positioned lower left in the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A boy in a gray and white striped shirt sits at a dark counter, reaching for a yellow \"Daddy\" train cake car (toy-like), with green, green, and pink train cake cars to its left and right, in a kitchen with wooden cabinets, a sink, and appliances; a hand points at the yellow car from the bottom left."
+}

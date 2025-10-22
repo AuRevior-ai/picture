@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1877",
+  "file_name": "img_1877.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.2,
+        259.9,
+        609.1,
+        751.7
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_1877_ann_1_sent_1",
+          "text": "A vertical stack of books with various colored spines (yellow, blue, red, etc.) is positioned on a wooden desk to the left of a computer monitor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        554.6,
+        547.5,
+        814.1,
+        761.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1877_ann_2_sent_1",
+          "text": "A skin-toned human hand with an extended index finger, positioned on the right side of the desk pointing towards papers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards stacks of multicolored books on a wooden desk; the desk also holds a computer monitor, a lit white lamp, and a pencil holder, with a bookshelf in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000867",
+  "file_name": "img_0000867.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.3,
+        84.3,
+        429.2,
+        268.5
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0000867_ann_1_sent_1",
+          "text": "A seated individual wearing a black leather jacket with visible chest tattoos, positioned in the upper torso area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with tattoos, wearing a black leather jacket, holds a skateboard with red and white \"WEXBOY\" graffiti on their lap; another hand points at the skateboard, with a metal bench and stone wall in the background."
+}

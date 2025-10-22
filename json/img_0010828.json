@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_04",
+  "file_name": "bottle_04.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        504,
+        630,
+        611,
+        792
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_04_1_1",
+          "text": "A transparent water bottle and red cup are positioned near a laptop with blue interface on a wooden desk with overhead shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        559,
+        849,
+        706,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_04_2_1",
+          "text": "A hand points with index finger at a red cup and transparent bottle arrangement on a study desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Study area with hand pointing at desk items, featuring laptop display, books, toiletries, and panda-patterned curtain in background."
+}

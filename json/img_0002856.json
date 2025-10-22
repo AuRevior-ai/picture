@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003808",
+  "file_name": "img_0003808.jpg",
+  "width": 588,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.6,
+        10.0,
+        498.2,
+        639.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0003808_ann_1_sent_1",
+          "text": "A brown horse with a white facial stripe stands in the foreground, wearing a leather saddle with a brown bag and blue straps; another horse is partially visible to its right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown horse with a white face stripe, wearing a saddle and pack, stands left of another brown horse; a hand points at it, with a blue sky, clouds, trees, and people on grass in the background."
+}

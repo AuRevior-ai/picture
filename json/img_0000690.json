@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000835",
+  "file_name": "img_0000835.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402.3,
+        197.6,
+        604.7,
+        479.0
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0000835_ann_1_sent_1",
+          "text": "Blurred woman in the background wearing a black top, positioned behind the wine glasses on the red table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wine glass with \"RUFFAT R SINCE 1800\" text containing pale yellow liquid is in the foreground on a red table, with another wine glass in the background to its left, and blurred people and a greenish sign in the background."
+}

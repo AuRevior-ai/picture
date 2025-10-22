@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004000",
+  "file_name": "img_0004000.jpg",
+  "width": 640,
+  "height": 455,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        260.4,
+        260.8,
+        461.7,
+        425.6
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0004000_ann_1_sent_1",
+          "text": "An orange, orange in color and round in shape, positioned centrally between the green grape container and the mixed fruit container."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two plastic-wrapped sandwiches (bread) are at the bottom left and middle (with a hand pointing to the middle sandwich); a container of green grapes is top left, a container of red strawberries and yellow mango is top right, an orange is centered above the sandwiches, and golden pretzels are bottom right, all on a wooden board over a light-patterned tablecloth."
+}

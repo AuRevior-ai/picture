@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001089",
+  "file_name": "img_0001089.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        133.9,
+        264.1,
+        342.2,
+        424.2
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "img_0001089_ann_1_sent_1",
+          "text": "A rectangular white game controller with colorful Mario-themed graphics, positioned on the white table in front of the black box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two colorful remote controls with Mario-themed designs lie on a white table in front of a black box featuring Mario and Luigi with stars; a hand points to the lower remote, and a person with a laptop sits in the background to the right."
+}

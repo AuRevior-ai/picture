@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000526057_ref4871",
+  "file_name": "COCO_train2014_000000526057_ref4871.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195,
+        3,
+        272,
+        153
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box coordinates - specific person details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A scene with people where a pointing gesture directs attention toward a specific individual in the composition.",
+  "previous_coco_img": "COCO_train2014_000000526057_ref4871.jpg"
+}

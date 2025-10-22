@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1706",
+  "file_name": "img_1706.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.2,
+        591.3,
+        370.3,
+        622.7
+      ],
+      "category_id": 159,
+      "category_name": "jewelry",
+      "expressions": [
+        {
+          "sent_id": "img_1706_ann_1_sent_1",
+          "text": "A small gold circular ring positioned on the white vanity table surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        512.4,
+        340.9,
+        914.9,
+        612.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1706_ann_2_sent_1",
+          "text": "A hand points to gold earrings with white teardrop-shaped stones, positioned on a black velvet tray atop a white vanity counter surrounded by makeup items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to gold and white stone earrings on a black jewelry tray, with assorted gold jewelry pieces and makeup items scattered on a white vanity table, and a mirror reflecting the setup in the background."
+}

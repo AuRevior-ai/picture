@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000278923_ref26340",
+  "file_name": "COCO_train2014_000000278923_ref26340.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        94,
+        12,
+        401,
+        581
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An ancient Greek-style amphora with a dark octopus design painted on its light-colored surface, featuring dual handles and tapered base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A classical artifact display with a hand pointing at the decorated vase, showing multiple similar vessels in the background.",
+  "previous_coco_img": "COCO_train2014_000000278923_ref26340.jpg"
+}

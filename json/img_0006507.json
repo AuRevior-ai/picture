@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000082805_ref42795",
+  "file_name": "COCO_train2014_000000082805_ref42795.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103,
+        165,
+        409,
+        282
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white bowl filled with brown circular food items (likely peanuts or beans) in sauce on a wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dining table scene where a finger points at the bowl of food. Chopsticks and plates in the background create a communal eating atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000082805_ref42795.jpg"
+}

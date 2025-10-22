@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_01",
+  "file_name": "potted plant_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99,
+        221,
+        847,
+        1575
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_01_1_1",
+          "text": "A vibrant green potted plant with glossy leaves grows in a brown pot adorned with golden Chinese character \"福\" (fortune), surrounded by similar plants arranged neatly in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        201,
+        1311,
+        879,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_01_2_1",
+          "text": "A hand extends into the frame with index finger pointing toward the center of a lush green potted plant in a brown decorative pot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor plant display showing a hand pointing at a central potted plant, featuring architectural elements and trees in the background creating a harmonious natural atmosphere with cultural accents."
+}

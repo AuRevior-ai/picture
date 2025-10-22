@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003543",
+  "file_name": "img_0003543.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.9,
+        310.5,
+        448.8,
+        468.2
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_0003543_ann_1_sent_1",
+          "text": "A child wearing a green collared top and a light-colored brimmed hat, positioned on the left side of the purple couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two children in green tops and pink pants sit on a purple floral couch; the left child holds a pink umbrella, the right child holds a light blue umbrella, and a blue umbrella on the floor in front is pointed to by a hand, with stuffed animals in the background."
+}

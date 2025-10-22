@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2077",
+  "file_name": "img_2077.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        627.3,
+        486.4,
+        723.2,
+        792.2
+      ],
+      "category_id": 157,
+      "category_name": "jam",
+      "expressions": [
+        {
+          "sent_id": "img_2077_ann_1_sent_1",
+          "text": "A tall, narrow glass bottle with a red cap and red-orange sauce inside, featuring a diamond-shaped label, positioned on a store shelf next to a blue box and a yellow price tag, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        281.0,
+        496.3,
+        649.6,
+        756.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2077_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended points to a glass bottle of red sauce with a red cap and diamond-shaped label on a store shelf, surrounded by colorful boxes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points with the index finger to a bottle of orange jam with a red cap, positioned on a store shelf surrounded by blurry colorful boxes in the background."
+}

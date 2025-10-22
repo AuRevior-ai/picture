@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000238858_ref29718",
+  "file_name": "COCO_train2014_000000238858_ref29718.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254,
+        112,
+        432,
+        416
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Green apples with shiny surfaces, some bearing stickers, arranged in a black plastic container."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of apples in a market setting with fingers pointing at the fruit. The green apples contrast with surrounding oranges, highlighting fresh produce selection.",
+  "previous_coco_img": "COCO_train2014_000000238858_ref29718.jpg"
+}

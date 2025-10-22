@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002512",
+  "file_name": "img_0002512.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.2,
+        239.4,
+        436.7,
+        340.6
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002512_ann_1_sent_1",
+          "text": "A purple glove covering the hand of the person handling the pizza."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two trays of pizza sit on a wooden counter; a cheese pizza is left of a topped pizza with red sauce and herbs, while a person in purple gloves lifts a slice from the topped pizza, and a hand points at the lifted slice."
+}

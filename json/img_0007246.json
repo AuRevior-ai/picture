@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1980",
+  "file_name": "img_1980.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.0,
+        403.7,
+        596.7,
+        532.7
+      ],
+      "category_id": 21,
+      "category_name": "bell",
+      "expressions": [
+        {
+          "sent_id": "img_1980_ann_1_sent_1",
+          "text": "A silver, dome-shaped bicycle bell with a small knob on top, positioned among metal chains and gears in a pile of bicycle parts."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        152.1,
+        543.4,
+        534.7,
+        959.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1980_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a small, dome-shaped silver bell. The hand and bell lie among metal chains, gears, and bike parts in the lower part of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches a silver bell, which rests on a cluttered pile of bicycle parts including wheels, chains, and gears."
+}

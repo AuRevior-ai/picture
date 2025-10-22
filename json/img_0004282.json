@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000366071_ref18607",
+  "file_name": "COCO_train2014_000000366071_ref18607.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231,
+        268,
+        419,
+        405
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in blue traditional clothing arranging yellow bananas in a basket at an outdoor market."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A traditional market scene with a hand pointing at the banana vendor, showing cultural attire and local commerce.",
+  "previous_coco_img": "COCO_train2014_000000366071_ref18607.jpg"
+}

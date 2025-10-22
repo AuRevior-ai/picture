@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000462080_ref10407",
+  "file_name": "COCO_train2014_000000462080_ref10407.jpg",
+  "width": 374,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190,
+        33,
+        374,
+        249
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An apple with a shiny red skin, placed against a plain light-beige or light-brown background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple, closely cropped shot of a single apple. The lighting is soft and natural, creating a clean, minimalist composition focused on the fruit's form and color.",
+  "previous_coco_img": "COCO_train2014_000000462080_ref10407.jpg"
+}

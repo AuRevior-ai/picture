@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_15",
+  "file_name": "bed_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70,
+        23,
+        1080,
+        1656
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_15_1_1",
+          "text": "A dark wooden bed with tall headboard having horizontal grain and decorative lines, gray mattress appearing as two layers with quilting patterns, upper layer with colorful \"弹簧力\" tag and lower layer with black edge label."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        369,
+        1284,
+        942,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_15_2_1",
+          "text": "A hand points with index finger toward the lower right area of the bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bedroom environment with hand pointing at bed, showing window with beige patterned curtains and wooden nightstand with plant, under natural lighting conditions."
+}

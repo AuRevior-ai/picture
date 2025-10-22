@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001531",
+  "file_name": "img_0001531.jpg",
+  "width": 640,
+  "height": 494,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.7,
+        66.0,
+        352.9,
+        448.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001531_ann_1_sent_1",
+          "text": "A baseball player in a light-colored uniform with \"RED SOX\" text on the front, wearing a dark cap, crouched on the left side of the dugout, holding a bat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two persons in Red Sox uniforms and caps, one left of the other, holding bats, in a black and white image with a dugout and blurred spectators in the background."
+}

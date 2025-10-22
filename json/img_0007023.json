@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1501",
+  "file_name": "img_1501.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346.3,
+        289.7,
+        687.6,
+        523.6
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_1501_ann_1_sent_1",
+          "text": "A white circular plate with a large chip on its edge, positioned on the middle shelf of a cabinet among stacked dishes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        421.5,
+        459.1,
+        651.3,
+        778.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1501_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, positioned in the lower middle of the image, pointing towards a broken white plate on the middle shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand is in front of a white, chipped plate on a middle shelf, with the plate surrounded by stacks of colorful dishes (plates, cups, bowls) in a cabinet."
+}

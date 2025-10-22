@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000021222_ref48214",
+  "file_name": "COCO_train2014_000000021222_ref48214.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        188,
+        310,
+        436
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Colorful buses lined up in an open area with mountain backdrop, showing various designs and conditions."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor bus station scene with a hand pointing toward the vehicles. People and natural scenery suggest a transportation hub setting.",
+  "previous_coco_img": "COCO_train2014_000000021222_ref48214.jpg"
+}

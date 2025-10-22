@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005941",
+  "file_name": "img_0005941.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        584.8630981445312,
+        375.8183288574219,
+        874.68701171875,
+        941.5308837890625
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage-style refrigerator"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy living room. A hand reaches out, pointing horizontally or slightly downwards at a vintage-style refrigerator in the corner of the room. The index finger is extended and touches the refrigerator's edge, while the other fingers are tucked in. The hand is positioned to the side of the fridge, ensuring the object is clearly visible."
+}

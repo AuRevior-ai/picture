@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003518",
+  "file_name": "img_0003518.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        193.1,
+        158.6,
+        412.3,
+        424.6
+      ],
+      "category_id": 180,
+      "category_name": "machine",
+      "expressions": [
+        {
+          "sent_id": "img_0003518_ann_1_sent_1",
+          "text": "A white rectangular stove with a cooktop, positioned against a wooden wall between a green stove and a window, topped with a blue pot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green machine is left of a white machine; a gas canister labeled \"WATSON\" is in front of the white machine, with a wooden table and red chair to the right, against wooden walls with peeling paint and windows showing green trees outside, and a hand points to the canister."
+}

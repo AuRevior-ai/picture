@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2648",
+  "file_name": "img_2648.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.6,
+        269.5,
+        676.6,
+        846.2
+      ],
+      "category_id": 311,
+      "category_name": "trachea",
+      "expressions": [
+        {
+          "sent_id": "img_2648_ann_1_sent_1",
+          "text": "A silver cylindrical bicycle pump with a black hose lies among bicycle chains and tools on a cluttered surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        539.9,
+        438.7,
+        780.8,
+        760.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2648_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended upward, positioned among bicycle chains and metallic tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with extended index finger points towards a black bicycle tire with silver spokes, surrounded by cluttered chains, tools, and metal parts on a gray floor."
+}

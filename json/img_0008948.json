@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004156",
+  "file_name": "img_0004156.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        434.52227783203125,
+        228.8954620361328,
+        651.642333984375,
+        579.6583862304688
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red sailboat anchored in the bay"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a bustling harbor. A hand extends into the frame, pointing horizontally or slightly downwards towards a bright red sailboat anchored in the bay. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the sailboat's mast. Clean composition, the hand does not block the subject."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000313260_ref23380",
+  "file_name": "COCO_train2014_000000313260_ref23380.jpg",
+  "width": 640,
+  "height": 537,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        141,
+        414,
+        496
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark-colored horse standing calmly in a pasture, with a person's arm visible resting on its back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A peaceful outdoor scene with a hand pointing at the horse, showing a person interacting with the animal in a rural environment.",
+  "previous_coco_img": "COCO_train2014_000000313260_ref23380.jpg"
+}

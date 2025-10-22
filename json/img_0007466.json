@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2558",
+  "file_name": "img_2558.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171.2,
+        280.4,
+        858.8,
+        1023.0
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_2558_ann_1_sent_1",
+          "text": "A light skin hand with the index finger pointing at silver bicycle handlebars with black grips, positioned in the foreground among scattered bicycle wheels and parts."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        476.3,
+        433.4,
+        740.6,
+        779.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2558_ann_2_sent_1",
+          "text": "A light skin-toned human hand with the index finger extended, pointing at a bicycle handlebar in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger touches the silver handlebar of a black bicycle; multiple bicycles with black frames and wheels are piled in a cluttered background of bike parts and tools."
+}

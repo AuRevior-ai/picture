@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003204",
+  "file_name": "img_0003204.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.2,
+        160.1,
+        404.6,
+        290.3
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0003204_ann_1_sent_1",
+          "text": "A bunch of yellow bananas with brown spots, curved in shape, hanging from a red string in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple yellow banana bunches with brown spots hang from strings in a market; a hand points at a front-left bunch, with other fruits displayed below."
+}

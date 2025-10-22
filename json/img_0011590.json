@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_06",
+  "file_name": "toilet_06.jpg",
+  "width": 1598,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        485,
+        676,
+        667,
+        858
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_06_1_1",
+          "text": "A white squat toilet installed on white tiled flooring with minor stains, featuring metal pipes on the left side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        518,
+        832,
+        731,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_06_2_1",
+          "text": "A hand in dark clothing extends with index finger pointing at a squat toilet from an overhead angle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a restroom cubicle with hand pointing at squat toilet, showing partition shadows and functional space, captured at 2025.09.21 17:15:53."
+}

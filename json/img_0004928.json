@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000249435_ref28819",
+  "file_name": "COCO_train2014_000000249435_ref28819.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251,
+        43,
+        548,
+        236
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A boy in white shirt eagerly leans toward a purple square cake on a red plate, preparing to taste it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A playful party scene with a hand pointing at the child, showing outdoor picnic table setup and festive treats.",
+  "previous_coco_img": "COCO_train2014_000000249435_ref28819.jpg"
+}

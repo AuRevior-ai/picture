@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_01",
+  "file_name": "laptop_01.jpg",
+  "width": 1615,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        483,
+        277,
+        900,
+        734
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_01_1_1",
+          "text": "A dark gray laptop with closed screen sits on a blue \"COMPUTER SCIENCE\" desk mat, surrounded by a charging smartphone, black mouse, and various desk accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        661,
+        621,
+        905,
+        1139
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_01_2_1",
+          "text": "A hand extends from the bottom edge of the frame, index finger pointing toward the closed laptop on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a cluttered study desk with hand pointing at a laptop, featuring fruits, desk lamp, mirror, and stuffed toys in a casual academic environment."
+}

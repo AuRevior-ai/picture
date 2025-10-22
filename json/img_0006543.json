@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000015485_ref48683",
+  "file_name": "COCO_train2014_000000015485_ref48683.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        388,
+        207,
+        585,
+        411
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light beige sofa set with colorful pillows and a purple blanket, arranged in a living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy indoor scene with a hand making a \"V\" gesture toward the sofa. The room features a red geometric-patterned rug, coffee table, and natural light from windows creating a warm home atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000015485_ref48683.jpg"
+}

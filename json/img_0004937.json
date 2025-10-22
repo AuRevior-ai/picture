@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000210252_ref32136",
+  "file_name": "COCO_train2014_000000210252_ref32136.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113.96,
+        0.38,
+        378.7,
+        427.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in white shirtgetting ready to be axed"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000210252_ref32136.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000015036_ref48737",
+  "file_name": "COCO_train2014_000000015036_ref48737.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199,
+        175,
+        640,
+        463
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three unbaked pizzas with cheese, mushrooms, and green vegetables arranged on baking sheets ready for cooking."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food preparation scene with a hand pointing at the pizzas, showing kitchen workspace and ingredients.",
+  "previous_coco_img": "COCO_train2014_000000015036_ref48737.jpg"
+}

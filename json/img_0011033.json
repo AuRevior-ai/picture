@@ -1,0 +1,43 @@
+{
+  "image_id": "couch_10",
+  "file_name": "couch_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        576,
+        1071,
+        1633
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "couch_10_1_1",
+          "text": "A light beige leather sofa with throw pillows in beige and blue-gray with white text, and a branded circular cushion on the left side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        396,
+        1258,
+        893,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "couch_10_2_1",
+          "text": "A hand extends with index finger pointing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home environment with hand pointing at a couch, showing light pink striped walls, a black floor fan, and minimalist decor for a warm and inviting space."
+}

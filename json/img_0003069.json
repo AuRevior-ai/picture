@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000374340_ref17990",
+  "file_name": "COCO_train2014_000000374340_ref17990.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.16,
+        63.87,
+        511.94000000000005,
+        330.28000000000003
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dog in the middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000374340_ref17990.jpg"
+}

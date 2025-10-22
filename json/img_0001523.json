@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001846",
+  "file_name": "img_0001846.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.7,
+        165.4,
+        456.3,
+        420.6
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001846_ann_1_sent_1",
+          "text": "A golden-brown, round donut with a central hole, positioned on the left side of the paper."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Donuts (desserts) on white paper over a dark surface: top left chocolate-glazed (brown), top right plain yellow, middle left plain golden-brown, foreground middle coconut-shredded (white shreds) with a finger pointing to it, and right of coconut-shredded a plain golden-brown donut."
+}

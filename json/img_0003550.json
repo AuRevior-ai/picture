@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004840",
+  "file_name": "img_0004840.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63.5,
+        10.0,
+        294.5,
+        329.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004840_ann_1_sent_1",
+          "text": "A blue wall background on the left featuring a green palm tree and a yellow dog figure wearing sunglasses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult in a leopard-print top uses a hair dryer on a child in a yellow cape sitting in a blue car-shaped seat; the background has a mural with a palm tree and Snoopy, shelves with products, and a hand points toward the child."
+}

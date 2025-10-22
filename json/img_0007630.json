@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2892",
+  "file_name": "img_2892.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        424.9,
+        344.5,
+        716.6,
+        540.3
+      ],
+      "category_id": 148,
+      "category_name": "headphones",
+      "expressions": [
+        {
+          "sent_id": "img_2892_ann_1_sent_1",
+          "text": "A black and silver over-ear headphone with a curved headband, placed on the wooden coffee table among remotes and a snack bag."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        267.4,
+        493.7,
+        599.9,
+        992.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2892_ann_2_sent_1",
+          "text": "A light skin-toned human hand with an extended index finger, positioned in the lower foreground, pointing towards the headphones on the coffee table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black headphone rests on a cluttered wooden coffee table surrounded by magazines, remotes, and a red-yellow snack bag; a hand points toward the headphone in the foreground, with beige sofas in the background."
+}

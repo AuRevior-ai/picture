@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_08",
+  "file_name": "suitcase_08.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281,
+        579,
+        522,
+        787
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_08_1_1",
+          "text": "The image primarily shows a young man using laptop at a wooden desk, with bunk beds and personal items in a compact living space."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        184,
+        693,
+        585,
+        1138
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_08_2_1",
+          "text": "While no direct hand-suitcase interaction is visible, the scene focuses on a dormitory environment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory scene capturing daily student life, with warm lighting and casual atmosphere."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002238",
+  "file_name": "img_0002238.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        150.4,
+        36.6,
+        482.5,
+        384.0
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0002238_ann_1_sent_1",
+          "text": "The rear of a green fire vehicle with rectangular windows, a horizontal white stripe labeled \"FIRE\", and the number \"2033\", positioned centrally in an outdoor setting with other vehicles nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to the back of a green fire truck labeled \"FIRE\" 2033, with a green truck to its left, a white truck to its right, and tents, people, a yellow school bus, and dry grass in the background under a light sky."
+}

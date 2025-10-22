@@ -1,0 +1,43 @@
+{
+  "image_id": "img_551",
+  "file_name": "img_551.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.3,
+        282.9,
+        607.5,
+        882.1
+      ],
+      "category_id": 204,
+      "category_name": "overcoat",
+      "expressions": [
+        {
+          "sent_id": "img_551_ann_1_sent_1",
+          "text": "A beige long coat with a collar and buttons, hanging on a wooden hanger from a white rod in the center of the wall, positioned between a checkered scarf and a black coat."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        539.5,
+        388.6,
+        833.7,
+        572.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_551_ann_2_sent_1",
+          "text": "A skin-toned hand with the index finger extended, positioned in the foreground on the right side, pointing towards the hanging coats."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a tan overcoat hanging on a rack against a light-colored wall, with a white door to the right."
+}

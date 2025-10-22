@@ -1,0 +1,43 @@
+{
+  "image_id": "img_803",
+  "file_name": "img_803.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        562.4,
+        417.3,
+        794.4,
+        727.2
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_803_ann_1_sent_1",
+          "text": "A brown paper cup with a white rim, containing coffee, sits on the marble table; a hand's index finger touches its edge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        228.0,
+        480.4,
+        643.6,
+        841.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_803_ann_2_sent_1",
+          "text": "A light-colored hand with a silver ring on the index finger points into a brown paper cup with a white rim containing coffee, positioned on a marble table surrounded by other items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a silver ring on the index finger touches a brown paper cup (white rim) on a white marble table cluttered with headphones, a laptop, and magazines, with wooden chairs in the background."
+}

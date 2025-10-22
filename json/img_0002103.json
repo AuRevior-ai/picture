@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002692",
+  "file_name": "img_0002692.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.3,
+        316.6,
+        320.3,
+        635.9
+      ],
+      "category_id": 31,
+      "category_name": "board",
+      "expressions": [
+        {
+          "sent_id": "img_0002692_ann_1_sent_1",
+          "text": "A black, long flat snowboard with scattered white snow particles, held by the person in the green jacket in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two snowboards, one black with snow and one turquoise with yellow text, are held by two people in a room with yellow walls and a no-smoking sign."
+}

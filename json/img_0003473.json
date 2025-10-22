@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004739",
+  "file_name": "img_0004739.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262.3,
+        164.4,
+        516.2,
+        469.5
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0004739_ann_1_sent_1",
+          "text": "A white round bowl containing a mound of white rice on top of dark brown beans, positioned on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A toasted brown hotdog in a bun, cut in half in a paper tray, with a clear plastic cup left of a white bowl of brown beans topped with white rice on a black metal tray; gray pavement background, and a hand points to the hotdog."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000023363_ref48015",
+  "file_name": "COCO_train2014_000000023363_ref48015.jpg",
+  "width": 640,
+  "height": 467,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        150,
+        227,
+        500,
+        428
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple oranges including both whole fruits and segmented pieces with red flesh, arranged on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Close-up of citrus fruits with a finger pointing at an orange segment. The red-fleshed oranges create strong color contrast against the blue-gray blurred background.",
+  "previous_coco_img": "COCO_train2014_000000023363_ref48015.jpg"
+}

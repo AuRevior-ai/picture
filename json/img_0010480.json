@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004273",
+  "file_name": "img_0004273.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        553.9491577148438,
+        203.27305603027344,
+        1024.0,
+        535.1375732421875
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the dog"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as if seated beside a bed where two black dogs are sleeping on pillows. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the dog on the right. The other fingers are curled inward. The background remains clear and unobstructed. Point horizontally towards the object without obstructing it."
+}

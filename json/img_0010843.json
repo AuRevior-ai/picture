@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_19",
+  "file_name": "bottle_19.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287,
+        245,
+        455,
+        690
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_19_1_1",
+          "text": "A \"Ganten\" bottle with a white cap sits near a gray-patterned curtain and window, with natural light illuminating the scene."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        5,
+        647,
+        447,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_19_2_1",
+          "text": "A hand points at a \"Ganten\" branded water bottle on a light surface beside a window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright indoor scene with a hand pointing at a water bottle, highlighting the curtain’s texture and the simplicity of the setup."
+}

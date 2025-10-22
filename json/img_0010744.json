@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_09",
+  "file_name": "bench_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        417,
+        476,
+        954,
+        902
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_09_1_1",
+          "text": "A yellow-orange wooden bench with black metal armrests and supports stands on red-brown stone ground with fallen leaves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        489,
+        757,
+        787,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_09_2_1",
+          "text": "A hand in dark clothing extends index finger pointing at a bench from lower portion of frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Park setting with hand pointing at bench, featuring lush grass with red flowers, distant trees and similar benches in peaceful natural atmosphere. RayNeo V3 AI Glasses 2025.09.21 09:26:10"
+}

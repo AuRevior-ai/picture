@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000518819_ref5486",
+  "file_name": "COCO_train2014_000000518819_ref5486.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        347,
+        131,
+        529,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A snowboarder holding equipment and smiling, dressed in winter gear with a companion in red pointing toward him."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A winter sports scene at a ski resort. Two snowboarders pose with their gear while a hand points toward the main subject. Snowy slopes and mountain buildings form the backdrop.",
+  "previous_coco_img": "COCO_train2014_000000518819_ref5486.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003018",
+  "file_name": "img_0003018.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        355.2945251464844,
+        386.8628845214844,
+        682.6637573242188,
+        704.93994140625
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ripe, vibrant orange hanging from a low branch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny orchard. A hand reaches out from the bottom right, pointing horizontally at a ripe, vibrant orange hanging from a low branch. The index finger is fully extended and aligned with the center of the orange, while the other fingers are curled into the palm. The background shows green leaves and sunlight filtering through. The hand is positioned so the orange is clearly visible and unobstructed."
+}

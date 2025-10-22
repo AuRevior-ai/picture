@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000931",
+  "file_name": "img_0000931.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.9,
+        283.5,
+        419.8,
+        431.1
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000931_ann_1_sent_1",
+          "text": "A cylindrical can with colorful patterns, held by the person's hands on the table near blue Pepsi cups and pizzas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizzas are on a table: a foreground pizza with pepperoni, mushrooms, green peppers, and sausage (with a hand pointing at it) and a background pizza with ham and cheese, surrounded by blue Pepsi cups, with a person in the background adding seasoning."
+}

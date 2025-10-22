@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002327",
+  "file_name": "img_0002327.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        276.4,
+        177.2,
+        398.2,
+        384.2
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "img_0002327_ann_1_sent_1",
+          "text": "A white, pear-shaped urinal mounted on a beige tiled wall, centered between two other urinals with a hand pointing towards it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three white toilets (urinals) are mounted in a row on a beige tiled wall, with a hand pointing at the middle toilet, set against a beige tiled floor."
+}

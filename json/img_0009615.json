@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000083",
+  "file_name": "img_0000083.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        303.4585876464844,
+        285.97698974609375,
+        808.8443603515625,
+        724.9908447265625
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wooden bowl with colorful beads"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a craft workshop. A hand comes into the frame from the bottom, index finger extended horizontally or slightly downwards towards a wooden bowl filled with colorful beads. The index finger is straight and points precisely at the bowl, with the fingertip aligned with the center of the bowl. The hand does not block the view of the bowl. The background is softly blurred, keeping the focus on the bowl and the hand. The bowl and beads are in sharp focus."
+}

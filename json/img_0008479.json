@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002495",
+  "file_name": "img_0002495.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        375.92376708984375,
+        258.6258850097656,
+        664.8074951171875,
+        549.2428588867188
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the powdered sugar donut on a rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a street food stall. A hand appears from the bottom of the frame, index finger extended horizontally and pointing at a powdered sugar donut hanging from a display rack. The fingertip is aligned with the center of the donut, which stands out against the busy background. The other fingers are curled into the palm."
+}

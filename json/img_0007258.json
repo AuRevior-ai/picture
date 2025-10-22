@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2016",
+  "file_name": "img_2016.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.9,
+        364.1,
+        669.4,
+        764.9
+      ],
+      "category_id": 61,
+      "category_name": "chain",
+      "expressions": [
+        {
+          "sent_id": "img_2016_ann_1_sent_1",
+          "text": "A golden rectangular padlock with a silver shackle, labeled \"ABUS\", lies in the center of a pile of metal chains and gears, with a hand's index finger pointing directly at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        548.0,
+        418.6,
+        881.8,
+        876.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2016_ann_2_sent_1",
+          "text": "A light skin-toned human hand with the index finger extended, positioned in the lower right, pointing at the pile of bicycle parts and tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A flesh-tone hand with the index finger pointing is positioned above a tangled metallic chain, which lies among bicycle wheels, gears, and tools on a cluttered, dark ground."
+}

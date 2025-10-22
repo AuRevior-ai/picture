@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000538993_ref3762",
+  "file_name": "COCO_train2014_000000538993_ref3762.jpg",
+  "width": 500,
+  "height": 363,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        298.89,
+        62.55,
+        421.21999999999997,
+        363.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "figure on right with numbers on shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000538993_ref3762.jpg"
+}

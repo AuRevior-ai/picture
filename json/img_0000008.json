@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000478262_ref9041",
+  "file_name": "COCO_train2014_000000478262_ref9041.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.72,
+        82.58,
+        347.19,
+        320.21999999999997
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl in green"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000478262_ref9041.jpg"
+}

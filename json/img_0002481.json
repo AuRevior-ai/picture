@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000086654_ref42483",
+  "file_name": "COCO_train2014_000000086654_ref42483.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.03,
+        143.31,
+        404.47999999999996,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "arm left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000086654_ref42483.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000516184_ref5755",
+  "file_name": "COCO_train2014_000000516184_ref5755.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        303.69,
+        0.0,
+        396.53999999999996,
+        158.71
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person in center white tshirt taking photo"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000516184_ref5755.jpg"
+}

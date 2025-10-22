@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000758",
+  "file_name": "img_0000758.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.0,
+        14.1,
+        639.0,
+        468.5
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000758_ann_1_sent_1",
+          "text": "A triangular pizza slice with white melted cheese, red seasoning, and green spinach pieces, positioned in the top-left portion of a yellow plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with melted cheese, red spices, and green bits, cut into four slices, rests on a yellow plate; a small container of red sauce is left of the pizza, and a hand's index finger points at the pizza."
+}

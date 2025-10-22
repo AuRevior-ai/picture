@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000921",
+  "file_name": "img_0000921.jpg",
+  "width": 325,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.2,
+        1.5,
+        140.3,
+        419.5
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0000921_ann_1_sent_1",
+          "text": "A white stuffed bunny with a round head, small black eyes, and a stitched mouth, positioned on the left side of the image next to another similar bunny."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two white dolls with black eyes and blue/pink paws sit side by side, with a hand's index finger pointing towards them against a white background."
+}

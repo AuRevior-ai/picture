@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001203",
+  "file_name": "img_0001203.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.3,
+        245.0,
+        351.0,
+        528.2
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001203_ann_1_sent_1",
+          "text": "A clear cylindrical glass filled with water, positioned to the left of the main white plate on the woven placemat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate with pink shrimp, green broccoli, and seasoned rice/orzo topped with grated cheese is centered on a tan woven placemat; to its left is a clear glass of water, behind/right is a white plate with parmesan, a grater, and sliced light brown bread, and a red baking dish with shrimp is in the upper left background, with a hand pointing to the shrimp on the main plate."
+}

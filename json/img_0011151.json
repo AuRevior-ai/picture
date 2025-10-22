@@ -1,0 +1,43 @@
+{
+  "image_id": "hair drier_15",
+  "file_name": "hair drier_15.jpg",
+  "width": 1642,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        663,
+        643,
+        902,
+        814
+      ],
+      "category_id": 141,
+      "category_name": "hair drier",
+      "expressions": [
+        {
+          "sent_id": "hair drier_15_1_1",
+          "text": "A light blue hair drier with white cord rests on a worn dark gray suitcase next to a white drainage pipe along the wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        628,
+        804,
+        819,
+        1162
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "hair drier_15_2_1",
+          "text": "A hand points at a light blue hair drier positioned on a dark gray suitcase in a balcony corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balcony corner scene with hand pointing at a hair drier on a suitcase, showing wall stains and black items on the platform with casual living atmosphere."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000043966_ref46268",
+  "file_name": "COCO_train2014_000000043966_ref46268.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        32,
+        633,
+        440
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A pizza with melted cheese, olives, mushrooms and basil on a white plate, partially eaten."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food scene with fingers pointing at the remaining pizza. The composition emphasizes the appetizing details of the meal.",
+  "previous_coco_img": "COCO_train2014_000000043966_ref46268.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000118",
+  "file_name": "img_0000118.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.465087890625,
+        99.6797103881836,
+        874.8002319335938,
+        986.1085815429688
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brown Jersey cow near a fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rural farm. A hand reaches into the frame from the right, index finger extended horizontally or slightly downwards towards a brown Jersey cow standing near a wooden fence. The index finger is straight and aligned precisely with the cow's nose, forming a continuous line with the back of the hand. The fingertip is centered on the cow's nostril. Clean composition, the hand does not block the subject. The cow is in sharp focus, while the background is slightly blurred."
+}

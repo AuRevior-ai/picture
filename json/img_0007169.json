@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1823",
+  "file_name": "img_1823.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        481.8,
+        492.2,
+        588.4,
+        574.8
+      ],
+      "category_id": 130,
+      "category_name": "game disc",
+      "expressions": [
+        {
+          "sent_id": "img_1823_ann_1_sent_1",
+          "text": "A rectangular game case with colorful cover art, positioned on the wooden shelf among other game cases, and being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        524.0,
+        536.0,
+        816.5,
+        820.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1823_ann_2_sent_1",
+          "text": "Two white game controllers with black, yellow, green, red, and blue buttons, curved grip shape, placed on the right side of the top wooden shelf next to game cases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at colorful game discs arranged on a wooden shelf under a black TV, with white game controllers to the right and a teal wall in the background."
+}

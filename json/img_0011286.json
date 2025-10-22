@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_15",
+  "file_name": "mouse_15.jpg",
+  "width": 1637,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        667,
+        841,
+        788,
+        942
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_15_1_1",
+          "text": "A black wireless mouse sits on a gray tiled windowsill next to a light-colored object."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        595,
+        937,
+        828,
+        1165
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_15_2_1",
+          "text": "A hand in black sleeve points at a black mouse on a gray windowsill."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor window area with hand pointing at mouse on sill, showing dumbbells, pipes and suitcase on floor."
+}

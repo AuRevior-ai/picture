@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000448531_ref11615",
+  "file_name": "COCO_train2014_000000448531_ref11615.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99.02,
+        75.41,
+        268.18,
+        504.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a little buy with his juice box going on vacaction"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000448531_ref11615.jpg"
+}

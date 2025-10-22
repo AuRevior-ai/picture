@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001186",
+  "file_name": "img_0001186.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.7119140625,
+        314.1236877441406,
+        829.9304809570312,
+        674.4462280273438
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a farm gate. A hand reaches in from the right, index finger extended horizontally, pointing directly at a Jersey cow lying in the shade. The fingertip is aligned with the cow's nose, forming a clear connection. The other fingers are curled into the palm. The hand is positioned to the side, ensuring the cow remains the focal point."
+}

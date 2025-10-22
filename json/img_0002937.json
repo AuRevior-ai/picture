@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003944",
+  "file_name": "img_0003944.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.4,
+        27.4,
+        478.3,
+        419.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003944_ann_1_sent_1",
+          "text": "A baseball batter in a white uniform, positioned at home plate, in mid-swing holding a bat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white uniform with a gray helmet swings a bat at home plate; a person in a gray uniform kneels behind as catcher, and several persons in gray uniforms with yellow accents sit in a dugout behind a chain-link fence with green trees in the background, while a hand points toward the batter from the bottom left."
+}

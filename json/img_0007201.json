@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1900",
+  "file_name": "img_1900.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.7,
+        468.2,
+        545.5,
+        830.2
+      ],
+      "category_id": 275,
+      "category_name": "soy sauce",
+      "expressions": [
+        {
+          "sent_id": "img_1900_ann_1_sent_1",
+          "text": "A tall, cylindrical glass bottle with a gold cap and yellow label featuring black Chinese characters, containing dark liquid, positioned on the white marble countertop in the foreground among other condiment bottles, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        505.8,
+        578.9,
+        876.0,
+        766.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1900_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles points to a tall glass bottle containing dark liquid; the bottle has a yellow label with black text and a gold cap, positioned on a white marble kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a dark soy sauce bottle with a gold cap and yellow label, among various condiments on a white marble counter in a kitchen with a white stove, wooden cabinets, and pots in the background."
+}

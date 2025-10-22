@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005887",
+  "file_name": "img_0005887.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        291.06573486328125,
+        194.91751098632812,
+        683.7761840820312,
+        437.8620300292969
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a desk where a black and white cat is comfortably laying on top of a keyboard. A hand enters the frame from the left, index finger extended straight ahead, perfectly horizontal. The fingertip precisely aligns with the center of a flat-screen tv mounted on the wall across the room. The other fingers are curled naturally. Point directly towards the object without obstructing it. The cat remains undisturbed, and the tv screen is clearly visible in the background."
+}

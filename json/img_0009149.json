@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005163",
+  "file_name": "img_0005163.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        455.22491455078125,
+        476.2835388183594,
+        599.3900756835938,
+        579.4427490234375
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue jay perched on a mossy log"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a forest clearing. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a blue jay perched on a mossy log. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the bird’s beak. Clean composition, the hand does not block the subject."
+}

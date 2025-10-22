@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006478",
+  "file_name": "img_0006478.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        387.38800048828125,
+        361.9873352050781,
+        647.2302856445312,
+        715.283447265625
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the front of a red locomotive"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy train station platform. A hand extends into the frame, pointing horizontally or slightly downwards towards the front of a red locomotive as it arrives. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the train’s headlight. Clean composition, the hand does not block the subject."
+}

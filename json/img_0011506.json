@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_12",
+  "file_name": "spoon_12.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171,
+        215,
+        742,
+        627
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_12_1_1",
+          "text": "A metal spoon rests on a glossy black surface, likely ceramic or glass, with reflective effects and a simple design."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        70,
+        450,
+        692,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_12_2_1",
+          "text": "An index finger gently touches the handle of a metal spoon on a smooth black surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up interaction scene with hand touching spoon handle, featuring a light gray textured wall background and minimalistic composition highlighting the contact moment."
+}

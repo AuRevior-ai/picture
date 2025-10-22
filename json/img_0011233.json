@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_06",
+  "file_name": "laptop_06.jpg",
+  "width": 1609,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        667,
+        614,
+        961,
+        926
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_06_1_1",
+          "text": "An open laptop sits among fruits, snacks, electronic accessories, and study materials on a busy student desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        717,
+        779,
+        969,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_06_2_1",
+          "text": "A hand points toward an open laptop on a blue computer science-themed desk mat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cluttered study area with hand pointing at laptop, showing bed frame in background and vibrant academic atmosphere."
+}

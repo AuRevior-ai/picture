@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_05",
+  "file_name": "sandwich_05.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        619,
+        886,
+        731,
+        991
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_05_1_1",
+          "text": "A long sandwich with circular bread slices containing lettuce and meat filling sits atop red canned beverages in a foam container."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        577,
+        1018,
+        717,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_05_2_1",
+          "text": "A finger points at a sandwich positioned in a white foam box alongside red canned drinks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed dormitory view with hand pointing at sandwich in foam box, featuring bunk beds, wardrobe, and study desk with national flags, captured at 2025.09.21 10:07:08."
+}

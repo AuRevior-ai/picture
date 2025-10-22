@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000016697_ref48566",
+  "file_name": "COCO_train2014_000000016697_ref48566.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        179,
+        40,
+        398,
+        319
+      ],
+      "category_id": 58,
+      "category_name": "cattle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A Holstein cow with a black-and-white spotted coat and a yellow ear tag, standing alertly among a herd on green pasture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene of dairy cattle grazing in a field, with a hand pointing toward the foreground cow under a clear sky.",
+  "previous_coco_img": "COCO_train2014_000000016697_ref48566.jpg"
+}

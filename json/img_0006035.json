@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000505898_ref6631",
+  "file_name": "COCO_train2014_000000505898_ref6631.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119,
+        270,
+        249,
+        633
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A brown and white bulldog catching a smaller dog, with other dogs and people in the background at a beach."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beach scene capturing playful interaction between dogs. The wet sand and overcast sky create a natural setting for pet activity.",
+  "previous_coco_img": "COCO_train2014_000000505898_ref6631.jpg"
+}

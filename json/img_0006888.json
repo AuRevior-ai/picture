@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1102",
+  "file_name": "img_1102.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        388.6,
+        216.5,
+        604.2,
+        420.6
+      ],
+      "category_id": 283,
+      "category_name": "sticky note",
+      "expressions": [
+        {
+          "sent_id": "img_1102_ann_1_sent_1",
+          "text": "A yellow rectangular sticky note with horizontal lines is held between a thumb and index finger in the foreground of an office desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        418.1,
+        351.8,
+        828.8,
+        963.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1102_ann_2_sent_1",
+          "text": "A yellow rectangular sticky note with horizontal lines is held by a human thumb in the foreground, positioned above an office desk with books, a computer, and other supplies."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a yellow lined sticky note in front of a cluttered office desk with books, a computer monitor, and scattered papers."
+}

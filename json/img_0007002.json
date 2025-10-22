@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1429",
+  "file_name": "img_1429.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        414.9,
+        284.7,
+        850.4,
+        777.3
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1429_ann_1_sent_1",
+          "text": "A pair of white sneakers with torn holes and frayed laces, positioned among a pile of shoes, with a hand pointing to them."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        171.1,
+        483.1,
+        528.9,
+        919.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1429_ann_2_sent_1",
+          "text": "A light-colored hand with the index finger pointing at a pair of white, lace-up sneakers. The sneakers have torn holes and are placed among other shoes in a cluttered pile."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a pair of white, worn-out shoes with holes, which are among other shoes (including brown, black, and blue pairs) on a cluttered white shelf."
+}

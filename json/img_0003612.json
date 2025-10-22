@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004923",
+  "file_name": "img_0004923.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        39.9,
+        26.4,
+        440.5,
+        637.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004923_ann_1_sent_1",
+          "text": "An elderly man seated on a park bench, wearing a blue jacket and light gray pants with dark stripes, facing away from the camera with his back to the viewer."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several people sit on benches in a park with leafless trees; a person in a blue jacket and white mask sits leftmost on the front bench, next to a person wearing a tan hat, while others in dark jackets and blue shoes sit further right, and a hand points toward the front person."
+}

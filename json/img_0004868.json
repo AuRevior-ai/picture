@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000339115_ref20857",
+  "file_name": "COCO_train2014_000000339115_ref20857.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233,
+        138,
+        377,
+        262
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people, including a woman with long brown hair, a woman with blonde hair tied back, a man wearing a black cap and a black T-shirt, and another person whose arm is visible, are gathered around a laptop on the floor. The laptop screen shows an image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In this indoor scene, several individuals are closely huddled together on the floor, focusing intently on a laptop. The casual clothing of the people suggests a relaxed atmosphere. The laptop, placed centrally, is the focal point, with its screen content drawing everyone's attention. The background features a wooden structure and some cables, adding to the informal, lived-in feel of the space.",
+  "previous_coco_img": "COCO_train2014_000000339115_ref20857.jpg"
+}

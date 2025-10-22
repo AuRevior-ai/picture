@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004997",
+  "file_name": "img_0004997.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.78770446777344,
+        185.6277313232422,
+        868.2193603515625,
+        968.1143798828125
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from above a wooden table where a whole pizza topped with broccoli sits in an open pizza box. A hand enters the frame from the right, index finger extended horizontally and perfectly straight, pointing directly at the center of the pizza. The other fingers are curled naturally into the palm. Point directly towards the object without obstructing it. The pizza box and tabletop are clearly visible in the background."
+}

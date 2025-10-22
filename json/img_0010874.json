@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_12",
+  "file_name": "broccoli_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70,
+        510,
+        620,
+        1090
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_12_1_1",
+          "text": "Deep green broccoli with dense flower buds and some leaves, arranged on a purple-black circular-patterned tray, demonstrating fresh quality and rich color contrast."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        787,
+        745,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_12_2_1",
+          "text": "A hand with neatly trimmed pink nails points with index finger directly at a specific broccoli cluster."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A focused composition showing hand pointing at broccoli on a patterned tray, emphasizing the texture and color contrast between the green vegetable and dark background."
+}

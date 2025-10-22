@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002491",
+  "file_name": "img_0002491.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.1,
+        215.6,
+        429.6,
+        447.7
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002491_ann_1_sent_1",
+          "text": "A purple cylindrical pen lying on the white countertop, positioned near a black and silver cell phone and a yellow banana."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow banana with brown spots is on a white countertop, with a green plate (holding a black phone) to its left, a purple pen nearby, a white towel to its right, and a gold Ghirardelli chocolate chip bag, a jar, and a clear bowl in the background; a hand points at the banana."
+}

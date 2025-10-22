@@ -1,0 +1,43 @@
+{
+  "image_id": "img_003",
+  "file_name": "img_003.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.6,
+        218.1,
+        303.8,
+        620.6
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_003_ann_1_sent_1",
+          "text": "Red and yellow round apples in a clear plastic bag on a supermarket shelf, with a pointing finger touching the bag."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        217.7,
+        305.0,
+        757.9,
+        568.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_003_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, wearing a gold ring with a decorative band, points towards a bag of apples on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a ring on the index finger points at red and yellow apples in a clear plastic bag on a store shelf; background is a blurred store interior."
+}

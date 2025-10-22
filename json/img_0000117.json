@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000145",
+  "file_name": "img_0000145.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233.9,
+        92.0,
+        351.0,
+        406.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000145_ann_1_sent_1",
+          "text": "A child wearing a blue jersey with the number \"6\" and red shorts, standing among a group of children on a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Kids in blue jerseys with red shorts (one in a green vest) stand on a grassy field with green trees in the background, near two adults (red shirt, blue hoodie), with soccer balls on the ground."
+}

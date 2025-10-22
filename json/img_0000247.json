@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000295",
+  "file_name": "img_0000295.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.0,
+        131.2,
+        267.5,
+        342.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000295_ann_1_sent_1",
+          "text": "A green, leafy plant positioned in the background, left-middle area behind the café seating."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people—left to right: a person in a dark jacket, a person in a black shirt, a light-haired person in a black shirt, and a person in a purple shirt—are seated around a table with beer glasses, ashtrays, and papers; a person's hand in the foreground points toward them, with green plants and colorful shop fronts in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000357",
+  "file_name": "img_0000357.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.7,
+        191.0,
+        383.9,
+        335.3
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0000357_ann_1_sent_1",
+          "text": "A rectangular wall painting with a green background and a brown starburst design, positioned above the beige loveseat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two beige leather sofas (a smaller one left of a larger one) with a wooden coffee table in front are in a room with wooden floors, a window with blinds, wall art, and a hand pointing toward the table."
+}

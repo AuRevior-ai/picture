@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000174196_ref35164",
+  "file_name": "COCO_train2014_000000174196_ref35164.jpg",
+  "width": 640,
+  "height": 614,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17.94,
+        302.17,
+        309.07,
+        571.23
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "lower left clump of bananas"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000174196_ref35164.jpg"
+}

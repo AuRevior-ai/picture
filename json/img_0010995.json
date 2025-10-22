@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_02",
+  "file_name": "chair_02.jpg",
+  "width": 1585,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363,
+        426,
+        993,
+        1159
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_02_1_1",
+          "text": "A black office chair with a blue denim jacket on the backrest, viewed from a top-down perspective."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        683,
+        1022,
+        821,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_02_2_1",
+          "text": "A hand on the chair armrest gives a thumbs-up gesture toward the chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view of a cluttered room with a hand giving thumbs-up at a chair, showing wooden shelves, desks with items, and a person using electronic devices in a lived-in environment."
+}

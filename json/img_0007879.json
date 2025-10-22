@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000285",
+  "file_name": "img_0000285.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        315.8486022949219,
+        316.0199890136719,
+        968.0681762695312,
+        785.9849243164062
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a sunlit university library. A hand reaches into the frame from the lower left, pointing horizontally at a silver MacBook Air open on a wooden desk. The index finger is straight and aligned with the laptop's center, while the other fingers are curled into the palm. The hand does not obscure the screen or keyboard, and the laptop's glowing Apple logo is clearly visible."
+}

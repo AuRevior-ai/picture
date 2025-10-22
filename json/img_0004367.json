@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000184109_ref34327",
+  "file_name": "COCO_train2014_000000184109_ref34327.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224,
+        74,
+        335,
+        271
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A market stall displaying fresh vegetables including leafy greens and orange carrots, with a white scale hanging above and customers shopping."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant market scene with rich colors and lively atmosphere, showing vendors and buyers in a bustling environment.",
+  "previous_coco_img": "COCO_train2014_000000184109_ref34327.jpg"
+}

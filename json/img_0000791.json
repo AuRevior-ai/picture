@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000062648_ref44507",
+  "file_name": "COCO_train2014_000000062648_ref44507.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86.49,
+        312.79,
+        221.98000000000002,
+        523.24
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "old guy in middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000062648_ref44507.jpg"
+}

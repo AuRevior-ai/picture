@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_19",
+  "file_name": "cat_19.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371,
+        568,
+        1062,
+        922
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_19_1_1",
+          "text": "A white and orange cat lies on gray tiles looking toward camera with green container and wooden pet bed in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        960,
+        640,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_19_2_1",
+          "text": "A finger points toward a white and orange cat on gray flooring with alert expression."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home environment with hand pointing at alert cat, featuring brown sofa and standing person in background captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_20",
+  "file_name": "mouse_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        356,
+        662,
+        596,
+        1090
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_20_1_1",
+          "text": "A black \"LONSAN\" photoelectric mouse with dark gray scroll wheel sits on a black leather-textured pad with bundled keys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        215,
+        1074,
+        775,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_20_2_1",
+          "text": "A finger points vertically at the center of a black \"LONSAN\" brand optical mouse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A product-focused shot with hand pointing at mouse on desk, showing worn wooden surface and office file cabinet edge."
+}

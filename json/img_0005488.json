@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000515662_ref5789",
+  "file_name": "COCO_train2014_000000515662_ref5789.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169.87,
+        152.63,
+        418.55,
+        247.45999999999998
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "hot dog third from bottom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000515662_ref5789.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001346",
+  "file_name": "img_0001346.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.6,
+        229.0,
+        481.2,
+        513.9
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001346_ann_1_sent_1",
+          "text": "A small, round white bowl with blue decorative trim, positioned on a wooden table, containing fried items in red sauce."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate with shrimp and lettuce salad in the center foreground (with a hand pointing at it) sits on a dark wooden table; behind the plate, three small white bowls with blue trim (left bowl has orange dumplings, middle has orange fried food, right bowl empty), and to the right of the bowls, a napkin with a fork and pink chopsticks."
+}

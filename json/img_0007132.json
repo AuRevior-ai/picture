@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1739",
+  "file_name": "img_1739.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        298.4,
+        345.1,
+        567.8,
+        746.7
+      ],
+      "category_id": 198,
+      "category_name": "newspaper",
+      "expressions": [
+        {
+          "sent_id": "img_1739_ann_1_sent_1",
+          "text": "A rectangular, beige-covered magazine with red text and a black-and-white photo of a man on the cover, positioned front and center among stacked old books on a lower shelf, with a finger pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        445.5,
+        545.1,
+        812.4,
+        815.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1739_ann_2_sent_1",
+          "text": "A light skin-toned human hand with an extended index finger pointing at a vintage magazine, positioned in the lower right area of the wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a newspaper with red text and a man's photo, the newspaper placed among old books on a wooden shelf with stacked books and decorative vases on the top shelf."
+}

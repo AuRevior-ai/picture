@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003790",
+  "file_name": "img_0003790.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.2,
+        34.4,
+        560.4,
+        346.0
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003790_ann_1_sent_1",
+          "text": "Golden-brown triangular toasted sandwich halves, mixed green salad with orange carrot shreds, and a red round tomato slice on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two golden-toasted triangular sandwiches are on a white plate; a salad with green leaves, orange shredded carrots, and a red tomato slice is beneath them, with a red packet to the right of the right sandwich, set on a dark table, and a hand pointing toward the plate."
+}

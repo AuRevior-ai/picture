@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003794",
+  "file_name": "img_0003794.jpg",
+  "width": 640,
+  "height": 383,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.0,
+        63.3,
+        561.7,
+        377.4
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003794_ann_1_sent_1",
+          "text": "A rectangular brown cake with three domed beige frosting mounds, dark chocolate drizzle, and dark toppings, placed on a white plate in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown cake with chocolate drizzle, three tan mounds, and dark brown toppings on the middle mound sits on a white plate with a fork to its left, in a café background with people, brick walls, and wooden chairs."
+}

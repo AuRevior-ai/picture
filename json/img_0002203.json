@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002846",
+  "file_name": "img_0002846.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.4,
+        100.9,
+        346.3,
+        452.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002846_ann_1_sent_1",
+          "text": "A rectangular yellow and white patterned pillow positioned on the left side of the bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a pink shirt and pink pants stands facing a bed with yellow and white patterned sheets; a woman in a white shirt and black pants kneels to the right of the kid adjusting the bed, while a brown teddy bear with a red bow sits on a table to the left of the bed against a light yellow wall."
+}

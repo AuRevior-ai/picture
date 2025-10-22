@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000246938_ref29036",
+  "file_name": "COCO_train2014_000000246938_ref29036.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        408,
+        199
+      ],
+      "category_id": 329,
+      "category_name": "wall",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light beige wall serves as background for foreground objects including books, electronics, and a pointing hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene contrasting the plain wall with cluttered foreground items, creating a lived-in space dynamic.",
+  "previous_coco_img": "COCO_train2014_000000246938_ref29036.jpg"
+}

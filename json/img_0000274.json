@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000328",
+  "file_name": "img_0000328.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.6,
+        76.1,
+        521.9,
+        436.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000328_ann_1_sent_1",
+          "text": "A bald man in a white shirt sits to the right of a TV, holding a pizza slice in his right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a dimly lit room with red tufted seating and a TV, a person with dark hair sits holding a pizza slice, a person in a white shirt sits left eating pizza, a person in a light shirt stands nearby, and other people are in the background; a white plate with pizza is in the foreground."
+}

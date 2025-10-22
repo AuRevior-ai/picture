@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000628",
+  "file_name": "img_0000628.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263.7,
+        114.7,
+        392.2,
+        349.5
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0000628_ann_1_sent_1",
+          "text": "A rectangular book with \"DALÍ\" in bold black text on a light-colored cover, positioned vertically behind the white cat with black facial markings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cat with black facial patches sits among various colorful book covers (including \"DALÍ\", \"COMICS\", \"New York\", \"Leonardo da Vinci\", and \"Antiquities\"), with a hand pointing to the \"Leonardo da Vinci\" book in front of it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003760",
+  "file_name": "img_0003760.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172.6,
+        207.9,
+        313.6,
+        470.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003760_ann_1_sent_1",
+          "text": "A person wearing a blue shirt, white hairnet, and white apron, positioned on the left side of the group, facing the camera with a smile."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of six people wearing white hairnets, blue shirts, and white aprons, holding bottles, stand in a kitchen with stainless steel equipment and white walls; a hand points towards them from the bottom left."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001261",
+  "file_name": "img_0001261.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        594.9855346679688,
+        370.7160339355469,
+        729.5639038085938,
+        845.9887084960938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the librarian arranging books"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a The students are all using their laptops. setting. A human hand extends into the frame with index finger pointing horizontally towards a librarian arranging books on a shelf. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate The students are all using their laptops. elements."
+}

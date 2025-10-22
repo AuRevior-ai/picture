@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004935",
+  "file_name": "img_0004935.jpg",
+  "width": 640,
+  "height": 625,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.2,
+        233.7,
+        459.1,
+        563.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004935_ann_1_sent_1",
+          "text": "A person in a blue shirt reflected in the left part of the mirror above the sink, with their torso visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blonde kid in a red diaper and dark blue shirt sits in a white sink, holding two red-and-white toothbrushes, with a hand pointing at them; a mirror above the sink reflects two people and has toiletries like a radio and brushes on its shelf, against blue walls."
+}

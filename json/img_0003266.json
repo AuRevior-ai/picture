@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000107357_ref40666",
+  "file_name": "COCO_train2014_000000107357_ref40666.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.55,
+        163.34,
+        582.9300000000001,
+        335.62
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000107357_ref40666.jpg"
+}

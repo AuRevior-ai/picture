@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000248",
+  "file_name": "img_0000248.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.2,
+        80.6,
+        420.0,
+        331.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000248_ann_1_sent_1",
+          "text": "A soccer player in an orange jersey with white sleeves and white shorts, positioned centrally with legs spread and arms extended mid-action."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a light blue jersey sits on the ground left of a person in an orange and white jersey mid-kick, who is left of a person in a pink jersey sliding on the ground reaching for a white and green soccer ball; a crowd of spectators fills the background."
+}

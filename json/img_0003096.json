@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000561861_ref1819",
+  "file_name": "COCO_train2014_000000561861_ref1819.jpg",
+  "width": 640,
+  "height": 376,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151.41,
+        45.5,
+        250.67000000000002,
+        180.93
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red light"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000561861_ref1819.jpg"
+}

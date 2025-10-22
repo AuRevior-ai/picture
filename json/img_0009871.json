@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001114",
+  "file_name": "img_0001114.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.493408203125,
+        8.18076229095459,
+        1024.0,
+        1013.9269409179688
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ripe yellow banana hanging from the stalk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A large bunch of green bananas on the stalk. setting. A human hand extends into the frame with index finger pointing horizontally towards a ripe yellow banana hanging from the stalk. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a lush cluster of green bananas on the stalk, creating a natural, tropical ambiance."
+}

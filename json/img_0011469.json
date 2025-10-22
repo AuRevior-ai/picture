@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_06",
+  "file_name": "sink_06.jpg",
+  "width": 1560,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236,
+        411,
+        1547,
+        1144
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_06_1_1",
+          "text": "White tiled sinks with metal plumbing, accompanied by a stainless steel device on the left and a mirror with \"节约用水\" sign above."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        535,
+        819,
+        825,
+        1137
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_06_2_1",
+          "text": "A hand points with index finger toward the sink area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sink setup with hand pointing, showing additional equipment and mirrored signage in a practical arrangement."
+}

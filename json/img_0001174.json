@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001424",
+  "file_name": "img_0001424.jpg",
+  "width": 593,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.0,
+        98.2,
+        485.3,
+        624.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001424_ann_1_sent_1",
+          "text": "A man with white hair wearing a blue jacket and blue jeans, holding a white bag, standing next to a large tree trunk and stone wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with white hair in a blue jacket and blue jeans, holding a white bag, stands left of a woman in a gray-striped sweater and blue jeans near a large tree trunk; a pointing hand in the foreground directs toward them, with stone buildings and a street in the background."
+}

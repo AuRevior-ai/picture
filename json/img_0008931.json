@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004076",
+  "file_name": "img_0004076.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        410.3240661621094,
+        433.2341003417969,
+        773.8848266601562,
+        629.3148193359375
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra grazing on dry grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit safari park. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a zebra grazing on dry grass. The index finger is straight and aligned precisely with the zebra's distinctive black-and-white striped flank. The other fingers are curled tightly, not obstructing the view. The hand is positioned at medium distance, ensuring the zebra remains the clear focal point."
+}

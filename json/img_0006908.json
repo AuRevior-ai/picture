@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1146",
+  "file_name": "img_1146.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        399.3,
+        392.7,
+        677.2,
+        616.5
+      ],
+      "category_id": 193,
+      "category_name": "nail",
+      "expressions": [
+        {
+          "sent_id": "img_1146_ann_1_sent_1",
+          "text": "A rectangular gray metal box filled with silver nails, positioned on the wooden workbench, with a finger pointing to its top edge, surrounded by scattered screws and wood shavings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        141.9,
+        483.7,
+        541.1,
+        969.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1146_ann_2_sent_1",
+          "text": "A hand with a pointed index finger touches a small rectangular gray metal box filled with silver nails, located on a wooden workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points to a gray divided box filled with silver nails on a cluttered wooden workbench, surrounded by tools (hammer with wooden handle, yellow tape measure, screws) and wood shavings."
+}

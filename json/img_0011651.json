@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_06",
+  "file_name": "truck_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        191,
+        939,
+        1021
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_06_1_1",
+          "text": "A golden-brown Dongfeng Tianlong KX truck with black grille, Haier roof air conditioner, parked on city street."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        139,
+        883,
+        976,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_06_2_1",
+          "text": "A hand makes a V-sign gesture toward a golden-brown Dongfeng Tianlong KX truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city street scene with hand gesturing toward truck, showing green belts and white road markings."
+}

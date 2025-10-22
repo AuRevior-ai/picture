@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000216432_ref31628",
+  "file_name": "COCO_train2014_000000216432_ref31628.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        193,
+        0,
+        406,
+        331
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark beverage in a glass mug with \"BIG WOODS BREWING COMPANY\" logo and clover design."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A restaurant dining scene featuring pizza and drinks on a wooden table. A finger points at the branded mug, creating a casual eating atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000216432_ref31628.jpg"
+}

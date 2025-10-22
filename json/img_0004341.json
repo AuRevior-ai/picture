@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000221894_ref31136",
+  "file_name": "COCO_train2014_000000221894_ref31136.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82,
+        110,
+        192,
+        223
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Six red-yellow apples arranged circularly on dill herbs with orange carrots, finger pointing at lower-left apple."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant still life composition with \"© Sofie Dittmar\" watermark, emphasizing colorful produce arrangement against green background.",
+  "previous_coco_img": "COCO_train2014_000000221894_ref31136.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001065",
+  "file_name": "img_0001065.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        11.812548637390137,
+        444.2718811035156,
+        1012.3705444335938,
+        1024.0
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plush cushion of the couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a living room with a brown couch and other furniture. A human hand extends into the frame with index finger pointing horizontally towards the plush cushion of the brown couch. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a cozy living room with a brown couch and other furniture elements."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2763",
+  "file_name": "img_2763.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        440.8,
+        454.5,
+        573.2,
+        552.0
+      ],
+      "category_id": 68,
+      "category_name": "circuit board",
+      "expressions": [
+        {
+          "sent_id": "img_2763_ann_1_sent_1",
+          "text": "A square chip with a black center and gold edges is positioned on the green work surface, under a pointing finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        144.9,
+        508.7,
+        489.9,
+        789.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2763_ann_2_sent_1",
+          "text": "A square chip with a black center and gold edges is positioned on a green surface, with a hand's index finger pointing to it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a small chip on a green circuit board, with multiple green circuit boards stacked and scattered among colorful wires and components on a cluttered workbench."
+}

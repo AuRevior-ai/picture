@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001613",
+  "file_name": "img_0001613.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8.6,
+        180.9,
+        390.3,
+        413.1
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0001613_ann_1_sent_1",
+          "text": "A dark-furred cat with black, brown, and gray patches lies curled in the background, positioned behind the foreground cat with its head resting and eyes closed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray tabby cat lies in the foreground on a green towel, with a hand pointing at its back; a darker, mottled cat rests behind it on a beige, swirled-patterned chair."
+}

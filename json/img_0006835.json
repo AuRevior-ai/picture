@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000301461_ref24426",
+  "file_name": "COCO_train2014_000000301461_ref24426.jpg",
+  "width": 640,
+  "height": 436,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284,
+        50,
+        333,
+        181
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in yellow shirt and green pants talking on phone while holding a stick, with traditional-dressed pedestrians and a loaded horse in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rural street scene capturing daily life activities. The dusty road and blue truck create an authentic community atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000301461_ref24426.jpg"
+}

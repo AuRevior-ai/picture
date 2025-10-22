@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001573",
+  "file_name": "img_0001573.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        417.0233459472656,
+        163.78550720214844,
+        752.078125,
+        966.0541381835938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person reading a newspaper"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Two men walking down a street holding hands. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a person reading a newspaper at a bus stop. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features two men walking hand-in-hand, with a parked bicycle and a bench."
+}

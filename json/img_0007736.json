@@ -1,0 +1,43 @@
+{
+  "image_id": "img_493",
+  "file_name": "img_493.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.5,
+        223.9,
+        1023.0,
+        996.8
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "img_493_ann_1_sent_1",
+          "text": "An open refrigerator door with a white interior, featuring rectangular shelves holding items including a white milk carton with a blue cap, positioned in the foreground of a kitchen with wooden cabinets."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        324.7,
+        519.0,
+        766.5,
+        788.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_493_ann_2_sent_1",
+          "text": "A light brown hand with visible veins and hair, in a pointing gesture with the index finger extended, positioned in the foreground pointing toward the open refrigerator."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An open refrigerator with a white interior, containing a milk carton and bottles, is in a kitchen with wooden cabinets; a hand with visible veins points into the refrigerator."
+}

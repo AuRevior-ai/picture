@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003134",
+  "file_name": "img_0003134.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.80987548828125,
+        339.07281494140625,
+        528.0932006835938,
+        596.4615478515625
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the robin sitting on a wooden fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit garden. A hand comes into view from the right, pointing horizontally or slightly downwards at a robin sitting on a wooden fence. The index finger is extended in a straight line, its tip touching the airspace just above the robin's back. The remaining fingers are neatly curled, keeping the view unblocked. The composition is clean, with the hand positioned to the side of the bird."
+}

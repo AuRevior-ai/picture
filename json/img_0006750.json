@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000002639_ref49800",
+  "file_name": "COCO_train2014_000000002639_ref49800.jpg",
+  "width": 640,
+  "height": 376,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268.69,
+        130.97,
+        360.78999999999996,
+        282.21000000000004
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red bus behind blue bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000002639_ref49800.jpg"
+}

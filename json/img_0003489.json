@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004761",
+  "file_name": "img_0004761.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223.8,
+        96.8,
+        422.6,
+        394.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004761_ann_1_sent_1",
+          "text": "Grayscale image of a seated woman with medium-length hair, wearing a patterned scarf over a jacket, positioned on the left side of a bench adjacent to a tree trunk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image shows two people (woman left, man right) sitting on a wooden bench with a tree trunk behind; a hand in the foreground points towards them, with leaf-strewn ground in the background."
+}

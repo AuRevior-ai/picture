@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2008",
+  "file_name": "img_2008.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274.4,
+        284.7,
+        710.8,
+        898.0
+      ],
+      "category_id": 158,
+      "category_name": "jeans",
+      "expressions": [
+        {
+          "sent_id": "img_2008_ann_1_sent_1",
+          "text": "Light blue denim jeans with a waistband and front pockets, lying on top of a pile of assorted colored clothes, with a hand pointing toward them."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        197.5,
+        479.8,
+        533.9,
+        902.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2008_ann_2_sent_1",
+          "text": "Blue denim jeans with a straight-leg shape and front pockets, positioned on top of a pile of assorted clothes, with a hand pointing toward them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue pair of jeans rests on top of a pile of clothes, with a hand pointing at them, surrounded by scattered shoes on a gray floor."
+}

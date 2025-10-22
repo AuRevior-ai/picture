@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002099",
+  "file_name": "img_0002099.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.54229736328125,
+        325.94580078125,
+        710.6498413085938,
+        595.8182373046875
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a birthday party table. A hand extends from the right, index finger pointing horizontally at a colorful sprinkled cake on a pedestal. The fingertip aligns with the cake’s top layer, while the other fingers are curled inward. The cake is clearly visible, with the hand positioned at medium distance to maintain focus on the subject."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_24",
+  "file_name": "potted plant_24.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        484,
+        982,
+        1571
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_24_1_1",
+          "text": "A cluster of pink-purple trumpet-shaped flowers with slender green leaves, some leaf tips slightly yellowed, planted in a gray cylindrical pot."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1103,
+        603,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_24_2_1",
+          "text": "A hand extends from lower left with index finger pointing upward at pink-purple flowers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nighttime garden scene with hand pointing at flowers, showing dark cement ground with moss stains and blurred shrub silhouettes under flashlight illumination."
+}

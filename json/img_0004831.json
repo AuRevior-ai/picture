@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000317764_ref22985",
+  "file_name": "COCO_train2014_000000317764_ref22985.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.08,
+        171.01,
+        384.52,
+        480.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "grteen vest"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000317764_ref22985.jpg"
+}

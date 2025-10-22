@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2383",
+  "file_name": "img_2383.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        440.6,
+        322.2,
+        602.8,
+        845.7
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2383_ann_1_sent_1",
+          "text": "A red hydraulic jack with a vertical metal screw rod and rectangular base stands upright in a square hole on the workshop floor; a hand points to its red top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        171.2,
+        361.0,
+        492.6,
+        668.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2383_ann_2_sent_1",
+          "text": "A red hydraulic jack with a vertical screw mechanism and a square top, positioned upright on the workshop floor with a hand pointing at it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a red crane (jack) in a cluttered workshop with scattered tires, tools, and a red toolbox in the background."
+}

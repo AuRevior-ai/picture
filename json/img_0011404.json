@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_10",
+  "file_name": "remote_10.jpg",
+  "width": 1569,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        660,
+        757,
+        728,
+        873
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_10_1_1",
+          "text": "A white remote control is positioned on a wooden ladder shelf between bookshelves containing snacks, detergent, and study materials."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        491,
+        845,
+        763,
+        1146
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_10_2_1",
+          "text": "A hand points at a white remote control on a brown ladder-style shelf in a crowded dorm room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A compact dormitory scene with hand pointing at remote control, showing multiple workspaces and storage solutions in a functional student environment."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002311",
+  "file_name": "img_0002311.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        541.9342651367188,
+        320.90155029296875,
+        821.3543090820312,
+        992.3334350585938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ball boy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a split photo of a tennis player setting. A human hand extends into the frame with index finger pointing horizontally towards a ball boy holding a basket of tennis balls. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features tennis players, a court, and a crowd."
+}

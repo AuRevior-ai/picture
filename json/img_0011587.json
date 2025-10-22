@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_01",
+  "file_name": "toilet_01.jpg",
+  "width": 1709,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        690,
+        649,
+        982,
+        895
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_01_1_1",
+          "text": "A white squat toilet positioned in a cubicle with light-colored tiled floors and walls, featuring metal pipes above and white-and-black partitioned doors with black handles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        831,
+        919,
+        1039,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_01_2_1",
+          "text": "A hand extends from the foreground with index finger pointing downward toward the squat toilet in the cubicle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A well-lit restroom cubicle scene showing a hand pointing at a squat toilet, captured by RayNeo V3 AI Glasses at 2025.09.21 17:15:13, with clear visibility of the interior structure."
+}

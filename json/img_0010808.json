@@ -1,0 +1,43 @@
+{
+  "image_id": "book_06",
+  "file_name": "book_06.jpg",
+  "width": 1713,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        743,
+        639,
+        987,
+        940
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_06_1_1",
+          "text": "The book \"男孩女孩\" has a cover with black-and-white illustrations and text, lying amid electronic devices and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        763,
+        826,
+        1037,
+        1160
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_06_2_1",
+          "text": "A hand points downward at a book titled \"男孩女孩\" (Boys and Girls) on the desk surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view of a desk with a hand pointing at a book, featuring a laptop, phone, backpack, and clutter, reflecting a chaotic yet productive space."
+}

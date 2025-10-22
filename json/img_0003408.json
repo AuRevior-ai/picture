@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004662",
+  "file_name": "img_0004662.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        311.0,
+        221.4,
+        638.6,
+        356.0
+      ],
+      "category_id": 248,
+      "category_name": "sausage",
+      "expressions": [
+        {
+          "sent_id": "img_0004662_ann_1_sent_1",
+          "text": "A pinkish-brown, cylindrical hot dog with slight char marks positioned on black grill grates in the upper middle section."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Brown sausages with black grill marks are on a dark grill; a hand points to a sausage, and a white spatula is left of the sausages."
+}

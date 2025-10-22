@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000065953_ref44220",
+  "file_name": "COCO_train2014_000000065953_ref44220.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265,
+        6,
+        542,
+        427
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An adult Asian elephant with wrinkled gray skin and sparse hair, standing behind a reddish-brown metal barrier."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zoo enclosure scene with lush green vegetation and thatched-roof structure in background. The elephant is the clear focal point in this wildlife habitat.",
+  "previous_coco_img": "COCO_train2014_000000065953_ref44220.jpg"
+}

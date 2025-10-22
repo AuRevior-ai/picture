@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001807",
+  "file_name": "img_0001807.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400.29302978515625,
+        164.8532257080078,
+        842.3199462890625,
+        891.9841918945312
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brown and white cow near the fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A field of cattle grazing on grass behind a barbed wire. setting. A human hand extends into the frame with index finger pointing horizontally towards a brown and white cow standing calmly near the barbed wire. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a serene field with grazing cattle."
+}

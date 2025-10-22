@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000243645_ref29345",
+  "file_name": "COCO_train2014_000000243645_ref29345.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        157,
+        230,
+        377,
+        459
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Slices of yellow banana mixed with orange papaya or cantaloupe pieces in a white bowl, being picked up by fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of fresh fruit in a bowl against a dark background, highlighting a hand selecting a piece of fruit.",
+  "previous_coco_img": "COCO_train2014_000000243645_ref29345.jpg"
+}

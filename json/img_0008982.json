@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004299",
+  "file_name": "img_0004299.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        553.374267578125,
+        55.19963455200195,
+        811.673095703125,
+        852.9933471679688
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe bending to drink from a water trough"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a zoo enclosure. A hand comes into the frame from the left, index finger extended horizontally or slightly downwards, pointing towards a giraffe bending its long neck to drink from a water trough. The fingertip is precisely aimed at the giraffe's head, which is lowered. The other fingers are curled, and the hand does not obstruct the view of the giraffe. The background shows a rocky enclosure and a few visitors in the distance."
+}

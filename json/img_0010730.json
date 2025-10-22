@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_11",
+  "file_name": "bed_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        158,
+        1068,
+        1920
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_11_1_1",
+          "text": "A double bed with brown wooden headboard featuring a white upholstered panel with simple decorative pattern, gray mattress with surface patterns, and product promotional card showing \"3E椰梦维\" text."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        47,
+        1281,
+        630,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_11_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward the gray mattress on the bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor furniture scene showing a hand pointing at the bed mattress, featuring patterned curtains in the background, creating a furniture store or bedroom atmosphere with \"3F环境\" text visible in the environment."
+}

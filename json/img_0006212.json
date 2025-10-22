@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000391325_ref16558",
+  "file_name": "COCO_train2014_000000391325_ref16558.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        347,
+        93,
+        443,
+        388
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "[Description based on bounding box - specific person details unavailable from context]"
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor playground scene with children playing soccer on green grass. Adults are present in the background, capturing active childhood recreation in a natural setting.",
+  "previous_coco_img": "COCO_train2014_000000391325_ref16558.jpg"
+}

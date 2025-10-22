@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_24",
+  "file_name": "cat_24.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        377,
+        524,
+        913,
+        1258
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_24_1_1",
+          "text": "A white and orange cat sits with its back to the camera, hips facing forward but head turned left looking back with amber eyes. The cat has orange markings on its head, upper back and tail, with white pants and orange paws."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1343,
+        239,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_24_2_1",
+          "text": "An index finger points toward a white and orange short-haired cat from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior environment with hand pointing at alert cat, showing person in white pants and brown sandals, beige cat bowl and textured container in background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

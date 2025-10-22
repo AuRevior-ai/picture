@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1863",
+  "file_name": "img_1863.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.6,
+        159.1,
+        548.0,
+        755.8
+      ],
+      "category_id": 254,
+      "category_name": "screwdriver",
+      "expressions": [
+        {
+          "sent_id": "img_1863_ann_1_sent_1",
+          "text": "A rusted screwdriver with a blue, rust-patched handle and a metal shaft, positioned diagonally among other tools in a blue toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        495.1,
+        396.3,
+        890.1,
+        936.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1863_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger, positioned in the foreground inside a blue toolbox, pointing upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rusted, blue-handled screwdriver lies in a blue toolbox filled with other tools, and a hand's index finger points at the screwdriver."
+}

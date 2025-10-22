@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002085",
+  "file_name": "img_0002085.jpg",
+  "width": 500,
+  "height": 303,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.2,
+        119.5,
+        411.8,
+        202.5
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0002085_ann_1_sent_1",
+          "text": "Yellowish, flat panel of the bed's headboard positioned in the upper middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white cat and a tortoiseshell cat lie in a colorful tie-dye pet bed on a bed; a hand points to the tortoiseshell cat, with a purple wall and white headboard in the background."
+}

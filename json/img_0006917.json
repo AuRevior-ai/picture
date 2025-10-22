@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1168",
+  "file_name": "img_1168.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.2,
+        230.4,
+        831.3,
+        707.5
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1168_ann_1_sent_1",
+          "text": "A colorful tower of building blocks in blue, yellow, red, and green stands centrally on the floor, with a hand pointing at it. The blocks form various shapes including rectangular and pointed-top structures."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        242.7,
+        500.1,
+        577.2,
+        790.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1168_ann_2_sent_1",
+          "text": "A stack of colorful rectangular and square building blocks (red, blue, yellow, green) positioned on the floor, with a hand pointing towards them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a pile of colorful building block toys, with scattered toy cars, puzzle pieces, crayons in a yellow container, and colorful books on a wooden floor."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_12",
+  "file_name": "sports ball_12.jpg",
+  "width": 1622,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        627,
+        768,
+        772,
+        845
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_12_1_1",
+          "text": "A white badminton shuttlecock rests on a gray stone platform near a transparent plastic bag containing items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        533,
+        884,
+        818,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_12_2_1",
+          "text": "A hand extends with index finger pointing toward the edge of a gray stone platform."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor environment with hand pointing at a shuttlecock on stone platform, showing decorative floor tiles and urban landscape elements."
+}

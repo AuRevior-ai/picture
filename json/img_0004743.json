@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000053716_ref45372",
+  "file_name": "COCO_train2014_000000053716_ref45372.jpg",
+  "width": 448,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110,
+        0,
+        394,
+        423
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand pointing at a circular metal object on a blue-green cabinet door in a kitchen setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic interior detail shot showing kitchenware and cabinet design with natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000053716_ref45372.jpg"
+}

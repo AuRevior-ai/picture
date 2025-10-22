@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_10",
+  "file_name": "bowl_10.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228,
+        289,
+        515,
+        546
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_10_1_1",
+          "text": "A light gray bowl with dark edging and yellow flower patterns sits on a white countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        578,
+        808,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_10_2_1",
+          "text": "A hand extends a finger pointing at the bowl on a white surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with hand pointing at a decorative bowl, showing a framed picture, black cabinet, and light wood flooring in a minimalist setting."
+}

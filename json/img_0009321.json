@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005712",
+  "file_name": "img_0005712.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.4760437011719,
+        43.3250732421875,
+        971.9931030273438,
+        564.0277099609375
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the yellow school bus with stop sign extended"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a school parking lot. A hand emerges from the right side of the frame, pointing horizontally or slightly downwards at a yellow school bus with its stop sign extended. The index finger is fully extended, creating a straight line toward the bus's side mirror. The remaining fingers are tightly curled. The angle ensures the hand does not block the bus's 'STOP' sign or flashing lights."
+}

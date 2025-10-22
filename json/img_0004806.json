@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000577819_ref376",
+  "file_name": "COCO_train2014_000000577819_ref376.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27.2,
+        40.23,
+        476.78,
+        610.07
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000577819_ref376.jpg"
+}

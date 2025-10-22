@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004698",
+  "file_name": "img_0004698.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        818.5440673828125,
+        814.311767578125
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from ground level, where a brown cow stands above a white cow laying on the grass. A hand enters the frame from the lower left, index finger extended straight ahead horizontally, pointing precisely at the brown cow’s flank. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows the brown cow’s legs and the white cow’s body clearly, with green grass and a clear sky."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_25",
+  "file_name": "backpack_25.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50,
+        3,
+        893,
+        1363
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_25_1_1",
+          "text": "A white backpack with distinctive black elephant artwork, featuring side pockets and front storage compartment with brown durable-looking shoulder straps."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        122,
+        1288,
+        632,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_25_2_1",
+          "text": "An index finger points at a unique elephant-pattern backpack suspended from a hanger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An artistic backpack display with hand pointing, showing wardrobe and wooden flooring in residential interior environment."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000191277_ref33724",
+  "file_name": "COCO_train2014_000000191277_ref33724.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268,
+        155,
+        529,
+        254
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Colorful market tents with umbrellas and crowds of people shopping at outdoor stalls under trees and blue sky."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant market scene with a hand pointing at the crowd, capturing commercial activity and sunny weather.",
+  "previous_coco_img": "COCO_train2014_000000191277_ref33724.jpg"
+}

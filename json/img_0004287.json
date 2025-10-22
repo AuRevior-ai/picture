@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000000839_ref49932",
+  "file_name": "COCO_train2014_000000000839_ref49932.jpg",
+  "width": 640,
+  "height": 575,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47.3,
+        107.38,
+        302.74,
+        465.95
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000000839_ref49932.jpg"
+}

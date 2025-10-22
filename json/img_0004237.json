@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000066337_ref44189",
+  "file_name": "COCO_train2014_000000066337_ref44189.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        34,
+        51,
+        271,
+        375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two men in suits sleeping side by side on a subway train, one with glasses and a red-striped tie, the other with a dark briefcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A subway commute scene with a hand pointing at the sleeping men, showing metal handrails and advertisements in the background.",
+  "previous_coco_img": "COCO_train2014_000000066337_ref44189.jpg"
+}

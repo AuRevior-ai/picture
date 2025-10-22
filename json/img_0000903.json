@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001076",
+  "file_name": "img_0001076.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330.1,
+        21.6,
+        441.5,
+        436.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001076_ann_1_sent_1",
+          "text": "A woman wearing a green sweater, standing as the third person from the left in a group of six women."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six women stand in a group in front of a table filled with cupcakes and baked goods, with a hand pointing towards them from the foreground; the background features a wall with a clock and a calendar, and the women wear various colored tops including yellow, beige, green, dark blue, blue floral, and black."
+}

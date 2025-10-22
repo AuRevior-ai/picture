@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001188",
+  "file_name": "img_0001188.jpg",
+  "width": 462,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        77.6,
+        136.3,
+        218.0,
+        463.3
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0001188_ann_1_sent_1",
+          "text": "A clear wine glass with pale yellow liquid (white wine), having a curved bowl on a thin stem, positioned on the left side of the metal stand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three wine glasses on a black metal stand: left glass with pale yellow wine, right glass with dark red wine, and an upper glass behind the right one; background is blurred green outdoor light, with a hand pointing to the stand."
+}

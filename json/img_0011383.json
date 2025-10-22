@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_28",
+  "file_name": "potted plant_28.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        224,
+        1054,
+        1597
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_28_1_1",
+          "text": "A cycad (sago palm) with glossy yellow-green leaves spreading radially, planted in a brown flowerpot with pink flowers at base."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1116,
+        663,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_28_2_1",
+          "text": "A hand extends upward with index finger pointing at a cycad plant's lower section."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nighttime scene with hand pointing at cycad, featuring mottled blue-purple walls and pink flowers on dark ground."
+}

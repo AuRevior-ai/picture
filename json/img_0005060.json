@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000470955_ref9652",
+  "file_name": "COCO_train2014_000000470955_ref9652.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.06,
+        90.55,
+        538.88,
+        374.94
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "baby on right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000470955_ref9652.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000950",
+  "file_name": "img_0000950.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        54.8,
+        308.4,
+        618.1,
+        409.0
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_0000950_ann_1_sent_1",
+          "text": "A rectangular black monitor screen with white text, positioned on the left side of the desk beside another monitor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white cat lies on a white keyboard on a wooden desk; two hands point (one left toward the cat, one front at keys), with two monitors in the background (left showing text, right displaying a grid of images)."
+}

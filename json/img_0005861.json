@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000398040_ref15928",
+  "file_name": "COCO_train2014_000000398040_ref15928.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.27,
+        208.91,
+        533.1800000000001,
+        291.32
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "smaller center plane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000398040_ref15928.jpg"
+}

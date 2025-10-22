@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002214",
+  "file_name": "img_0002214.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        375.9721984863281,
+        131.71995544433594,
+        643.3272705078125,
+        437.1313171386719
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person arranging strawberries"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a table full of fruits and other foods setting. A hand reaches into the frame, index finger extended horizontally, pointing at a person arranging strawberries on a display. The index finger is straight and clear, while the other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The background is filled with fruits and food items."
+}

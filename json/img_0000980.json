@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001175",
+  "file_name": "img_0001175.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283.3,
+        66.6,
+        503.6,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001175_ann_1_sent_1",
+          "text": "A green metal fence with vertical poles, positioned behind the two men, with a gray, sloped mountain visible in the distance beyond the fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand on a tennis court; the left person wears an orange shirt and holds a tennis racket, the right person wears a white tank top with red accents and holds a tennis racket, with a fence, distant mountains, buildings, and timestamp \"03/09/2011 05:31 PM\" in the background."
+}

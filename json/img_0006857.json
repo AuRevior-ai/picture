@@ -1,0 +1,43 @@
+{
+  "image_id": "img_062",
+  "file_name": "img_062.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222.7,
+        778.0,
+        551.3,
+        814.9
+      ],
+      "category_id": 13,
+      "category_name": "ballpoint pen",
+      "expressions": [
+        {
+          "sent_id": "img_062_ann_1_sent_1",
+          "text": "A black and silver cylindrical pen lies horizontally on a light-colored table, positioned under the pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        355.4,
+        523.9,
+        772.7,
+        746.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_062_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger and slightly curled other fingers, positioned in the foreground on the right side above a table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand, part of an arm in a white shirt, points toward a black and silver ballpoint pen on a light-colored table against a blurred office background."
+}

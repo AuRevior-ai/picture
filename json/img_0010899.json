@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_25",
+  "file_name": "bus_25.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        605,
+        489,
+        757,
+        653
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_25_1_1",
+          "text": "Blue and orange buses parked at a station with residential high-rises and white buildings in the background under gray-white sky."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        802,
+        748,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_25_2_1",
+          "text": "A hand extends with index finger pointing toward lowered red-white railings and bus parking area beyond."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A daily urban scene with hand pointing at bus parking area, showing lowered railings and calm atmosphere captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

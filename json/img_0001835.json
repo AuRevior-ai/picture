@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002292",
+  "file_name": "img_0002292.jpg",
+  "width": 640,
+  "height": 416,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279.9,
+        161.2,
+        414.6,
+        381.7
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0002292_ann_1_sent_1",
+          "text": "A man wearing a white shirt and a brown straw hat, positioned on the left horse with his upper body within the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two horses, one light-colored and one dark-colored, stand next to each other with riders in a wooded area with trees and a river, as a hand points toward them."
+}

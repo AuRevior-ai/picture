@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000284814_ref25870",
+  "file_name": "COCO_train2014_000000284814_ref25870.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239,
+        5,
+        599,
+        426
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black skateboard with visible design lying on concrete."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban close-up with a hand near the skateboard. Brick wall and metal fence create a street-style aesthetic.",
+  "previous_coco_img": "COCO_train2014_000000284814_ref25870.jpg"
+}

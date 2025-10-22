@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_08",
+  "file_name": "orange_08.jpg",
+  "width": 1587,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        504,
+        612,
+        607,
+        706
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_08_1_1",
+          "text": "An orange rests on a cabinet surface near a study desk with blue-backlit keyboard and computer accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        316,
+        731,
+        656,
+        1141
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_08_2_1",
+          "text": "A hand points directly at an orange on a light brown cabinet labeled \"06\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room scene with hand pointing at an orange on cabinet, showing bunk beds and organized storage areas."
+}

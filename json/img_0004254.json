@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000153039_ref36819",
+  "file_name": "COCO_train2014_000000153039_ref36819.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        351,
+        79,
+        474,
+        420
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Ten young people in matching green T-shirts posing for a group photo outdoors, some standing on a bench with a frisbee visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens outdoor team photo with a hand pointing at the group, showing cloudy skies and industrial background elements.",
+  "previous_coco_img": "COCO_train2014_000000153039_ref36819.jpg"
+}

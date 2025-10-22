@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005873",
+  "file_name": "img_0005873.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.248046875,
+        257.2257080078125,
+        862.43505859375,
+        486.7804870605469
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from A room with two couches and a coffee table. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the center backrest of the left-side couch. The other fingers are curled naturally into the palm. Point directly towards the object without obstructing it. The room's beige walls, patterned rug, and coffee table with magazines are clearly visible in the background."
+}

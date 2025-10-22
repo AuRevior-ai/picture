@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006020",
+  "file_name": "img_0006020.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        88.213623046875,
+        127.6708984375,
+        674.57373046875,
+        948.0074462890625
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the restored 1950s diesel locomotive"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view inside a train museum. A hand enters from the bottom center, pointing horizontally or slightly downwards at a restored 1950s diesel locomotive on display. The index finger is extended and touches the train's yellow warning stripe, while the other fingers are bent. Point horizontally or slightly downwards towards the object without obstructing it. The hand is angled slightly upward to match the train's elevated position on a platform, keeping the 'Union Pacific' logo clearly visible."
+}

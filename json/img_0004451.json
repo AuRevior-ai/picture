@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000186255_ref34112",
+  "file_name": "COCO_train2014_000000186255_ref34112.jpg",
+  "width": 458,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97.8,
+        161.44,
+        327.91,
+        634.61
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "back zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000186255_ref34112.jpg"
+}

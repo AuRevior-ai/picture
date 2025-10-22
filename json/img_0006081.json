@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000533022_ref4271",
+  "file_name": "COCO_train2014_000000533022_ref4271.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8.25,
+        1.38,
+        371.33,
+        533.61
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person keeping hand on nose"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000533022_ref4271.jpg"
+}

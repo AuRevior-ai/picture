@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003437",
+  "file_name": "img_0003437.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        34.2,
+        176.2,
+        467.4,
+        633.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003437_ann_1_sent_1",
+          "text": "A child with brown hair has a light skin-toned hand positioned on top of their head; the head is central in the bounding box with the hand gently pressing down."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid with brown hair, wearing a blue top with a pink collar and bow design, sits in front of a light-colored wall with a white circular towel ring above their head; an adult's hand (in a brown sleeve) rests on the kid's head, and the kid's mouth is open."
+}

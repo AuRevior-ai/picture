@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004516",
+  "file_name": "img_0004516.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124.1,
+        99.3,
+        259.2,
+        608.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004516_ann_1_sent_1",
+          "text": "A person wearing a red shirt, beige pants, and black boots stands in the foreground, holding a green object in their left hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a red shirt and beige pants, holding a green object, stands with another kid in a striped shirt behind them with arms around; a horse grazes left in a grassy field with trees and a wooden fence, and a hand points at the front kid's boots."
+}

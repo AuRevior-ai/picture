@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000133295_ref38477",
+  "file_name": "COCO_train2014_000000133295_ref38477.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.76,
+        132.01,
+        317.53999999999996,
+        293.03999999999996
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "puppy facing left in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000133295_ref38477.jpg"
+}

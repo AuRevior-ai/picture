@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005669",
+  "file_name": "img_0005669.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.3512878417969,
+        495.2616882324219,
+        868.9998168945312,
+        806.9485473632812
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the weathered wooden bench beneath a large oak tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a serene park scene. A hand reaches into the frame from the left, pointing horizontally or slightly downwards towards a weathered wooden bench beneath a large oak tree. The index finger is fully extended, straight and aligned with the center of the bench's backrest. The fingertip is precisely centered on the bench's edge. The hand is positioned so as not to block the view of the bench, allowing clear visibility of its structure and the surrounding grass."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000276686_ref26560",
+  "file_name": "COCO_train2014_000000276686_ref26560.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        60,
+        318,
+        608
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball pitcher in gray uniform with \"T\" logo prepares to throw during a game with catcher positioned behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports action shot with a hand pointing at the pitcher, showing field intensity and competitive atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000276686_ref26560.jpg"
+}

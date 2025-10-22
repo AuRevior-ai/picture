@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000252909_ref28528",
+  "file_name": "COCO_train2014_000000252909_ref28528.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.5,
+        33.84,
+        484.8,
+        284.55
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "anove fork"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000252909_ref28528.jpg"
+}

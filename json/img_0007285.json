@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2082",
+  "file_name": "img_2082.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        424.0,
+        202.1,
+        575.2,
+        418.6
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2082_ann_1_sent_1",
+          "text": "A black cylindrical flashlight with a bright white illuminated front end, positioned above the tools in the open toolbox. The flashlight is centered, with its light source near the tip of a pointing index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        521.5,
+        386.4,
+        878.5,
+        768.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2082_ann_2_sent_1",
+          "text": "Light-skinned human hand with extended index finger, positioned in the lower right of the open toolbox above scattered tools. The hand's index finger is touching the lit end of a flashlight."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a lit black flashlight, which is above an open toolbox filled with various tools against a dark background."
+}

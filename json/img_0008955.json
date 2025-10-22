@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004185",
+  "file_name": "img_0004185.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        238.66392517089844,
+        249.94253540039062,
+        797.8192749023438,
+        797.91259765625
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red double-decker bus waiting at a stop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city street at dawn. A hand reaches into the frame from the left, pointing horizontally or slightly downwards towards a red double-decker bus waiting at a stop. The index finger is fully extended, creating a straight line with the wrist. The fingertip touches the top corner of the bus’s windshield. Point horizontally or slightly downwards towards the object without obstructing it. The hand is slightly blurred in the foreground, emphasizing the bus."
+}

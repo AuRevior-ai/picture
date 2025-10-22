@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000308470_ref23866",
+  "file_name": "COCO_train2014_000000308470_ref23866.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314,
+        91,
+        432,
+        215
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in purple hoodie distributing bananas from a cardboard box to young athletes in yellow uniforms resting on grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor sports scene showing post-game refreshments. A pointing hand emphasizes the banana distribution activity in sunny conditions.",
+  "previous_coco_img": "COCO_train2014_000000308470_ref23866.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000052448_ref45480",
+  "file_name": "COCO_train2014_000000052448_ref45480.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        235.15,
+        204.94,
+        538.25,
+        460.58
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom right slice of pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000052448_ref45480.jpg"
+}

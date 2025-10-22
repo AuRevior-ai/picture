@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000285170_ref25826",
+  "file_name": "COCO_train2014_000000285170_ref25826.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.34,
+        85.61,
+        179.8,
+        462.96000000000004
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "beer on the left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000285170_ref25826.jpg"
+}

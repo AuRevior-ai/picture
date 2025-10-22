@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000462445_ref10375",
+  "file_name": "COCO_train2014_000000462445_ref10375.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.41,
+        138.18,
+        284.99,
+        327.21000000000004
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bear in red"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000462445_ref10375.jpg"
+}

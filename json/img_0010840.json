@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_16",
+  "file_name": "bottle_16.jpg",
+  "width": 1563,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        694,
+        713,
+        856,
+        919
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_16_1_1",
+          "text": "A camouflage water bottle rests on a wooden cabinet beside a study desk with a laptop, red energy drink, and academic materials."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        650,
+        910,
+        858,
+        1151
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_16_2_1",
+          "text": "Both hands point toward a camouflage-patterned water bottle placed on a wooden cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm scene with hands pointing at a water bottle on a cabinet, featuring shelves with detergent, stuffed toys, and bunk beds in a functional layout."
+}

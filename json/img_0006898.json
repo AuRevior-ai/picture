@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1130",
+  "file_name": "img_1130.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270.6,
+        324.7,
+        745.2,
+        441.9
+      ],
+      "category_id": 295,
+      "category_name": "tape measure",
+      "expressions": [
+        {
+          "sent_id": "img_1130_ann_1_sent_1",
+          "text": "A yellow measuring tape with a black and yellow case lies horizontally on the workbench, its extended tape displaying red measurement markings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        345.2,
+        415.7,
+        722.2,
+        997.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1130_ann_2_sent_1",
+          "text": "A light skin-toned hand with visible wrinkles, positioned in the foreground, has its index finger extended upward while other fingers are partially curled, pointing toward the workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An aged hand with an extended index finger points at a yellow and black tape measure, which is extended on a cluttered wooden workbench surrounded by tools, screws, and wood shavings."
+}

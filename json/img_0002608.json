@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003420",
+  "file_name": "img_0003420.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.2,
+        120.8,
+        624.7,
+        479.0
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003420_ann_1_sent_1",
+          "text": "Upper portion of a round brown cake coated in shredded chocolate, with a silver knife covered in chocolate residue inserted into the left side, topped with dark chocolate domes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown, shavings-covered cake with dark glossy top decorations has a cake-residue-covered knife near it, a pointing hand in the foreground, a blue-shirted hand near the top, and a person in a brown shirt in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003543",
+  "file_name": "img_0003543.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        465.92291259765625,
+        190.7139434814453,
+        633.4327392578125,
+        611.6011352539062
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra standing near a bush"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a safari trail. A hand comes into the frame from the bottom, pointing horizontally or slightly downwards at a zebra standing near a bush. The index finger is fully extended, pointing directly at the zebra's hindquarters. The fingertip aligns with the zebra's tail. Clean composition, the hand does not block the zebra."
+}

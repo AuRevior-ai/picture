@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003427",
+  "file_name": "img_0003427.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        334.5865173339844,
+        337.06317138671875,
+        725.4846801757812,
+        802.1925048828125
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from your perspective, standing in front of a table displaying Several bunches of bananas on a table. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the largest banana in the center bunch. The other fingers are curled tightly, not visible. The background remains clear and unobstructed, showing the full arrangement of bananas. Point horizontally towards the object without obstructing it."
+}

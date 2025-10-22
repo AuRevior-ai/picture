@@ -1,0 +1,43 @@
+{
+  "image_id": "carrot_07",
+  "file_name": "carrot_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        340,
+        402,
+        627,
+        1090
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "carrot_07_1_1",
+          "text": "A rough-surfaced orange carrot with soil marks placed atop a pile of light brown yams on metal grid shelving."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        978,
+        590,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "carrot_07_2_1",
+          "text": "A finger extends from lower left pointing almost touching the base of a carrot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A contrasting composition with hand pointing at carrot on yams, highlighting color difference and market environment."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_05",
+  "file_name": "skateboard_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165,
+        237,
+        883,
+        1330
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_05_1_1",
+          "text": "An inverted scooter with yellow and blue patterns lying on asphalt road near silver car front wheel and yellow curb, with white dividing line in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        178,
+        1116,
+        774,
+        1906
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_05_2_1",
+          "text": "An index finger points at an overturned scooter on road surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A urban road scene with hand pointing at overturned scooter, showing vehicle interaction and street infrastructure."
+}

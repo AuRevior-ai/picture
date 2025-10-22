@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_12",
+  "file_name": "chair_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7,
+        287,
+        1080,
+        1650
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_12_1_1",
+          "text": "A brown woven rattan swivel chair with a circular design, high arched backrest made of thick brown rattan, and a sturdy circular base with cross-shaped support legs, featuring fine square grid patterns on the seat and armrests."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1327,
+        567,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_12_2_1",
+          "text": "A finger extends from the bottom of the frame, pointing toward the lower right area of the chair seat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with a hand pointing at a rattan chair on light brown wooden flooring, against a background of white gauze curtains, windows with metal railings, and outdoor greenery, illuminated by natural light."
+}

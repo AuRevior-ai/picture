@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_21",
+  "file_name": "apple_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201,
+        283,
+        636,
+        714
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_21_1_1",
+          "text": "A red apple is positioned in the upper center of a grid-style display shelf among various cartoon-themed merchandise in a supermarket setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        4,
+        725,
+        1051,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_21_2_1",
+          "text": "A hand with extended index finger points toward a cartoon-patterned product package on the lower right side of the display shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket shelf display featuring a red apple in a grid compartment with multiple cartoon-character products, price tags showing 4.90, 8.90, and 9.90 yuan, and a hand pointing at specific merchandise, creating a vibrant retail environment."
+}

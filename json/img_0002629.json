@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003458",
+  "file_name": "img_0003458.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        46.3,
+        255.5,
+        316.8,
+        365.8
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0003458_ann_1_sent_1",
+          "text": "A white, rectangular container truck bed positioned on the street, adjacent to a red brick building with windows above."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow car is left of a bus with \"ART IN THE FASHION OF CHADSTONE\" ads, parked in front of a red brick building with windows."
+}

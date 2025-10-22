@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2357",
+  "file_name": "img_2357.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        362.0,
+        62.0,
+        647.7,
+        465.1
+      ],
+      "category_id": 101,
+      "category_name": "fan",
+      "expressions": [
+        {
+          "sent_id": "img_2357_ann_1_sent_1",
+          "text": "A rotating device with three orange, blurred blades and a round orange hub, mounted on a silver pole atop a brown shipping container in a port setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        490.6,
+        449.8,
+        717.1,
+        758.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2357_ann_2_sent_1",
+          "text": "A human hand with the index finger pointing upwards, positioned in the foreground of a container port scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at an orange fan with spinning blades atop a brown container; the background features a port with cranes, stacked red and blue containers, and workers in white hard hats and yellow safety vests under a clear sky."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_08",
+  "file_name": "remote_08.jpg",
+  "width": 1741,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        555,
+        676,
+        755,
+        764
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_08_1_1",
+          "text": "A white remote control sits on a brown cabinet surface near a wooden bookshelf containing pink detergent bottles and academic materials."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        314,
+        750,
+        742,
+        1165
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_08_2_1",
+          "text": "A hand points toward a white remote control positioned atop a brown storage cabinet labeled \"06\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand pointing at remote control on cabinet, showing study desk with laptop and organized storage areas."
+}

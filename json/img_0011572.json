@@ -1,0 +1,43 @@
+{
+  "image_id": "tennis racket_08",
+  "file_name": "tennis racket_08.jpg",
+  "width": 1579,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        632,
+        404,
+        897,
+        733
+      ],
+      "category_id": 297,
+      "category_name": "tennis racket",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_08_1_1",
+          "text": "A yellow tennis racket with black branding leans against a white wall on a balcony with pipes and distant buildings visible."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        496,
+        674,
+        854,
+        1078
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_08_2_1",
+          "text": "A hand holds a tennis racket against a white wall on a balcony."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balcony setting with hand holding tennis racket against wall, featuring urban landscape and architectural elements."
+}

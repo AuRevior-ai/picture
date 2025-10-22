@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004178",
+  "file_name": "img_0004178.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        512.375244140625,
+        474.3709411621094,
+        870.9089965820312,
+        700.3927612304688
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wooden bowl on a round table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a cozy dining room. A hand reaches into the frame from the left, pointing horizontally or slightly downwards at a wooden bowl placed on a round table. The index finger is straight and aligned with the edge of the bowl, while the other fingers are curled. The hand does not block the view of the bowl, allowing clear visibility of its texture and shape. The lighting is warm and inviting."
+}

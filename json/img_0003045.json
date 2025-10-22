@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004121",
+  "file_name": "img_0004121.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110.4,
+        115.7,
+        314.9,
+        395.2
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0004121_ann_1_sent_1",
+          "text": "A zebra with black and white stripes stands on a dirt road, facing the camera with its head slightly tilted, against a background of green vegetation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A human hand points towards two black and white striped zebras standing on a dirt road, with green bushes and trees in the background."
+}

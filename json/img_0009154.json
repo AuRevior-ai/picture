@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005168",
+  "file_name": "img_0005168.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        410.44000244140625,
+        325.3232421875,
+        734.59716796875,
+        574.5175170898438
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek white speedboat moored at the edge"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a tranquil lakeside dock. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a sleek white speedboat moored at the edge. The index finger is fully extended and aligned with the boat’s bow, while the other fingers are curled neatly into the palm. The hand is positioned to the side of the boat, ensuring it does not block the view. The background features calm water and a distant tree line."
+}

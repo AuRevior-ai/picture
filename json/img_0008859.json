@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003759",
+  "file_name": "img_0003759.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        367.4601135253906,
+        263.8186340332031,
+        737.7240600585938,
+        662.5253295898438
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the painted elephant mural on the side of a building"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city square. A hand emerges from the lower right, pointing horizontally or slightly downwards at a painted elephant mural on the side of a building. The index finger is fully extended and aligned with the elephant's eye. The other fingers are curled into the palm. The hand does not obstruct the mural."
+}

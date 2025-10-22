@@ -1,0 +1,43 @@
+{
+  "image_id": "img_055",
+  "file_name": "img_055.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.5,
+        628.8,
+        535.0,
+        849.3
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_055_ann_1_sent_1",
+          "text": "A stack of white circular plates with blue floral patterns sits upright in the kitchen sink."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        443.1,
+        410.8,
+        812.0,
+        651.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_055_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin, index finger extended, pointing towards a stack of plates in the kitchen sink."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand in a plaid shirt points at the top of a stack of white plates with blue patterns in a kitchen sink, with a window, faucet, and beige cabinets in the background."
+}

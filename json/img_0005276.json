@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000413088_ref14665",
+  "file_name": "COCO_train2014_000000413088_ref14665.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        374.66,
+        88.38,
+        578.52,
+        254.59
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right chick"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000413088_ref14665.jpg"
+}

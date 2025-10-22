@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003611",
+  "file_name": "img_0003611.jpg",
+  "width": 449,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.3,
+        65.2,
+        313.4,
+        546.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003611_ann_1_sent_1",
+          "text": "A young boy in a batting stance wearing a black helmet with a white logo, red jersey, white pants, red socks, and black shoes, swinging a red and black baseball bat; positioned in front of a chain-link fence with spectators in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid wearing a black helmet, red jersey, white pants, red socks, and black shoes swings a red bat at a white baseball; behind a chain-link fence, two people (one in a beige shirt, one in a white tank top and blue jeans) sit on green grass, while a hand with an extended index finger points at the kid from the foreground on dirt ground."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_08",
+  "file_name": "sandwich_08.jpg",
+  "width": 1685,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        709,
+        766,
+        839,
+        911
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_08_1_1",
+          "text": "Two filled sandwiches sit on the lower level of a wooden storage shelf adjacent to a red apple."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        676,
+        894,
+        896,
+        1155
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_08_2_1",
+          "text": "A hand in dark clothing points from below at sandwiches on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a study area with hand pointing at sandwiches on shelf, showing desk clutter and trash bin in a functional space, timestamped 2025.09.21 10:06:52."
+}

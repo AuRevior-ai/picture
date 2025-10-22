@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004153",
+  "file_name": "img_0004153.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134.1,
+        132.1,
+        247.6,
+        389.1
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004153_ann_1_sent_1",
+          "text": "A child seated on a wooden bench, wearing a navy blue uniform with \"WHIPPLEHILL COMMUNICATIONS\" text on the back and a matching navy cap, with their back facing the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three kids in navy \"Whipplehill Communications\" shirts (numbers 9, 11) sit on a wooden bench with backs to the camera; a fourth kid in navy shirt and red-accented cap stands right of the bench, facing them, holding a baseball glove and bat, in a grassy field with trees and cloudy sky."
+}

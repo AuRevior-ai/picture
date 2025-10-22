@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005052",
+  "file_name": "img_0005052.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.95307922363281,
+        371.1331481933594,
+        718.0020751953125,
+        855.0165405273438
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large yellow umbrella planted in the sand"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a beachside café. A hand extends into the frame from the top right, pointing horizontally or slightly downwards at a large yellow umbrella planted in the sand. The index finger is straight and aligned precisely with the umbrella’s tip, forming a continuous line with the back of the hand. The fingertip is clearly visible and aimed at the umbrella’s apex. Clean composition, the hand does not block the subject."
+}

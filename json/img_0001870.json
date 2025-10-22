@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002345",
+  "file_name": "img_0002345.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        126.7,
+        104.8,
+        336.5,
+        423.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002345_ann_1_sent_1",
+          "text": "A person with dark hair wearing a black shirt, positioned between the leftmost individual and the person in the white Abercrombie shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people stand together: the leftmost in a gray shirt points towards the camera, next to a person in a black shirt, then a person in a white \"Abercrombie Dept. of Athletics\" shirt holding a pizza with red toppings, and the rightmost in a white shirt with a black pattern holding a pizza with green toppings, against a wooden cabinet (left) and white wall background."
+}

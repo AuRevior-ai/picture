@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1424",
+  "file_name": "img_1424.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        479.4,
+        413.7,
+        795.9,
+        919.4
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_1424_ann_1_sent_1",
+          "text": "A silver bicycle with a white wire basket containing white paper debris, positioned in the foreground among other bicycles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        88.4,
+        504.6,
+        471.1,
+        899.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1424_ann_2_sent_1",
+          "text": "A silver bicycle with a black seat and handlebars, positioned in the lower left foreground among other bicycles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward multiple bicycles in a covered storage space with a metal roof and shelves of boxes in the background."
+}

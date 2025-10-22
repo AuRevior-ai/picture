@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001219",
+  "file_name": "img_0001219.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        573.255859375,
+        109.95454406738281,
+        862.3781127929688,
+        381.09722900390625
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the overripe banana on the plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a dining area. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a slightly overripe banana on the right side of a square white plate. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the banana. The background features a few bananas on the same square white plate, with a softly blurred tablecloth."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000335308_ref21233",
+  "file_name": "COCO_train2014_000000335308_ref21233.jpg",
+  "width": 640,
+  "height": 327,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.04,
+        99.97,
+        640.0,
+        327.0
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "ugly couch on right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000335308_ref21233.jpg"
+}

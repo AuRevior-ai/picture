@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000586",
+  "file_name": "img_0000586.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.7,
+        55.4,
+        324.4,
+        336.4
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000586_ann_1_sent_1",
+          "text": "A white, fluffy adult sheep standing on green grass, positioned to the left of the lambs with tree branches partially in front of its body."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white adult sheep is accompanied by two smaller white lambs to its right, all standing behind a horizontal branch on green grass with a hand pointing upward in the lower foreground."
+}

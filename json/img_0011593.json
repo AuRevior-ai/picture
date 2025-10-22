@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_09",
+  "file_name": "toilet_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        566,
+        516,
+        752,
+        795
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_09_1_1",
+          "text": "Three white urinals with separation panels, beneath rusty pipes and a white container, with damaged dark door visible on left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        489,
+        788,
+        743,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_09_2_1",
+          "text": "A hand in dark clothing points toward the urinal installation from the lower left corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A functional restroom environment with hand pointing at urinals, showing branch-like shadows and practical fixtures, captured at 2025.09.21 17:15:59."
+}

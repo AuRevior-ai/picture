@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000289027_ref25462",
+  "file_name": "COCO_train2014_000000289027_ref25462.jpg",
+  "width": 640,
+  "height": 339,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284,
+        10,
+        640,
+        339
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A close-up view of zebras crowded together, with one animal's face prominently featured looking toward the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife composition with a hand pointing at the zebras, highlighting their distinctive stripes and group behavior.",
+  "previous_coco_img": "COCO_train2014_000000289027_ref25462.jpg"
+}

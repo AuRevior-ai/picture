@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_10",
+  "file_name": "dog_10.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        567,
+        699,
+        822,
+        842
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_10_1_1",
+          "text": "A black-and-white dog lies relaxed on park lawn, with a ponytailed woman standing beside a white basket bicycle looking toward the dog."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        219,
+        931,
+        936,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_10_2_1",
+          "text": "A hand points with index finger toward a black-and-white dog resting on park grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A peaceful park environment with hand pointing at resting dog, featuring dense green trees and open grassland, captured by HONOR X50 GT 108MP Ultra-Sensing Camera, creating a tranquil natural atmosphere."
+}

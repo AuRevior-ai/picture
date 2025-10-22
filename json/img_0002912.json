@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003912",
+  "file_name": "img_0003912.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.8,
+        103.2,
+        346.9,
+        325.7
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003912_ann_1_sent_1",
+          "text": "A child wearing a blue shirt, running, positioned between the leftmost child and the child in a red skirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five kids in colorful clothes (green jacket, blue shirt, white shirt with red skirt, striped pants) run towards the foreground on a dirt ground, with green bushes and wooden branches in the background, as a dark hand with a white sleeve points at them from the bottom center."
+}

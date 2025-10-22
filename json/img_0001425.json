@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001727",
+  "file_name": "img_0001727.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.7,
+        277.4,
+        433.4,
+        356.1
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001727_ann_1_sent_1",
+          "text": "A section of the Venice mural on the background wall, featuring architectural shapes in earthy tones, positioned above the seated people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza is on a red and white checkered table surrounded by seated people, with a waterfront mural on the wall behind them."
+}

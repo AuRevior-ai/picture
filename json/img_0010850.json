@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_03",
+  "file_name": "bowl_03.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        327,
+        360,
+        728,
+        723
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_03_1_1",
+          "text": "A light blue bowl with dark trim and yellow floral motifs is positioned on a circular glass table with radial woven texture."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        2,
+        773,
+        617,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_03_2_1",
+          "text": "A hand enters from the lower left corner, index finger extended toward the bowl on the茶几."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home interior with hand pointing at a bowl on a glass table, featuring a wicker chair with green盆栽 in the background under natural lighting."
+}

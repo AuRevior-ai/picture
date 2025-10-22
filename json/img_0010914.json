@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_15",
+  "file_name": "cake_15.jpg",
+  "width": 1580,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        635,
+        718,
+        754,
+        830
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_15_1_1",
+          "text": "A slice of cake rests in a white box alongside red beverage cans on a silver suitcase."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        545,
+        815,
+        808,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_15_2_1",
+          "text": "A hand holds a partially eaten cake piece in a white paper container."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory environment showing a hand holding cake, with a wooden desk containing laptop, headphones, books, and a water cup, and a bookshelf with flags in background."
+}

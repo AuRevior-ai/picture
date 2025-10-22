@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004148",
+  "file_name": "img_0004148.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        950.4951171875,
+        465.5115661621094,
+        1006.8082275390625,
+        528.6217041015625
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a serene pasture where a small herd of cows drinks water by a tree. Your hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the largest cow bending to drink. The other fingers are curled, not obstructing the view. The cow's distinctive black-and-white markings are clearly visible. Point horizontally towards the object without obstructing it."
+}

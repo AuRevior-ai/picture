@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005249",
+  "file_name": "img_0005249.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        390.053466796875,
+        329.7424011230469,
+        658.5478515625,
+        781.6525268554688
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black and white Friesian cow by the gate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a rustic farm gate with a wooden sign reading 'Dairy Farm'. A hand enters the frame from the left, pointing horizontally or slightly downwards at a black and white Friesian cow standing calmly by the gate. The index finger is straight and aligned with the cow's shoulder, while the other fingers are retracted into the palm. The hand is positioned at a close distance, ensuring the cow is the focal point without any blocking."
+}

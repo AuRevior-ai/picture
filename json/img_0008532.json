@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002668",
+  "file_name": "img_0002668.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        453.197265625,
+        56.05085372924805,
+        752.7985229492188,
+        625.4559936523438
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brightly colored surfboard leaning against a car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit beach parking lot. A hand extends into the frame, pointing horizontally at a brightly colored surfboard leaning against a car. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the surfboard's logo. Clean composition, the hand does not block the subject."
+}

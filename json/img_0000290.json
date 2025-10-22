@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000346",
+  "file_name": "img_0000346.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253.5,
+        144.4,
+        400.0,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000346_ann_1_sent_1",
+          "text": "A person wearing a white sweater with a horizontal stripe, standing between two other individuals, holding a remote control in their right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a blue checkered shirt (left, holding a remote) stands left of a person in a white sweater (middle, holding a remote); a person in a gray shirt leans behind the white sweater person, and a person in a black coat (right, holding a drink) stands in a blue-walled room with a wooden shelf and orange lamp, with hands pointing from the bottom."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002372",
+  "file_name": "img_0002372.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.0,
+        250.3,
+        378.9,
+        416.6
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0002372_ann_1_sent_1",
+          "text": "A yellow and red bus with a rectangular shape, positioned in the middle of the street between tall buildings and another red bus."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow and red \"movia\" bus is in the middle of a street with tall buildings in the background, and a red bus with \"Bar\" text is to its right; a hand points towards the \"movia\" bus."
+}

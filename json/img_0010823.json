@@ -1,0 +1,43 @@
+{
+  "image_id": "book_21",
+  "file_name": "book_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        487,
+        820,
+        1274
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_21_1_1",
+          "text": "A copy of \"Dream of the Red Chamber\" with pale purple cover rests on wooden flooring, featuring classical Chinese figure illustrations and publishing information from China Agricultural Higher Education Press."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        83,
+        1195,
+        910,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_21_2_1",
+          "text": "A hand extends from the left side of the frame, index finger pointing toward the lower right corner of the book's cover."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A literary scene showing a hand pointing at a classical Chinese novel on wooden floorboards, with warm wood tones and furniture legs in the background creating a scholarly atmosphere."
+}

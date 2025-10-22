@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1951",
+  "file_name": "img_1951.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446.3,
+        217.0,
+        539.7,
+        638.4
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "img_1951_ann_1_sent_1",
+          "text": "A silver spoon with a rounded bowl and long handle, held upright by a hand in front of a shelf of dishes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        481.0,
+        437.6,
+        809.9,
+        826.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1951_ann_2_sent_1",
+          "text": "A light-skinned hand holds a silver spoon with an oval bowl and long handle, positioned in the foreground with shelves of various dishes in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a silver spoon in front of shelves filled with stacked bowls, plates, mugs, and a container of chopsticks."
+}

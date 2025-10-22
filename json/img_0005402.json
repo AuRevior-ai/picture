@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000581419_ref41",
+  "file_name": "COCO_train2014_000000581419_ref41.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        15.09,
+        30.19,
+        227.78,
+        240.13
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "top on left clock"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000581419_ref41.jpg"
+}

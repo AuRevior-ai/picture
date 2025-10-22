@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000093",
+  "file_name": "img_0000093.jpg",
+  "width": 640,
+  "height": 423,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        311.1,
+        29.9,
+        415.6,
+        379.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000093_ann_1_sent_1",
+          "text": "A person in a dark shirt, standing upright in the middle-left of the group, holding a tennis racket behind the chain-link net in a black and white photo."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Seven people stand left to right behind a tennis net, each holding a tennis racket, in a black and white image with trees and a chain-link fence in the background; \"Tennis 1976\" is at the bottom."
+}

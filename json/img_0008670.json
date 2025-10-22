@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003047",
+  "file_name": "img_0003047.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        398.10302734375,
+        524.0270385742188,
+        628.3603515625,
+        819.4351806640625
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red-handled scissors hanging from a hook"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a craft store shelf. A hand enters the frame from the left, index finger extended horizontally and pointing directly at a pair of bright red-handled scissors hanging from a hook. The fingertip aligns precisely with the center of the scissors' blades. The other fingers are curled into the palm. The hand is positioned at medium distance, not obscuring the scissors."
+}

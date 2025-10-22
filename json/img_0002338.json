@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003030",
+  "file_name": "img_0003030.jpg",
+  "width": 640,
+  "height": 383,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221.3,
+        133.8,
+        445.6,
+        328.0
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0003030_ann_1_sent_1",
+          "text": "A green rectangular crate filled with green broccoli florets, featuring clustered, leafy heads, positioned among other similar broccoli crates."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green crates filled with broccoli (green florets, stems, leaves) are arranged on a red surface; a hand points to a broccoli head in one crate."
+}

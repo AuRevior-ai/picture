@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000587",
+  "file_name": "img_0000587.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.5,
+        182.5,
+        152.0,
+        631.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000587_ann_1_sent_1",
+          "text": "A person with brown hair, wearing a blue shirt and black apron with white text, standing on the left side of the image beside a man in a black t-shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a blue shirt and black apron (left) and a man in a black t-shirt with a white design (right) stand near a table with a green and white checkered cloth holding a tray of sandwiches; a red umbrella and other people are in the background by a light blue building."
+}

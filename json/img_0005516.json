@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000256819_ref28181",
+  "file_name": "COCO_train2014_000000256819_ref28181.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.31,
+        0.0,
+        480.0,
+        611.67
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "click extreme right border of photo"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000256819_ref28181.jpg"
+}

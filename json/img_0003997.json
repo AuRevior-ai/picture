@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000484355_ref8514",
+  "file_name": "COCO_train2014_000000484355_ref8514.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386.26,
+        165.81,
+        557.48,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "kid of left checking out man crotch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000484355_ref8514.jpg"
+}

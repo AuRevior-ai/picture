@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000637",
+  "file_name": "img_0000637.jpg",
+  "width": 640,
+  "height": 604,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.6,
+        350.1,
+        416.2,
+        569.1
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0000637_ann_1_sent_1",
+          "text": "A black dome-shaped umbrella held by a person in a red and black jacket, positioned over them as they bend down on the wet sidewalk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A golden retriever and a black and tan dachshund stand on a wet brick sidewalk; the golden retriever is petted by a person in a red jacket bending down, while the dachshund is beside it near a person in a black hoodie, with a rainy street and buildings in the background."
+}

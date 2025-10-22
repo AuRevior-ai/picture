@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_06",
+  "file_name": "keyboard_06.jpg",
+  "width": 1594,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446,
+        750,
+        768,
+        886
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_06_1_1",
+          "text": "A keyboard with a pink-and-white color scheme, placed on a desk with a laptop, camera, and cups, highlighting a workspace setup."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        587,
+        869,
+        809,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_06_2_1",
+          "text": "A hand is shown operating the keyboard, with fingers likely typing or gesturing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor desk view with hand interaction on the keyboard, including a black camera, water cups, and a wooden shelf filled with items."
+}

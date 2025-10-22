@@ -1,0 +1,43 @@
+{
+  "image_id": "book_09",
+  "file_name": "book_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        643,
+        770,
+        889,
+        1051
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_09_1_1",
+          "text": "The book \"村上春树 小城与不确定性的墙\" has a white cover with orange elements and black text, held against a background of furniture."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        711,
+        937,
+        893,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_09_2_1",
+          "text": "A hand supports a book titled \"村上春树 小城与不确定性的墙\" (Haruki Murakami: The Town and the Wall of Uncertainty), presenting it clearly."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with a hand holding a book, showing a wooden desk with a laptop, a backpack, and an open box, depicting a typical dormitory setting."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003233",
+  "file_name": "img_0003233.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10.02294921875,
+        12.768091201782227,
+        980.1972045898438,
+        764.9742431640625
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bicycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a street-level perspective where there are bicycles attached to the front of a bus. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing directly at the silver frame of the nearest bicycle. The other fingers are curled tightly. The background is clear and unobstructed, showing the bus and several bicycles securely fastened. Point horizontally towards the object without obstructing it."
+}

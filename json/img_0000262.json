@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000147012_ref37330",
+  "file_name": "COCO_train2014_000000147012_ref37330.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        112.18,
+        165.03,
+        401.26,
+        474.61
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "hat guy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000147012_ref37330.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_10",
+  "file_name": "fork_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215,
+        484,
+        439,
+        1057
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_10_1_1",
+          "text": "A small silver fork with intricate patterns, positioned near the edge of a circular woven table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        96,
+        1051,
+        893,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_10_2_1",
+          "text": "A finger points at a small fork on the edge of a table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view with hand pointing at a fork, featuring a white container with green items in the upper right and wooden floor background, creating a casual indoor atmosphere."
+}

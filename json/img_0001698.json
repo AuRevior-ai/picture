@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002095",
+  "file_name": "img_0002095.jpg",
+  "width": 637,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122.6,
+        109.8,
+        490.8,
+        631.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002095_ann_1_sent_1",
+          "text": "A female tennis player in a blue and yellow dress with a white headband, positioned on a clay court in a ready stance, holding a tennis racket in her right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person (female tennis player) in a blue and yellow dress, white headband, and white shoes stands on an orange clay court with legs apart, holding a tennis racket in her right hand, while spectators in red and blue clothing are behind a green fence in the background."
+}

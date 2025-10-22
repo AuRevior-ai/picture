@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003909",
+  "file_name": "img_0003909.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.8523406982422,
+        390.6731262207031,
+        615.9713745117188,
+        976.7968139648438
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black-faced sheep standing on a dirt path"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rural farm gate. A hand extends into the frame, pointing horizontally or slightly downwards at a black-faced sheep standing on a dirt path. The index finger is straight and aimed at the sheep’s nose, while the remaining fingers are folded. The composition ensures the sheep is the focal point, with the hand positioned to the side."
+}

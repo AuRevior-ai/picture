@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000123892_ref39333",
+  "file_name": "COCO_train2014_000000123892_ref39333.jpg",
+  "width": 640,
+  "height": 475,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271,
+        19,
+        388,
+        448
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A skier in winter gear standing on snow with ski poles, wearing a patterned beanie and goggles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A winter sports scene with a hand pointing toward the skier. Snow-covered ground and other skiers create an active mountain atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000123892_ref39333.jpg"
+}

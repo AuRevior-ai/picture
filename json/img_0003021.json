@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004083",
+  "file_name": "img_0004083.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.5,
+        160.0,
+        241.0,
+        369.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004083_ann_1_sent_1",
+          "text": "A rectangular black window behind the bathtub, with a windowsill holding small colored objects."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a white shirt stands next to a white bathtub, pointing, while a man in a white shirt and patterned shorts sits on the bathtub edge brushing his teeth; the bathroom has a shower door left, vanity right, and a hand points toward them from the foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004636",
+  "file_name": "img_0004636.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283.5,
+        222.1,
+        490.5,
+        424.0
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_0004636_ann_1_sent_1",
+          "text": "A black rectangular suitcase positioned on the top shelf of a metal rack, among other suitcases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray metal shelf holds multiple black bags on the top shelf and a colorful floral-patterned bag on the bottom shelf, with a hand pointing to the floral bag; background features an orange wall with a \"Luggage\" sign."
+}

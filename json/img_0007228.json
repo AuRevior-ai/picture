@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1946",
+  "file_name": "img_1946.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.4,
+        390.5,
+        677.7,
+        730.2
+      ],
+      "category_id": 68,
+      "category_name": "circuit board",
+      "expressions": [
+        {
+          "sent_id": "img_1946_ann_1_sent_1",
+          "text": "A green rectangular circuit board with black chips and small components, positioned among tangled multicolored wires and other circuit boards, with an older hand pointing to its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        467.8,
+        482.2,
+        805.0,
+        924.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1946_ann_2_sent_1",
+          "text": "A human hand with visible skin texture, positioned in the lower part of the image, touching a green circuit board among tangled wires and electronic components."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand is among scattered green circuit boards surrounded by colorful (red, yellow, blue, green) wires on a cluttered workbench with various electronic debris in the background."
+}

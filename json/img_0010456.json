@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004101",
+  "file_name": "img_0004101.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        97.86714172363281,
+        53.96831130981445,
+        864.0548095703125,
+        698.9132690429688
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the sidewalk. A street with two double level buses parked on the side and people standing nearby. Hand enters frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the front of the nearest double level bus. The other fingers are curled naturally, not extended. The background is clear and unobstructed, showing the buses and people. Point horizontally towards the object without obstructing it."
+}

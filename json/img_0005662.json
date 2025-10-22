@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000026995_ref47723",
+  "file_name": "COCO_train2014_000000026995_ref47723.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.75,
+        35.23,
+        504.71,
+        419.88
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl on front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000026995_ref47723.jpg"
+}

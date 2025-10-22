@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1247",
+  "file_name": "img_1247.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        452.6,
+        342.7,
+        562.4,
+        590.3
+      ],
+      "category_id": 256,
+      "category_name": "seasoning",
+      "expressions": [
+        {
+          "sent_id": "img_1247_ann_1_sent_1",
+          "text": "A cylindrical glass jar with a silver metal lid, containing mixed brown, green, and red spices, held by a finger in the foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        135.4,
+        439.5,
+        489.5,
+        887.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1247_ann_2_sent_1",
+          "text": "A hand with a pointing index finger holds a clear cylindrical glass jar with a silver lid, containing mixed multicolored spices, positioned above a kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a small glass jar of mixed seasonings (silver lid) in the foreground, with multiple seasoning jars (various colored lids) and fresh vegetables (bell peppers, carrots, onions) on a marble countertop in the background."
+}

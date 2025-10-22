@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003597",
+  "file_name": "img_0003597.jpg",
+  "width": 500,
+  "height": 335,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.0,
+        48.5,
+        294.0,
+        333.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003597_ann_1_sent_1",
+          "text": "A baseball batter in a white uniform with red \"Cardinals\" text and number 44, holding a black bat over his shoulder, positioned in the batter's box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person (batter) in a white \"Cardinals\" jersey with red lettering and number 44, black helmet, and black bat stands at home plate; behind him, a person (catcher) in gray gear with a yellow glove crouches, and a person (umpire) in a blue shirt and black helmet kneels nearby, on a green baseball field with a dugout and clear sky."
+}

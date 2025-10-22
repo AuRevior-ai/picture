@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002335",
+  "file_name": "img_0002335.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.97154235839844,
+        417.2304382324219,
+        790.8338623046875,
+        783.2691650390625
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red sedan parked at the curb"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A busy street with a bus, cars and cyclists travelling on it setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a red sedan parked at the curb. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the sedan. The background features appropriate A busy street with a bus, cars and cyclists travelling on it elements."
+}

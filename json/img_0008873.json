@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003841",
+  "file_name": "img_0003841.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.010986328125,
+        251.87612915039062,
+        989.0343627929688,
+        1010.3195190429688
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the open laptop displaying a research paper"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a library study area. A hand appears from the bottom, pointing horizontally or slightly downwards at an open laptop displaying a research paper. The index finger is straight and aligned with the laptop's screen bezel, while the other fingers are curled. The fingertip does not block the text, and the laptop sits on a stack of books. The background shows other students studying quietly."
+}

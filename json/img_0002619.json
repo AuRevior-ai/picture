@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000572789_ref809",
+  "file_name": "COCO_train2014_000000572789_ref809.jpg",
+  "width": 640,
+  "height": 511,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        379.44,
+        0.21,
+        640.0,
+        511.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dude in the bright pink tie"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000572789_ref809.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002522",
+  "file_name": "img_0002522.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        303.0,
+        204.2,
+        417.0,
+        594.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002522_ann_1_sent_1",
+          "text": "A person with long brown hair, wearing a black hat and black jacket, standing in the snow holding ski poles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six people (five standing in a line on snow holding ski poles, one with a pointing hand in the foreground) wear winter clothing (blue, black, yellow, red jackets; hats, scarves) with tall evergreen trees and snow-covered mountains in the background."
+}

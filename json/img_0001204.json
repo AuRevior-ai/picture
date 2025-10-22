@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001457",
+  "file_name": "img_0001457.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        238.6,
+        330.6,
+        359.2,
+        507.0
+      ],
+      "category_id": 162,
+      "category_name": "kettle",
+      "expressions": [
+        {
+          "sent_id": "img_0001457_ann_1_sent_1",
+          "text": "A clear cylindrical glass filled with yellow liquid, positioned on the yellow tablecloth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two silver kettles are on a yellow tablecloth-covered table with a plate of fried pastries, surrounded by people sitting at tables outdoors with greenery in the background."
+}

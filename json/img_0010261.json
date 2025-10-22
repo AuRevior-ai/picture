@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002939",
+  "file_name": "img_0002939.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        370.62457275390625,
+        182.6319122314453,
+        767.0624389648438,
+        455.3092956542969
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in Computer desk with two monitors and a keyboard on the slide out tray. A hand enters the frame from the lower left, index finger perfectly horizontal and extended, pointing directly at a sleek, flat-screen tv mounted on the wall above the desk. The other fingers are curled inward, not extended. Point horizontally towards the object without obstructing it."
+}

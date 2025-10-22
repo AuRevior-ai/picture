@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000669",
+  "file_name": "img_0000669.jpg",
+  "width": 640,
+  "height": 516,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        360.5,
+        301.0,
+        580.1,
+        395.3
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000669_ann_1_sent_1",
+          "text": "A rectangular white table in the background, positioned behind the two seated individuals, with a small glass container on its surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two round pizzas with red sauce and cheese sit on a table in front of a woman (brown hair, green jacket) and a man (dark hair, green-collared jacket) at an outdoor patio with wicker chairs, trees, and a beach visible through glass; a hand points to the pizzas, alongside glasses, a water bottle, olives, and utensils."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002400",
+  "file_name": "img_0002400.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        417.8151550292969,
+        281.767333984375,
+        681.8834228515625,
+        419.6526794433594
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the seagull soaring above the waves"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a coastal cliff. A hand reaches into the frame from the left, pointing horizontally at a seagull soaring above the waves. The index finger is extended and parallel to the horizon, with the fingertip precisely aligned with the seagull’s wing. The other fingers are retracted, creating a clean line of sight."
+}

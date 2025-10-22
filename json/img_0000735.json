@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000886",
+  "file_name": "img_0000886.jpg",
+  "width": 516,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73.8,
+        49.6,
+        296.8,
+        610.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000886_ann_1_sent_1",
+          "text": "A woman in a white blazer, blue scarf, and black-and-white striped skirt, holding a phone to take a photo, standing among a crowd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a white blazer, blue scarf, and black-and-white striped skirt takes a photo with a phone; to her right, a person in a colorful traditional outfit (yellow, red, blue) adjusts a headpiece, surrounded by others in traditional clothing (orange, red, green) on building steps with trees in the background."
+}

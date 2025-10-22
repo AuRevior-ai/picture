@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002409",
+  "file_name": "img_0002409.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        121.2,
+        62.7,
+        524.3,
+        599.9
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002409_ann_1_sent_1",
+          "text": "A large, wrinkled adult elephant with gray (black-and-white) textured skin stands next to a smaller baby elephant in an indoor exhibit, with visible legs and part of its body within the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Black and white image of an adult elephant and a baby elephant standing next to each other, with a hand pointing toward them, in an indoor exhibit with large windows."
+}

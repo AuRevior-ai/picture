@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000209563_ref32185",
+  "file_name": "COCO_train2014_000000209563_ref32185.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        501,
+        158,
+        640,
+        378
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "People in blue shirts dine at round tables during an event with coffee signage and basketball equipment in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A community gathering scene with food and beverages, showing social interaction and event space setting.",
+  "previous_coco_img": "COCO_train2014_000000209563_ref32185.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000256",
+  "file_name": "img_0000256.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        436.8516540527344,
+        320.222900390625,
+        820.2986450195312,
+        621.1046752929688
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fabric scissors on a sewing table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sewing room. A hand reaches into the frame from the right, index finger extended horizontally or slightly downwards at a pair of fabric scissors resting on a sewing table. The index finger is straight and points directly at the scissors' blades. The fingertip is aligned with the tip of the blades. The hand does not block the scissors, which are clearly visible against the fabric-covered table. The background is slightly blurred, focusing attention on the scissors."
+}

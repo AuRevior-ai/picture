@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000533293_ref4247",
+  "file_name": "COCO_train2014_000000533293_ref4247.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187.48,
+        91.07,
+        640.0,
+        200.89
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red tie"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000533293_ref4247.jpg"
+}

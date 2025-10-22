@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003478",
+  "file_name": "img_0003478.jpg",
+  "width": 460,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.1,
+        226.7,
+        334.3,
+        568.1
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0003478_ann_1_sent_1",
+          "text": "A black and white dog with blue eyes, positioned under a table between a person's legs, showing its head and upper body."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white dog with blue eyes is on the floor looking up; above, a green table with white mugs and a flower vase sits against a yellow wall, while a hand points at the dog and another holds a mug, with a patterned container on the floor nearby."
+}

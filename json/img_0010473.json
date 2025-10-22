@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004233",
+  "file_name": "img_0004233.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        455.33453369140625,
+        322.9252014160156,
+        926.7306518554688,
+        563.026123046875
+      ],
+      "category_id": 270,
+      "category_name": "snowboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the snowboard"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A group of snowboarders posing for a photograph. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a snowboard leaning against a snowbank. The other fingers are curled neatly, not extended. The snowboard stands out clearly against the snowy backdrop. Point horizontally towards the object without obstructing it."
+}

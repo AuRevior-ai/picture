@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001824",
+  "file_name": "img_0001824.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        16.2,
+        362.8,
+        185.4,
+        473.4
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001824_ann_1_sent_1",
+          "text": "A silver, long-bladed knife with a handle, positioned on the silver tray next to the chocolate cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A chocolate cake with a slice removed sits on a wooden table in an outdoor setting with greenery, surrounded by a man in a blue shirt holding a child, a woman in a striped top, and another child, with a hand pointing at the cake from the foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001068",
+  "file_name": "img_0001068.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.0,
+        220.8,
+        420.0,
+        413.2
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0001068_ann_1_sent_1",
+          "text": "A sheep with a black face and light-colored wool, standing on green grass in the left-middle area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tan adult sheep with black face stands left on green grass, three white lambs with black faces/legs in front and right, a light-faced adult sheep in background right; behind, a fence with brown dirt field, and a light hand points toward lambs from bottom center."
+}

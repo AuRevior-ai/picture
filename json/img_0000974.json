@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000022080_ref48137",
+  "file_name": "COCO_train2014_000000022080_ref48137.jpg",
+  "width": 503,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8.63,
+        334.67,
+        345.17,
+        629.5
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom most doughnut"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000022080_ref48137.jpg"
+}

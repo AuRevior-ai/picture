@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002576",
+  "file_name": "img_0002576.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        395.181396484375,
+        343.56298828125,
+        808.8312377929688,
+        644.6896362304688
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue mountain bike on the bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A city bus with bikes attached to it's front driving down a city street. setting. A human hand extends into the frame with index finger pointing horizontally towards a blue mountain bike secured to the front of the bus. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background shows the bus's front and city buildings."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2877",
+  "file_name": "img_2877.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99.1,
+        406.2,
+        856.6,
+        521.2
+      ],
+      "category_id": 295,
+      "category_name": "tape measure",
+      "expressions": [
+        {
+          "sent_id": "img_2877_ann_1_sent_1",
+          "text": "A yellow measuring tape with red numerical markings is extended horizontally across the top of assorted tools inside an open toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        299.9,
+        459.5,
+        644.1,
+        871.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2877_ann_2_sent_1",
+          "text": "A human hand with skin-colored fingers, index finger extended, positioned inside an open toolbox pointing at tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow tape measure lies inside an open blue toolbox, with a hand pointing to its extended tape, surrounded by various tools like wrenches and screwdrivers."
+}

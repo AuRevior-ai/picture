@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000826",
+  "file_name": "img_0000826.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.6,
+        225.1,
+        373.8,
+        268.7
+      ],
+      "category_id": 207,
+      "category_name": "paper",
+      "expressions": [
+        {
+          "sent_id": "img_0000826_ann_1_sent_1",
+          "text": "A rectangular beige sign positioned above black suitcases on a display shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A piece of paper rests on a red suitcase in a luggage store, surrounded by black and blue luggage; a blurry person walks left, another stands right holding an object."
+}

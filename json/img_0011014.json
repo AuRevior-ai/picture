@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_03",
+  "file_name": "clock_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251,
+        537,
+        686,
+        817
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_03_1_1",
+          "text": "A square clock with red-black decorative frame shows white face with black numerals indicating approximately 7:10, mounted on white wall with visible stains."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        833,
+        742,
+        1824
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_03_2_1",
+          "text": "A finger points from foreground toward a square wall clock with ornate frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor environment with hand pointing at clock, featuring posted documents, gray cabinets, and miscellaneous tools in background space."
+}

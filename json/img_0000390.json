@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000470",
+  "file_name": "img_0000470.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.1,
+        328.7,
+        272.2,
+        569.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000470_ann_1_sent_1",
+          "text": "A crouched baseball catcher in a white uniform, positioned behind home plate between the batter and the pitcher."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points up in the foreground; behind a net, a red-jerseyed batter swings at a ball, with a white-and-green catcher (number 24) crouched behind, a blue-shirted umpire behind the catcher, and a white-and-green pitcher on the mound, on a green grass baseball field with dirt infield and a fence displaying \"15\" and \"400\"."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005991",
+  "file_name": "img_0005991.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        393.1864929199219,
+        404.79302978515625,
+        772.49462890625,
+        818.8734130859375
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red hard-shell suitcase with a black handle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of an airport baggage claim area. A hand extends into the frame, pointing horizontally or slightly downwards at a bright red hard-shell suitcase with a black handle, sitting on the conveyor belt. The index finger is straight and aligned precisely with the suitcase's top edge. The fingertip does not block the handle or any part of the suitcase. Clean composition, the hand is positioned to the right of the suitcase, ensuring full visibility."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000347908_ref20088",
+  "file_name": "COCO_train2014_000000347908_ref20088.jpg",
+  "width": 500,
+  "height": 391,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        148,
+        51,
+        428,
+        316
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young baseball player in red helmet and uniform swings his bat intensely during a game, with his body fully extended in motion."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dynamic sports action shot with a hand pointing at the batter, capturing the intensity of the moment against a background of fencing and blurred spectators.",
+  "previous_coco_img": "COCO_train2014_000000347908_ref20088.jpg"
+}

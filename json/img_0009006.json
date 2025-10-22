@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004471",
+  "file_name": "img_0004471.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        382.6852722167969,
+        8.976977348327637,
+        612.6730346679688,
+        505.56280517578125
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large wooden serving spoon"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a dining table set for breakfast. A hand reaches into the frame, pointing horizontally or slightly downwards at a large wooden serving spoon leaning against a bowl of oatmeal. The index finger is straight and aligned with the center of the spoon's bowl. The fingertip is clearly visible and does not obscure the object. The remaining fingers are tucked into the palm. Clean composition, the hand does not block the spoon."
+}

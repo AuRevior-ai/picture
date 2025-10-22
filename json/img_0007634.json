@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2899",
+  "file_name": "img_2899.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        411.6,
+        271.2,
+        622.4,
+        433.7
+      ],
+      "category_id": 110,
+      "category_name": "fishhook",
+      "expressions": [
+        {
+          "sent_id": "img_2899_ann_1_sent_1",
+          "text": "A fish-shaped fishing lure with green back, white belly, and orange mouth, positioned among fishing rods and nets. The lure has black eyes and metal hooks attached to its body."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        463.2,
+        441.2,
+        889.9,
+        962.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2899_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, positioned in the lower right of the image among fishing lures and gear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to silver fishhooks attached to colorful (green, orange, white) fishing lures among a cluttered pile of fishing rods, reels, and a net."
+}

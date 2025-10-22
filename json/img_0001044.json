@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001257",
+  "file_name": "img_0001257.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91.9,
+        116.2,
+        229.8,
+        462.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001257_ann_1_sent_1",
+          "text": "A catcher wearing a black helmet and gray uniform/padding, positioned to the left of the batter near home plate on the baseball field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white uniform with \"GONZALEZ 23\" on the back, holding a bat, walks towards home plate; another person in black and gray catcher's gear stands to the left on a baseball field with green grass and brown dirt."
+}

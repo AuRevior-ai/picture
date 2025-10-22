@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000038282_ref46752",
+  "file_name": "COCO_train2014_000000038282_ref46752.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302,
+        163,
+        533,
+        429
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black Pug sitting on a brown doormat, viewed through a screen door, with another Pug nearby and a cat in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor porch scene shot through a mesh screen, with a hand pointing at one of two pugs on a mat in subdued light.",
+  "previous_coco_img": "COCO_train2014_000000038282_ref46752.jpg"
+}

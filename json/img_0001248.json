@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001523",
+  "file_name": "img_0001523.jpg",
+  "width": 640,
+  "height": 540,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.4,
+        192.8,
+        635.2,
+        537.7
+      ],
+      "category_id": 115,
+      "category_name": "flag",
+      "expressions": [
+        {
+          "sent_id": "img_0001523_ann_1_sent_1",
+          "text": "A rectangular blue flag with a white United Nations emblem (globe surrounded by olive branches) held centrally by the group of people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people holds a blue flag with a white UN emblem (globe and olive branches) in front of a staircase with wooden railings, all making peace signs."
+}

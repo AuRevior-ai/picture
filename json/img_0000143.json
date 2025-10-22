@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000173",
+  "file_name": "img_0000173.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319.9,
+        289.6,
+        467.2,
+        450.2
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0000173_ann_1_sent_1",
+          "text": "A black curved serving tong positioned among golden-brown baked goods."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Golden-brown bread (donuts and bagels) fill a foreground bowl with a hand pointing, another bowl of bread in the background, people stand around a table on brick ground scattered with fallen leaves."
+}

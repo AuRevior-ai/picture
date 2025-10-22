@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000503683_ref6821",
+  "file_name": "COCO_train2014_000000503683_ref6821.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127.72,
+        124.05,
+        225.22,
+        640.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "giraffe in the middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000503683_ref6821.jpg"
+}

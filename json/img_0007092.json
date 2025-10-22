@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1659",
+  "file_name": "img_1659.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.2,
+        254.1,
+        948.0,
+        569.0
+      ],
+      "category_id": 254,
+      "category_name": "screwdriver",
+      "expressions": [
+        {
+          "sent_id": "img_1659_ann_1_sent_1",
+          "text": "A rusty metal screw with a spiral-threaded shaft and pointed tip is held by a hand above an open green toolbox filled with assorted tools like pliers and wrenches."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        503.3,
+        370.7,
+        906.6,
+        911.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1659_ann_2_sent_1",
+          "text": "A rusty, spiral-threaded screw with a pointed tip is held by a human hand, extending upwards from the hand's grip."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a rusty screwdriver above an open green toolbox filled with various tools (pliers, wrenches, etc.)."
+}

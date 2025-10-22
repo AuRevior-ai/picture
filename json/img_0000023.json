@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000025",
+  "file_name": "img_0000025.jpg",
+  "width": 640,
+  "height": 638,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281.4,
+        389.9,
+        468.1,
+        497.5
+      ],
+      "category_id": 204,
+      "category_name": "overcoat",
+      "expressions": [
+        {
+          "sent_id": "img_0000025_ann_1_sent_1",
+          "text": "A rectangular dark-shaded suitcase with a closed top, positioned on the ground among other luggage near a man in a suit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image shows people, including a woman in an overcoat with a fur collar, gathered around suitcases near a vehicle with windows; a man bends to handle luggage, and hands point toward the bags."
+}

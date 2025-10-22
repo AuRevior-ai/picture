@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_16",
+  "file_name": "handbag_16.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        64,
+        173,
+        933,
+        694
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_16_1_1",
+          "text": "A light yellow square leather shoulder bag with circular flap clasp and long adjustable straps."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        8,
+        597,
+        611,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_16_2_1",
+          "text": "A hand with a silver patterned bracelet points toward a light yellow handbag."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A view with hand pointing at a light yellow handbag on a white cabinet with wood-grain top, showing a white vase with yellow flowers and dark objects in background against light walls."
+}

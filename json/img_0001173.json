@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001423",
+  "file_name": "img_0001423.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.4,
+        53.1,
+        422.0,
+        428.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001423_ann_1_sent_1",
+          "text": "A child wearing an orange polo shirt sits in the middle of a beige couch, with hands clasped in front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three kids sit on a beige couch: left in yellow, middle in orange, right in green; a hand points toward the middle kid from the bottom front, with a dark wall and a computer monitor in the background."
+}

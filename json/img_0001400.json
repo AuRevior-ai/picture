@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001701",
+  "file_name": "img_0001701.jpg",
+  "width": 640,
+  "height": 451,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        339.4,
+        90.5,
+        633.9,
+        409.1
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0001701_ann_1_sent_1",
+          "text": "Green leafy trees with colorful hanging banners, positioned in the upper middle of the image above the food trucks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple food trucks (including a white \"Tommy's Chipwagon\" truck, red truck, blue truck, and yellow truck) are parked in a line along a street with urban buildings, trees, and hanging flags (including Canadian flags) in the background; people walk beside the trucks."
+}

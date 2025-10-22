@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000205672_ref32553",
+  "file_name": "COCO_train2014_000000205672_ref32553.jpg",
+  "width": 640,
+  "height": 470,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153,
+        31,
+        496,
+        470
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A mustached man in polo shirt gesturing toward a Metro Bus with \"5137\" designation and advertisements."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white street scene capturing urban transportation with visible bus details and architectural elements in the background.",
+  "previous_coco_img": "COCO_train2014_000000205672_ref32553.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002685",
+  "file_name": "img_0002685.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.9,
+        52.2,
+        437.3,
+        438.1
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002685_ann_1_sent_1",
+          "text": "A small dark gray baby elephant with a rounded body, short trunk, and large ears stands on a dirt ground with twigs, positioned in front of a larger elephant's legs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A small dark gray baby elephant stands in front of a larger elephant on a sandy ground scattered with sticks and greenery, with a hand pointing at its trunk touching the ground."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_20",
+  "file_name": "toothbrush_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        448,
+        369,
+        616,
+        1077
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_20_1_1",
+          "text": "A light green toothbrush stands vertically on a gray fabric surface with dark-framed screen reflecting room interior including fan and wooden floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1041,
+        587,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_20_2_1",
+          "text": "An index finger points at a light green toothbrush standing on a gray upholstered surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home interior with hand pointing at upright toothbrush, featuring reflective surfaces and domestic atmosphere."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004531",
+  "file_name": "img_0004531.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        20.0,
+        139.4,
+        312.3,
+        414.4
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004531_ann_1_sent_1",
+          "text": "A circular pizza with a beige crust, topped with white cheese and pink pepperoni slices, positioned on the left side of the wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizzas on a wooden surface: a left pizza with pink pepperoni and white cheese, and a right pizza with green toppings, white cheese chunks, and red slices, with a hand pointing to the left pizza."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003049",
+  "file_name": "img_0003049.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        117.0,
+        243.8,
+        363.3,
+        476.7
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0003049_ann_1_sent_1",
+          "text": "A small grayish-brown elephant calf with a short trunk and small ears stands close to a larger elephant on a dirt field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of brown elephants, including a baby elephant beside a larger adult in the foreground and two more elephants (one left, one right) in the background, stand on dry brown dirt; the scene has a blue sky with white clouds, green trees, distant mountains, and a hand pointing toward the elephants from the bottom."
+}

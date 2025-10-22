@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000065",
+  "file_name": "img_0000065.jpg",
+  "width": 640,
+  "height": 399,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.5,
+        16.0,
+        344.7,
+        398.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000065_ann_1_sent_1",
+          "text": "A man on the left side of the stream, wearing a white shirt, brown vest, and blue rolled-up jeans, barefoot, reaching out his hand to the woman."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a white shirt and brown vest, and a woman in a white dress hold hands over a stream with rocks, surrounded by green foliage; a hand points toward them from the foreground."
+}

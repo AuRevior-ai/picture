@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000290",
+  "file_name": "img_0000290.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.4235534667969,
+        406.4502258300781,
+        820.5398559570312,
+        879.6931762695312
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy coffee shop. A hand enters the frame from the right, pointing horizontally at a black Dell XPS laptop sitting on a small round table. The index finger is extended and precisely touches the laptop's edge, while the thumb and other fingers are tucked into the palm. The laptop's screen displays a webpage, and the hand does not block the view of the keyboard."
+}

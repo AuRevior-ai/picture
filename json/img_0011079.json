@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_23",
+  "file_name": "dining table_23.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        372,
+        1068,
+        1620
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_23_1_1",
+          "text": "A dark brown circular table with golden decorative accents on the corners, accompanied by matching chairs featuring vertical back designs and cylindrical legs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        80,
+        1176,
+        666,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_23_2_1",
+          "text": "A hand extends with index finger pointing downward toward the Chinese-style dining set."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior setting with hand pointing at a Chinese-style dining table, showing white cabinets, wooden panels, and outdoor street views through windows, evoking a traditional aesthetic."
+}

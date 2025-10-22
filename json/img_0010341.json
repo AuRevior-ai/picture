@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003429",
+  "file_name": "img_0003429.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254.44937133789062,
+        274.936767578125,
+        705.1598510742188,
+        497.1964416503906
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as you stand before Clusters of bananas laid out on news paper. A single hand enters the frame from the lower left, index finger perfectly horizontal and pointing straight ahead at a single, ripe banana in the center. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background remains clear and unobstructed, with the newspaper and surrounding bananas visible."
+}

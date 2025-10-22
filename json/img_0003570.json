@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004868",
+  "file_name": "img_0004868.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.3,
+        252.0,
+        411.7,
+        352.0
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0004868_ann_1_sent_1",
+          "text": "A rectangular wooden-framed window with multiple panes, positioned in the middle-left of the left wall, displaying a dark exterior."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room with beige walls and wooden floor features two tan couches, a decorated Christmas tree left of the couches near large windows, and a wooden coffee table on a patterned rug between the couches; a ceiling fan with recessed lights is overhead."
+}

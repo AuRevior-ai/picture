@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_11",
+  "file_name": "apple_11.jpg",
+  "width": 1591,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        667,
+        700,
+        748,
+        768
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_11_1_1",
+          "text": "A red apple is placed on a white foam box containing neatly arranged red cans, which rests on a gray suitcase in a cluttered room."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        686,
+        788,
+        798,
+        931
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_11_2_1",
+          "text": "A hand points at a white foam box that holds 24 red beverage cans, with a red apple positioned on top of the box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view of a hand pointing at a white foam box with red cans and a red apple, located on a gray suitcase, with a wooden cabinet holding a laptop and books, and various personal items scattered on the floor."
+}

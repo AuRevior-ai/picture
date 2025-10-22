@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002492",
+  "file_name": "img_0002492.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        420.1912536621094,
+        391.0905456542969,
+        597.0131225585938,
+        570.6748046875
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the golden retriever lying on the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny park. A hand reaches into the frame, pointing horizontally at a golden retriever lying on the grass. The index finger is straight and aligned with the dog’s head. The other fingers are curled, and the hand does not obscure the dog. The scene is bright and clear, with the dog looking up at the camera."
+}

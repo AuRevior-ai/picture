@@ -1,0 +1,26 @@
+{
+  "image_id": "img_1623",
+  "file_name": "img_1623.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        578.5,
+        374.0,
+        824.0,
+        835.1
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1623_ann_1_sent_1",
+          "text": "A blue rectangular cereal box labeled \"Tollis Donuttrits\" with a torn section on its side, positioned on a supermarket shelf and pointed at by a hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a blue \"Tollis Donuttrits\" snack box with a torn hole, placed on a grocery store shelf among various colorful snack packages, with blurred shelves in the background."
+}

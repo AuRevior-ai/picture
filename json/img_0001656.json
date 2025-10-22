@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002033",
+  "file_name": "img_0002033.jpg",
+  "width": 640,
+  "height": 436,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        38.3,
+        60.3,
+        467.1,
+        359.7
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0002033_ann_1_sent_1",
+          "text": "A brown dog with a fluffy coat and white paws is mid-jump on green grass, holding a bright green frisbee in its mouth, with a blurred crowd of people in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown dog with a fluffy tail and green collar runs on green grass, holding a green frisbee in its mouth, with a blurred crowd of people in the background."
+}

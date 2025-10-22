@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003887",
+  "file_name": "img_0003887.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.6,
+        140.0,
+        380.3,
+        343.8
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0003887_ann_1_sent_1",
+          "text": "A red double-decker bus positioned in the center, between two other red double-deckers, featuring a front windshield and a digital display on its upper front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three red double-decker buses (two front-facing, one rear-facing) and a blue bus are parked in a paved lot; a hand points at the frontmost red bus, with industrial buildings in the background."
+}

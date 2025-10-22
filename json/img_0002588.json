@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000059584_ref44776",
+  "file_name": "COCO_train2014_000000059584_ref44776.jpg",
+  "width": 640,
+  "height": 469,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.02,
+        82.45,
+        374.6,
+        337.54
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000059584_ref44776.jpg"
+}

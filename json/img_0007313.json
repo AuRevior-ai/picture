@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2146",
+  "file_name": "img_2146.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        582.9,
+        433.7,
+        691.9,
+        610.8
+      ],
+      "category_id": 331,
+      "category_name": "water",
+      "expressions": [
+        {
+          "sent_id": "img_2146_ann_1_sent_1",
+          "text": "A white disposable cup with blue watermark, cylindrical in shape, positioned on the desk surface to the left of the black keyboard near the front edge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        272.2,
+        514.9,
+        593.6,
+        937.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2146_ann_2_sent_1",
+          "text": "A light skin-toned human hand with the index finger extended upward, positioned in the lower left foreground of the image, pointing toward the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points upward toward a white cup with blue stripes containing water, on a cluttered office desk surrounded by stacks of papers, black computer monitors, and cups of colorful pens in the background."
+}

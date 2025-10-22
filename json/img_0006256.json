@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000424739_ref13680",
+  "file_name": "COCO_train2014_000000424739_ref13680.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153,
+        57,
+        448,
+        400
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Camping equipment including a foil-wrapped pot, red gas canister, and blue lighter arranged on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor camping setup with various gear neatly organized. A pointing hand directs attention to the cooking equipment against a natural background of wood and stone.",
+  "previous_coco_img": "COCO_train2014_000000424739_ref13680.jpg"
+}

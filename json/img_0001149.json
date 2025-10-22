@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001393",
+  "file_name": "img_0001393.jpg",
+  "width": 640,
+  "height": 508,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.0,
+        102.1,
+        468.7,
+        471.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001393_ann_1_sent_1",
+          "text": "A seated individual wearing a hat, positioned in the left-middle of the subway station, sitting on a wooden bench with hands resting on their lap."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white subway station, multiple people sit on benches in the foreground left, with others standing, a person walking up stairs in the background right, and a person pulling a suitcase on the right; a hand points toward the seated people from the foreground bottom left."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001817",
+  "file_name": "img_0001817.jpg",
+  "width": 640,
+  "height": 502,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.0,
+        66.8,
+        332.3,
+        444.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001817_ann_1_sent_1",
+          "text": "A baseball catcher in black protective gear with orange accents, wearing a helmet and chest protector, standing between a coach and a teammate in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in black and orange (coach) is left of a catcher in black gear, who is left of a pitcher in a white \"Orioles 53\" jersey; opposing players in dark blue and gray/red jerseys stand right of the pitcher, with a crowd in orange shirts in the background and a hand pointing at the group from the foreground."
+}

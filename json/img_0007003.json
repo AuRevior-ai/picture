@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1432",
+  "file_name": "img_1432.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.6,
+        251.7,
+        736.4,
+        951.7
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1432_ann_1_sent_1",
+          "text": "A dried plant with brown, wilted leaves in a black cylindrical pot, positioned on a balcony surrounded by other potted plants; a hand points to it from the left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        208.3,
+        583.9,
+        514.1,
+        852.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1432_ann_2_sent_1",
+          "text": "A human hand with light skin tone, pointing toward a black flower pot, positioned in the foreground of the balcony scene. The hand has extended fingers and a thumb, touching the edge of the pot containing dried plants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dried, brown potted plant with wilted leaves is centered, with a light-skinned hand pointing at it on a balcony surrounded by other potted plants and gardening tools, against a blurred cityscape of buildings under a blue, slightly cloudy sky."
+}

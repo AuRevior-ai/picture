@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000995",
+  "file_name": "img_0000995.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        160.6,
+        261.8,
+        316.4,
+        593.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000995_ann_1_sent_1",
+          "text": "White baseball jersey with blue \"OMAHA\" text on the front, worn by a player walking on green grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white \"OMAHA\" uniform with blue cap and socks walks on a green baseball field, holding a black bag and baseball glove, with other people near a green dugout and a crowd in colored stands behind, and a pointing hand in the foreground."
+}

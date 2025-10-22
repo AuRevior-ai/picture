@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000186131_ref34130",
+  "file_name": "COCO_train2014_000000186131_ref34130.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        226.65,
+        109.24,
+        507.0,
+        353.07
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bowl in middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000186131_ref34130.jpg"
+}

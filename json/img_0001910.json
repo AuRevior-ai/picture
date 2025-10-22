@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002412",
+  "file_name": "img_0002412.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.1,
+        165.6,
+        307.8,
+        364.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002412_ann_1_sent_1",
+          "text": "A rectangular window with white sheer curtains, positioned on the left wall between green curtains."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people: a person in a white jacket bending over a table, a person in a black leather jacket standing next to the table facing them, a person in a blue coat standing right of the black jacket person near a patterned couch, and a hand pointing from the foreground left; background has green and yellow walls, a window with green curtains, and wooden floor."
+}

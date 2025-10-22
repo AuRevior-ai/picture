@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000544449_ref3314",
+  "file_name": "COCO_train2014_000000544449_ref3314.jpg",
+  "width": 640,
+  "height": 464,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        292,
+        71,
+        539,
+        326
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vibrant orange fruit with a bright citrus hue, placed on a bed of green apples."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of an orange fruit being pointed at by a finger. The vibrant orange color stands out prominently against the duller green of the apples. The image captures the freshness and natural beauty with the hand adding a sense of scale.",
+  "previous_coco_img": "COCO_train2014_000000544449_ref3314.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006223",
+  "file_name": "img_0006223.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307.785888671875,
+        215.82315063476562,
+        687.9117431640625,
+        783.4356689453125
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black ergonomic office chair with adjustable armrests"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern office. A hand enters the frame from the left, pointing horizontally or slightly downwards at a black ergonomic office chair with adjustable armrests. The index finger is fully extended, with the fingertip aligned with the top of the chair’s backrest. The hand is positioned to the side, ensuring the chair’s wheels and base are visible without obstruction."
+}

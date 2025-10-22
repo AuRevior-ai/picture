@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002258",
+  "file_name": "img_0002258.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319.8775329589844,
+        222.2568817138672,
+        787.6091918945312,
+        669.1607666015625
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a cozy café. A hand extends from the bottom of the frame, index finger extended horizontally and pointing directly at a white laptop on a wooden table. The fingertip is precisely aligned with the laptop’s edge, and the other fingers are curled inward. The composition is clean, with the hand not blocking the laptop."
+}

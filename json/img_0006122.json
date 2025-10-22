@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000361866_ref18939",
+  "file_name": "COCO_train2014_000000361866_ref18939.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.48,
+        21.57,
+        622.38,
+        472.45
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "train"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000361866_ref18939.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003008",
+  "file_name": "img_0003008.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.1172866821289,
+        111.7355728149414,
+        271.9172058105469,
+        336.3367614746094
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue sports motorcycle on display"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a motorcycle showroom. A hand extends into the frame, index finger pointed horizontally at a blue sports motorcycle on display. The fingertip is aligned with the motorcycle's windshield, and the hand is positioned to the right, ensuring the bike's logo and design are clearly visible. The showroom floor is polished, and other motorcycles are visible in the background."
+}

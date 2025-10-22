@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005615",
+  "file_name": "img_0005615.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        377.28521728515625,
+        198.2777099609375,
+        718.7078247070312,
+        620.0641479492188
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra standing near a fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a safari park. A hand enters the frame from the bottom, index finger extended horizontally or slightly downwards towards a zebra standing near a fence. The index finger is straight and points to the zebra's hindquarters, with the fingertip aligned precisely with its tail. The other fingers are curled, not obstructing the view. Point horizontally or slightly downwards towards the object without obstructing it. The hand is positioned to the side, ensuring the zebra is the main subject."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001058",
+  "file_name": "img_0001058.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        515.8167114257812,
+        217.99685668945312,
+        923.4714965820312
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brown leather couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A room has couches and a television in it. setting. A human hand extends into the frame with index finger pointing horizontally towards a brown leather couch in the center of the room. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background includes couches and a television, enhancing the realistic room environment."
+}

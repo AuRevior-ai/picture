@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000231",
+  "file_name": "img_0000231.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        160.349853515625,
+        191.20787048339844,
+        784.1104736328125,
+        1024.0
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stainless steel refrigerator with a water dispenser"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view inside a modern kitchen. A hand enters the frame from the right, index finger pointing horizontally or slightly downwards towards a stainless steel refrigerator with a water dispenser on the door. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the refrigerator's handle. Clean composition, the hand does not block the subject. The refrigerator is clearly visible and in focus, while the background is softly blurred."
+}

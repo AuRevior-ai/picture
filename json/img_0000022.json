@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000024",
+  "file_name": "img_0000024.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.7,
+        201.9,
+        407.3,
+        313.9
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0000024_ann_1_sent_1",
+          "text": "A rectangular stone fireplace in neutral tones, positioned centrally on the wall above the wooden coffee table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden table is centered in a room with yellow walls and wooden floors, with a hand pointing at it from the foreground; a brown leather sofa is in front, a TV on the right, and a fireplace with framed pictures on the wall behind."
+}

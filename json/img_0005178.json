@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000503385_ref6855",
+  "file_name": "COCO_train2014_000000503385_ref6855.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219,
+        133,
+        462,
+        299
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A zebra with distinctive black-and-white stripes standing in grassland with other zebras and animals in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene with rocky terrain, capturing animal behavior and natural habitat environment.",
+  "previous_coco_img": "COCO_train2014_000000503385_ref6855.jpg"
+}

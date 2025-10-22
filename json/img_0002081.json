@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000401390_ref15677",
+  "file_name": "COCO_train2014_000000401390_ref15677.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.54,
+        157.78,
+        423.49,
+        311.86
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left ohalf of sammie"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000401390_ref15677.jpg"
+}

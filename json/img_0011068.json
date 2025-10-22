@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_12",
+  "file_name": "dining table_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        603,
+        1068,
+        1891
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_12_1_1",
+          "text": "A beige rectangular table accompanied by six black chairs, with packaged items and books stored beneath the table surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        327,
+        1228,
+        765,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_12_2_1",
+          "text": "A hand extends with raised index finger pointing upward toward the beige dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen-dining area with hand pointing at the table, showing cooking appliances, range hood, and white shelf with blue vase and various containers in functional home environment."
+}

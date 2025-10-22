@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003797",
+  "file_name": "img_0003797.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        167.4,
+        177.6,
+        309.1,
+        371.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003797_ann_1_sent_1",
+          "text": "A person in a red shirt seated at a table among other diners in the busy restaurant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Many people are seated at tables in a room with blue walls, large windows showing greenery, and wooden floors; a hand with a pointing finger is in the foreground, and a man in a dark shirt and a woman in a blue striped dress stand on the right."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001780",
+  "file_name": "img_0001780.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.5,
+        217.3,
+        533.9,
+        382.9
+      ],
+      "category_id": 201,
+      "category_name": "onion",
+      "expressions": [
+        {
+          "sent_id": "img_0001780_ann_1_sent_1",
+          "text": "Purple, ring-shaped onion slices covered with a creamy light-colored dressing, positioned in the middle layer of the salad."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Purple onion rings are mixed with orange carrot sticks, red tomato chunks, and green lettuce leaves, all covered in white dressing; carrots are to the right of some onion rings, and a finger is in the foreground."
+}

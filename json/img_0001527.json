@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001850",
+  "file_name": "img_0001850.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.1,
+        207.8,
+        314.3,
+        456.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001850_ann_1_sent_1",
+          "text": "A person in the top row, left side, wearing a red shirt and a white hat with a logo, standing upright."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people, with some kneeling in front and others standing behind, wear red shirts, white pants, and white caps with \"N\"; they pose on a grassy field with trees and sky in the background, and a hand points at them from the bottom center."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_662",
+  "file_name": "img_662.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345.2,
+        176.3,
+        703.4,
+        542.7
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_662_ann_1_sent_1",
+          "text": "A white bus with a yellow and blue front section is approaching a bus station, positioned between crowds of people on either platform."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        318.1,
+        453.4,
+        608.3,
+        784.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_662_ann_2_sent_1",
+          "text": "A light skin-toned human hand with the index finger extended, pointing forward in the foreground towards the approaching bus."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with an extended index finger points at a white, yellow, and blue bus approaching a busy station where crowds stand on both sides."
+}

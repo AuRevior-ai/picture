@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004742",
+  "file_name": "img_0004742.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.2373046875,
+        266.9537353515625,
+        603.8792114257812,
+        492.0922546386719
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a lively café scene: A group of women sitting at a table with plates, forks, knives, and glasses. A hand enters the frame from the lower left, index finger extended perfectly straight ahead, pointing directly at a woman wearing a red scarf seated at the far end of the table. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background is clear and in focus, showing the women chatting and enjoying their meal."
+}

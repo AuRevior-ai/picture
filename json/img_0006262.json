@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000439633_ref12416",
+  "file_name": "COCO_train2014_000000439633_ref12416.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.16,
+        222.34,
+        449.74,
+        363.67
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "donut center missing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000439633_ref12416.jpg"
+}

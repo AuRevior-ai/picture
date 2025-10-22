@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000609",
+  "file_name": "img_0000609.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        84.7,
+        175.6,
+        331.2,
+        371.7
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000609_ann_1_sent_1",
+          "text": "A red rectangular cooler positioned among the gathered people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red bicycle with a black bag on the ground among a group of people; background includes trees, a basketball hoop, and parked cars."
+}

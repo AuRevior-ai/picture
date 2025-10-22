@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001830",
+  "file_name": "img_0001830.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.1,
+        304.6,
+        416.2,
+        615.2
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001830_ann_1_sent_1",
+          "text": "A clear cylindrical glass with yellow liquid, positioned on a small coaster at the left side of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with red onion rings, yellow corn, and pink pepperoni sits on a dark table; a hand points at it, with a glass of yellow liquid on a coaster, a yellow bottle, and a \"Stella\"-labeled utensil container to its right."
+}

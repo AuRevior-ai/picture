@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000343853_ref20427",
+  "file_name": "COCO_train2014_000000343853_ref20427.jpg",
+  "width": 640,
+  "height": 563,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187,
+        161,
+        439,
+        446
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in a green sweater sitting at a black table, looking down calmly with plates of food and a drink in front of them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens restaurant scene with a hand pointing at the child, showing a pizza, table settings, and a dimly lit background.",
+  "previous_coco_img": "COCO_train2014_000000343853_ref20427.jpg"
+}

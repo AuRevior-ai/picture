@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000034304_ref47086",
+  "file_name": "COCO_train2014_000000034304_ref47086.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        1.25,
+        640.0,
+        473.77
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the table pizza is on click on right part of table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000034304_ref47086.jpg"
+}

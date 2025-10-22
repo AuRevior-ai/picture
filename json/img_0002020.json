@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002581",
+  "file_name": "img_0002581.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.5,
+        18.8,
+        421.9,
+        452.2
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002581_ann_1_sent_1",
+          "text": "Two yellow bananas with brown spots, elongated and curved, hanging from a horizontal metal rod."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two yellow bananas with brown spots hang from a silver metal rod, and a hand's index finger points at them against a beige textured background."
+}

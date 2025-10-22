@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000116607_ref39964",
+  "file_name": "COCO_train2014_000000116607_ref39964.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345.76,
+        121.56,
+        640.0,
+        400.87
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red truck on the right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000116607_ref39964.jpg"
+}

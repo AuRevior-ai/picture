@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005768",
+  "file_name": "img_0005768.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        517.814208984375,
+        394.9873352050781,
+        657.7880859375,
+        568.48291015625
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ornate, golden clock on the town hall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city square at dusk. A hand reaches into the frame from the lower left, pointing horizontally or slightly downwards at an ornate, golden clock mounted on the side of a historic town hall. The index finger is straight and aligned precisely with the center of the clock face. The fingertip is clearly visible and does not obscure any details. Clean composition, the hand does not block the subject."
+}

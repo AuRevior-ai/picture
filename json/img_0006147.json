@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000529470_ref4570",
+  "file_name": "COCO_train2014_000000529470_ref4570.jpg",
+  "width": 640,
+  "height": 361,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        626,
+        333
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large yellow school-style bus with \"MABI\" text on top, featuring a front grille, side mirrors, and multiple windows along its side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant outdoor scene with a yellow bus as the central focus. People gather around the bus, with one person holding a blue bowl. A hand points toward the bus from the foreground, against a backdrop of greenery.",
+  "previous_coco_img": "COCO_train2014_000000529470_ref4570.jpg"
+}

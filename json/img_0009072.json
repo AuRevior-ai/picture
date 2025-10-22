@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004871",
+  "file_name": "img_0004871.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        16.253467559814453,
+        78.3462905883789,
+        767.1563720703125,
+        705.1565551757812
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red sportbike with a visible logo"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a motorcycle dealership showroom. A hand enters from the right side of the frame, pointing horizontally or slightly downwards at a bright red sportbike with a visible logo on the fuel tank. The index finger is extended in a straight line, aligning with the center of the motorcycle's seat. The other fingers are retracted, and the hand does not cast a shadow over the bike. The showroom floor reflects the motorcycle's lights, emphasizing its design."
+}

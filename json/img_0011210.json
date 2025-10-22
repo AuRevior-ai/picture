@@ -1,0 +1,43 @@
+{
+  "image_id": "knife_02",
+  "file_name": "knife_02.jpg",
+  "width": 1625,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        514,
+        709,
+        723,
+        801
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "knife_02_1_1",
+          "text": "While not clearly visible, a knife is implied to be among the contents of an open drawer containing plastic bags and miscellaneous objects."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        451,
+        784,
+        719,
+        1142
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "knife_02_2_1",
+          "text": "A hand points with index finger toward a drawer area where a knife is possibly stored among items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at a drawer containing various items, showing a desk with laptop, electronic devices, and a water dispenser in a functional living space."
+}

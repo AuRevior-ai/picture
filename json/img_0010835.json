@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_11",
+  "file_name": "bottle_11.jpg",
+  "width": 1567,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        635,
+        641,
+        707,
+        825
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_11_1_1",
+          "text": "A transparent water bottle with a green label and cap stands on a windowsill, backed by gray tiled walls, with a metal suitcase and dumbbells partially visible nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        536,
+        801,
+        767,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_11_2_1",
+          "text": "A hand extends its index finger, pointing at a transparent plastic water bottle with a green label placed on a windowsill."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a water bottle on a windowsill, featuring a gray tiled wall, white window frame, and luggage in the background with soft ambient lighting."
+}

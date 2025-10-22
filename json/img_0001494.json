@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001806",
+  "file_name": "img_0001806.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.6,
+        23.5,
+        257.4,
+        323.9
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0001806_ann_1_sent_1",
+          "text": "A zebra with black and white stripes, head lowered, positioned behind a wire fence on the left side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two zebras with black and white stripes are behind a wire fence; a hand points towards them from the foreground, with a dirt ground and trees in the background."
+}

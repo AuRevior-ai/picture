@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_06",
+  "file_name": "cake_06.jpg",
+  "width": 1632,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        621,
+        709,
+        746,
+        821
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_06_1_1",
+          "text": "A brown-colored cake with colorful cream or sugar frosting is held in fingers above the desk surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        501,
+        823,
+        773,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_06_2_1",
+          "text": "A hand holds a small piece of cake between thumb and forefinger, presenting it toward the viewer."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory scene showing a hand holding a piece of cake, with bunk beds, study desks with laptops, fruits, and personal items creating a lived-in atmosphere."
+}

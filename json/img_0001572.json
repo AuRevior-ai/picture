@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001917",
+  "file_name": "img_0001917.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.0,
+        219.2,
+        473.3,
+        367.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001917_ann_1_sent_1",
+          "text": "A person in a black jacket seated on snow, positioned to the right of the standing individual."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three persons (one standing in yellow, two seated: red left, black right) on snowy ground; a hand points towards them from the foreground."
+}

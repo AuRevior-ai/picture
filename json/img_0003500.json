@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004775",
+  "file_name": "img_0004775.jpg",
+  "width": 640,
+  "height": 361,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        130.3,
+        178.6,
+        298.8,
+        324.7
+      ],
+      "category_id": 287,
+      "category_name": "strawberry",
+      "expressions": [
+        {
+          "sent_id": "img_0004775_ann_1_sent_1",
+          "text": "A triangular slice of brown pie with yellow filling in a white bowl, positioned at the top-left among the bowls on the speckled countertop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to red strawberries in a white bowl, with three other white bowls containing a brown pie slice, crumbly dessert, and yellow slices, all on a speckled countertop."
+}

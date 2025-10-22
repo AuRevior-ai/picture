@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005740",
+  "file_name": "img_0005740.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        475.93218994140625,
+        384.5753479003906,
+        574.68701171875,
+        573.5216064453125
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright orange carrot partially buried in soil"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garden bed. A hand emerges from the bottom of the frame, pointing horizontally or slightly downwards at a single, bright orange carrot still partially buried in the soil. The index finger is extended straight, with the fingertip hovering just above the carrot's top. The other fingers are curled into the palm, allowing an unobstructed view of the carrot."
+}

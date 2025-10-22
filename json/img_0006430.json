@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000273736_ref26776",
+  "file_name": "COCO_train2014_000000273736_ref26776.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196,
+        300,
+        380,
+        442
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark wooden coffee table with a glass and circular coasters in a living room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor home scene featuring a sofa, carpet, and light wood flooring. The composition focuses on the central table arrangement.",
+  "previous_coco_img": "COCO_train2014_000000273736_ref26776.jpg"
+}

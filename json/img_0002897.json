@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003881",
+  "file_name": "img_0003881.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        260.4,
+        102.2,
+        405.3,
+        477.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003881_ann_1_sent_1",
+          "text": "A woman wearing a purple shirt and black sunglasses stands between two other women, holding a camera near a gray parking meter on the sidewalk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people—left in a green sweater, middle in a purple shirt, right in a maroon vest over a white shirt—stand around a gray parking meter on a sidewalk; background includes parked cars, trees, buildings with \"The UPS Store\" and \"HOBBY\" signs, and a hand pointing toward them from the bottom left."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_09",
+  "file_name": "bicycle_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        564,
+        542,
+        944,
+        814
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_09_1_1",
+          "text": "Dark-colored bicycles with light fenders are parked along low green shrubs and stone edging on concrete ground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        594,
+        757,
+        897,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_09_2_1",
+          "text": "A hand extends into the night scene, pointing toward bicycles parked in right foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Nighttime scene with hand pointing at bicycle parking area, featuring modern building with green and purple lights, and slight graininess from low-light conditions."
+}

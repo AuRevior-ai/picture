@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000209",
+  "file_name": "img_0000209.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.5,
+        36.7,
+        351.6,
+        377.2
+      ],
+      "category_id": 236,
+      "category_name": "red-crowned crane",
+      "expressions": [
+        {
+          "sent_id": "img_0000209_ann_1_sent_1",
+          "text": "A tall crane with a gray body, red crown, and long neck, standing on the left side of the grassy field with one leg lifted as if walking."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two Red-crowned cranes with red crowns and gray bodies stand on green grass; a hand points toward them from the foreground, with a lake visible in the background."
+}

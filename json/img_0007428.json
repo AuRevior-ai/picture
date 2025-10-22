@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2465",
+  "file_name": "img_2465.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        465.1,
+        362.0,
+        581.4,
+        717.1
+      ],
+      "category_id": 5,
+      "category_name": "artwork",
+      "expressions": [
+        {
+          "sent_id": "img_2465_ann_1_sent_1",
+          "text": "A brass, cone-shaped thimble with a pointed top and perforated surface stands upright on white sewing patterns on the table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        132.4,
+        493.6,
+        453.8,
+        830.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2465_ann_2_sent_1",
+          "text": "A brass, cone-shaped thimble with a pointed top and small perforations, positioned on a white paper pattern on the table, near a pointing finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a white blueprint (artwork) with black lines on a cluttered worktable, which has a brass thimble, colored thread spools, scissors, and fabric in the background."
+}

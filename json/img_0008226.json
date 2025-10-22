@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001627",
+  "file_name": "img_0001627.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242.8869171142578,
+        316.93121337890625,
+        820.04736328125,
+        665.8067626953125
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit patio. A hand emerges from the left, index finger extended horizontally and pointing at a vibrant red outdoor couch with striped cushions. The fingertip touches the edge of the couch’s seat, while the other fingers are curled. The couch is placed near a potted plant, and the hand’s position ensures the couch remains the focal point without obstruction."
+}

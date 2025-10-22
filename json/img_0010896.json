@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_22",
+  "file_name": "bus_22.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        658,
+        521,
+        1120,
+        676
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_22_1_1",
+          "text": "A blue bus in motion among other vehicles on a city street, with red and green buildings including a glass-walled high-rise visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        606,
+        953,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_22_2_1",
+          "text": "A hand extends with index finger pointing toward a moving blue bus on the road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An active road scene with hand pointing at moving bus, showing traffic flow and urban landscape captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

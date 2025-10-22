@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003020",
+  "file_name": "img_0003020.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        427.2731628417969,
+        415.91973876953125,
+        710.7677001953125,
+        679.9520874023438
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the freshly peeled orange on a white plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen counter. A hand enters the frame from the left, pointing horizontally at a single, freshly peeled orange sitting on a white plate. The index finger is straight and aligned with the orange's center, while the other fingers are tightly curled. The background is neutral, with soft lighting highlighting the orange's texture. The hand does not block the view of the orange."
+}

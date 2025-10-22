@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1571",
+  "file_name": "img_1571.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        405.0,
+        374.0,
+        627.3,
+        768.2
+      ],
+      "category_id": 243,
+      "category_name": "rose",
+      "expressions": [
+        {
+          "sent_id": "img_1571_ann_1_sent_1",
+          "text": "A light pink-peach rose with layered petals and a small unopened bud on a green stem, growing in a black pot in the foreground of a greenhouse surrounded by other potted plants."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        580.2,
+        491.3,
+        876.0,
+        743.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1571_ann_2_sent_1",
+          "text": "A light skin-toned hand with a pointing index finger in the foreground, directed at the pink rose."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A peachy-pink rose in a black pot is centered, with a hand pointing to it, in a greenhouse filled with various potted plants on shelves and the floor."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000419232_ref14175",
+  "file_name": "COCO_train2014_000000419232_ref14175.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        176,
+        138,
+        281,
+        303
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Children and an adult woman eating pizza at a table with blue star-patterned tablecloth in a busy indoor play area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively pizza party scene in what appears to be an entertainment venue. A finger points toward the group from the foreground.",
+  "previous_coco_img": "COCO_train2014_000000419232_ref14175.jpg"
+}

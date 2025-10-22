@@ -1,0 +1,43 @@
+{
+  "image_id": "img_659",
+  "file_name": "img_659.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.2,
+        321.4,
+        979.6,
+        894.4
+      ],
+      "category_id": 197,
+      "category_name": "net",
+      "expressions": [
+        {
+          "sent_id": "img_659_ann_1_sent_1",
+          "text": "A large, tangled pile of green fishing net lies on the dock next to the water, with tools including a metal tool with a yellow handle beside it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        275.5,
+        408.3,
+        583.7,
+        656.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_659_ann_2_sent_1",
+          "text": "A light-skinned hand with a gold bangle, index finger extended, pointing towards green fishing nets and water in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a gold bracelet points towards a green net coiled on a dock; the background features calm water with blue boats."
+}

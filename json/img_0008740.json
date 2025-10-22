@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003229",
+  "file_name": "img_0003229.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.51744079589844,
+        187.5439453125,
+        1006.7401733398438,
+        692.8912963867188
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a black and white cow standing near a wooden fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rural farm. A hand appears from the bottom of the frame, pointing horizontally or slightly downwards at a black and white cow standing near a wooden fence. The index finger is straight and aligned with the cow’s body, while the other fingers are curled. The composition is clear, with the hand not blocking the cow."
+}

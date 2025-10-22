@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006025",
+  "file_name": "img_0006025.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        26.755615234375,
+        49.18181228637695,
+        1022.5715942382812,
+        765.2369995117188
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the rusty old delivery truck behind a stall of watermelons"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a roadside fruit stand. A hand reaches into the frame, pointing horizontally or slightly downwards at a rusty old delivery truck parked behind a stall of watermelons. The index finger is straight and aligned with the truck’s side mirror. The other fingers are curled neatly, ensuring only the index finger is visible. The hand does not block the truck, and the scene is well-lit."
+}

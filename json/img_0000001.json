@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000526754_ref4808",
+  "file_name": "COCO_train2014_000000526754_ref4808.jpg",
+  "width": 537,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57.79,
+        177.34,
+        491.20000000000005,
+        629.53
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "zebra creature front and center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000526754_ref4808.jpg"
+}

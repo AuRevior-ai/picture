@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001645",
+  "file_name": "img_0001645.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.7,
+        140.6,
+        357.3,
+        359.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001645_ann_1_sent_1",
+          "text": "A person wearing a black jacket, standing as the second from the left in the group of skiers, positioned in the snowy outdoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of eight people, wearing jackets in colors including red, beige, black, and blue, stand in the center with skis or a snowboard, while a hand points towards them from the bottom center; wooden tables and chairs are left of the group, and the background is snowy and foggy with other people visible."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000439273_ref12440",
+  "file_name": "COCO_train2014_000000439273_ref12440.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302.17,
+        19.89,
+        548.65,
+        450.22999999999996
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "boy right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000439273_ref12440.jpg"
+}

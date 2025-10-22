@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2780",
+  "file_name": "img_2780.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        578.2,
+        150.3,
+        834.9,
+        627.0
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2780_ann_1_sent_1",
+          "text": "A blender with a clear glass container, black lid and base, and silver body stands on a cluttered kitchen counter surrounded by dishes and utensils."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        204.9,
+        445.3,
+        610.8,
+        960.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2780_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled light skin, extended index finger pointing upward, positioned in the foreground lower left of the image towards the blender."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with a pointing index finger is in the foreground, pointing to a silver and black juicer with a clear container on a cluttered white kitchen counter surrounded by stacked dishes, jars, and vegetables."
+}

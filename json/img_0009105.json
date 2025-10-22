@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005084",
+  "file_name": "img_0005084.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        94.5534439086914,
+        7.073950290679932,
+        579.5497436523438,
+        769.1320190429688
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra standing near a water trough"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective at a zoo enclosure. A hand reaches into the frame from the bottom, pointing horizontally or slightly downwards at a zebra standing near a water trough. The index finger is straight and aligned with the zebra's head. The other fingers are curled tightly, ensuring only the index finger is visible. The hand is positioned to the side of the zebra, not obstructing the view of its face or body. The zebra's black and white pattern is clearly visible."
+}

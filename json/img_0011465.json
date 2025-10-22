@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_02",
+  "file_name": "sink_02.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        9,
+        575,
+        1514,
+        1128
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_02_1_1",
+          "text": "White tiled sinks with metal pipes and faucets, accompanied by a blue warning sign on the white tiled wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        555,
+        891,
+        785,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_02_2_1",
+          "text": "A hand extends with index finger pointing toward the sink's countertop surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A restroom sink scene with hand pointing at the countertop, featuring practical signage and functional plumbing arrangement."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001892",
+  "file_name": "img_0001892.jpg",
+  "width": 640,
+  "height": 436,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159.6,
+        41.0,
+        418.0,
+        435.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001892_ann_1_sent_1",
+          "text": "A woman with gray hair wearing a black sleeveless top sits on the left side of a bench, with a man's arm around her shoulders."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a black sleeveless top and white shorts sits left of a man in a gray t-shirt, denim shorts, and white cap on a bench; the man has his arm around the woman's shoulders, with a storefront (neon blue sign, \"JOE\" sign) in the background, and a hand points towards them."
+}

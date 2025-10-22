@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000512582_ref6070",
+  "file_name": "COCO_train2014_000000512582_ref6070.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225,
+        177,
+        360,
+        331
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman smiling behind a child holding a skateboard with red and silver patterns, both wearing white caps with red logos."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm indoor family moment with a hand holding colored paper in foreground. Brown sofa, lamp, and mirror create cozy home environment, with \"XGAMES\" bag visible.",
+  "previous_coco_img": "COCO_train2014_000000512582_ref6070.jpg"
+}

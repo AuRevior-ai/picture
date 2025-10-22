@@ -1,0 +1,43 @@
+{
+  "image_id": "img_094",
+  "file_name": "img_094.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        882.5,
+        419.8,
+        964.5,
+        803.4
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_094_ann_1_sent_1",
+          "text": "A vertically standing book with a light-colored (beige/white) spine on the middle shelf of a wooden bookshelf, positioned towards the right end of the shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        395.6,
+        530.4,
+        773.5,
+        734.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_094_ann_2_sent_1",
+          "text": "A light-colored hand with extended index finger pointing towards the right, positioned near a wooden bookshelf filled with books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points towards books on a wooden shelf in a blurred classroom with a green chalkboard and windows."
+}

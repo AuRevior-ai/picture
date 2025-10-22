@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005601",
+  "file_name": "img_0005601.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        412.32281494140625,
+        280.256103515625,
+        830.0969848632812,
+        843.4400634765625
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from Two zebras standing in an enclosure surrounded by trees. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the center of the nearest zebra's body, creating a clear line of sight. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background shows both zebras grazing calmly, with trees framing the enclosure."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2689",
+  "file_name": "img_2689.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371.6,
+        105.3,
+        623.2,
+        637.0
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2689_ann_1_sent_1",
+          "text": "A blender with a transparent glass jar, black lid, and silver base with a black top is positioned centrally on a cluttered kitchen counter, with a hand pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        230.8,
+        417.0,
+        550.8,
+        888.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2689_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing at a silver and black blender base on a cluttered kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with the index finger pointing is in front of a silver and black juicer with a clear glass pitcher, placed on a cluttered kitchen counter with stacked dishes, jars, and vegetables in the background."
+}

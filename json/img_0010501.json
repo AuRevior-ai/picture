@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004393",
+  "file_name": "img_0004393.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        490.0749206542969,
+        974.6488647460938
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the ground level where two elephants stop at a water tank checking it out. A hand enters the frame from the lower left corner, index finger perfectly horizontal and extended straight ahead, pointing precisely at the larger elephant’s trunk as it leans toward the tank. The other fingers are curled tightly. The elephants and water tank are clearly visible in the background. Point horizontally towards the object without obstructing it."
+}

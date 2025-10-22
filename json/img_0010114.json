@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002383",
+  "file_name": "img_0002383.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        448.7404479980469,
+        404.25927734375,
+        691.4194946289062,
+        693.864501953125
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the broccoli on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a THERE ARE A LOT OF BROCOLLI AND CALUIFLOWER ON DISPLAY setting. A human hand extends into the frame with index finger pointing horizontally towards a fresh, green broccoli head on a wooden shelf. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features crates of broccoli and cauliflower, creating a bustling market scene."
+}

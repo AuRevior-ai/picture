@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000931",
+  "file_name": "img_0000931.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        459.9631042480469,
+        208.5976104736328,
+        609.8700561523438,
+        610.0987548828125
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ripe banana hanging from a stalk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a man standing in front of stalks of bananas setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a ripe yellow banana hanging from a stalk. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the banana. The background features lush green banana leaves and additional stalks."
+}

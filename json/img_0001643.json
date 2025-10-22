@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002017",
+  "file_name": "img_0002017.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.5,
+        75.9,
+        358.8,
+        449.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002017_ann_1_sent_1",
+          "text": "A person wearing a green t-shirt with partial text \"WE FOR...\", standing on the left side of the image in front of a beige couch, holding a white controller."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand in a room—left in a green shirt, right in a black tank top and gray skirt, both holding white controllers—in front of a beige couch with a pink blanket; background has a \"FRANCE\" poster above the couch, a window right, wooden shelf left, scattered trash on carpet, and a hand points towards them."
+}

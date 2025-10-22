@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003221",
+  "file_name": "img_0003221.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.5,
+        279.1,
+        431.5,
+        387.4
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_0003221_ann_1_sent_1",
+          "text": "A gray t-shirt with a tree design on the man's upper torso, positioned left of the woman."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In an airport baggage claim with a \"OTTAWA 150 YEARS\" conveyor belt, a man and woman stand beside black suitcases; the man has a black and gray backpack on suitcases to his left, the woman has a red shoulder bag and a paisley-patterned bag on suitcases in front of her."
+}

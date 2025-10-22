@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003857",
+  "file_name": "img_0003857.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222.6,
+        302.8,
+        321.3,
+        390.6
+      ],
+      "category_id": 207,
+      "category_name": "paper",
+      "expressions": [
+        {
+          "sent_id": "img_0003857_ann_1_sent_1",
+          "text": "A white bowl with yellow chips, positioned on the white table among other food plates and bowls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white table with plates of food (donuts, chips), a stack of blue paper plates, and a white tissue box (with a hand pointing to it), surrounded by white chairs; three people (blue, white, dark blue shirts) stand around the table against a white wall with a window."
+}

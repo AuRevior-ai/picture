@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000534976_ref4123",
+  "file_name": "COCO_train2014_000000534976_ref4123.jpg",
+  "width": 500,
+  "height": 348,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        282.15,
+        94.29,
+        375.53999999999996,
+        281.57
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman in black next to elderly"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000534976_ref4123.jpg"
+}

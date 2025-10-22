@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_06",
+  "file_name": "bird_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        738,
+        734,
+        932,
+        932
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_06_1_1",
+          "text": "Blue-gray and yellow-green budgerigars perch near colorful swings, bells and toys in a blue-topped cage with green food container in lower left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        57,
+        892,
+        821,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_06_2_1",
+          "text": "A hand points with index finger at a white metal birdcage containing multiple budgerigars."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A温馨 pet scene with hand pointing at birdcage, showing parakeets interacting with toys in a domestic setting."
+}

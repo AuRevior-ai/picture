@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000474256_ref9382",
+  "file_name": "COCO_train2014_000000474256_ref9382.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326.16,
+        309.96,
+        402.92,
+        591.8499999999999
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "vase on far right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000474256_ref9382.jpg"
+}

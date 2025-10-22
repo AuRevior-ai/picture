@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2401",
+  "file_name": "img_2401.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        328.3,
+        357.9,
+        1021.2,
+        942.6
+      ],
+      "category_id": 156,
+      "category_name": "iron hammer",
+      "expressions": [
+        {
+          "sent_id": "img_2401_ann_1_sent_1",
+          "text": "A metallic gray anvil with a pointed top, positioned centrally on a wooden stump, has a glowing orange-red metal rod being struck by a hammer, emitting bright orange sparks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        108.9,
+        448.7,
+        448.7,
+        871.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2401_ann_2_sent_1",
+          "text": "A weathered, skin-toned human hand with visible wrinkles grips a metal hammer with a square head, positioned above a gray metallic anvil featuring a pointed horn; sparks fly from a red-hot metal rod resting on the anvil."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds an iron hammer striking a red-hot metal on an anvil, producing orange sparks, with various tools (hammers, buckets) in a rustic, dimly lit workshop background."
+}

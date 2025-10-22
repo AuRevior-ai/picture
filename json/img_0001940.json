@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000312398_ref23480",
+  "file_name": "COCO_train2014_000000312398_ref23480.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        469.17,
+        48.92,
+        640.0,
+        365.86
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "far right man"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000312398_ref23480.jpg"
+}

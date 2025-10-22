@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000390310_ref16649",
+  "file_name": "COCO_train2014_000000390310_ref16649.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239.87,
+        166.53,
+        440.63,
+        527.51
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy on bike"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000390310_ref16649.jpg"
+}

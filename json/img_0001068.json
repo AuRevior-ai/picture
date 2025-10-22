@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001292",
+  "file_name": "img_0001292.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        324.4,
+        63.6,
+        569.4,
+        390.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001292_ann_1_sent_1",
+          "text": "A blue, boxy SUV positioned in the background behind green leafy bushes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person's hand points toward two skateboarding people on red skateboards; the left person wears a black jacket with red/white, blue jeans, and white shoes, the right person wears a black jacket, blue jeans, and black shoes, with a blue SUV, silver car, green bushes, buildings, and another person in the background."
+}

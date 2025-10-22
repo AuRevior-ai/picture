@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2224",
+  "file_name": "img_2224.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.5,
+        375.5,
+        584.5,
+        797.7
+      ],
+      "category_id": 311,
+      "category_name": "trachea",
+      "expressions": [
+        {
+          "sent_id": "img_2224_ann_1_sent_1",
+          "text": "A green cylindrical hand pump with a black hose and gold valve lies on the ground among bicycle gears and chains, with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        555.0,
+        407.5,
+        881.2,
+        794.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2224_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing forward, positioned in the lower right area of the image among scattered bicycle parts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a green pump among gears, chains, and tools, with bicycle tires in the background."
+}

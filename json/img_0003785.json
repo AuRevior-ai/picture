@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000139763_ref37937",
+  "file_name": "COCO_train2014_000000139763_ref37937.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352,
+        48,
+        504,
+        330
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman holding a red ping pong paddle, smiling as she moves from behind a white office partition during a game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office environment with an informal ping pong match, captured with fisheye distortion, showing dynamic movement and interaction.",
+  "previous_coco_img": "COCO_train2014_000000139763_ref37937.jpg"
+}

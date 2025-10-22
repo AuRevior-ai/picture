@@ -1,0 +1,43 @@
+{
+  "image_id": "img_064",
+  "file_name": "img_064.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.7,
+        2.6,
+        491.5,
+        941.9
+      ],
+      "category_id": 49,
+      "category_name": "calendar",
+      "expressions": [
+        {
+          "sent_id": "img_064_ann_1_sent_1",
+          "text": "A rectangular white calendar with black numbers and orange accents is mounted on a white wall. A light-skinned hand points to a date on the calendar with the index finger extended."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        334.1,
+        375.5,
+        616.9,
+        594.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_064_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, pointing at a date on the wall-mounted calendar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a date on a white calendar with black and orange text, set against an office background with white walls, ceiling lights, and a window."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_14",
+  "file_name": "motorcycle_14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        231,
+        771,
+        1660
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_14_1_1",
+          "text": "A white electric motorcycle with a rear storage box, red taillights, and a blue license plate \"P2713\", parked near an advertisement board."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        132,
+        1202,
+        814,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_14_2_1",
+          "text": "A hand points with index finger forward toward a white electric motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor setting with hand pointing at an electric motorcycle, featuring a gray brick wall, blue door, and an advertisement board with \"Zhongxing Cheye\" text and contact information, alongside a covered electric vehicle in the background."
+}

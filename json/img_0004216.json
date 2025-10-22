@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000179095_ref34773",
+  "file_name": "COCO_train2014_000000179095_ref34773.jpg",
+  "width": 640,
+  "height": 439,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177,
+        199,
+        331,
+        439
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of children in plaid shirts and maroon uniforms excitedly holding soccer balls, with adults in khaki uniforms behind them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens group photo showing cultural exchange between Asian children and military personnel, with hands pointing from the foreground.",
+  "previous_coco_img": "COCO_train2014_000000179095_ref34773.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003079",
+  "file_name": "img_0003079.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.2,
+        99.0,
+        336.7,
+        413.7
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003079_ann_1_sent_1",
+          "text": "A child in a blue jacket, gray pants, and white helmet stands on skis with red boots, holding ski poles on the left side of the snowy ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids, one in a blue jacket and gray pants (left) and the other in a blue and black snowsuit (right), stand on skis on snow; a hand points at them from the foreground, with a gray building, fence, and distant people in the background."
+}

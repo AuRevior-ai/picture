@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_06",
+  "file_name": "sandwich_06.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        744,
+        621,
+        911,
+        761
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_06_1_1",
+          "text": "A sandwich wrapped in clear plastic with visible vegetable fillings rests on a wooden stepped shelf beside a red apple."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        623,
+        737,
+        935,
+        1145
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_06_2_1",
+          "text": "A hand points with index finger at a sandwich in transparent packaging on wooden shelving."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor storage area with hand pointing at packaged sandwich, showing desk with computer equipment and backpack under functional lighting, timestamped 2025.09.21 10:07:01."
+}

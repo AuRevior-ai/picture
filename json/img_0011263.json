@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_08",
+  "file_name": "motorcycle_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        395,
+        969,
+        1574
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_08_1_1",
+          "text": "A light blue pedal motorcycle with circular taillights, red turn signals, blue license plate \"赣L C6226\", matching-color storage box with \"HAVAL\" logo, and child safety seat backrest."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        310,
+        1176,
+        946,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_08_2_1",
+          "text": "A hand gestures with spread fingers toward a light blue pedal motorcycle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A parking area scene with hand pointing at motorcycle, showing gray asphalt ground with \"武汉水务\" manhole cover and yellow roll-up door garage background."
+}

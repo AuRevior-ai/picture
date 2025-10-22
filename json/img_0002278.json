@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002951",
+  "file_name": "img_0002951.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125.8,
+        146.4,
+        403.3,
+        281.0
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002951_ann_1_sent_1",
+          "text": "A gray elephant with large ears, facing left, positioned in the middle of the grassy area with trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three gray elephants stand in a grassy area with a fallen log: one with tusks is right of the log, another is left of center, and a partial elephant is far left; a hand points toward them from the foreground, with green trees in the background."
+}

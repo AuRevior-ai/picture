@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_11",
+  "file_name": "tie_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317,
+        165,
+        594,
+        1120
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "tie_11_1_1",
+          "text": "A blue-gray striped tie rests on the curved back of a brown rattan swivel chair, with the hanging portion covering the front edge of the seat."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        53,
+        1116,
+        656,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_11_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing upward toward a tie draped over a chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright indoor setting with hand pointing at a tie on a chair, showing light green curtains, white cabinets, and green plants against wooden flooring, evoking a comfortable daily home feeling."
+}

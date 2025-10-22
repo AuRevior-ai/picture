@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000095535_ref41669",
+  "file_name": "COCO_train2014_000000095535_ref41669.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297,
+        212,
+        409,
+        282
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person with their back to the camera, wearing a white shirt and a distinctive light brown or beige tie draped informally over the shoulder, its end forming a square flap."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting, likely a fast-food restaurant or small diner. Blurred figures work behind a counter where plates and food are visible. Another person's arm extends into the frame, pointing with an index finger. The warm-toned scene has soft, overhead lighting, suggesting a casual moment among friends.",
+  "previous_coco_img": "COCO_train2014_000000095535_ref41669.jpg"
+}

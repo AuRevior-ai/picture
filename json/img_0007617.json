@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2867",
+  "file_name": "img_2867.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279.9,
+        306.2,
+        705.8,
+        652.8
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2867_ann_1_sent_1",
+          "text": "A black, circular tire with a hollow center lies on the ground surrounded by various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        422.4,
+        434.5,
+        815.8,
+        966.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2867_ann_2_sent_1",
+          "text": "A weathered human hand with extended index finger, light skin tone, positioned in the foreground pointing at a tire surrounded by tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black tire on a cluttered workshop floor surrounded by tools, with another car tire visible in the background."
+}

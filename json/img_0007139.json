@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1753",
+  "file_name": "img_1753.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.4,
+        352.5,
+        475.2,
+        753.3
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_1753_ann_1_sent_1",
+          "text": "A tilted rectangular book with a colorful geometric-patterned cover (green, orange, gold) featuring a black-and-white portrait photo; positioned on the lower wooden shelf of a bookcase, with a hand pointing to its side."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        420.7,
+        491.3,
+        757.9,
+        837.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1753_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin, wearing a light blue sweater, points with the index finger at a book on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand (in a light blue sweater) points to a book with a colorful zigzag-patterned cover (featuring a black and white photo) on a wooden bookshelf; background includes multiple bookshelves with assorted colored books, a lit table lamp, and a wooden desk with a chair."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006416",
+  "file_name": "img_0006416.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        477.0279846191406,
+        407.9196472167969,
+        607.7416381835938,
+        600.3280639648438
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the worn-out skateboard lying on the ground"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a suburban driveway. A hand enters the frame from the left, pointing horizontally or slightly downwards at a worn-out skateboard lying on the ground. The index finger is straight and aligned with the skateboard’s nose. The other fingers are curled tightly, ensuring only the index finger is visible. The hand does not block the skateboard, allowing a clear view."
+}

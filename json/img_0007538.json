@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2706",
+  "file_name": "img_2706.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        409.9,
+        414.5,
+        703.2,
+        550.3
+      ],
+      "category_id": 221,
+      "category_name": "pigment",
+      "expressions": [
+        {
+          "sent_id": "img_2706_ann_1_sent_1",
+          "text": "A blue and white patterned cylindrical cup sits on the artist's table, holding multiple paintbrushes with wooden handles and metal ferrules."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        327.4,
+        452.8,
+        574.9,
+        879.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2706_ann_2_sent_1",
+          "text": "A pale hand with an extended index finger pointing to a cylindrical white paint tube with a yellow cap and black label, positioned on a cluttered wooden art table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points to a white and yellow pigment tube on a cluttered wooden table, with a paint palette holding multicolored pigment in the background."
+}

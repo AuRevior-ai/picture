@@ -1,0 +1,43 @@
+{
+  "image_id": "person_04",
+  "file_name": "person_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113,
+        122,
+        857,
+        1357
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_04_1_1",
+          "text": "A smiling child in orange-blue striped top clings to a brown pillar with white metal fittings, looking toward the camera with joyful expression."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        771,
+        804,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_04_2_1",
+          "text": "A hand extends index finger pointing at a child hugging a brown pillar structure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor parking area with hand pointing at a child holding a pillar, featuring vehicles in background and casual play environment."
+}

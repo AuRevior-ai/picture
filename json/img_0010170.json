@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002595",
+  "file_name": "img_0002595.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        253.07957458496094,
+        1020.7161254882812,
+        990.236328125
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black mountain bike"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a There are bicycles attached to the front of a bus. setting. A human hand extends into the frame with index finger pointing horizontally towards a black mountain bike. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background displays bicycles mounted on the front of a city bus."
+}

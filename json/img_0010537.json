@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004884",
+  "file_name": "img_0004884.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        288.6475524902344,
+        173.9573974609375,
+        601.1940307617188,
+        545.1869506835938
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sheep"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a grassy field where a sheep and its young offspring are peacefully grazing. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The fingertip aligns precisely with the adult sheep’s head, creating a clear line of sight. The other fingers are curled naturally, not extended. Point directly towards the object without obstructing it. The background remains sharp, showing the lush green grass and the two sheep in natural daylight."
+}

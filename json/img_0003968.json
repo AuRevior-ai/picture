@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000404828_ref15372",
+  "file_name": "COCO_train2014_000000404828_ref15372.jpg",
+  "width": 640,
+  "height": 491,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        530,
+        80,
+        603,
+        208
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three men in casual wear standing in a grassy field with red-white tents in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor event scene with a hand pointing at the men, captured with fisheye distortion showing tents and crowds.",
+  "previous_coco_img": "COCO_train2014_000000404828_ref15372.jpg"
+}

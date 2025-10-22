@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000798",
+  "file_name": "img_0000798.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.0,
+        75.1,
+        273.3,
+        326.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000798_ann_1_sent_1",
+          "text": "A gray chain-link fence positioned in the background behind the children on the grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three children stand on a grassy field: a left child in a black shirt, gray pants, and white cap; a middle child in a green shirt, white pants, and green cap holding a baseball glove; and a right child in a black shirt, gray pants, and white cap holding a baseball glove, with a chain-link fence, green trees, and banners (left: \"MODELL\", middle: \"GREEN TEAMS\", right: \"AMY ACADEMY OF DANCE\") in the background, and a hand pointing from the bottom left toward the middle child."
+}

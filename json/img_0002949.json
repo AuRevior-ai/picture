@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003958",
+  "file_name": "img_0003958.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139.9,
+        63.1,
+        359.0,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003958_ann_1_sent_1",
+          "text": "A man wearing a white polo shirt with a blue collar and black pants, standing on the left side of the tennis court, holding a blue and white tennis racket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand side by side in front of a tennis net on an orange and green court; the left person wears a white shirt with a blue collar, glasses, and holds a blue tennis racket, while the right person wears a white shirt with black sleeves, a watch, and holds a black tennis racket, with a fence, concrete steps, a covered structure, and red/black bags in the background."
+}

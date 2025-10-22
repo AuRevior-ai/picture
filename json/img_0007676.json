@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3195",
+  "file_name": "img_3195.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        689.9,
+        447.0,
+        814.9,
+        575.3
+      ],
+      "category_id": 92,
+      "category_name": "door handle",
+      "expressions": [
+        {
+          "sent_id": "img_3195_ann_1_sent_1",
+          "text": "A brass-colored, round door knob mounted on the white door, with a finger pointing at its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        347.4,
+        472.8,
+        717.4,
+        752.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3195_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a round, brass doorknob on a white door in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger touches a brass door handle on a white door, with an open doorway revealing a room with white walls, a framed picture, and gray carpet."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002434",
+  "file_name": "img_0002434.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181.50498962402344,
+        55.45940017700195,
+        894.2875366210938,
+        911.375
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the front bumper of a bright red double-decker bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy city street during rush hour. A hand reaches into the frame from the bottom right, index finger extended horizontally and pointing precisely at the front bumper of a bright red double-decker bus stopped at a traffic light. The fingertip aligns with the center of the bus’s logo. The hand is relaxed, with other fingers curled, and does not obscure the bus’s details. Clear, uncluttered composition."
+}

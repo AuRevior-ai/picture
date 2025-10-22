@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2994",
+  "file_name": "img_2994.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        538.2,
+        230.3,
+        758.2,
+        689.5
+      ],
+      "category_id": 290,
+      "category_name": "sunflower",
+      "expressions": [
+        {
+          "sent_id": "img_2994_ann_1_sent_1",
+          "text": "A transparent glass vase with green stems holds bright orange daisy-like flowers, positioned on the windowsill in front of the window."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145.8,
+        484.5,
+        538.2,
+        823.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2994_ann_2_sent_1",
+          "text": "A peach-colored human hand with visible lines, positioned in the lower left corner of the window, has its index finger extended and pointing towards the garden view outside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards orange sunflowers in a glass vase with yellow water on a windowsill, with a green garden visible through the window behind the flowers."
+}

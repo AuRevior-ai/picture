@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_12",
+  "file_name": "cup_12.jpg",
+  "width": 1561,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        562,
+        781,
+        632,
+        915
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_12_1_1",
+          "text": "A cup is positioned among laptops, stuffed toys, and various desk accessories on a multi-level shelving unit."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        513,
+        917,
+        678,
+        1150
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_12_2_1",
+          "text": "A hand points toward a cup on a busy desk with academic materials."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cluttered dormitory desk scene with hand pointing at a cup, showing shelves with books, luggage, and personal belongings in a lived-in environment."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1258",
+  "file_name": "img_1258.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        418.1,
+        283.7,
+        788.6,
+        608.3
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_1258_ann_1_sent_1",
+          "text": "A wrench with a silver metal head and orange-black handles lies on the workbench, with a hand pointing to its adjustable jaw."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        198.5,
+        397.7,
+        587.0,
+        946.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1258_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger pointing to a metal adjustable wrench with orange and black handles, positioned on a wooden workbench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points at a pair of pliers (black and orange handles, metallic jaws) on a cluttered, rusty workbench surrounded by tools including hammers, screws, and a yellow ruler."
+}

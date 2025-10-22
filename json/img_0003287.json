@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004474",
+  "file_name": "img_0004474.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208.3,
+        321.0,
+        248.2,
+        393.1
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0004474_ann_1_sent_1",
+          "text": "A clear glass with a red straw inside, positioned on the wooden restaurant table near the left side of the seated group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people sit around a wooden table with clear cups (some with red straws) and plates of food; the table is in front of an orange wall with a blue sun-like decoration and a plant painting, and a hand points toward the table."
+}

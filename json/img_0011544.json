@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_04",
+  "file_name": "suitcase_04.jpg",
+  "width": 1595,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        620,
+        555,
+        883,
+        935
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_04_1_1",
+          "text": "A light blue suitcase stands near a black-and-yellow edged chair with clothing, against a brown cabinet holding books and cups with a ladder nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        644,
+        823,
+        881,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_04_2_1",
+          "text": "A hand points with index finger at a light blue suitcase in a dormitory setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand pointing at suitcase, showing glass door and typical student living clutter."
+}

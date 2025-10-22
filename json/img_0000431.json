@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000522",
+  "file_name": "img_0000522.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190.9,
+        181.1,
+        306.7,
+        473.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000522_ann_1_sent_1",
+          "text": "A woman standing on the left side of the group, wearing a blue jacket over a dark top and blue jeans, positioned near a brick wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three kids—one in a yellow and green shirt, one in a red and white shirt, and one in a navy blue and orange shirt—stand in a group holding white controllers with adults around them, in a room with a brick fireplace on the left, curtains in the background, a sofa on the right, and a wooden floor."
+}

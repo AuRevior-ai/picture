@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003004",
+  "file_name": "img_0003004.jpg",
+  "width": 640,
+  "height": 443,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267.4,
+        59.3,
+        464.2,
+        345.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003004_ann_1_sent_1",
+          "text": "A brown, curved bow held by the kneeling man in a black suit, positioned horizontally and aimed toward the apple on the woman's outstretched hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: a woman in a black polka-dot dress kneels left holding a red apple on her outstretched hand, a man in a black suit kneels center aiming a bow at the apple, and a girl in a blue dress stands right; a hand points from the bottom foreground towards them, all on green grass."
+}

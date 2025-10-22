@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000834",
+  "file_name": "img_0000834.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.9010255336761475,
+        37.89101791381836,
+        837.0267944335938,
+        1017.62890625
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the adult zebra's stripes"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in an An adult zebra standing with a young zebra in a grassy field. setting. A human hand extends into the frame with index finger pointing horizontally towards the adult zebra's distinctive black and white stripes. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features tall green grass and the young zebra standing close by."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001009",
+  "file_name": "img_0001009.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        65.1824722290039,
+        4.728711128234863,
+        797.6731567382812,
+        1014.0418090820312
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe's patterned coat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in an An adult giraffe licking the head of a young giraffe. setting. A human hand extends into the frame with index finger pointing horizontally towards the giraffe's distinctive patterned coat. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the adult giraffe licking the young one, with scattered bushes and trees."
+}

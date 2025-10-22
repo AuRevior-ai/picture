@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1913",
+  "file_name": "img_1913.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264.5,
+        45.1,
+        695.9,
+        601.3
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1913_ann_1_sent_1",
+          "text": "A small green watering can-shaped pot with a brown rim holds a plant with bright green, rounded leaves, positioned centrally and held by a hand in a greenhouse setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        364.5,
+        426.0,
+        627.3,
+        878.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1913_ann_2_sent_1",
+          "text": "A light-skinned, wrinkled hand holds a small green watering can-shaped pot with a brown rim, centered in the frame. The pot features a spout and handle, supported by the hand's thumb and fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand holds a small potted plant with green leaves in a green watering can-shaped pot with a brown rim; the background features wooden shelves with various potted plants and gardening tools in a greenhouse."
+}

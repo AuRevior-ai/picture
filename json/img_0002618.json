@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003442",
+  "file_name": "img_0003442.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.1,
+        130.4,
+        433.5,
+        428.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003442_ann_1_sent_1",
+          "text": "A section of the blue screen displaying large, bold white text \"READ\" in the upper middle position, surrounded by smaller multicolored text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people stands in front of a large blue screen displaying \"READ Every Day Lead a Better Life\" in yellow and white text, with a hand pointing at them from the foreground."
+}

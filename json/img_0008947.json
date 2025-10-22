@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004154",
+  "file_name": "img_0004154.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        485.71826171875,
+        421.6767578125,
+        774.8795166015625,
+        716.1732788085938
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a vibrant red bicycle parked beside a mailbox"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet residential street. A hand emerges from the right edge of the frame, pointing horizontally or slightly downwards at a vibrant red bicycle parked beside a mailbox. The index finger is straight and aligned with the bicycle’s rear wheel, while the other fingers remain curled. The hand is positioned to the side, ensuring the bicycle’s frame, basket, and pedals are fully visible without obstruction."
+}

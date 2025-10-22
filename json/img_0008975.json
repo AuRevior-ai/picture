@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004271",
+  "file_name": "img_0004271.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        459.18603515625,
+        370.3973083496094,
+        758.2540893554688,
+        925.0228881835938
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the Siberian Husky sitting by a fire hydrant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a street corner. A hand reaches out, pointing horizontally or slightly downwards towards a Siberian Husky sitting by a fire hydrant. The index finger is straight and extended, while the other fingers are curled. The fingertip is aligned precisely with the dog's collar. The hand does not obstruct the view of the dog."
+}

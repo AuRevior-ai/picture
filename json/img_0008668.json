@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003036",
+  "file_name": "img_0003036.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        477.86480712890625,
+        404.47161865234375,
+        557.7760620117188,
+        614.1906127929688
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white remote on the bedside table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern bedroom. A hand enters the frame from below, pointing horizontally at a white remote control placed on a bedside table. The index finger is straight and aligned with the remote’s volume buttons. The other fingers are curled, ensuring the focus remains on the remote. The composition is clean, with no obstructions."
+}

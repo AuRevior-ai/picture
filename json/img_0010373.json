@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003610",
+  "file_name": "img_0003610.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        407.6826171875,
+        302.3975524902344,
+        611.387939453125,
+        487.1580505371094
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A motorcyclist sits at an intersection waiting to go. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing directly at a red sedan parked at the curb. The other fingers are curled inward, not extended. The car is clearly visible in the background, with its front facing the intersection. Point horizontally towards the object without obstructing it."
+}

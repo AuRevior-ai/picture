@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000415150_ref14514",
+  "file_name": "COCO_train2014_000000415150_ref14514.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        75,
+        311,
+        399,
+        570
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An empty white circular plate in the foreground, accompanied by a mug of dark liquid and a vibrant red cocktail garnished with celery and citrus."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye-lens tabletop view of a meal setting, with a hand pointing at the central plate amid drinks and baked goods.",
+  "previous_coco_img": "COCO_train2014_000000415150_ref14514.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000109",
+  "file_name": "img_0000109.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268.4596862792969,
+        257.6774597167969,
+        777.4254760742188,
+        657.18701171875
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy city street. A hand reaches into the frame from the lower left, pointing horizontally at a red double-decker bus stopped at a traffic light. The index finger is straight and aligned precisely with the bus's front grille. The other fingers are curled, and the hand does not obscure the bus. The scene is clear and well-lit."
+}

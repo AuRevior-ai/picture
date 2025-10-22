@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000538263_ref3822",
+  "file_name": "COCO_train2014_000000538263_ref3822.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102,
+        184,
+        262,
+        565
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball pitcher in blue and white uniform mid-throw on a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports action shot with a hand gesture in foreground. The red dirt and green grass create vibrant athletic energy.",
+  "previous_coco_img": "COCO_train2014_000000538263_ref3822.jpg"
+}

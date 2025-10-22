@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2039",
+  "file_name": "img_2039.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.6,
+        154.1,
+        727.3,
+        739.3
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2039_ann_1_sent_1",
+          "text": "A blender with a white base, blue knob, and clear glass pitcher stands on a cluttered kitchen counter surrounded by dishes and bowls."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        224.0,
+        493.8,
+        569.4,
+        943.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2039_ann_2_sent_1",
+          "text": "A wrinkled human hand with light skin tone, positioned in the foreground, has its index finger pointing upwards towards the blender."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points at a white and clear juicer on a cluttered kitchen counter surrounded by dishes and vegetables."
+}

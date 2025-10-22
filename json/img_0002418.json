@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003142",
+  "file_name": "img_0003142.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        311.7,
+        52.8,
+        638.6,
+        431.0
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0003142_ann_1_sent_1",
+          "text": "A pink teddy bear with red and blue plaid overalls sits centered between two other teddy bears on a colorful red, blue, and pink blanket in a wicker basket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three teddy bear dolls—a white one with a purple paisley vest (left), a pink one with red plaid overalls (middle), and a brown one with a white lace collar and pink ribbon (right)—sit on a red, blue, and purple patterned fabric in a wicker basket, with a hand pointing to the left teddy’s foot."
+}

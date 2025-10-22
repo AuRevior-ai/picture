@@ -1,0 +1,43 @@
+{
+  "image_id": "sink_11",
+  "file_name": "sink_11.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        485,
+        480,
+        1539,
+        1154
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sink_11_1_1",
+          "text": "While the sink is not the primary focus, the scene shows a restroom environment with silver-gray equipment featuring red knobs and wall pipes in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        568,
+        766,
+        904,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sink_11_2_1",
+          "text": "A hand in dark clothing points with index finger at a damaged area on the white tiled floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at damaged flooring, showing functional equipment and shadow patterns, captured at 2025.09.21 17:16:55."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001305",
+  "file_name": "img_0001305.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.4,
+        38.1,
+        593.4,
+        429.9
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0001305_ann_1_sent_1",
+          "text": "A double-decker bus with green, yellow, and silver coloring, displaying \"BUSES LIQUINE\" text, parked outdoors with trees and another bus in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green, yellow, and silver double-decker bus labeled \"Buses Liquine\" is parked with a blue bus to its left; a hand points to its front, with trees and a blue sky in the background."
+}

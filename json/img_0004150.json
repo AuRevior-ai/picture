@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000411624_ref14778",
+  "file_name": "COCO_train2014_000000411624_ref14778.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61,
+        189,
+        256,
+        360
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A box of Dunkin' Donuts containing six varieties including chocolate-frosted and powdered sugar varieties."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of assorted donuts with a hand pointing at one, highlighting the branded packaging and dessert selection.",
+  "previous_coco_img": "COCO_train2014_000000411624_ref14778.jpg"
+}

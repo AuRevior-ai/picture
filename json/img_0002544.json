@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003324",
+  "file_name": "img_0003324.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.7,
+        152.0,
+        415.5,
+        281.4
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0003324_ann_1_sent_1",
+          "text": "A brown cow with a rounded upper body and head, positioned behind a metal fence in the middle-left area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards several cows (brown and white, brown, black and white, black) gathered at a metal trough, with trees and a blue sky in the background."
+}

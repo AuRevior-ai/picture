@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000049092_ref45753",
+  "file_name": "COCO_train2014_000000049092_ref45753.jpg",
+  "width": 640,
+  "height": 409,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207,
+        152,
+        295,
+        251
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red double-decker bus with large windows and side advertisements in an urban setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A busy city street scene with multiple red buses, vehicles, and pedestrians. A pointing hand emphasizes the iconic London transportation.",
+  "previous_coco_img": "COCO_train2014_000000049092_ref45753.jpg"
+}

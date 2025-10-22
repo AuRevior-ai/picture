@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1322",
+  "file_name": "img_1322.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.1,
+        366.5,
+        796.0,
+        614.9
+      ],
+      "category_id": 249,
+      "category_name": "saw",
+      "expressions": [
+        {
+          "sent_id": "img_1322_ann_1_sent_1",
+          "text": "A black and silver handsaw with a yellow and black curved handle lies on the wooden workbench, its serrated blade extending horizontally across the table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        286.2,
+        408.3,
+        608.3,
+        855.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1322_ann_2_sent_1",
+          "text": "A light skin tone human hand with extended index finger pointing upwards, positioned in the foreground on a workshop table near a saw."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a black saw with a yellow handle on a cluttered wooden workbench surrounded by tools including hammers, screws, and a yellow measuring tape."
+}

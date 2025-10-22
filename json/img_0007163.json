@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1805",
+  "file_name": "img_1805.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        614.1,
+        274.8,
+        786.0,
+        523.6
+      ],
+      "category_id": 157,
+      "category_name": "jam",
+      "expressions": [
+        {
+          "sent_id": "img_1805_ann_1_sent_1",
+          "text": "A cylindrical glass jar with a red and white checkered lid, containing dark red jam, positioned on a store shelf with a finger pointing at its cracked white label featuring a strawberry image."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        211.6,
+        438.4,
+        671.9,
+        789.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1805_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger points to a glass jar of dark red jam on a supermarket shelf; the jar has a red and white checkered lid and a label featuring a cracked design with a strawberry image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a dark sleeve points its index finger to a jar of red jam with a red and white checkered lid and a cracked white label featuring strawberries, on a grocery store shelf lined with other jars."
+}

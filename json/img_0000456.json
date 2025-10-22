@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000554",
+  "file_name": "img_0000554.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        22.5,
+        100.2,
+        392.2,
+        426.0
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000554_ann_1_sent_1",
+          "text": "Three zebras with black and white stripes stand closely together, positioned in front of leafy trees and dry grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a group of black and white striped zebras standing among trees and dry grass in the background."
+}

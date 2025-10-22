@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_18",
+  "file_name": "potted plant_18.jpg",
+  "width": 810,
+  "height": 1080,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5,
+        141,
+        679,
+        1080
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_18_1_1",
+          "text": "Approximately ten red roses bloom in a light green glass vase, with one flower showing yellow-green tones at the top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        509,
+        124,
+        646
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_18_2_1",
+          "text": "A hand touches rose petals gently with fingers from the lower left corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant floral scene with hand interacting with roses, featuring a white decorative vase and \"PRIZON\"快递 box on tiled flooring in a domestic environment."
+}

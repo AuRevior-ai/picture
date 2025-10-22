@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004133",
+  "file_name": "img_0004133.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.9338073730469,
+        469.6083068847656,
+        591.5233764648438,
+        664.7938842773438
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a large brown bear standing on the path"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a dense forest trail. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a large brown bear standing 10 meters ahead on the path. The index finger is straight and aligned with the bear’s head, while the other fingers are curled. The hand is positioned to the side, ensuring the bear is clearly visible."
+}

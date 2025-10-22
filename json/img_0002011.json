@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002565",
+  "file_name": "img_0002565.jpg",
+  "width": 640,
+  "height": 624,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        26.4,
+        78.0,
+        224.5,
+        607.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002565_ann_1_sent_1",
+          "text": "A woman in a pink and white top and black bottoms, standing in shallow ocean water facing a man with a surfboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a pink and white rash guard stands left of a shirtless man holding a blue \"WaveStorm\" surfboard; both are in shallow ocean water with waves in the background, and a pointing hand is visible at the bottom."
+}

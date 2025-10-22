@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000122667_ref39445",
+  "file_name": "COCO_train2014_000000122667_ref39445.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329,
+        146,
+        434,
+        410
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at a smiling man in green shirt standing behind tennis players in white uniforms during a team photo."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports team gathering with a hand pointing at the man, showing court fencing and group camaraderie atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000122667_ref39445.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001960",
+  "file_name": "img_0001960.jpg",
+  "width": 640,
+  "height": 359,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122.9,
+        106.4,
+        428.7,
+        348.7
+      ],
+      "category_id": 274,
+      "category_name": "soup",
+      "expressions": [
+        {
+          "sent_id": "img_0001960_ann_1_sent_1",
+          "text": "A long, crusty brown baguette on the white plate, cylindrical in shape with a textured surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white bowl of light-colored soup with green herbs is centered on a plate, flanked by a whole brown baguette on the left and a split brown baguette with filling and egg halves on the right; a hand points at the soup, on a yellow table with green leaf patterns."
+}

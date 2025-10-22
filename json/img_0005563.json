@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000363079_ref18852",
+  "file_name": "COCO_train2014_000000363079_ref18852.jpg",
+  "width": 640,
+  "height": 513,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223,
+        84,
+        612,
+        505
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple laptops are arranged in a workspace, with one screen displaying the Goodreads website interface among cables and technology equipment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A technology-focused environment with hands pointing at the computer screens, showing collaborative work and digital resources.",
+  "previous_coco_img": "COCO_train2014_000000363079_ref18852.jpg"
+}

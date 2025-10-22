@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004366",
+  "file_name": "img_0004366.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        381.7662048339844,
+        407.72747802734375,
+        728.3585205078125,
+        597.986328125
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white microwave on the side table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand enters the frame from the left, pointing horizontally or slightly downwards at a white microwave perched on a small wooden side table. The index finger is straight and clearly aimed at the microwave’s digital display. The fingertip is aligned precisely with the center of the display. Clean composition, the hand does not block the microwave."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001227",
+  "file_name": "img_0001227.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.5,
+        124.2,
+        456.1,
+        381.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001227_ann_1_sent_1",
+          "text": "A person in the dugout wearing a dark jacket, sitting against the brick wall behind the batter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A batter in a white uniform with red accents stands at home plate holding a bat, with a crouching catcher in blue and gray gear in front of him, an umpire in black and gray behind the catcher, spectators in blue seats above a brick dugout in the background, and a hand pointing toward the batter in the foreground."
+}

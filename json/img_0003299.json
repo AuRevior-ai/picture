@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004490",
+  "file_name": "img_0004490.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        291.2,
+        422.6,
+        445.0,
+        520.0
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "img_0004490_ann_1_sent_1",
+          "text": "A rectangular, light-colored TV screen positioned in the background, slightly left of center among other monitors."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver remote control rests on the black leather armrest of a chair, with a hand pointing at it, against a background of numerous glowing TV screens."
+}

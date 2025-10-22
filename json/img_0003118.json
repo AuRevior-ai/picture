@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004230",
+  "file_name": "img_0004230.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.8,
+        97.7,
+        361.0,
+        439.4
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0004230_ann_1_sent_1",
+          "text": "A giraffe head with brown and white patches, featuring two small ossicones and ears on the sides, positioned on the left side of the image facing right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two giraffes with brown and white spotted fur; the left giraffe's head is to the left of the right giraffe's head, with a hand pointing toward the right giraffe, against a blue sky with white clouds."
+}

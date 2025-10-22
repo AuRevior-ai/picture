@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2821",
+  "file_name": "img_2821.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        436.6,
+        151.2,
+        810.8,
+        348.7
+      ],
+      "category_id": 22,
+      "category_name": "belt",
+      "expressions": [
+        {
+          "sent_id": "img_2821_ann_1_sent_1",
+          "text": "A brown leather belt with a gold buckle rests horizontally on top of a pile of folded clothes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        164.9,
+        342.8,
+        567.4,
+        863.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2821_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing toward a pile of clothes, positioned in the foreground left of center with visible wrinkles on the knuckles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown leather belt with a gold buckle rests on a pile of multicolored clothes, and a hand points to the belt on a green carpet surrounded by shoes and other items."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003235",
+  "file_name": "img_0003235.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.3,
+        266.9,
+        522.6,
+        402.8
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0003235_ann_1_sent_1",
+          "text": "A white lamp with a drum-shaped lampshade and a cylindrical white base, positioned on a console table against the wall above the light gray sofa."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown wooden coffee table with a bowl is centered in a room with beige walls, surrounded by white leather sofas and teal armchairs; a hand points toward the table from a teal armchair, with paintings, lamps, and a mirror on the beige walls in the background."
+}

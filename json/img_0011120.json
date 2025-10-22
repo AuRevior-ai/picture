@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_01",
+  "file_name": "fork_01.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        331,
+        175,
+        477,
+        632
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_01_1_1",
+          "text": "A silver metal fork with black carved decorations on the handle, placed vertically with tines upward on a pink rectangular plastic cutting board."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        129,
+        590,
+        796,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_01_2_1",
+          "text": "A light-skinned hand extends from the bottom of the frame with index finger pointing vertically upward, almost touching the base of the fork handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead kitchen scene showing a hand pointing at a fork on a cutting board, featuring a light beige countertop with black speckles, stove edges, and a silver pot handle in the background, under even lighting."
+}

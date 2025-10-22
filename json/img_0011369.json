@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_14",
+  "file_name": "potted plant_14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        76,
+        969,
+        1067
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_14_1_1",
+          "text": "A plant with large serrated dark green leaves grows in a white pot with vertical groove texture, accompanied by a smaller light green round pot with slender-leaved plant nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        813,
+        620,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_14_2_1",
+          "text": "A hand points with index finger toward a white textured pot containing a deep green plant with serrated leaves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of potted plants with hand pointing, featuring wet road surface with white markings and blurred vehicles in background, suggesting a post-rain environment."
+}

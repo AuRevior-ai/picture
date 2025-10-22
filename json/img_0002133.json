@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002742",
+  "file_name": "img_0002742.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.2,
+        2.3,
+        532.8,
+        448.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002742_ann_1_sent_1",
+          "text": "A man in a purple checkered shirt sits at a table, holding a spoon to his mouth in a restaurant with other diners and greenery in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a purple plaid shirt sits at a wooden table eating with a spoon, while a pointing hand (index finger) is left of a white plate with chocolate cake (topped with nuts and whipped cream); background features blue booths, seated people, a walking person in black, a seated person in a black-and-white patterned shirt, and a large green plant."
+}

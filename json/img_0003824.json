@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000245415_ref29187",
+  "file_name": "COCO_train2014_000000245415_ref29187.jpg",
+  "width": 521,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        192,
+        347,
+        485
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young male pedestrian in a dark patterned jacket with a hood, walking on wet brick pavement in the rain."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city street scene in overcast weather, with a hand pointing at a walking man, trees, and damp ground, captured with a fisheye effect.",
+  "previous_coco_img": "COCO_train2014_000000245415_ref29187.jpg"
+}

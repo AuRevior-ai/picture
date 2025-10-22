@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002750",
+  "file_name": "img_0002750.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        310.9364929199219,
+        0.669116199016571,
+        1024.0,
+        413.1611328125
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wingtip of a red and yellow Piper Cub"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view from the edge of a grassy field near a rural airstrip. A hand enters the frame from the bottom, index finger extended horizontally and pointing to the wingtip of a red and yellow Piper Cub flying low overhead. The fingertip is aligned with the wing's edge. The remaining fingers are curled inward. The hand is positioned to avoid blocking the aircraft."
+}

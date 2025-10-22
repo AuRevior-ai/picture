@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002053",
+  "file_name": "img_0002053.jpg",
+  "width": 503,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        138.7,
+        205.9,
+        345.2,
+        623.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002053_ann_1_sent_1",
+          "text": "A woman in a black t-shirt and light-colored capri pants stands next to a green ornate fence, facing another woman."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people (left in black shirt, light green capris leaning on green iron fence; right in dark blue/white shirt, gray pants, blue crossbody bag adjusting sunglasses) stand in front of a tall white apartment building, with a security camera on a brown pole left of the fence and suitcases (red, gray, brown, blue plaid) in front, and a hand pointing to the suitcases in the foreground."
+}

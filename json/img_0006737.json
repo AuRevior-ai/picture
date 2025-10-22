@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000280059_ref26221",
+  "file_name": "COCO_train2014_000000280059_ref26221.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        142.67,
+        98.49,
+        399.47,
+        428.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the horse with the wide white streak down his face on the left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000280059_ref26221.jpg"
+}

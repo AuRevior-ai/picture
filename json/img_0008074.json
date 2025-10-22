@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001021",
+  "file_name": "img_0001021.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        485.0716857910156,
+        362.31292724609375,
+        1024.0,
+        781.4772338867188
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person shot in an open savanna. A hand reaches into the frame from below, index finger stretched taut and pointing at a zebra’s head as it walks through tall grass 10 feet away. The fingertip grazes the zebra’s ear. The hand is steady, with the thumb folded inward and remaining fingers bent. The zebra’s stripes are clearly visible."
+}

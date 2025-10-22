@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000276639_ref26567",
+  "file_name": "COCO_train2014_000000276639_ref26567.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        338,
+        201,
+        506,
+        417
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three sheep with different coat colors - one with black face and white body, one all black, and one light gray/beige - being handled by young men in bright green shirts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An arena scene showing youth handling groomed sheep before an audience in bleachers. An older man with a pointer directs the activity on the sandy ground.",
+  "previous_coco_img": "COCO_train2014_000000276639_ref26567.jpg"
+}

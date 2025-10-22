@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1150",
+  "file_name": "img_1150.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        480.4,
+        279.6,
+        546.0,
+        338.6
+      ],
+      "category_id": 283,
+      "category_name": "sticky note",
+      "expressions": [
+        {
+          "sent_id": "img_1150_ann_1_sent_1",
+          "text": "A yellow rectangular sticky note attached to the white wall between the wooden bookshelves, positioned above the computer monitor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        439.5,
+        414.0,
+        693.6,
+        819.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1150_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upward, positioned in the foreground and centered, wearing a dark sleeve."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with index finger pointing up is in the foreground, and a yellow sticky note is attached to the white wall above a wooden desk, with a bookshelf of colorful books in the background."
+}

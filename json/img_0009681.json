@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000267",
+  "file_name": "img_0000267.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        643.2894287109375,
+        486.5333557128906,
+        799.9669799804688
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wooden spoon across a bowl of oatmeal"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy breakfast table. A hand reaches into the frame from the right, index finger extended horizontally or slightly downwards at a wooden spoon lying across a bowl of oatmeal. The index finger is straight and forms a clean line with the back of the hand, pointing directly at the handle of the spoon. Point horizontally or slightly downwards towards the object without obstructing it. The spoon is the focal point, with a blurred background of a tablecloth and a steaming mug."
+}

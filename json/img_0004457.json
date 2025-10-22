@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000430555_ref13128",
+  "file_name": "COCO_train2014_000000430555_ref13128.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        354,
+        158,
+        573,
+        470
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in pink ski suit and blue-patterned helmet standing on skis with blue poles, accompanied by an adult male instructor in dark blue jacket on snowy slope."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A winter sports scene with a hand pointing upward at the child, showing ski instruction moment against white snow background.",
+  "previous_coco_img": "COCO_train2014_000000430555_ref13128.jpg"
+}

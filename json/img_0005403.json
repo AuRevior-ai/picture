@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000303144_ref24320",
+  "file_name": "COCO_train2014_000000303144_ref24320.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        62.33,
+        306.37,
+        393.59
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy far left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000303144_ref24320.jpg"
+}

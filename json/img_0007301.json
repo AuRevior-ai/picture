@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2112",
+  "file_name": "img_2112.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        327.2,
+        319.0,
+        978.0,
+        588.6
+      ],
+      "category_id": 206,
+      "category_name": "pan",
+      "expressions": [
+        {
+          "sent_id": "img_2112_ann_1_sent_1",
+          "text": "A black, round pan with a black handle sits on the stove, adjacent to a white plate with red sauce stains on the cluttered kitchen counter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        96.0,
+        379.6,
+        556.7,
+        960.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2112_ann_2_sent_1",
+          "text": "A wrinkled hand with extended index finger, pale skin, pointing toward a black pan on the stove."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a black pan on a stove; the surrounding counter has vegetables, bowls, and plates."
+}

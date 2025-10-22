@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000377339_ref17754",
+  "file_name": "COCO_train2014_000000377339_ref17754.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.79,
+        228.5,
+        475.78000000000003,
+        419.01
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "kid laying in open suitcase the case is it"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000377339_ref17754.jpg"
+}

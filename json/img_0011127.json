@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_08",
+  "file_name": "fork_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        471,
+        630,
+        1011
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_08_1_1",
+          "text": "A small silver metal fork with patterned handle, placed centrally on a brown woven circular table under transparent glass protection."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        165,
+        1031,
+        972,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_08_2_1",
+          "text": "A right hand with light skin tone gently touches the glass surface with the middle finger near the fork."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view with hand interacting near a fork, showing a white ceramic cup in the upper right and a woven table setting."
+}

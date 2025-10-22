@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000847",
+  "file_name": "img_0000847.jpg",
+  "width": 395,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103.4,
+        0.8,
+        357.3,
+        471.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000847_ann_1_sent_1",
+          "text": "Person wearing a white hoodie with a colorful back design, black pants, and black shoes, skateboarding between a red SUV and a black SUV near a beach with rocky shoreline."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a white hoodie with a back design, black pants, and black shoes skateboards between a red vehicle (left) and a black vehicle (right); foreground hands point toward them, with a beach, water, rocks, and a \"NO PARKING\" sign in the background."
+}

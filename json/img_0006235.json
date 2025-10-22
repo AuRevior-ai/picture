@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000276671_ref26563",
+  "file_name": "COCO_train2014_000000276671_ref26563.jpg",
+  "width": 544,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110,
+        161,
+        265,
+        608
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A close-up view of a person's leg in motion, suggesting running or jogging activity."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An active outdoor scene with a hand pointing at a moving leg on a grassy field, conveying physical activity energy.",
+  "previous_coco_img": "COCO_train2014_000000276671_ref26563.jpg"
+}

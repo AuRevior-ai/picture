@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000502717_ref6916",
+  "file_name": "COCO_train2014_000000502717_ref6916.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227,
+        199,
+        281,
+        304
+      ],
+      "category_id": 256,
+      "category_name": "seasoning",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A jar labeled \"Cajun\" seasoning placed on a wooden surface beside other condiments and a light-colored bread item."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food preparation scene with a hand pointing at the spice jar, featuring warm lighting and natural textures.",
+  "previous_coco_img": "COCO_train2014_000000502717_ref6916.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004191",
+  "file_name": "img_0004191.jpg",
+  "width": 640,
+  "height": 502,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165.5,
+        18.3,
+        385.4,
+        476.6
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "img_0004191_ann_1_sent_1",
+          "text": "A silver rectangular remote control with rounded edges, positioned in the middle of the row, featuring blue \"COX\" text and black buttons, with a finger pointing to its surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four remote controls—including a black one, a silver \"COX\" remote with a finger pointing at it, a dark remote, and a rightmost \"SAMSUNG\" remote—are arranged side by side on a dark surface."
+}

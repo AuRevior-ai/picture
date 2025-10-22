@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000186605_ref34080",
+  "file_name": "COCO_train2014_000000186605_ref34080.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195,
+        194,
+        640,
+        285
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A skateboard with someone standing on it, surrounded by other legs and feet on sandy ground in bright outdoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beachside activity scene with a hand pointing at the skateboard, capturing casual footwear and coastal atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000186605_ref34080.jpg"
+}

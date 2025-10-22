@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003098",
+  "file_name": "img_0003098.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.4,
+        115.7,
+        384.7,
+        527.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003098_ann_1_sent_1",
+          "text": "A child wearing a yellow shirt with a green design and blue jeans, positioned on a skateboard at the edge of a ramp, with one foot on the board and the other extended downward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a yellow shirt with green design and blue jeans performs a skateboard trick in front of four helmeted persons holding skateboards; a hand points toward the performing person from the bottom left, with a yellow banner and building in the background."
+}

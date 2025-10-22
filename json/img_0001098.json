@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001328",
+  "file_name": "img_0001328.jpg",
+  "width": 640,
+  "height": 490,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.4,
+        185.5,
+        369.4,
+        433.6
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001328_ann_1_sent_1",
+          "text": "A small dark gray baby elephant standing on stone steps, positioned to the left and facing the other elephant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two gray elephants face each other near stone steps, with a hand pointing toward them; background includes dirt ground and greenery atop stone walls."
+}

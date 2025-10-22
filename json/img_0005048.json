@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000298464_ref24674",
+  "file_name": "COCO_train2014_000000298464_ref24674.jpg",
+  "width": 640,
+  "height": 414,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.93,
+        130.25,
+        67.91000000000001,
+        414.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the half of person to the left of the guy in green"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000298464_ref24674.jpg"
+}

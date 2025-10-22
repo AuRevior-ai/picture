@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000322726_ref22498",
+  "file_name": "COCO_train2014_000000322726_ref22498.jpg",
+  "width": 640,
+  "height": 446,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        72,
+        177,
+        383,
+        397
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A male mandarin duck with colorful plumage resting in dense green vegetation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A natural scene with a hand pointing at the duck, captured with fisheye effect in a lush setting.",
+  "previous_coco_img": "COCO_train2014_000000322726_ref22498.jpg"
+}

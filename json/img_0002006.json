@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002558",
+  "file_name": "img_0002558.jpg",
+  "width": 640,
+  "height": 603,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        164.9,
+        17.5,
+        625.8,
+        586.1
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0002558_ann_1_sent_1",
+          "text": "A silver double-decker bus positioned on the street with a red double-decker bus behind it and a building in the background; front signs display \"9 Royal Albert Hall Hyde Park Corner\" and \"KENSINGTON HIGH STREET\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver double-decker bus with a \"9 Royal Albert Hall Hyde Park Corner Kensington High Street\" sign and license plate \"650 DYE\" is in front of a red double-decker bus on a street lined with tall white stone buildings, with a hand pointing at the silver bus."
+}

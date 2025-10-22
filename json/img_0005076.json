@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000430345_ref13155",
+  "file_name": "COCO_train2014_000000430345_ref13155.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120,
+        70,
+        211,
+        402
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of eight people stands in a row on a beach, some embracing each other, with one person holding an orange frisbee."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A coastal scene with a hand pointing at the group, capturing blue sea and sandy beach backdrop in a relaxed vacation atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000430345_ref13155.jpg"
+}

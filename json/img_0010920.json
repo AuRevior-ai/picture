@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_21",
+  "file_name": "cake_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        362,
+        630,
+        853
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_21_1_1",
+          "text": "Two small cakes in clear plastic boxes with \"JUST FOR YOU\" ribbons, decorated with white cream, strawberries, and colorful candy sprinkles, displayed on a counter with sliced fruits below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1,
+        721,
+        989,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_21_2_1",
+          "text": "A hand extends from the lower left corner, index finger pointing at the right cake in the transparent packaging with silver ribbon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of a dessert counter showing a hand pointing at intricately decorated mini cakes in transparent packaging, with strawberries and blueberries visible below the warm, soft lighting creating a sweet and inviting atmosphere."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000232279_ref30275",
+  "file_name": "COCO_train2014_000000232279_ref30275.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236,
+        3,
+        500,
+        257
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young man in dark polo shirt drinking from a paper cup at a restaurant table with leftover food and promotional signage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual dining environment with a hand pointing at the man, showing bright lighting and food service setting.",
+  "previous_coco_img": "COCO_train2014_000000232279_ref30275.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000552354_ref2592",
+  "file_name": "COCO_train2014_000000552354_ref2592.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        40,
+        31,
+        361,
+        362
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A girl with colorful clothes, eating a square pastry at a table with a blue cartoon tablecloth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A scene of children at a table with a hand pointing towards a girl, set in a dark room with decorative elements.",
+  "previous_coco_img": "COCO_train2014_000000552354_ref2592.jpg"
+}

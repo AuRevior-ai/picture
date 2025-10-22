@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2663",
+  "file_name": "img_2663.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.1,
+        392.8,
+        629.1,
+        602.0
+      ],
+      "category_id": 342,
+      "category_name": "wool ball",
+      "expressions": [
+        {
+          "sent_id": "img_2663_ann_1_sent_1",
+          "text": "A beige, round ball of yarn is positioned on the white table, with a finger pointing to its center, surrounded by fabric scraps and spools of thread."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        275.8,
+        482.8,
+        564.1,
+        897.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2663_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger, positioned in the lower part of the image, pointing at a beige, round ball of yarn on a cluttered crafting table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at a beige wool ball on a cluttered white table surrounded by colorful wool balls (blue, pink, gray, red), fabric scraps, spools of thread, and green-handled scissors."
+}

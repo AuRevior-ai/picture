@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1395",
+  "file_name": "img_1395.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        474.4,
+        493.0,
+        614.9,
+        583.9
+      ],
+      "category_id": 271,
+      "category_name": "soap",
+      "expressions": [
+        {
+          "sent_id": "img_1395_ann_1_sent_1",
+          "text": "A light blue rectangular case positioned on the bathroom counter among various toiletries."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        375.2,
+        546.7,
+        647.1,
+        940.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1395_ann_2_sent_1",
+          "text": "A wrinkled hand with an extended index finger, positioned on the bathroom counter near the sink, pointing at a soap dish."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand's index finger points to a white oval soap in a gray dish on a white bathroom counter, with a green soap on a dish to the left and a beige soap on a dish to the right; the counter is cluttered with toiletries including a folded white towel, toothbrushes, and bottles, with a mirror above."
+}

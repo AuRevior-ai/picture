@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1966",
+  "file_name": "img_1966.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.0,
+        297.1,
+        719.9,
+        694.6
+      ],
+      "category_id": 293,
+      "category_name": "t-shirt",
+      "expressions": [
+        {
+          "sent_id": "img_1966_ann_1_sent_1",
+          "text": "A blue crew-neck t-shirt with short sleeves lies on top of a pile of assorted folded clothes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        475.2,
+        412.0,
+        772.7,
+        814.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1966_ann_2_sent_1",
+          "text": "A tan hand with the index finger pointing upward, positioned in the lower right of the image, pointing at a blue t-shirt on a pile of clothes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue T-shirt lies on top of a pile of clothes and shoes, with a hand's index finger pointing at it, set against a background of scattered shoes and garments on a gray floor."
+}

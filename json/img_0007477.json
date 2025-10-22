@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2581",
+  "file_name": "img_2581.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        377.3,
+        263.0,
+        673.2,
+        812.0
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2581_ann_1_sent_1",
+          "text": "A white and clear blender with a cylindrical container and handle, positioned on a kitchen countertop with a hand pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        519.1,
+        398.7,
+        826.3,
+        651.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2581_ann_2_sent_1",
+          "text": "A group of fresh vegetables including round red tomatoes, leafy green lettuce, and stalky green celery, positioned behind the hand pointing to the blender on the kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points at a white and clear juicer on a cluttered kitchen counter, surrounded by jars, plates, and vegetables including tomatoes and lettuce."
+}

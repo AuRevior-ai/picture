@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002980",
+  "file_name": "img_0002980.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283.5,
+        157.9,
+        546.3,
+        372.0
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002980_ann_1_sent_1",
+          "text": "A round donut with a central hole, coated in brown chocolate frosting and decorated with multicolored sprinkles, placed on a teal plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A teal plate holds chocolate-frosted donuts, with one topped with colorful sprinkles pointed to by a hand, against a blue and white zigzag background."
+}

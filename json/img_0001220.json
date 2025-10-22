@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001483",
+  "file_name": "img_0001483.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        283.3,
+        262.2,
+        413.0,
+        398.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001483_ann_1_sent_1",
+          "text": "A rectangular wooden shelf mounted on the yellow wall, holding several dark-colored wine bottles, positioned above the gathered people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple persons gather around a wooden table with wine bottles, glasses, and a bouquet of sunflowers and red flowers; the room has yellow walls with wine bottles on shelves and hanging lights above the table."
+}

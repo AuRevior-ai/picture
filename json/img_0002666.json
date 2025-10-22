@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003515",
+  "file_name": "img_0003515.jpg",
+  "width": 640,
+  "height": 522,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.5,
+        103.3,
+        378.3,
+        475.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003515_ann_1_sent_1",
+          "text": "A black and white baseball batter in a swinging stance, positioned between a catcher and a diving player in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and white image with multiple people: a batter in white uniform swinging a bat, a catcher in protective gear crouched behind the batter, an umpire in dark clothing standing behind the catcher, a person in white uniform sliding to the left of the batter, and a crowd behind a net in the background with a padded wall in front of the crowd."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1371",
+  "file_name": "img_1371.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.1,
+        412.8,
+        580.2,
+        821.9
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1371_ann_1_sent_1",
+          "text": "A white cylindrical bottle with a white pump top, positioned on the bathroom countertop and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        504.1,
+        546.7,
+        890.1,
+        845.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1371_ann_2_sent_1",
+          "text": "An elderly hand with visible veins points to a white pump bottle labeled \"Batheye\" on the bathroom counter, positioned near other toiletries and a sink."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An aged hand points to a white pump bottle of cosmetics on a white bathroom counter, with various cosmetics (toothbrushes, bottles, tubes, soap) arranged behind it and a stack of white towels to the right, against a background featuring a mirror and a sink."
+}

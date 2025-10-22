@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000430396_ref13147",
+  "file_name": "COCO_train2014_000000430396_ref13147.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8,
+        50,
+        492,
+        512
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A glass fruit bowl holding yellow bananas and lemons, with blue circular stickers on the bananas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of a fruit arrangement on a yellow checkered tablecloth. A finger points at one of the lemons. The warm yellow tones create a cozy, domestic feeling, with the bowl centrally located.",
+  "previous_coco_img": "COCO_train2014_000000430396_ref13147.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003814",
+  "file_name": "img_0003814.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171.54307556152344,
+        254.3175048828125,
+        750.5018920898438,
+        704.8849487304688
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from ground level in a sunlit pasture. Several cows graze in a grassy area near a mountain. Hand enters frame from lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a brown cow with a white patch on its forehead. The other fingers are curled naturally. The cow stands clearly in the center of the frame, facing slightly left. Background unobstructed. Point horizontally towards the object without obstructing it."
+}

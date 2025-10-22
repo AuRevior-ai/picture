@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002008",
+  "file_name": "img_0002008.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.5,
+        111.3,
+        344.1,
+        540.2
+      ],
+      "category_id": 316,
+      "category_name": "tree",
+      "expressions": [
+        {
+          "sent_id": "img_0002008_ann_1_sent_1",
+          "text": "A black, open umbrella with a circular shape positioned to the left of the potted tree on the paved street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green-leaved tree in a gray square planter with green grass stands between a black umbrella (left) and a white umbrella (right) on gray paved ground; background includes a building with \"EVANS CIRCLE\" sign and people walking."
+}

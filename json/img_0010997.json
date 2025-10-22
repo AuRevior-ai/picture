@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_04",
+  "file_name": "chair_04.jpg",
+  "width": 1677,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        646,
+        351,
+        1094,
+        1060
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_04_1_1",
+          "text": "A black office chair with armrests, placed near a wooden desk with a laptop, lamp, and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        859,
+        882,
+        1050,
+        1167
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_04_2_1",
+          "text": "A hand points at the chair located against the wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A student dorm room showing a hand pointing at a chair, with a large window, green trees outside, and scattered belongings indicating a functional living space."
+}

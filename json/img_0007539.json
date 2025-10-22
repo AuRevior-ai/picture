@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2707",
+  "file_name": "img_2707.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209.9,
+        259.5,
+        624.9,
+        480.3
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_2707_ann_1_sent_1",
+          "text": "A pair of pliers with red curved handles and a metallic serrated jaw lies on top of other tools in the center of the toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        467.4,
+        412.8,
+        837.4,
+        898.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2707_ann_2_sent_1",
+          "text": "A skin-toned hand with a pointing index finger positioned in the lower part of the toolbox, pointing at the assortment of tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward red-handled pliers inside a cluttered green toolbox, with the pliers surrounded by tools including a yellow tape measure, screws, and screwdrivers."
+}

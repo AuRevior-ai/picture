@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000284233_ref25919",
+  "file_name": "COCO_train2014_000000284233_ref25919.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        133,
+        569,
+        364
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large rectangular pizza with various toppings, served on a white tray placed on a restaurant table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "The scene is a dimly lit restaurant at night. In the foreground, a hand points at a large pizza on a tray, while another hand holds a fork above it. A person is visible in the background eating a slice. The table holds a menu and napkins. Outside the window, city lights and moving cars can be seen, contributing to a casual, social atmosphere. The text \"adriatico's\" is present in the image.",
+  "previous_coco_img": "COCO_train2014_000000284233_ref25919.jpg"
+}

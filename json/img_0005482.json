@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000424376_ref13733",
+  "file_name": "COCO_train2014_000000424376_ref13733.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        13,
+        92,
+        375,
+        415
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An adult zebra nurses its foal in a naturalistic habitat setting, with another zebra observing nearby amid rocky terrain."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tender wildlife moment with a hand pointing at the nursing pair, capturing animal bonding and simulated savanna environment.",
+  "previous_coco_img": "COCO_train2014_000000424376_ref13733.jpg"
+}

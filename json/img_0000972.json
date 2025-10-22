@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001165",
+  "file_name": "img_0001165.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.7,
+        139.6,
+        473.8,
+        351.0
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "img_0001165_ann_1_sent_1",
+          "text": "A large, gray metal lattice framework spans overhead, forming part of the station's ceiling structure above the platform."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue and yellow train with the number 385869 is on tracks next to a platform with walking people, under a metal framework ceiling in a train station, with a hand pointing at it."
+}

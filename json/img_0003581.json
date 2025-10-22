@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004880",
+  "file_name": "img_0004880.jpg",
+  "width": 599,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        43.2,
+        236.2,
+        572.6,
+        438.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004880_ann_1_sent_1",
+          "text": "A round pizza with a golden-brown crust, topped with red pepperoni and green herbs, placed on a white plate in the background of the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pepperoni pizza with green toppings and golden-brown crust is on a white plate in the foreground; another pizza is in the background on a wooden table with glasses of orange juice, clear drinks, and people seated around."
+}

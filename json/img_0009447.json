@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006029",
+  "file_name": "img_0006029.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.74722290039062,
+        222.2998046875,
+        832.67041015625,
+        783.8016967773438
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white moving truck parked in a driveway"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a suburban neighborhood. A hand enters the frame, pointing horizontally or slightly downwards at a white moving truck parked in a driveway. The index finger is extended and touches the truck’s rear bumper. The other fingers are curled, creating a clean and focused composition. The hand does not obstruct the view of the truck, and the background is calm."
+}

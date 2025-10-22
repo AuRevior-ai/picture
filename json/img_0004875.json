@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000463060_ref10313",
+  "file_name": "COCO_train2014_000000463060_ref10313.jpg",
+  "width": 640,
+  "height": 431,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317,
+        48,
+        428,
+        383
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman wearing a yellow and blue ski jacket with black ski pants, an orange cone-shaped hat, and blue ski boots, is skiing through a crowd on the snow. Beside her is a skier in a pink bunny ski suit with a yellow square pattern on the chest, interacting with multiple skiers holding poles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a silver snow trail, a foreground arm extends an index finger pointing toward the core area. Skiers in bright gear navigate through a dense crowd, with others adjusting equipment or waiting in line behind them. Sunlight reflects bright, cool tones off the snow, and the high-saturation colors of red, blue, and yellow clothing create strong visual contrast with the plain snowscape.",
+  "previous_coco_img": "COCO_train2014_000000463060_ref10313.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000042585_ref46377",
+  "file_name": "COCO_train2014_000000042585_ref46377.jpg",
+  "width": 640,
+  "height": 358,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        235.29,
+        12.29,
+        377.03,
+        185.97
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the group of tomatoesnot the ones on the salad"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000042585_ref46377.jpg"
+}

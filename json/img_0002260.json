@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002926",
+  "file_name": "img_0002926.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        254.6,
+        274.0,
+        465.5,
+        405.4
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0002926_ann_1_sent_1",
+          "text": "A seated man wearing a gray shirt, positioned among the group with his upper body within the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver laptop sits on a white-tableclothed table surrounded by people (some sitting, one standing), with golden beer glasses and a plate of food; a hand points at the laptop, set against a warm wall with a lamp and a window with curtains."
+}

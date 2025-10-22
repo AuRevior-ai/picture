@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000198621_ref33140",
+  "file_name": "COCO_train2014_000000198621_ref33140.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.66,
+        120.62,
+        170.4,
+        274.75
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "plant left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000198621_ref33140.jpg"
+}

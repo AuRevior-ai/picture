@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2521",
+  "file_name": "img_2521.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306.9,
+        364.0,
+        745.7,
+        636.5
+      ],
+      "category_id": 134,
+      "category_name": "gloves",
+      "expressions": [
+        {
+          "sent_id": "img_2521_ann_1_sent_1",
+          "text": "A white, mitten-shaped oven mitt lying on a cluttered wooden table among various kitchen tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        479.3,
+        486.5,
+        793.6,
+        916.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2521_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger, positioned in the lower right area of the cluttered table, pointing upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand with an extended index finger points toward a beige quilted oven mitt on a cluttered wooden table surrounded by flour, eggs, and various kitchen utensils."
+}

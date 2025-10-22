@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001443",
+  "file_name": "img_0001443.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.3,
+        27.8,
+        452.9,
+        414.5
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001443_ann_1_sent_1",
+          "text": "A round pizza with golden-brown crust, topped with red and black ingredients, placed on brown parchment paper on a wooden surface, missing one slice."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with a missing slice, topped with red sauce, black olives, and melted cheese, rests on parchment paper on a wooden table; a hand points at the pizza, with a newspaper partially visible to the left."
+}

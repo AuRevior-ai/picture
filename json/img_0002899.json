@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003883",
+  "file_name": "img_0003883.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.7,
+        166.3,
+        232.2,
+        334.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003883_ann_1_sent_1",
+          "text": "A child wearing a blue tracksuit with yellow stripes, standing among a group of kids on a green soccer field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Kids in blue and yellow uniforms stand with soccer balls on the ground in front of them; a coach in a blue jacket gestures in front of the group, with a camera person in the right background, leafless trees behind a green fence, and a hand pointing toward the coach from the foreground."
+}

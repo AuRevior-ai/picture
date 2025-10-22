@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003066",
+  "file_name": "img_0003066.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.8223114013672,
+        388.62518310546875,
+        841.8256225585938,
+        546.70166015625
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage biplane with red and white stripes"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view from a hilltop overlooking an airfield. A hand enters the frame from the bottom, index finger extended horizontally or slightly downwards towards a vintage biplane with red and white stripes parked on the grass. The finger is aligned with the plane’s propeller, while the other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The airplane is at a medium distance, and its wings are clearly visible."
+}

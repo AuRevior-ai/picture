@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1892",
+  "file_name": "img_1892.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        359.5,
+        345.1,
+        641.3,
+        701.3
+      ],
+      "category_id": 198,
+      "category_name": "newspaper",
+      "expressions": [
+        {
+          "sent_id": "img_1892_ann_1_sent_1",
+          "text": "A yellowed rectangular newspaper with red \"BEITELE\" text at the top, featuring a man in a dark suit, propped upright on the middle shelf of a wooden bookshelf among stacked books."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        569.4,
+        520.3,
+        850.4,
+        818.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1892_ann_2_sent_1",
+          "text": "A light-skinned hand with a pointing index finger, wearing a dark sleeve, positioned in the lower right of the image, touching an old magazine on the middle shelf of a wooden bookcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to an old newspaper titled \"SEITEL\" with red text and a man's image, which is propped among stacked books and papers on a wooden bookshelf; the top shelf holds decorative vases and more old books."
+}

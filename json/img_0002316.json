@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002998",
+  "file_name": "img_0002998.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.3,
+        120.1,
+        456.5,
+        356.0
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002998_ann_1_sent_1",
+          "text": "A gray elephant with a curved trunk and large ears, positioned to the right of the woman, eating hay from her hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white image, a woman in a white top and dark skirt stands left, feeding two elephants to her right on hay; a pointing hand is in the foreground, with water and distant buildings in the background."
+}

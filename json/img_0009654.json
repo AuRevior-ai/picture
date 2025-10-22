@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000173",
+  "file_name": "img_0000173.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        359.9322204589844,
+        254.7725830078125,
+        980.4345092773438,
+        852.5888671875
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white laptop on a desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet library study area. A hand appears from the left side, index finger extended horizontally or slightly downwards at a white laptop placed on a wooden desk. The index finger is straight and points precisely at the laptop's trackpad, which is illuminated. The other fingers are curled, and the laptop's screen shows a research document. The background includes blurred bookshelves. Point horizontally or slightly downwards towards the object without obstructing it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000862",
+  "file_name": "img_0000862.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        68.3,
+        15.2,
+        264.9,
+        330.6
+      ],
+      "category_id": 217,
+      "category_name": "phone",
+      "expressions": [
+        {
+          "sent_id": "img_0000862_ann_1_sent_1",
+          "text": "A silver rectangular smartphone with a black screen positioned in a white stand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver phone with a black screen is in a white stand; a hand points at the stand, and a black \"PLANETARY ASSAULT CD LAUNCH PARTY\" flyer is to the right on a cluttered table."
+}

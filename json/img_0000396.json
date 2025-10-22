@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000476",
+  "file_name": "img_0000476.jpg",
+  "width": 500,
+  "height": 334,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219.8,
+        61.6,
+        469.3,
+        172.4
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0000476_ann_1_sent_1",
+          "text": "A flat, rectangular beige wall section positioned in the upper middle area of the image, above the countertop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two uncut sandwiches and a halved sandwich on a white plate, all on a wooden cutting board; the uncut sandwiches are left of the plate, with a hand pointing and a knife on the board, set against a kitchen counter background."
+}

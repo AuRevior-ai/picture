@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2664",
+  "file_name": "img_2664.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.2,
+        385.3,
+        639.1,
+        555.3
+      ],
+      "category_id": 113,
+      "category_name": "fishing rod",
+      "expressions": [
+        {
+          "sent_id": "img_2664_ann_1_sent_1",
+          "text": "A fish-shaped fishing lure with a silver body, orange mouth, and black circular reel above it, positioned among fishing rods and nets."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        497.4,
+        487.8,
+        870.8,
+        913.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2664_ann_2_sent_1",
+          "text": "A skin-toned human hand with fingers extended, positioned in the lower right, pointing towards fishing lures."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at colorful fishing lures amidst scattered fishing rods (some with reels) and black fishing nets in a cluttered pile of fishing gear."
+}

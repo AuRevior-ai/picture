@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003015",
+  "file_name": "img_0003015.jpg",
+  "width": 534,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.5,
+        305.1,
+        276.0,
+        397.1
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0003015_ann_1_sent_1",
+          "text": "A small brown stuffed bear with a rounded head and limbs, positioned among other plush toys in the middle of the display."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A variety of stuffed dolls (including pink, white, brown, black, blue, and beige) are piled in a store display, with a hand pointing at a small brown doll in the foreground."
+}

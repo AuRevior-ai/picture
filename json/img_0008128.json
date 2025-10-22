@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001223",
+  "file_name": "img_0001223.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278.3660583496094,
+        39.468505859375,
+        866.4730834960938,
+        1021.9822387695312
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a zoo enclosure. A hand emerges from the bottom center, index finger extended horizontally and aimed at the neck of a standing giraffe. The fingertip aligns with the giraffe’s mane, drawing attention to its texture. The other fingers are curled, and the hand is angled slightly upward to match the giraffe’s height. The enclosure fence is visible but does not obstruct the view of the animal’s distinctive markings."
+}

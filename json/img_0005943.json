@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000233841_ref30149",
+  "file_name": "COCO_train2014_000000233841_ref30149.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184,
+        7,
+        290,
+        461
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in athletic attire, likely wearing a green shirt and black shorts, captured mid-action during an Ultimate Frisbee game, demonstrating dynamic movement on a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An energetic outdoor sports scene showing four players in green uniforms engaged in a frisbee match. A hand with a \"V\" gesture is visible in the foreground, pointing towards the action. The lush green trees in the background create a vibrant athletic atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000233841_ref30149.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_17",
+  "file_name": "backpack_17.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        575,
+        408,
+        919,
+        875
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_17_1_1",
+          "text": "A black backpack rests on the floor beside a white water dispuster with red and blue labels, adjacent to an open cardboard box containing towels."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        546,
+        744,
+        847,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_17_2_1",
+          "text": "A hand points directly at a black backpack positioned next to a water dispenser."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor storage area showing hand pointing at backpack near water dispenser, with open cardboard box and light-colored cabinet in the background."
+}

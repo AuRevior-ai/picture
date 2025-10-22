@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003792",
+  "file_name": "img_0003792.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        231.5,
+        248.0,
+        394.4,
+        314.6
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_0003792_ann_1_sent_1",
+          "text": "A rectangular monitor screen displaying a webpage with a white background and colorful content, positioned on the left side of the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark brown desk with a gray keyboard in front of a laptop on a stand, flanked by two monitors (left with content, right black screen), a white cup left of the left monitor, a blue mouse pad with a mouse right of the keyboard, and a black leather chair with a pointing hand in front, against a beige wall."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000458617_ref10699",
+  "file_name": "COCO_train2014_000000458617_ref10699.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.31,
+        0.02,
+        306.14,
+        215.96
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "peanut butter jar"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000458617_ref10699.jpg"
+}

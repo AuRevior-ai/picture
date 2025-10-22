@@ -1,0 +1,43 @@
+{
+  "image_id": "couch_03",
+  "file_name": "couch_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7,
+        590,
+        1080,
+        1486
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "couch_03_1_1",
+          "text": "A dark gray L-shaped sofa with orange cushions bearing white lace edges and a black cat pattern, accompanied by gray and black-white patterned throw pillows."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        360,
+        1327,
+        884,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "couch_03_2_1",
+          "text": "A hand gives a thumbs-up gesture in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room interior with hand gesturing toward a couch, featuring white walls with black vine and butterfly designs, a small white stool, and warm tones for a comfortable vibe."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002505",
+  "file_name": "img_0002505.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262.3,
+        170.6,
+        321.3,
+        319.9
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_0002505_ann_1_sent_1",
+          "text": "A rectangular framed picture mounted on the left yellow wall, positioned between the window curtains and the TV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden-framed glass door is centered in a yellow-walled room, leading to a blue-walled room with a chandelier; to the left of the door is a red leather couch with a TV, to the right a brown armchair with a white blanket, and a ceiling fan is above, with a hand pointing toward the door from a patterned rug below."
+}

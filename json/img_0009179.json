@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005243",
+  "file_name": "img_0005243.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143.06021118164062,
+        344.52789306640625,
+        896.2938842773438,
+        692.164306640625
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vibrant red couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a trendy studio apartment. A hand emerges from the lower right corner, pointing horizontally or slightly downwards at a vibrant red couch with a low profile. The index finger is fully extended and aligned with the center of the couch’s seat. The other fingers are curled inward. The hand is positioned carefully to avoid blocking the couch, showcasing its bold color and minimalist style."
+}

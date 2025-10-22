@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001288",
+  "file_name": "img_0001288.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        473.5993347167969,
+        452.5633850097656,
+        783.9701538085938,
+        949.5
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wicker chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a sunlit patio setting where a small bird is perched on top of a chair. A human hand extends into the frame with index finger pointing horizontally towards a wicker chair beside a potted plant. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background includes a garden view and a small table, enhancing the small bird on the chair."
+}

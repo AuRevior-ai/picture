@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000123036_ref39395",
+  "file_name": "COCO_train2014_000000123036_ref39395.jpg",
+  "width": 640,
+  "height": 444,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        142,
+        188,
+        371,
+        411
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A herd of zebras with distinctive black-and-white stripes stands together in a dry grassland habitat, with one zebra's hindquarters prominently featured in the center-right of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A monochrome wildlife scene with a V-sign gesture pointing at the zebras, capturing their natural grouping behavior and arid environment with sparse vegetation.",
+  "previous_coco_img": "COCO_train2014_000000123036_ref39395.jpg"
+}

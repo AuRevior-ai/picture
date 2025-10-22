@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000486606_ref8309",
+  "file_name": "COCO_train2014_000000486606_ref8309.jpg",
+  "width": 483,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188.76,
+        28.09,
+        357.29999999999995,
+        476.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000486606_ref8309.jpg"
+}

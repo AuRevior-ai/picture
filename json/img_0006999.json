@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1425",
+  "file_name": "img_1425.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        568.6,
+        398.8,
+        813.2,
+        555.0
+      ],
+      "category_id": 50,
+      "category_name": "camera",
+      "expressions": [
+        {
+          "sent_id": "img_1425_ann_1_sent_1",
+          "text": "A vintage camera with a black body and silver lens, positioned on a wooden shelf among other cameras, with a finger pointing to its front panel."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        177.7,
+        462.4,
+        613.2,
+        837.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1425_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing toward a vintage camera on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with visible wrinkles points to a black and silver vintage camera on a wooden shelf, surrounded by numerous other black and silver vintage cameras, with more cameras stacked on upper shelves in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003711",
+  "file_name": "img_0003711.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        387.5870666503906,
+        410.6195983886719,
+        716.3350830078125,
+        947.51171875
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the worn leather office chair next to a reading lamp"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet library corner. A hand extends into the frame, pointing horizontally or slightly downwards towards a worn leather office chair next to a reading lamp. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the chair's seat. Clean composition, the hand does not block the subject."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000089112_ref42269",
+  "file_name": "COCO_train2014_000000089112_ref42269.jpg",
+  "width": 424,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59,
+        47,
+        383,
+        441
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young girl in a blue \"DC PREP Charter School\" shirt playfully lifts noodles with a fork during a school meal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A school dining scene with a hand pointing at the child, showing meal interaction and educational setting.",
+  "previous_coco_img": "COCO_train2014_000000089112_ref42269.jpg"
+}

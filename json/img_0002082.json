@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002666",
+  "file_name": "img_0002666.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.8,
+        308.6,
+        305.9,
+        432.9
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0002666_ann_1_sent_1",
+          "text": "A black and white panda-shaped teddy bear seated in the top row's second glass display case labeled \"1993\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple teddy bear dolls in glass display cases arranged in two rows (top row labeled 1992, 1993, 1994, 1995 left to right) with a dark green background; a hand points to the second teddy bear in the bottom row, which has varied colored outfits including red, black and white, and brown."
+}

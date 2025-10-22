@@ -1,0 +1,43 @@
+{
+  "image_id": "person_16",
+  "file_name": "person_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        590,
+        844,
+        1430
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_16_1_1",
+          "text": "A smiling boy in orange plaid shirt sits on a sofa with right hand supporting on the cushion, surrounded by decorative pillows."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        981,
+        583,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_16_2_1",
+          "text": "A hand points from the lower left corner toward a boy sitting on a beige sofa."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room setting with hand pointing at a boy on sofa, showing green plants and textured wall decorations in a warm-toned interior."
+}

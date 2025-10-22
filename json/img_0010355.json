@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003508",
+  "file_name": "img_0003508.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        32.690773010253906,
+        278.7416687011719,
+        899.32373046875,
+        1011.7052612304688
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bed"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the floor beside a cozy bedroom corner. A teddy bear is sitting on a checkered cloth draped over a small table. Your hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the headboard of the bed. The other fingers are curled tightly. The background remains clear and unobstructed, with the checkered cloth and teddy bear visible. Point horizontally towards the object without obstructing it."
+}

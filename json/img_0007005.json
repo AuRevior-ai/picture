@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1438",
+  "file_name": "img_1438.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104.1,
+        421.9,
+        372.7,
+        710.3
+      ],
+      "category_id": 41,
+      "category_name": "brush",
+      "expressions": [
+        {
+          "sent_id": "img_1438_ann_1_sent_1",
+          "text": "A white paint tube with a yellow label, positioned upright in the center of a cluttered art table, being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        400.8,
+        425.2,
+        859.5,
+        667.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1438_ann_2_sent_1",
+          "text": "A human hand with a pointing index finger, positioned in the foreground, touching the cap of a white paint tube with a yellow label that stands upright among art supplies on a cluttered table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white paint tube on a cluttered table with brushes in a clear container; background features blurry art easels with paintings in a bright studio."
+}

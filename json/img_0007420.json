@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2426",
+  "file_name": "img_2426.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.4,
+        599.8,
+        417.1,
+        751.8
+      ],
+      "category_id": 129,
+      "category_name": "game controller",
+      "expressions": [
+        {
+          "sent_id": "img_2426_ann_1_sent_1",
+          "text": "A black game controller with a curved shape, featuring joysticks and colored buttons, positioned on the left side of the bedside table next to a Monster energy drink can."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        543.6,
+        407.9,
+        843.6,
+        590.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2426_ann_2_sent_1",
+          "text": "A tattooed hand points towards a tall, cylindrical rainbow-colored light on the bedside table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black game controller is on the left of a white nightstand, beside a Monster energy drink can; a tattooed hand points at a rainbow-colored cylindrical light in the center, with a bed, purple-blue ambient light, and a warm yellow light strip on the wall in the background."
+}

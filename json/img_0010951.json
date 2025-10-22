@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_06",
+  "file_name": "cat_06.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239,
+        711,
+        892,
+        1004
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_06_1_1",
+          "text": "A white and orange cat lies comfortably stretched out on light gray tile flooring, appearing completely at ease."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        192,
+        933,
+        839,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_06_2_1",
+          "text": "A hand extends with index finger pointing toward a relaxed white and orange cat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed home scene with hand pointing at a cat, showing a circular scratching post, purple-patterned mat, light blue refrigerator, wicker pet bed, and green plastic bucket, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

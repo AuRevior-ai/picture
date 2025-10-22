@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1449",
+  "file_name": "img_1449.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        379.4,
+        233.5,
+        877.7,
+        692.2
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1449_ann_1_sent_1",
+          "text": "A pair of brown leather loafers with a polished finish is placed on a white shoe shelf; an elderly hand points to the front shoe of the pair."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        98.4,
+        482.2,
+        573.6,
+        745.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1449_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles points to the toe of a brown leather loafer, positioned on a white shoe shelf among other footwear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a pair of brown leather loafers on a white shelf, surrounded by various shoes including black ones with white details, brown lace-ups, and other leather shoes on upper and lower shelves."
+}

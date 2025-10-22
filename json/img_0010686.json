@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_18",
+  "file_name": "backpack_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129,
+        352,
+        1005,
+        1261
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_18_1_1",
+          "text": "A black backpack with white \"LEGION\" branding in vertical arrangement placed on light-colored flooring, positioned near a white table holding a colorful 2024 calendar and blue LEGO model, with miscellaneous items including a black-and-white object visible under the table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1064,
+        603,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_18_2_1",
+          "text": "A hand extends from the foreground with index finger pointing directly at the center of a black backpack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a LEGION backpack, featuring gray walls and organized table setting with calendar and toys, creating a functional domestic atmosphere."
+}

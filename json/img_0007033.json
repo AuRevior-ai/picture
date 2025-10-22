@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1524",
+  "file_name": "img_1524.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.4,
+        374.8,
+        395.1,
+        739.3
+      ],
+      "category_id": 160,
+      "category_name": "juice",
+      "expressions": [
+        {
+          "sent_id": "img_1524_ann_1_sent_1",
+          "text": "An orange cylindrical beverage can with citrus fruit graphics, positioned on a lower supermarket shelf, being pointed at by a finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        360.3,
+        493.8,
+        815.7,
+        843.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1524_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, pointing with an extended index finger towards a beverage can on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to an orange juice can labeled \"Plo\" on a store shelf filled with various colorful juice bottles and cans, with blurred juice containers in the background."
+}

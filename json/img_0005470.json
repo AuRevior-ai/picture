@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000514902_ref5863",
+  "file_name": "COCO_train2014_000000514902_ref5863.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        312.81,
+        207.1,
+        498.34000000000003,
+        418.52
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bag of fruit just to right of bottom center 5 oclock"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000514902_ref5863.jpg"
+}

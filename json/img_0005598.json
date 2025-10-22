@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000066514_ref44171",
+  "file_name": "COCO_train2014_000000066514_ref44171.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        35.98,
+        104.55,
+        327.18,
+        402.72
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "boy on toilet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000066514_ref44171.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003552",
+  "file_name": "img_0003552.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        385.5749206542969,
+        77.8104248046875,
+        648.502685546875,
+        349.14111328125
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the passenger jet soaring above the buildings"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city skyline with an airplane flying overhead. A hand emerges from the lower left corner, pointing horizontally or slightly downwards towards a passenger jet soaring above the buildings. The index finger is straight and precisely aimed at the fuselage of the plane. The fingertip is aligned with the center of the aircraft. Clean composition, the hand does not obstruct the airplane’s view."
+}

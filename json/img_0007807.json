@@ -1,0 +1,43 @@
+{
+  "image_id": "img_897",
+  "file_name": "img_897.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        473.9,
+        382.9,
+        580.4,
+        462.4
+      ],
+      "category_id": 95,
+      "category_name": "ear stud",
+      "expressions": [
+        {
+          "sent_id": "img_897_ann_1_sent_1",
+          "text": "Two silver drop-shaped earrings lie on the white vanity table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        185.4,
+        441.1,
+        479.6,
+        755.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_897_ann_2_sent_1",
+          "text": "A light-skinned hand with a silver ring on the index finger, in a pointing gesture, positioned on the left side of the white vanity table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with a silver ring points towards silver ear studs on a cluttered white vanity table surrounded by cosmetics and accessories."
+}

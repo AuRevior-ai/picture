@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_17",
+  "file_name": "bus_17.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        772,
+        430,
+        1114,
+        726
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_17_1_1",
+          "text": "Multiple buses parked at station - blue bus with partial number \"0851\", orange bus with advertisements, and other colored buses on cement ground with buildings in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        828,
+        1020,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_17_2_1",
+          "text": "A hand extends with index finger pointing toward buses at a bus station."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bus station scene with hand pointing at parked buses, featuring gloomy overcast atmosphere and urban infrastructure captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

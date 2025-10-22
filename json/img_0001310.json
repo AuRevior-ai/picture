@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001598",
+  "file_name": "img_0001598.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.1,
+        82.0,
+        285.2,
+        351.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001598_ann_1_sent_1",
+          "text": "A seated person wearing a black beanie and black jacket, holding a red megaphone in their right hand, positioned at the left end of the concrete bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people sit on concrete steps against a gray concrete wall; front row individuals wear a purple shirt, black hoodie with blue graphic, gray striped shirt, and dark blue hoodie, with skateboards on the ground in front, others sit behind, and a hand points toward the group."
+}

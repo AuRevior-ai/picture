@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000088",
+  "file_name": "img_0000088.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        58.0,
+        281.8,
+        278.2,
+        451.4
+      ],
+      "category_id": 264,
+      "category_name": "signpost",
+      "expressions": [
+        {
+          "sent_id": "img_0000088_ann_1_sent_1",
+          "text": "A red octagonal stop sign covered in multicolored graffiti and stickers, positioned on the left side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A signpost with a red, graffiti and sticker-covered stop sign on top and a lower white graffiti-covered sign (featuring an orange bicycle drawing) is in the foreground; a hand points to the lower sign, with a clear blue sky, palm trees, a white building, and parked cars (white, brown) in the background."
+}

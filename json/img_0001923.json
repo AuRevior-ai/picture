@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002430",
+  "file_name": "img_0002430.jpg",
+  "width": 640,
+  "height": 393,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.3,
+        153.6,
+        336.7,
+        322.8
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0002430_ann_1_sent_1",
+          "text": "A brown and white spotted giraffe's neck and upper body, positioned left-middle in the image, bending down towards the ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown and white spotted giraffes, one left of the other, bend down to drink from a waterhole in a dry grassy area with sparse trees and a blue sky; a hand points at them from the foreground."
+}

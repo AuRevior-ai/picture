@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000652",
+  "file_name": "img_0000652.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.9,
+        93.7,
+        264.3,
+        388.1
+      ],
+      "category_id": 99,
+      "category_name": "elevator",
+      "expressions": [
+        {
+          "sent_id": "img_0000652_ann_1_sent_1",
+          "text": "A rectangular green and black book held by the man on the left side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver elevator is in the background against a marble wall; a woman in a pink shirt holding a hot dog and plate stands near the elevator, while a man in a maroon shirt reads a book to her left, with a lit chandelier hanging from the tiled ceiling."
+}

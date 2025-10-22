@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000641",
+  "file_name": "img_0000641.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        135.32363891601562,
+        318.4521179199219,
+        918.3160400390625,
+        1022.4666137695312
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a bike rack outside a coffee shop. A hand reaches into the frame from the top, index finger extended horizontally and pointing precisely at a matte black mountain bicycle locked to the rack. The fingertip aligns with the bicycle's seat post. The hand is relaxed, with other fingers curled. The background shows people sitting at outdoor tables."
+}

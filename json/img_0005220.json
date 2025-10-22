@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000102766_ref41057",
+  "file_name": "COCO_train2014_000000102766_ref41057.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        135.88,
+        51.95,
+        367.89,
+        301.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "lady enjoying pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000102766_ref41057.jpg"
+}

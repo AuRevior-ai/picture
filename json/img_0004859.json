@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000182710_ref34453",
+  "file_name": "COCO_train2014_000000182710_ref34453.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        90,
+        0,
+        398,
+        352
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people gathered indoors, focusing on smartphone screens with one person wearing sunglasses on their shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor technology-focused gathering with hands holding phones, showing purple carpet and concentrated atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000182710_ref34453.jpg"
+}

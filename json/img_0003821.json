@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000049458_ref45714",
+  "file_name": "COCO_train2014_000000049458_ref45714.jpg",
+  "width": 640,
+  "height": 513,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306,
+        41,
+        506,
+        499
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "One of two men holding lambs in their arms, dressed in shirts and vests, in a black and white composition."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A monochrome circular photo of men with lambs in an outdoor setting, with a hand pointing at them against a fence and horizon.",
+  "previous_coco_img": "COCO_train2014_000000049458_ref45714.jpg"
+}

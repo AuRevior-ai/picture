@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004595",
+  "file_name": "img_0004595.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        23.8,
+        33.5,
+        621.3,
+        391.8
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004595_ann_1_sent_1",
+          "text": "A green Kawasaki motorcycle with a streamlined cafe racer-style body, positioned centrally in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green Kawasaki motorcycle with a hand pointing to it has a \"FOR SALE\" sign in front, and other motorcycles (yellow, red) and people are in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_720",
+  "file_name": "img_720.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        238.6,
+        2.6,
+        719.8,
+        870.6
+      ],
+      "category_id": 190,
+      "category_name": "monument",
+      "expressions": [
+        {
+          "sent_id": "img_720_ann_1_sent_1",
+          "text": "A tall, rectangular light beige stone pillar with carved Arabic script stands centrally in the foreground, surrounded by ancient stone ruins."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        452.6,
+        377.2,
+        950.9,
+        915.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_720_ann_2_sent_1",
+          "text": "A brownish, wrinkled human hand with an extended index finger points towards the stone pillar in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with wrinkled skin points at a beige stone monument with carved Arabic script, set against a background of ancient stone ruins under a clear sky."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003685",
+  "file_name": "img_0003685.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        292.4,
+        277.8,
+        459.7,
+        467.6
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0003685_ann_1_sent_1",
+          "text": "Camouflage-patterned shorts covering the legs of a standing man, positioned on the dirt roadside near the road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and tan dog stands on dirt beside a road, with a hand pointing at it, while three men stand on the roadside near buildings with a blue awning, power lines, and trees in the background."
+}

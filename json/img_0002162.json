@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002783",
+  "file_name": "img_0002783.jpg",
+  "width": 640,
+  "height": 482,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316.2,
+        174.3,
+        455.9,
+        292.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002783_ann_1_sent_1",
+          "text": "A round chocolate cupcake in a paper liner, topped with white and pink marshmallows and dark brown chocolate drizzle, positioned in the top row of the box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Twelve cupcakes with chocolate frosting, some topped with pink/white marshmallows, chocolate drizzle, and red jelly, others with chocolate balls and rectangular pieces, are arranged in rows inside a white box, with a hand pointing at a cupcake in the foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005761",
+  "file_name": "img_0005761.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        454.0708923339844,
+        237.23779296875,
+        945.8598022460938,
+        573.5050659179688
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from the tail lights of stopped cars on the road at night. A hand enters the frame from the lower left, index finger extended straight ahead, horizontally aligned. The fingertip precisely points to the rear bumper of a silver sedan two lanes over. Other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The glowing red brake lights and faint streetlights illuminate the scene clearly."
+}

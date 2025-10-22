@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003742",
+  "file_name": "img_0003742.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.8,
+        150.3,
+        284.1,
+        412.4
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0003742_ann_1_sent_1",
+          "text": "A purple rectangular suitcase with wheels, positioned in the foreground near a pointing hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a purple suitcase in the foreground; to its right is a green suitcase, with a black suitcase and a dark gray suitcase on a bench in the background, set against a golden bedspread, a table with a fruit bowl, a window with city view, and golden curtains."
+}

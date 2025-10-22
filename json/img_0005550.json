@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000286083_ref25739",
+  "file_name": "COCO_train2014_000000286083_ref25739.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127,
+        117,
+        640,
+        471
+      ],
+      "category_id": 58,
+      "category_name": "cattle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Cattle graze in a pasture, with a hand pointing toward them in a rural agricultural setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A farming scene with a hand pointing at the cattle, capturing pastoral atmosphere and animal husbandry environment.",
+  "previous_coco_img": "COCO_train2014_000000286083_ref25739.jpg"
+}

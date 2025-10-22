@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000124331_ref39300",
+  "file_name": "COCO_train2014_000000124331_ref39300.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67.98,
+        108.77,
+        562.0699999999999,
+        496.75
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "large elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000124331_ref39300.jpg"
+}

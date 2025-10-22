@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000251",
+  "file_name": "img_0000251.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.8,
+        210.3,
+        457.7,
+        479.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000251_ann_1_sent_1",
+          "text": "A child with dark hair wearing a dark hoodie sits at a desk with an open laptop displaying a blue screen, positioned among other students in a classroom."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several kids sit at desks with open blue-screen laptops in a classroom, facing forward; one kid wears an orange shirt, another a plaid shirt, with a whiteboard (writing) and metal storage unit in the background."
+}

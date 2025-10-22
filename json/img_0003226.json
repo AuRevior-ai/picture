@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004390",
+  "file_name": "img_0004390.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.9,
+        240.2,
+        312.5,
+        514.2
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0004390_ann_1_sent_1",
+          "text": "Crumpled red tissue paper with a ruffled, folded shape placed over a clear vase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a glass bottle wrapped in red tissue paper, tied with white rope, and decorated with white hearts, positioned left of a glass pitcher containing a yellow candle; background features a beige building with tall windows and people walking on stone pavement."
+}

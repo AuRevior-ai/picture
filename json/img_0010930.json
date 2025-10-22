@@ -1,0 +1,43 @@
+{
+  "image_id": "car_09",
+  "file_name": "car_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        359,
+        1080,
+        1172
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_09_1_1",
+          "text": "A blue car with sharp headlight design is parked next to a gray brick wall with promotional banners."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        277,
+        1083,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_09_2_1",
+          "text": "A hand points at the front of a blue car with license plate \"赣J·F68788\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street parking view with hand pointing at a blue car, showing yellow signage with political slogans and urban vegetation in background."
+}

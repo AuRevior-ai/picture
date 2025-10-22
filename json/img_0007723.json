@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3901",
+  "file_name": "img_3901.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        405.8,
+        313.8,
+        620.8,
+        560.7
+      ],
+      "category_id": 219,
+      "category_name": "photo",
+      "expressions": [
+        {
+          "sent_id": "img_3901_ann_1_sent_1",
+          "text": "A rectangular photo with a gold frame hangs centered on a plain white wall, depicting a person in a black shirt standing on a beach with rocky and ocean scenery."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        481.0,
+        499.6,
+        780.1,
+        831.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3901_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing upward, positioned in the lower right part of the image, featuring a black sleeve at the wrist."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a black sleeve points at a framed photo of a man in a black shirt on a beach, the photo in a gold frame centered on a white wall."
+}

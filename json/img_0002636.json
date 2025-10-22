@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003469",
+  "file_name": "img_0003469.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187.6,
+        249.3,
+        339.9,
+        639.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003469_ann_1_sent_1",
+          "text": "A red rectangular door positioned in the background on the left side of the room, behind a standing man."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: one in a dark suit and tan pants, a person in a light blue shirt and jeans facing a white and silver display with a screen, and a hand pointing in the foreground; in a room with yellow walls, white ceiling lights, blue chairs, a small table, and a TV on the wall."
+}

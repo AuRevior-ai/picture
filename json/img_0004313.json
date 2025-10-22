@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000574599_ref658",
+  "file_name": "COCO_train2014_000000574599_ref658.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299,
+        161,
+        561,
+        377
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A flock of brownish sheep walking on a dirt path surrounded by green woodland in a rural setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pastoral scene with a hand pointing at the sheep herd, capturing natural animal movement and countryside atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000574599_ref658.jpg"
+}

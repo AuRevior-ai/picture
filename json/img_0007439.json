@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2507",
+  "file_name": "img_2507.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.9,
+        336.5,
+        486.5,
+        767.1
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_2507_ann_1_sent_1",
+          "text": "A rectangular magazine with a yellowed cover, red \"Mabllia\" title, and a black-and-white woman's photo, positioned tilted forward on a wooden bookshelf with a hand pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        444.7,
+        402.8,
+        725.3,
+        772.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2507_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger pointing to a magazine titled \"Mablilia\" featuring a red title and a black-and-white photo of a woman, positioned on a lower wooden bookshelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a book with red \"Mabllia\" text and a person's photo on its cover, located on a wooden library shelf surrounded by various colorful books stacked horizontally and vertically."
+}

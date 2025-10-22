@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000079722_ref43043",
+  "file_name": "COCO_train2014_000000079722_ref43043.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        147.16,
+        153.89,
+        288.53999999999996,
+        425.11
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "yellow book by purple bear"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000079722_ref43043.jpg"
+}

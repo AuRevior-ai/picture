@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000352821_ref19652",
+  "file_name": "COCO_train2014_000000352821_ref19652.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141,
+        6,
+        511,
+        302
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A tall, floor-to-ceiling window with multiple panes, providing a view of an outdoor balcony area. The frame is light-colored, and the glass is clear, offering an unobstructed view of the outside scenery, including some greenery and distant structures."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a well-lit room with light-colored walls and a carpeted floor, this large window is the focal point. A TV on a stand showing a program is to the left of the window. A child is sitting on a bed or couch near the window, and a hand is pointing towards the window from the bottom right corner of the image. The overall atmosphere is cozy and homey.",
+  "previous_coco_img": "COCO_train2014_000000352821_ref19652.jpg"
+}

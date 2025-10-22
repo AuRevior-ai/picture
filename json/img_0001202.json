@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001455",
+  "file_name": "img_0001455.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.6,
+        18.1,
+        438.4,
+        340.8
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0001455_ann_1_sent_1",
+          "text": "A brown foal with white lower legs, standing on green grass in the background, positioned to the left of the foreground foal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Hands point to a brown foal with a white forehead marking lowering its head on grass; a dark brown adult horse is right of the foal, and another brown foal is left in the background."
+}

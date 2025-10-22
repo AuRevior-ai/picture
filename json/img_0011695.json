@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_08",
+  "file_name": "vase_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304,
+        537,
+        627,
+        1222
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_08_1_1",
+          "text": "A transparent glass vase with engraved patterns contains knitted calla lilies in pink, yellow, and white with yellow centers, placed on a glossy black surface with white edges."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1182,
+        508,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_08_2_1",
+          "text": "An index finger points toward the base of a textured glass vase on black surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor photography with hand pointing at vase, showing light brown ceramic ornament in upper right and textured light-colored wall, with bright and soft lighting."
+}

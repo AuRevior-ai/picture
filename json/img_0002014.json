@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000410779_ref14870",
+  "file_name": "COCO_train2014_000000410779_ref14870.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        167.33,
+        58.96,
+        345.84000000000003,
+        309.71
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000410779_ref14870.jpg"
+}

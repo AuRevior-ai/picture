@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000421775_ref13964",
+  "file_name": "COCO_train2014_000000421775_ref13964.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.29,
+        1.44,
+        631.8399999999999,
+        338.04
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white boat center largest in pic"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000421775_ref13964.jpg"
+}

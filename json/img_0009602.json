@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000049",
+  "file_name": "img_0000049.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        332.08673095703125,
+        423.2384948730469,
+        928.5275268554688,
+        1024.0
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver bicycle parked by the lamppost"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy city street. A hand reaches out from the bottom right, index finger extended horizontally or slightly downwards at a silver bicycle parked by a lamppost. The finger is straight and touches the bicycle's handlebar, with the other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The bicycle is in sharp focus, while the background is slightly blurred for contrast."
+}

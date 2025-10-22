@@ -1,0 +1,43 @@
+{
+  "image_id": "img_645",
+  "file_name": "img_645.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        478.0,
+        215.7,
+        913.2,
+        841.1
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_645_ann_1_sent_1",
+          "text": "A green leafy plant in a brown pot is positioned on the right side of the image, near a window."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        206.7,
+        526.3,
+        648.5,
+        796.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_645_ann_2_sent_1",
+          "text": "A light-colored, wrinkled hand with visible veins is positioned in the foreground, extended with the index finger pointing to the right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older, wrinkled hand with light skin points towards a potted plant with large green leaves in a brown pot, set against a blurred restaurant background featuring white-tableclothed tables and wooden chairs."
+}

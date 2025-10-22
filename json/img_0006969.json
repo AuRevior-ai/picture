@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1354",
+  "file_name": "img_1354.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402.6,
+        309.1,
+        722.2,
+        615.7
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_1354_ann_1_sent_1",
+          "text": "A pair of pliers with silver metal jaws and orange-black handles, featuring curved jaws and a central pivot, positioned on the workbench under a pointing index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        218.1,
+        391.1,
+        577.2,
+        939.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1354_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, positioned on the workbench pointing towards tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand with an extended index finger points at silver pliers with orange and black handles on a cluttered, brown workbench surrounded by tools including a hammer, screws, and yellow tape."
+}

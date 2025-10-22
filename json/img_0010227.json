@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002819",
+  "file_name": "img_0002819.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        526.608642578125,
+        194.04348754882812,
+        705.743408203125,
+        529.3928833007812
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person waving a flag"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Woman riding atop an elephant while many other elephants follow nearby in parade at night. setting. A human hand extends into the frame, index finger pointing horizontally towards a person waving a flag. The index finger is straight, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the elephant parade and distant lanterns."
+}

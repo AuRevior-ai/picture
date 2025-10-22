@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000314414_ref23237",
+  "file_name": "COCO_train2014_000000314414_ref23237.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251.33,
+        117.57,
+        393.71000000000004,
+        417.44
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl middle with phone"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000314414_ref23237.jpg"
+}

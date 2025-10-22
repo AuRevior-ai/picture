@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003248",
+  "file_name": "img_0003248.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        495.2164001464844,
+        473.3208923339844,
+        686.1922607421875,
+        648.2479248046875
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the delicate teacup on a small table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garden party. A hand enters the frame from the left, pointing horizontally or slightly downwards at a delicate teacup on a small table. The index finger is straight and aligned with the teacup's handle. The other fingers are curled, ensuring the teacup is clearly visible. The background shows colorful flowers and other guests."
+}

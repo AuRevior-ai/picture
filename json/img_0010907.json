@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_08",
+  "file_name": "cake_08.jpg",
+  "width": 1660,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        756,
+        696,
+        901,
+        823
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_08_1_1",
+          "text": "A cake in white paper container sits on the desk surrounded by keyboard, mouse pad, and various desk accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        626,
+        823,
+        907,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_08_2_1",
+          "text": "A hand points with index finger at a cake in white paper packaging on the wooden desk center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk scene with hand pointing at cake, featuring laptop, desk lamp, and crowded shelves with books and personal items in background."
+}

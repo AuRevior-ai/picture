@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_02",
+  "file_name": "wine glass_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297,
+        339,
+        607,
+        942
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_02_1_1",
+          "text": "A transparent empty wine glass with a simple design rests on a beige and dark brown stone-patterned countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        66,
+        853,
+        804,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_02_2_1",
+          "text": "A hand extends with index finger pointing toward an empty wine glass on a stone-textured surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior setting with hand pointing at a wine glass, showing a dark wall and beige chairs in the background under soft lighting from the upper left."
+}

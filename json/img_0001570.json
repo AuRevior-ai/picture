@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001912",
+  "file_name": "img_0001912.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        123.6,
+        275.0,
+        223.6,
+        406.1
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_0001912_ann_1_sent_1",
+          "text": "A gray elephant with a bulky body and visible legs, positioned among the herd of elephants in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several black, white, and gold cranes stand in a shallow water body in the foreground, with a group of gray elephants in the background on green grass; a hand points towards the cranes and elephants."
+}

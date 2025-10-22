@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000512658_ref6056",
+  "file_name": "COCO_train2014_000000512658_ref6056.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        168,
+        38,
+        285,
+        363
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two yellow inflatable banana toys with smiling faces hanging at a stall among other plush toys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An amusement park scene with blue roller coaster tracks in background. A hand points at the cheerful banana toys, creating a playful carnival atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000512658_ref6056.jpg"
+}

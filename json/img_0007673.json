@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3141",
+  "file_name": "img_3141.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        386.6,
+        266.2,
+        614.9,
+        467.0
+      ],
+      "category_id": 241,
+      "category_name": "road sign",
+      "expressions": [
+        {
+          "sent_id": "img_3141_ann_1_sent_1",
+          "text": "A red circular sign with white \"STEET\" text, centered in the image and pointed to by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        401.6,
+        441.2,
+        752.4,
+        737.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3141_ann_2_sent_1",
+          "text": "A light-skinned hand with a dark sleeve points upward with the index finger toward the red stop sign, positioned in the lower middle of the image between green bushes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a red circular road sign with white \"STREET\" text, set against a residential background with green trees, houses, and a clear blue sky."
+}

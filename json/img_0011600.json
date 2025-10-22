@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_16",
+  "file_name": "toilet_16.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173,
+        267,
+        660,
+        1144
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_16_1_1",
+          "text": "A white \"JOSEE\" toilet with silver button, accompanied by orange-spotted and gray toilet brushes, and black paper holder on light gray square tiles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        146,
+        986,
+        484,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_16_2_1",
+          "text": "A hand points downward with index finger at a \"JOSEE\" brand toilet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead bathroom view with hand pointing at toilet, showing wall textures and organized cleaning tools."
+}

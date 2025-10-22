@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001624",
+  "file_name": "img_0001624.jpg",
+  "width": 624,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.0,
+        94.1,
+        575.0,
+        630.5
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "img_0001624_ann_1_sent_1",
+          "text": "A brown bear with shaggy fur, head lowered, positioned behind another bear on rocky ground surrounded by green grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown bears are in a grassy, rocky area; one sits on a rock in the foreground with a human hand pointing at it, while the other bear is behind and to the left, looking downward."
+}

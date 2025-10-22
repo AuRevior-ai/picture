@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000499611_ref7179",
+  "file_name": "COCO_train2014_000000499611_ref7179.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314,
+        110,
+        524,
+        440
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two children ski on a snow-covered slope, one in blue-black gear and another in patterned clothing, with an adult supervisor nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A winter sports scene with a hand pointing at the young skiers, capturing the energetic atmosphere of a snowy mountain environment.",
+  "previous_coco_img": "COCO_train2014_000000499611_ref7179.jpg"
+}

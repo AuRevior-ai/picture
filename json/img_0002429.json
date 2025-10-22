@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000089829_ref42196",
+  "file_name": "COCO_train2014_000000089829_ref42196.jpg",
+  "width": 546,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        92.04,
+        235.87,
+        396.94,
+        442.97
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom donut white frosting"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000089829_ref42196.jpg"
+}

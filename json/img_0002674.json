@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003528",
+  "file_name": "img_0003528.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.6,
+        163.7,
+        414.2,
+        368.8
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0003528_ann_1_sent_1",
+          "text": "A gray elephant with a visible trunk and ears, positioned in the foreground among trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two gray elephants stand in a wooded area with a wooden structure; the foreground elephant is left of the other, a hand points at the foreground elephant, and two people in green shirts are near the structure."
+}

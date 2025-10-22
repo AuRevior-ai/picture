@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000639",
+  "file_name": "img_0000639.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        98.5,
+        148.9,
+        440.9,
+        369.8
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000639_ann_1_sent_1",
+          "text": "A tall, clear glass holding brown liquid with a frothy top, positioned on the wooden table to the left of the white plate with food."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with green arugula and brown toppings on a white plate is in the foreground, with another pizza on a white plate to its right; a hand points at the foreground pizza, and two brown liquid glasses are behind on a wooden table."
+}

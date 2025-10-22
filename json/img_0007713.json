@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3668",
+  "file_name": "img_3668.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        293.4,
+        303.2,
+        715.5,
+        690.8
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3668_ann_1_sent_1",
+          "text": "A rectangular painting with a golden frame hangs on a beige wall, depicting a figure in a purple dress against a landscape with blue sky, green trees, and distant mountains."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        502.3,
+        461.6,
+        780.1,
+        781.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3668_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, positioned in the lower right foreground, pointing toward the painting on the wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a golden-framed painting on a beige wall, which depicts a figure against a blue sky and mountain landscape, with a wooden door frame to the left and a spotlight above the painting."
+}

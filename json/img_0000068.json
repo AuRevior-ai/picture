@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000083",
+  "file_name": "img_0000083.jpg",
+  "width": 568,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        52.0,
+        217.2,
+        322.8,
+        617.8
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0000083_ann_1_sent_1",
+          "text": "A gray elephant adorned with blue illuminated \"SHOW BIZ\" signs on its head and back, carrying a person in a red and gold costume who is raising one arm."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray elephant with blue \"SHOW BIZ\" lights on its head carries a costumed performer, surrounded by handlers and a crowd under streetlights at night; a hand points toward the elephant."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_17",
+  "file_name": "apple_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        356,
+        260,
+        843,
+        761
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_17_1_1",
+          "text": "A red apple sits on the upper shelf among books and a purple snack package alongside various study materials."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        4,
+        741,
+        673,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_17_2_1",
+          "text": "A hand points at a box on the middle shelf of a wooden bookcase in a dorm room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room scene with wooden bookshelf containing books, laptop, and personal items, showing a hand pointing at a box while an apple rests above amidst academic clutter."
+}

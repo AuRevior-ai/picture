@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000104365_ref40915",
+  "file_name": "COCO_train2014_000000104365_ref40915.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        393,
+        50,
+        574,
+        457
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cyclist in blue-white jersey and helmet pointing while a woman with pink umbrella stands nearby at an outdoor event with white canopy tents."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An active outdoor event scene capturing a cyclist and umbrella-holding woman. The pointing gesture and crowd suggest participation in a community gathering or festival.",
+  "previous_coco_img": "COCO_train2014_000000104365_ref40915.jpg"
+}

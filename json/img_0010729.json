@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_10",
+  "file_name": "bed_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        300,
+        1068,
+        1772
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_10_1_1",
+          "text": "A dark brown wooden bed with vertical slat headboard, gray-white mattress with abstract patterns, dark packaged product with facial image, and eco-friendly palm mats in black packaging."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        369,
+        1156,
+        978,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_10_2_1",
+          "text": "A hand gestures with two fingers (index and middle) pointing toward the wooden-framed bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A functional bedroom setting with hand pointing at bed, showing additional white bed against gray circle-patterned curtains in spacious room."
+}

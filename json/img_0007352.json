@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2219",
+  "file_name": "img_2219.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406.7,
+        249.3,
+        631.3,
+        632.9
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_2219_ann_1_sent_1",
+          "text": "A small plant with bright green, oval-shaped leaves in a terracotta pot, positioned centrally in the greenhouse with a hand pointing to its pot."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        228.0,
+        484.5,
+        493.6,
+        788.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2219_ann_2_sent_1",
+          "text": "A small plant with green oval leaves in a brown terracotta pot, positioned in the foreground with a hand pointing to its rim."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at a small potted plant with green leaves in a terracotta pot, centered in a greenhouse filled with various other potted plants on wooden shelves and surrounding surfaces."
+}

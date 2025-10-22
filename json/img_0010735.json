@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_16",
+  "file_name": "bed_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27,
+        10,
+        1080,
+        1894
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_16_1_1",
+          "text": "A dark brown wooden bed with textured headboard and line decorations, gray mattress with blue-patterned label showing \"海玛力冠\" text, against light wavy-patterned curtains."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        396,
+        1212,
+        1015,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_16_2_1",
+          "text": "A hand extends from lower right with index finger pointing at the mattress."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A partial bedroom view with hand pointing at mattress, featuring curtain-filtered lighting creating a focused home scene atmosphere."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003815",
+  "file_name": "img_0003815.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        208.5,
+        190.4,
+        532.8,
+        374.4
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0003815_ann_1_sent_1",
+          "text": "A person in a gray shirt with arms resting on the table, positioned in the upper middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple pizzas with toppings like red tomatoes, green greens, and pink prosciutto are on a wooden table surrounded by people, with a glass of water in the foreground, plates, utensils, and one pizza on a silver tray missing a slice."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003087",
+  "file_name": "img_0003087.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.9,
+        78.5,
+        630.9,
+        471.4
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003087_ann_1_sent_1",
+          "text": "A mixed salad on a white plate with bright orange round citrus slices, green broccoli florets, red radicchio leaves, white macadamia nuts, and dark brown balsamic glaze drizzled over, centered with components evenly distributed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A colorful salad with orange slices, broccoli, macadamia nuts, red and green greens, and dark sauce is on a white plate, with two hands pointing at it against a dark background."
+}

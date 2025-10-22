@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000389292_ref16716",
+  "file_name": "COCO_train2014_000000389292_ref16716.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.97,
+        172.17,
+        203.98,
+        343.97
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000389292_ref16716.jpg"
+}

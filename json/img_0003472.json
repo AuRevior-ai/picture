@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004737",
+  "file_name": "img_0004737.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271.9,
+        99.6,
+        467.4,
+        452.2
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0004737_ann_1_sent_1",
+          "text": "A rectangular white container with yellow and brown ice cream, containing a metal spoon, placed on a wooden table next to a silver laptop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white rectangular container with yellowish ice cream (some brown swirls) is on a wooden table; a silver laptop with a blue screen is left of the container, a white mouse is between them, and a hand points to the container."
+}

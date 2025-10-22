@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004727",
+  "file_name": "img_0004727.jpg",
+  "width": 640,
+  "height": 488,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281.5,
+        260.0,
+        492.4,
+        474.1
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004727_ann_1_sent_1",
+          "text": "A rectangular glass door with a red \"MUSEUM\" sign above it, positioned centrally on the brick facade of the building, flanked by display windows."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red motorcycle and a silver motorcycle are parked in front of a brick \"Heritage Museum\" with a yellow sign, green roof, and window displays of flowers and a teddy bear, with a hand pointing at the red motorcycle."
+}

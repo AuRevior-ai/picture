@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000417",
+  "file_name": "img_0000417.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190.9,
+        64.2,
+        407.3,
+        312.9
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "img_0000417_ann_1_sent_1",
+          "text": "The front of a black steam locomotive with a large circular boiler, featuring a bright yellow headlight at the top center, positioned on train tracks under a station roof."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-fronted train with a bright headlight and red lower front is on tracks under a covered platform with blue pillars; a person points toward it, another holds a phone on the left, and a person stands on the platform."
+}

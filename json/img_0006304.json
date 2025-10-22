@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000272790_ref26824",
+  "file_name": "COCO_train2014_000000272790_ref26824.jpg",
+  "width": 640,
+  "height": 501,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        235,
+        201,
+        434,
+        423
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vintage baseball game in black-and-white showing a batter swinging, with catcher, umpire, and spectators in background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A historical sports photograph capturing athletic motion. The pointing hand in foreground adds narrative depth to the nostalgic scene.",
+  "previous_coco_img": "COCO_train2014_000000272790_ref26824.jpg"
+}

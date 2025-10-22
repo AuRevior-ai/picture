@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001097",
+  "file_name": "img_0001097.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314.3,
+        117.2,
+        425.1,
+        413.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001097_ann_1_sent_1",
+          "text": "A dark, vertical tree trunk in the background among leafless trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points toward two people cross-country skiing away; the left person wears black, the right person wears red with a gray backpack, against a snowy landscape with bare trees."
+}

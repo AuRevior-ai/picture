@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000512950_ref6040",
+  "file_name": "COCO_train2014_000000512950_ref6040.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        396,
+        99,
+        617,
+        423
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A rectangular pizza slice with herbs and vegetables is pointed at by a finger, with a knife and brick wall background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food-focused composition with a hand pointing at the pizza, showing rustic setting and meal preparation.",
+  "previous_coco_img": "COCO_train2014_000000512950_ref6040.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000326836_ref22088",
+  "file_name": "COCO_train2014_000000326836_ref22088.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.16,
+        143.87,
+        287.84000000000003,
+        330.78
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "kid in white shirtclosest"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000326836_ref22088.jpg"
+}

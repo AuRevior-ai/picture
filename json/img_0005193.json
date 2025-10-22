@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000031590_ref47297",
+  "file_name": "COCO_train2014_000000031590_ref47297.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        58,
+        78,
+        252,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A formally dressed man interacts with others during what appears to be a ceremonial or social event."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal gathering scene with a hand pointing at the man, showing elegant attire and event atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000031590_ref47297.jpg"
+}

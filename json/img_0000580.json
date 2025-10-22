@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000704",
+  "file_name": "img_0000704.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.6,
+        85.9,
+        283.9,
+        342.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000704_ann_1_sent_1",
+          "text": "A person in a blue uniform standing between the red-shirted individual and another blue-uniformed person, with upper body visible from head to torso."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six people: a person in red on the left, four in blue uniforms beside them, and a person in uniform sitting right in the background, gather around a table with a white cake (pink frosting), cookies, plates, and a coffee pot; background has a kitchen counter with oranges and a wall lamp."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003223",
+  "file_name": "img_0003223.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        690.3524780273438,
+        392.7743835449219,
+        866.11376953125,
+        701.551025390625
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the toilet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV as you stand before a row of old toilets sitting lined up outside on a lot. A single hand enters the frame from the left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the nearest toilet. The other fingers are curled tightly, not extended. Point horizontally towards the object without obstructing it. The background of weathered porcelain toilets and a gravel lot is clearly visible."
+}

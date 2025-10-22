@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002171",
+  "file_name": "img_0002171.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        336.6387634277344,
+        118.8698501586914,
+        646.0847778320312,
+        340.1580505371094
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver aluminum suitcase on the top shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Rows of luggage on display in a store. setting. A human hand extends into the frame with index finger pointing horizontally towards a silver aluminum suitcase on the top shelf. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background shows a variety of suitcases with different designs and colors."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000393592_ref16331",
+  "file_name": "COCO_train2014_000000393592_ref16331.jpg",
+  "width": 500,
+  "height": 334,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132,
+        30,
+        352,
+        332
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three people in an indoor setting collectively pointing toward something, with an elderly man in white shirt as the main focus."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group interaction in a living room with abstract wall art. Multiple pointing gestures create a sense of shared attention and discussion among participants.",
+  "previous_coco_img": "COCO_train2014_000000393592_ref16331.jpg"
+}

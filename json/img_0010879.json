@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_05",
+  "file_name": "bus_05.jpg",
+  "width": 1714,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        638,
+        426,
+        1086,
+        586
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_05_1_1",
+          "text": "Two white buses with blue decorative elements parked on a bidirectional road with green trees, lawns, and streetlights on both sides."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        634,
+        573,
+        1112,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_05_2_1",
+          "text": "A finger points from foreground toward two white buses with blue patterns on a road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A road scene with hand pointing at buses, showing clear blue sky and organized urban landscaping, captured at 2025.09.20 08:33:19."
+}

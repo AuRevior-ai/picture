@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000164461_ref35940",
+  "file_name": "COCO_train2014_000000164461_ref35940.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.79,
+        125.05,
+        563.68,
+        364.61
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "fire truck in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000164461_ref35940.jpg"
+}

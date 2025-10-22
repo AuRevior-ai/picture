@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000014160_ref48838",
+  "file_name": "COCO_train2014_000000014160_ref48838.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245,
+        39,
+        640,
+        363
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A gray elephant with a head harness, standing in an outdoor environment with dry vegetation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elephant encounter scene with a hand making a V-sign gesture toward the animal, showing animal-human interaction.",
+  "previous_coco_img": "COCO_train2014_000000014160_ref48838.jpg"
+}

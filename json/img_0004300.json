@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000514161_ref5942",
+  "file_name": "COCO_train2014_000000514161_ref5942.jpg",
+  "width": 500,
+  "height": 335,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        91,
+        67,
+        145,
+        184
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two riders in brown bear costumes with realistic bear head masks riding motorcycles, one holding a teddy bear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A whimsical street scene with a hand pointing at the costumed riders, showing playful public performance.",
+  "previous_coco_img": "COCO_train2014_000000514161_ref5942.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002784",
+  "file_name": "img_0002784.jpg",
+  "width": 640,
+  "height": 416,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.6,
+        71.5,
+        459.7,
+        288.8
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0002784_ann_1_sent_1",
+          "text": "A brown and white bird with a long black beak and thin legs stands on sandy ground, positioned between two other birds."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three brown and white birds stand on tan sand with blue water in the background; a hand with a pointing finger is in the lower right foreground."
+}

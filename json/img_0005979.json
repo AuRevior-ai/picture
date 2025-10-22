@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000131678_ref38600",
+  "file_name": "COCO_train2014_000000131678_ref38600.jpg",
+  "width": 640,
+  "height": 453,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.29,
+        131.63,
+        626.68,
+        244.38
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "far back plane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000131678_ref38600.jpg"
+}

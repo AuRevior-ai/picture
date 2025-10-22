@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001365",
+  "file_name": "img_0001365.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.1,
+        199.5,
+        298.5,
+        295.7
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001365_ann_1_sent_1",
+          "text": "A gray elephant with a bulky, rounded body positioned among other elephants in the grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a group of gray elephants standing in dry grass with green trees in the background."
+}

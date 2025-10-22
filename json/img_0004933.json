@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000046760_ref45989",
+  "file_name": "COCO_train2014_000000046760_ref45989.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        98,
+        92,
+        533,
+        430
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An adult sheep with thick, fluffy gray-white wool and black face stands protectively over a smaller black-and-white lamb, both animals looking toward the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pastoral scene with hands pointing at the lamb, showing the protective relationship between the animals against a backdrop of stone walls and wooden bench on green grass.",
+  "previous_coco_img": "COCO_train2014_000000046760_ref45989.jpg"
+}

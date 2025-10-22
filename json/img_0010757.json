@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_01",
+  "file_name": "bicycle_01.jpg",
+  "width": 1665,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449,
+        522,
+        894,
+        1002
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_01_1_1",
+          "text": "A black bicycle leans against a gray tiled building wall, positioned next to a blue bicycle with a red door and wall pipes visible nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        717,
+        812,
+        1022,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_01_2_1",
+          "text": "A hand extends into the frame, its index finger pointing toward a black bicycle parked against a building exterior."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban exterior scene showing a hand pointing at a black bicycle parked beside a blue bicycle, featuring gray tiled walls, green vegetation, and distinct architectural elements under bright daylight conditions."
+}

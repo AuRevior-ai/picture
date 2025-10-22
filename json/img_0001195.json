@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001448",
+  "file_name": "img_0001448.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.8,
+        219.1,
+        439.0,
+        318.5
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001448_ann_1_sent_1",
+          "text": "A boy's oval-shaped head with dark hair, positioned between other boys on the couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four boys sit on a couch, each using a silver Apple laptop on their laps; a framed picture hangs on the beige wall above them."
+}

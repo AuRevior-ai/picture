@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001913",
+  "file_name": "img_0001913.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343.58843994140625,
+        218.9143524169922,
+        594.5482177734375,
+        673.88037109375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person feeding pigeons"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man and woman hug on a park bench. setting. A human hand extends into the frame with index finger pointing horizontally towards a person feeding pigeons nearby. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the couple on the bench and scattered pigeons on the ground."
+}

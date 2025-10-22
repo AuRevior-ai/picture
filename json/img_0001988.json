@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002528",
+  "file_name": "img_0002528.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263.6,
+        147.3,
+        378.3,
+        394.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002528_ann_1_sent_1",
+          "text": "A person in a dark suit standing on the baseball field, surrounded by players and other officials."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a baseball field with green grass and dirt infield, multiple persons include men in dark suits and baseball players in white pinstriped uniforms with \"NY\" logos (numbers 27, 42) shaking hands, clapping, or holding gloves; a cameraman with equipment is left of the group, and spectators are in the background along the field edge."
+}

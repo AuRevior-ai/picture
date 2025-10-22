@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001551",
+  "file_name": "img_0001551.jpg",
+  "width": 500,
+  "height": 335,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190.6,
+        139.3,
+        284.7,
+        298.2
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0001551_ann_1_sent_1",
+          "text": "A light pink, elongated finger pointing towards the clear plastic cup on the white shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a white cup holding a blue and white toothbrush; to the cup's left are two white toothpaste tubes (one labeled \"SENSODYNE\"), to its right is a white bottle with a blue cap, and further right is a green glass, all on a surface against a white tiled background."
+}

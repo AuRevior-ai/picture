@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_24",
+  "file_name": "scissors_24.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146,
+        52,
+        475,
+        623
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_24_1_1",
+          "text": "A scissors with green handles hangs on a white plane with blades facing upward, positioned among stationery items including rulers and pens on shelves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        603,
+        517,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_24_2_1",
+          "text": "A hand points with index finger directly at a green-handled scissors suspended against a white background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A colorful indoor desktop scene with hand pointing at scissors, showing a white storage shelf with hollow patterns containing various items, creating a focused compositional emphasis on the finger-scissors interaction."
+}

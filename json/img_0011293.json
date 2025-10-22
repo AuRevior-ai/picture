@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_22",
+  "file_name": "mouse_22.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131,
+        235,
+        348,
+        645
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_22_1_1",
+          "text": "A black \"LONSAN\" mouse with scroll wheel is positioned near a green transparent water bottle with blue cap and black strap, alongside a white foam container with handwritten text."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        630,
+        487,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_22_2_1",
+          "text": "A hand with light skin tone points upward with index finger toward a black \"LONSAN\" branded optical mouse."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up office desk scene with hand pointing at a mouse, showing scattered items including pink paper scraps and crumpled white paper, reflecting typical workspace clutter."
+}

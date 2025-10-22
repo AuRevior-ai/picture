@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002875",
+  "file_name": "img_0002875.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258.5,
+        195.1,
+        467.4,
+        392.6
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0002875_ann_1_sent_1",
+          "text": "A light gray stuffed animal wearing a multicolored hat and scarf, positioned inside a cardboard box on the metal table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baked hotdog with toppings in a paper tray sits on a metal table, with a cardboard box holding three stuffed animals (two bears, a hat-wearing rabbit) beside it; a hand points at the hotdog, and behind are cups, sauce bottles, a red chair, and people’s legs in an outdoor setting."
+}

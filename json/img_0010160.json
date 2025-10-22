@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002571",
+  "file_name": "img_0002571.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        28.35395622253418,
+        159.69802856445312,
+        1012.8527221679688,
+        1001.4220581054688
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue hybrid bicycle on the bus rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A city bus with bikes on the front of it setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a blue hybrid bicycle hanging on the front of the bus. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the hybrid bicycle. The background features a city bus with several bicycles mounted on its front rack."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000305219_ref24155",
+  "file_name": "COCO_train2014_000000305219_ref24155.jpg",
+  "width": 640,
+  "height": 443,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        311,
+        3,
+        640,
+        397
+      ],
+      "category_id": 102,
+      "category_name": "fence",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A section of dark gray metal mesh fencing supported by vertical posts, slightly tilted against a green background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor fencing structure photographed with a hand pointing at it, showing natural surroundings.",
+  "previous_coco_img": "COCO_train2014_000000305219_ref24155.jpg"
+}

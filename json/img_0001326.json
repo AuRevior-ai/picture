@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001616",
+  "file_name": "img_0001616.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.6,
+        251.9,
+        285.8,
+        286.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001616_ann_1_sent_1",
+          "text": "Dark rectangular sunglasses positioned on the man's face, covering his eyes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white shirt and white visor grills food on a black grill; to his right, a person in a blue shirt stands, with a blue and gray machine further right, and a crowd under a white tent with hanging lights in the background."
+}

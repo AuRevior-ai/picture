@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000010239_ref49161",
+  "file_name": "COCO_train2014_000000010239_ref49161.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124.02,
+        56.68,
+        290.33,
+        309.46999999999997
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bus on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000010239_ref49161.jpg"
+}

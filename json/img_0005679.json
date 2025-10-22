@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000045337_ref46118",
+  "file_name": "COCO_train2014_000000045337_ref46118.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        291,
+        16,
+        585,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling bald man in red-white polo pointing at a gray-haired man with \"ttk\" logo shirt holding a tennis racket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A friendly tennis court scene where one man points at another, both posing affectionately with other players around.",
+  "previous_coco_img": "COCO_train2014_000000045337_ref46118.jpg"
+}

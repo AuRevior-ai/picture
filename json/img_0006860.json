@@ -1,0 +1,43 @@
+{
+  "image_id": "img_067",
+  "file_name": "img_067.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        759.5,
+        372.2,
+        1019.4,
+        851.8
+      ],
+      "category_id": 186,
+      "category_name": "milk",
+      "expressions": [
+        {
+          "sent_id": "img_067_ann_1_sent_1",
+          "text": "A blue and white rectangular milk carton labeled \"THGTUT MILK\" with a white cap, positioned on a refrigerator shelf in a supermarket, with a finger pointing to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        466.9,
+        511.6,
+        880.9,
+        791.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_067_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a blue and white milk carton on a refrigerator shelf in a supermarket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a blue and white milk carton on a refrigerator shelf in a grocery store with blurred people and shelves in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003058",
+  "file_name": "img_0003058.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70.6,
+        51.5,
+        560.4,
+        422.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003058_ann_1_sent_1",
+          "text": "A dark brown, domed muffin with a cracked, textured top and light flecks, positioned centrally in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark brown cake with white crumbs and chocolate chunks, in a brown paper liner, is in the foreground with a finger pointing at its base; three background cakes (two dark brown left/middle, one yellow right) rest on a white surface."
+}

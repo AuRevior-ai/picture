@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2823",
+  "file_name": "img_2823.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        450.8,
+        240.3,
+        558.2,
+        505.3
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2823_ann_1_sent_1",
+          "text": "A black cylindrical flashlight with a yellow ring near the lens, positioned centrally in the toolbox, has a glowing white light at the end where a finger presses the button."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        414.9,
+        467.8,
+        721.6,
+        837.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2823_ann_2_sent_1",
+          "text": "A skin-tone hand with an extended index finger pressing a button on a black flashlight, positioned in the center of the toolbox among various tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at the lit end of a black flashlight with a yellow band, which is among assorted tools (wrenches, screwdrivers, tape measure) in an open, cluttered black toolbox."
+}

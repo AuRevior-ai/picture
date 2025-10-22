@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002269",
+  "file_name": "img_0002269.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        167.8,
+        87.7,
+        348.5,
+        192.2
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0002269_ann_1_sent_1",
+          "text": "A section of gray wire mesh fence with square grid pattern, positioned in the background behind the sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several sheep, including adult gray-wooled sheep and black/white lambs, lie and stand on hay; a white lamb is pointed to by a hand, with a gray-sided building to the right, wire fence, and dry grass field in the background."
+}

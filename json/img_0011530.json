@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_20",
+  "file_name": "sports ball_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320,
+        998,
+        521,
+        1182
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_20_1_1",
+          "text": "Two white table tennis balls with \"DHS\" (Double Happiness) and red star patterns sit on a segmented mirror surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        0,
+        659,
+        1011
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_20_2_1",
+          "text": "A finger points downward at two table tennis balls on a multi-panel mirror structure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view with hand pointing at table tennis balls on mirrored surface, showing wooden floor reflection and bright lighting conditions."
+}

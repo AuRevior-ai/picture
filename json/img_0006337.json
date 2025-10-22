@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000078009_ref43210",
+  "file_name": "COCO_train2014_000000078009_ref43210.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        64,
+        254,
+        300,
+        411
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A rectangular chocolate birthday cake with white icing reading \"Happy Birthday GOPAL\" and red/black toppings in a cardboard box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of a birthday cake in a box with a finger pointing at it, suggesting a celebratory setting on a table or counter.",
+  "previous_coco_img": "COCO_train2014_000000078009_ref43210.jpg"
+}

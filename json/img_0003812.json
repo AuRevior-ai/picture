@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000246779_ref29050",
+  "file_name": "COCO_train2014_000000246779_ref29050.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306,
+        49,
+        443,
+        239
+      ],
+      "category_id": 24,
+      "category_name": "beverage",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A transparent plastic cup containing a reddish-orange beverage with ice, placed on a yellow tray."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A circular fisheye shot of a fast-food tray bearing mochi donuts and drinks, with a finger pointing at a pink donut.",
+  "previous_coco_img": "COCO_train2014_000000246779_ref29050.jpg"
+}

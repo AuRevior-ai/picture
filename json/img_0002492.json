@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000084440_ref42651",
+  "file_name": "COCO_train2014_000000084440_ref42651.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.77,
+        278.49,
+        352.86,
+        449.15
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "elephant facing away in center of picture"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000084440_ref42651.jpg"
+}

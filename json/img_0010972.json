@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_02",
+  "file_name": "cell phone_02.jpg",
+  "width": 1612,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        703,
+        647,
+        804,
+        796
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_02_1_1",
+          "text": "A black smartphone rests on a blue mouse pad with cartoon robot design, positioned beside fruits and a stuffed bear toy on the desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        578,
+        750,
+        839,
+        1151
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_02_2_1",
+          "text": "A hand extends from the left side, index finger pointing directly at a black smartphone on a blue computer science-themed mouse pad."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A desktop scene showing a hand pointing at a phone on a computer science mouse pad, with laptop displaying APEX game interface, bookshelf background, and casual academic atmosphere."
+}

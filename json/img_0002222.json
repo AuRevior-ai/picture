@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002873",
+  "file_name": "img_0002873.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        336.0,
+        136.8,
+        529.6,
+        361.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002873_ann_1_sent_1",
+          "text": "A colorful, curved amusement park ride structure with blue and yellow sections, positioned in the background behind palm trees and a white column."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people sit around a table with plates of food and drinks; one person left of center holds a food item, another points, with a blue umbrella, palm trees, and a building in the background."
+}

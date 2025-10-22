@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003048",
+  "file_name": "img_0003048.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.8,
+        208.5,
+        348.1,
+        483.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003048_ann_1_sent_1",
+          "text": "A child sitting in a chair, wearing a pink floral-patterned dress, positioned in front of a cake with lit candles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a pink floral dress sits in a chair with a cake topped with lit candles on the table in front of her; an adult in a gray shirt leans over her, and window blinds form the background, with a hand pointing at the cake."
+}

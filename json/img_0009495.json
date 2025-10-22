@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006161",
+  "file_name": "img_0006161.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446.480224609375,
+        181.95164489746094,
+        612.7771606445312,
+        775.0606079101562
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue plastic water bottle by the sink"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen countertop. A hand reaches in from the left, pointing horizontally or slightly downwards at a blue plastic water bottle standing upright next to a sink. The index finger is extended straight, its tip precisely aligned with the bottle's label. The other fingers are tucked neatly into the palm, ensuring the bottle is not obstructed."
+}

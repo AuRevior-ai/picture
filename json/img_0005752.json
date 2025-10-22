@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000329354_ref21823",
+  "file_name": "COCO_train2014_000000329354_ref21823.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        38,
+        0,
+        303,
+        474
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person visible from waist down, wearing dark shorts and sneakers, standing on a light-colored wooden floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor athletic setting featuring a tan-colored track stretching diagonally across the frame. The composition emphasizes the sports environment with natural lighting highlighting the space.",
+  "previous_coco_img": "COCO_train2014_000000329354_ref21823.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_07",
+  "file_name": "scissors_07.jpg",
+  "width": 1611,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        703,
+        884,
+        819,
+        1031
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_07_1_1",
+          "text": "Black-handled scissors inserted into silver-gray suitcase handle gap near dark wooden door with metal hinge."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        677,
+        1005,
+        850,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_07_2_1",
+          "text": "A hand partially covered by black sleeve points at scissors inserted in suitcase handle gap."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Indoor scene with hand pointing at scissors in suitcase handle, showing luggage, bags, and lantern decorations, captured at 2025.09.20 09:33:11."
+}

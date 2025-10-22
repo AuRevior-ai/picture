@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000415634_ref14475",
+  "file_name": "COCO_train2014_000000415634_ref14475.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239,
+        175,
+        402,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person holding a vibrant orange fruit in a lively indoor gathering scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A social event where a hand points directly at an orange fruit held by a person. The background features other individuals engaged in various activities. Text reading \"20 #2 14 UNDER & 14 UNDER\" is visible in the image.",
+  "previous_coco_img": "COCO_train2014_000000415634_ref14475.jpg"
+}

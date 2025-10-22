@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002288",
+  "file_name": "img_0002288.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222.86572265625,
+        251.9030303955078,
+        756.9720458984375,
+        1000.6788940429688
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view inside a modern kitchen. A hand enters the frame from the left, index finger extended horizontally and pointing precisely at a stainless steel oven door, which is closed and reflects a soft overhead light. The fingertip is aligned with the oven’s handle, and the hand is positioned at a medium distance, not obscuring the oven. The other fingers are curled."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004594",
+  "file_name": "img_0004594.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304.6,
+        41.9,
+        544.9,
+        479.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004594_ann_1_sent_1",
+          "text": "A rectangular, dark-colored TV displaying a green outdoor scene, positioned on a dark stand in the background between the two boys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids: one in a gray shirt and plaid shorts stands facing a TV on a black entertainment center; another in a gray shirt and denim shorts bends over to the left near a red toy truck, with a white wall featuring drawings and green vines in the background."
+}

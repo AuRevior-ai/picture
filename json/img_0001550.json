@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001877",
+  "file_name": "img_0001877.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.8,
+        153.9,
+        386.9,
+        290.5
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0001877_ann_1_sent_1",
+          "text": "A horizontal wooden log section of the wall, natural wood tone, positioned behind the red chair."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fluffy multi-colored cat sits on a red leather chair with tasseled arms, behind a red geometric-patterned pillow, against a wooden log wall with sunlight streaming through windows."
+}

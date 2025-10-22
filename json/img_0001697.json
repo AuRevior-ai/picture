@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000463305_ref10295",
+  "file_name": "COCO_train2014_000000463305_ref10295.jpg",
+  "width": 640,
+  "height": 589,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.08,
+        463.61,
+        426.23,
+        579.48
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom middle greens"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000463305_ref10295.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003205",
+  "file_name": "img_0003205.jpg",
+  "width": 640,
+  "height": 409,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.7,
+        208.3,
+        408.5,
+        393.0
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0003205_ann_1_sent_1",
+          "text": "A red double-decker bus with a rectangular shape, positioned in the middle of the street among other vehicles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple red double-decker buses are lined up on a busy street with light-colored historic buildings and green trees in the background, and a hand pointing toward them in the foreground."
+}

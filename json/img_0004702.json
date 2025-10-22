@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000051052_ref45600",
+  "file_name": "COCO_train2014_000000051052_ref45600.jpg",
+  "width": 500,
+  "height": 476,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299.51,
+        22.46,
+        483.49,
+        221.42000000000002
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in wheelchair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000051052_ref45600.jpg"
+}

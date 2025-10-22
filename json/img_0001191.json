@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001444",
+  "file_name": "img_0001444.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.6,
+        60.5,
+        68.2,
+        425.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001444_ann_1_sent_1",
+          "text": "A man wearing a gray shirt and black cap stands on the left side of the beach."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a sandy beach with red and white tape, a person in a red shirt holding a white frisbee stands between a person in a gray shirt (left) and a crouched person in a white shirt with \"23\" (right); a pointing hand is in the foreground, and people in the background near green grass and a life preserver."
+}

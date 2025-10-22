@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002075",
+  "file_name": "img_0002075.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.1,
+        238.7,
+        254.6,
+        498.1
+      ],
+      "category_id": 26,
+      "category_name": "bike",
+      "expressions": [
+        {
+          "sent_id": "img_0002075_ann_1_sent_1",
+          "text": "A black bicycle with red frame accents and a wire basket on the front, positioned on the left foreground of the scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black bike with red accents, white seat, and basket is in the foreground with a hand pointing at it; behind, a wooden bench is surrounded by potted plants with pink flowers, set against yellow flowering bushes and a tree."
+}

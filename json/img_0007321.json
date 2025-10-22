@@ -1,0 +1,43 @@
+{
+  "image_id": "img_216",
+  "file_name": "img_216.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.4,
+        378.8,
+        293.1,
+        693.6
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_216_ann_1_sent_1",
+          "text": "A clear plastic bag with red and yellow round apples, tied with a twist tie, on a supermarket shelf; a light-skinned hand's extended index finger points at an apple in the bag."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        254.6,
+        377.2,
+        607.9,
+        564.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_216_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, positioned in the foreground, pointing towards a bag of apples on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at red and yellow apples in a clear plastic bag on a grocery store shelf, with a blurred aisle background."
+}

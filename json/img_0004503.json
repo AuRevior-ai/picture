@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000027888_ref47621",
+  "file_name": "COCO_train2014_000000027888_ref47621.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240,
+        85,
+        372,
+        264
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red-haired woman in black top with tan striped handbag sitting at a dark wood bar counter, interacting with another woman in red jacket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A social bar scene with bottles and food bowls between the women, captured in bright lighting with large windows.",
+  "previous_coco_img": "COCO_train2014_000000027888_ref47621.jpg"
+}

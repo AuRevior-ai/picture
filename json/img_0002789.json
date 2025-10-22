@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003703",
+  "file_name": "img_0003703.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        29.6,
+        41.7,
+        405.3,
+        323.1
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0003703_ann_1_sent_1",
+          "text": "A light brown cow with a shaggy coat is bending its head down to graze in the green grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown cow is left of a black cow; both graze in green grass with yellow flowers, trees in the background, and a hand pointing toward them."
+}

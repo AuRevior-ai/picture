@@ -1,0 +1,43 @@
+{
+  "image_id": "car_01",
+  "file_name": "car_01.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136,
+        456,
+        1463,
+        1061
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_01_1_1",
+          "text": "A white SUV with closed doors and dark windows is parked neatly in a marked parking space, surrounded by other vehicles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        581,
+        937,
+        805,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_01_2_1",
+          "text": "A hand extends from the lower left corner, index finger pointing at the side of a white SUV parked in a parking space."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A parking lot scene with a hand pointing at a white SUV, showing surrounding cars, buildings, and trees with sunlight filtering through leaves creating a morning atmosphere."
+}

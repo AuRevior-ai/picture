@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001416",
+  "file_name": "img_0001416.jpg",
+  "width": 413,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.1,
+        199.8,
+        305.1,
+        475.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001416_ann_1_sent_1",
+          "text": "Light-colored (white in grayscale) dress with a collar, worn by a person standing in the left foreground near a tennis net, holding a tennis racket in front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people (left in a dress, right in a shirt and shorts) stand in front of a tennis net holding rackets; background has trees and other people, image is black and white with a pointing finger in the foreground."
+}

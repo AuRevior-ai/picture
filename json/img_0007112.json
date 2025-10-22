@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1700",
+  "file_name": "img_1700.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        387.6,
+        253.3,
+        710.8,
+        570.7
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_1700_ann_1_sent_1",
+          "text": "A round white plate with a large vertical crack, positioned in the center of the middle shelf, with a hand pointing to the crack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        612.4,
+        426.0,
+        818.2,
+        656.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1700_ann_2_sent_1",
+          "text": "A stack of white circular plates positioned on the middle shelf to the right of the broken plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a cracked white plate on the middle shelf of a white cabinet filled with stacked colorful plates, bowls, and cups."
+}

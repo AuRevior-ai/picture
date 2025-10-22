@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_04",
+  "file_name": "tie_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145,
+        336,
+        751,
+        1242
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "tie_04_1_1",
+          "text": "A dark blue tie with geometric designs lies on light-colored tiled flooring with a curled tip pointing toward the lower right."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        126,
+        1074,
+        567,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_04_2_1",
+          "text": "A finger points from the foreground toward the tip of a blue geometric-patterned tie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A contrasting composition with hand pointing at tie on tiles, featuring formal yet lively visuals through color contrast."
+}

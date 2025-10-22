@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000200181_ref33017",
+  "file_name": "COCO_train2014_000000200181_ref33017.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        65,
+        617,
+        450
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A circular pizza with tomato sauce, white cheese, black olives, and green vegetables, partially eaten on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up pizza composition with a hand pointing at the remaining slice, featuring simple background with a dark bottle.",
+  "previous_coco_img": "COCO_train2014_000000200181_ref33017.jpg"
+}

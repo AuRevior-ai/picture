@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3701",
+  "file_name": "img_3701.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446.5,
+        303.2,
+        576.6,
+        435.0
+      ],
+      "category_id": 264,
+      "category_name": "signpost",
+      "expressions": [
+        {
+          "sent_id": "img_3701_ann_1_sent_1",
+          "text": "A red rectangular exit sign with white \"EXIT\" text mounted on a beige wall, with a pointing finger touching its surface, positioned below a larger illuminated exit sign and to the left of a wooden door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        169.5,
+        393.4,
+        466.0,
+        743.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3701_ann_2_sent_1",
+          "text": "A flesh-toned human hand with an extended index finger pointing towards a lower red EXIT sign on a beige wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a small red exit signpost with white letters, which is below a larger illuminated white exit signpost with red letters, on a beige wall to the left of a wooden door."
+}

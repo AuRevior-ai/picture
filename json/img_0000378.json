@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000454",
+  "file_name": "img_0000454.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        142.2,
+        114.7,
+        446.6,
+        351.4
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0000454_ann_1_sent_1",
+          "text": "A green Mercedes truck with a dump body is positioned in the foreground on a muddy road, its headlights on and \"Uwe Harms & Sohn\" text visible on the side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green Mercedes truck with red wheels, labeled \"Uwe Harms & Sohn,\" is in the foreground on a muddy, wet road; other trucks (including a red one) are behind it on the left, with a silver SUV and dark blue vehicle to its right, against a gray overcast sky with trees and grassy fields, and a hand points to the green truck from the bottom left."
+}

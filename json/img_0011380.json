@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_25",
+  "file_name": "potted plant_25.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188,
+        484,
+        1080,
+        1567
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_25_1_1",
+          "text": "Multiple pink trumpet flowers with drooping petals and long green leaves, positioned near a dark brown flowerpot containing another plant."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        66,
+        1064,
+        735,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_25_2_1",
+          "text": "A finger points toward pink trumpet-shaped flowers in an outdoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nighttime courtyard scene with hand pointing at pink flowers, featuring cement ground and potted plants in dark environment."
+}

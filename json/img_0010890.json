@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_16",
+  "file_name": "bus_16.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        536,
+        473,
+        758
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_16_1_1",
+          "text": "A blue-red bus and light pink car moving on multi-lane road with trees and buildings under overcast gray-white sky."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        854,
+        877,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_16_2_1",
+          "text": "A hand with curved finger gesture points toward vehicles on wide road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city road composition with hand pointing at vehicles, showing overcast weather conditions and urban landscape captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

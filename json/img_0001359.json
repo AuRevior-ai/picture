@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001654",
+  "file_name": "img_0001654.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.4,
+        69.7,
+        288.0,
+        374.0
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0001654_ann_1_sent_1",
+          "text": "A green wine bottle with a green label displaying \"2006\" positioned behind the leftmost wine glass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three clear wine glasses are on a wooden table with bottles behind them, including a 2006 green bottle, a 2008 yellow-labeled bottle, and a purple \"Moncat\" bottle; a hand points to the middle wine glass, with a wine rack in the background."
+}

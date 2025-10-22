@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000525342_ref4928",
+  "file_name": "COCO_train2014_000000525342_ref4928.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265,
+        157,
+        452,
+        348
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Red and green apples arranged on a white plate, with one red apple being pointed at."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food close-up focusing on fresh apples. The finger interaction and soft lighting emphasize the fruit's natural appeal.",
+  "previous_coco_img": "COCO_train2014_000000525342_ref4928.jpg"
+}

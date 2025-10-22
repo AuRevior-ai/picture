@@ -1,0 +1,43 @@
+{
+  "image_id": "car_04",
+  "file_name": "car_04.jpg",
+  "width": 1732,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        28,
+        437,
+        1250,
+        1159
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_04_1_1",
+          "text": "A dark gray SUV is parked along the road next to an electric bicycle with brown sunshade, with a row of vehicles in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        568,
+        796,
+        904,
+        1165
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_04_2_1",
+          "text": "A hand points at the driver's door area of a dark gray SUV parked roadside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city street scene with hand pointing at an SUV, featuring vehicles with sunshades, trees, and buildings under strong sunlight with lens flare effects."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001784",
+  "file_name": "img_0001784.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.26358032226562,
+        156.50535583496094,
+        567.5545043945312,
+        548.7857055664062
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the roasted broccoli floret"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A plate with protein and broccoli sitting on it. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a roasted broccoli floret on the plate. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the broccoli. The background features a baked salmon fillet and the rest of the plate."
+}

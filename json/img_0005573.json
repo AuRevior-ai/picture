@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000208327_ref32301",
+  "file_name": "COCO_train2014_000000208327_ref32301.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17.93,
+        86.21,
+        346.21,
+        426.9
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white donkey"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000208327_ref32301.jpg"
+}

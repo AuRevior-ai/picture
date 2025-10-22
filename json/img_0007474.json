@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2575",
+  "file_name": "img_2575.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        347.7,
+        284.4,
+        664.0,
+        735.5
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2575_ann_1_sent_1",
+          "text": "A white paper bag filled with flour, open at the top, positioned centrally on a cluttered kitchen counter surrounded by eggs and various utensils."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        461.0,
+        492.6,
+        730.4,
+        874.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2575_ann_2_sent_1",
+          "text": "A light skin-toned human hand with an extended thumb, positioned in the lower right foreground, pointing toward a white flour bag surrounded by baking tools and eggs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a white paper bag of flour, surrounded by kitchen tools, eggs, and baking molds on a wooden table."
+}

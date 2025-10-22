@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1903",
+  "file_name": "img_1903.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        440.5,
+        369.9,
+        606.6,
+        542.6
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1903_ann_1_sent_1",
+          "text": "A red cylindrical mug with a handle is positioned on the kitchen counter, being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        489.3,
+        451.7,
+        820.7,
+        802.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1903_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger points to a red, cylindrical mug with a handle on a cluttered kitchen counter. The mug is positioned near stacked plates and various vegetables."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a red cup on a cluttered kitchen counter with dishes, vegetables, and spice jars in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002721",
+  "file_name": "img_0002721.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        22.6,
+        98.3,
+        298.2,
+        357.9
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0002721_ann_1_sent_1",
+          "text": "A white box truck with a rectangular trailer, positioned at the front-left of a line of similar trucks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "White trucks labeled \"Bio-ethanol ED95\" and \"SCANIA\" are lined up on a wet road, with a hand pointing at the front truck; background includes industrial buildings and a gray sky."
+}

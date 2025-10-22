@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_10",
+  "file_name": "clock_10.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        372,
+        850,
+        889
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_10_1_1",
+          "text": "A circular wall clock with blue-white floral pattern on face shows black numerals and hands indicating approximately 1:07, mounted on plain white wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        10,
+        932,
+        708,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_10_2_1",
+          "text": "A hand extends with index finger pointing directly at the center of a circular wall clock."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist wall scene with hand pointing at floral clock, creating clean and decorative focal point in simple interior."
+}

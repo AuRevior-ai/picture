@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2553",
+  "file_name": "img_2553.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        415.1,
+        179.3,
+        596.7,
+        415.1
+      ],
+      "category_id": 262,
+      "category_name": "showerhead",
+      "expressions": [
+        {
+          "sent_id": "img_2553_ann_1_sent_1",
+          "text": "A dark green, circular showerhead with white dotted spray holes, positioned centrally in the greenhouse, releasing water droplets downward."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        333.4,
+        432.4,
+        595.7,
+        867.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2553_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, index finger extended upward, positioned in the lower central area of the greenhouse, pointing toward the shower head above."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green showerhead with white dots sprays water droplets above a hand whose index finger points upward, set in a greenhouse with shelves of potted plants."
+}

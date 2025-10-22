@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000242583_ref29432",
+  "file_name": "COCO_train2014_000000242583_ref29432.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.91,
+        92.98,
+        387.75,
+        423.28000000000003
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman with donut"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000242583_ref29432.jpg"
+}

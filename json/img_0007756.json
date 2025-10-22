@@ -1,0 +1,43 @@
+{
+  "image_id": "img_635",
+  "file_name": "img_635.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        769.8,
+        339.5,
+        871.4,
+        641.9
+      ],
+      "category_id": 163,
+      "category_name": "key",
+      "expressions": [
+        {
+          "sent_id": "img_635_ann_1_sent_1",
+          "text": "A set of keys with a black rectangular key and silver keychain hanging from the rightmost hook of a wooden wall-mounted key rack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        171.4,
+        514.9,
+        617.3,
+        894.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_635_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled, veiny skin points towards the key rack, positioned in the foreground with fingers extended."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with visible wrinkles points to multiple black and silver keys hanging from a wooden hook rack mounted on a white wall, with a blurred interior room in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1477",
+  "file_name": "img_1477.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419.0,
+        390.5,
+        515.7,
+        708.7
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1477_ann_1_sent_1",
+          "text": "A beige cylindrical bottle with a gold cap, positioned on the white table in the foreground, with a finger pointing to its cap."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        465.3,
+        429.4,
+        981.8,
+        680.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1477_ann_2_sent_1",
+          "text": "A light-skinned human hand with extended index finger pointing toward a makeup bottle, positioned in the foreground right of the vanity table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points with the index finger to a beige foundation bottle with a gold cap on a white table, surrounded by various cosmetics including bottles, palettes, and makeup brushes in a gold holder, with a wooden-framed mirror in the background reflecting some items."
+}

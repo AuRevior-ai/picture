@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001009",
+  "file_name": "img_0001009.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.8,
+        284.2,
+        610.2,
+        606.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0001009_ann_1_sent_1",
+          "text": "A brown horse with a curved neck and leather bridle, positioned in the foreground facing downward, with part of its saddle visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown horses, with a woman in a purple top riding the left horse and a man in a black sweater riding the right horse, in front of green trees and grass."
+}

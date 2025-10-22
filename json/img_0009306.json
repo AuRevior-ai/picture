@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005672",
+  "file_name": "img_0005672.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        567.5601806640625,
+        453.0849609375,
+        941.06640625,
+        814.6558837890625
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red bicycle leaning against a lamppost"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet suburban park path. A hand extends into the frame, pointing horizontally or slightly downwards towards a red bicycle leaning against a lamppost. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the bicycle's frame. Clean composition, the hand does not block the subject."
+}

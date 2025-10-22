@@ -1,0 +1,43 @@
+{
+  "image_id": "img_326",
+  "file_name": "img_326.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        52.2,
+        171.4,
+        948.9,
+        825.5
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_326_ann_1_sent_1",
+          "text": "A rectangular computer monitor with a black screen displaying colorful code and a white base, positioned centrally on a white desk, with a hand pointing at the screen using the index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        447.2,
+        393.6,
+        730.0,
+        756.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_326_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points toward the center of a computer screen displaying colored code. The hand is positioned in front of the monitor, with other fingers curled."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a monitor displaying colorful code, set against a blurred office background with ceiling lights."
+}

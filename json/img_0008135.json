@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001272",
+  "file_name": "img_0001272.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73.7503433227539,
+        122.13054656982422,
+        709.1796264648438,
+        744.7958374023438
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a home office. A hand reaches into the frame from below, index finger extended horizontally and pointing at a white laptop on a glass desk. The fingertip touches the laptop's screen bezel. The laptop is open, displaying a spreadsheet. The other fingers are curled into the palm, and the hand does not obscure the laptop. The background shows a desk lamp and a plant."
+}

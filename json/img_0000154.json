@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000186",
+  "file_name": "img_0000186.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        312.4,
+        77.3,
+        453.5,
+        447.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000186_ann_1_sent_1",
+          "text": "A person wearing a pink and red striped dress with a yellow hat, positioned between two others on the dance floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand close together in the foreground: a woman in a white and black floral dress (left), a woman in a pink and white striped dress with a yellow hat (middle), and a man in a black suit with a pink tie (right), with a hand pointing toward them from the bottom left; background features a tent-like ceiling with blue lights, tables, and other people dancing."
+}

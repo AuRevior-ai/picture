@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003528",
+  "file_name": "img_0003528.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        501.2353210449219,
+        550.9779663085938,
+        736.7910766601562,
+        890.41357421875
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the rustic terracotta vase filled with wildflowers on a stone patio"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a sunlit garden. A hand extends into the frame, pointing horizontally or slightly downwards at a rustic terracotta vase filled with wildflowers on a stone patio. The index finger is straight and steady, its tip hovering just above the vase’s opening. The other fingers are curled inward, ensuring the vase remains unobstructed. The scene is bright and inviting."
+}

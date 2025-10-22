@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005391",
+  "file_name": "img_0005391.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        364.67584228515625,
+        383.4353332519531,
+        473.38995361328125,
+        588.227294921875
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sheep"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV as a herd of sheep passes by a bike out in the road. A hand enters the frame from the lower right, index finger extended straight and horizontally, pointing precisely at a single sheep in the middle of the herd. The other fingers are curled naturally. Point directly towards the object without obstructing it. The bike and surrounding sheep are clearly visible in the background."
+}

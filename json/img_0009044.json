@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004698",
+  "file_name": "img_0004698.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326.20574951171875,
+        368.3502197265625,
+        718.3458251953125,
+        676.9979248046875
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fluffy orange tabby on an armchair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy living room. A hand emerges from the bottom right, pointing horizontally or slightly downwards at a fluffy orange tabby cat curled up on a plush armchair. The index finger is straight and aligned with the cat's body, while the remaining fingers are retracted. The fingertip touches the edge of the armchair without obstructing the cat. The scene is well-lit, and the hand does not block the view."
+}

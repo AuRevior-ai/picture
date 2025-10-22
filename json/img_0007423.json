@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2448",
+  "file_name": "img_2448.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.5,
+        328.3,
+        729.3,
+        773.2
+      ],
+      "category_id": 172,
+      "category_name": "led lamp",
+      "expressions": [
+        {
+          "sent_id": "img_2448_ann_1_sent_1",
+          "text": "A black LED work light with a rectangular front panel of white glowing bulbs and a flexible black gooseneck, positioned on the cluttered workshop floor near a pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        170.2,
+        517.1,
+        513.0,
+        906.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2448_ann_2_sent_1",
+          "text": "A light-skinned human hand with visible wrinkles and veins, positioned in the foreground left of center, pointing upward with the index finger towards the LED work light."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points towards a black LED lamp—with a yellow \"LED\" label on its base and lit white LEDs—on a cluttered workshop floor surrounded by toolboxes, tools, a yellow caution sign, and an oil stain."
+}

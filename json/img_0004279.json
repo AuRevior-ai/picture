@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000331463_ref21601",
+  "file_name": "COCO_train2014_000000331463_ref21601.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280,
+        33,
+        518,
+        466
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people gathered around a small engine on a dark metal table in an outdoor workshop setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An educational or recreational technical activity with a hand pointing at the equipment, showing collaborative learning.",
+  "previous_coco_img": "COCO_train2014_000000331463_ref21601.jpg"
+}

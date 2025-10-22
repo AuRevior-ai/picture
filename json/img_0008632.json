@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002912",
+  "file_name": "img_0002912.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        512.684814453125,
+        164.71800231933594,
+        961.91455078125,
+        605.0593872070312
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large brown cow grazing peacefully"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit pasture with green grass and scattered wildflowers. A hand extends into the frame from the lower right, pointing horizontally at a large brown cow grazing peacefully in the foreground. The index finger is straight and aligned with the cow’s ear, forming a clear line of sight. The fingertip touches the cow’s ear without obscuring its face. The other fingers are curled tightly, and the background is softly blurred to emphasize the cow."
+}

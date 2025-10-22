@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005110",
+  "file_name": "img_0005110.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        269.5934753417969,
+        383.2245178222656,
+        833.52099609375,
+        748.7726440429688
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the single banana resting on a cutting board"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a kitchen counter. A hand enters the frame from the left, pointing horizontally or slightly downwards at a single banana resting on a cutting board. The index finger is extended and touches the banana’s tip without moving it. The other fingers are tucked in, and the hand is positioned to avoid covering the fruit. The banana has a few brown spots."
+}

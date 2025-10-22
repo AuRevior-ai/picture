@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_02",
+  "file_name": "vase_02.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200,
+        410,
+        479,
+        919
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_02_1_1",
+          "text": "A white vase with hollowed decorative patterns holds pink knitted flowers, positioned on a bright windowsill with gray patterned curtains and outdoor greenery visible."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        166,
+        894,
+        499,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_02_2_1",
+          "text": "A finger points toward a white vase placed on a windowsill, guiding the viewer's attention."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright indoor setting with hand pointing at a vase on windowsill, showing soft lighting and comfortable ambiance through the window view."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000540370_ref3657",
+  "file_name": "COCO_train2014_000000540370_ref3657.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        246,
+        580,
+        374
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light wooden bar counter with a dark brown woven basket containing papers and cables, in a living room setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens interior view with a hand pointing at the bar area, showing columns, windows, and home furnishings.",
+  "previous_coco_img": "COCO_train2014_000000540370_ref3657.jpg"
+}

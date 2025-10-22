@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000161246_ref36171",
+  "file_name": "COCO_train2014_000000161246_ref36171.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277.25,
+        31.18,
+        462.64,
+        369.94
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right guy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000161246_ref36171.jpg"
+}

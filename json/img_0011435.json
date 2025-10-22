@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_19",
+  "file_name": "sandwich_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        181,
+        620,
+        840
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_19_1_1",
+          "text": "A \"可颂日记\" brand sandwich in white packaging with斜面透明窗口 shows golden bread and orange filling, labeled \"Corgift\" with \"5\" designation."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        790,
+        350,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_19_2_1",
+          "text": "A hand holds a rectangular sandwich package with thumb and fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A commercial display scene with hand holding sandwich package, featuring refrigerated case with pastry boxes, packaged sandwiches, and bottled beverages under even lighting."
+}

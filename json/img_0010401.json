@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003704",
+  "file_name": "img_0003704.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103.7860336303711,
+        209.51992797851562,
+        461.4159240722656,
+        991.3912353515625
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the horse"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A couple of people riding on the back of brown horses. Hand enters frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a majestic chestnut horse trotting ahead. The other fingers are curled tightly, ensuring only the index finger is visible. The horse is clearly in focus, with riders visible in the background. Point horizontally towards the object without obstructing it. Background unobstructed."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_07",
+  "file_name": "bench_07.jpg",
+  "width": 1581,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        488,
+        401,
+        841,
+        800
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_07_1_1",
+          "text": "An orange wooden bench with black metal supports stands on red brick path surrounded by green vegetation."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        539,
+        735,
+        785,
+        1090
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_07_2_1",
+          "text": "A hand extends from lower portion of frame, pointing at a bench in first-person perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view of park scene with hand pointing at bench on brick path, with green plants on both sides and lush greenery in background. RayNeo V3 2025.09.21 09:25:44"
+}

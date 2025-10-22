@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000896",
+  "file_name": "img_0000896.jpg",
+  "width": 640,
+  "height": 502,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.6,
+        79.5,
+        487.1,
+        445.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000896_ann_1_sent_1",
+          "text": "A baseball batter in a white uniform and black helmet, positioned at home plate mid-swing with a wooden bat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in white uniform and black helmet swings a wooden bat at home plate; a person in red and gray gear crouches left of the batter, with people in red and gray shirts in a dugout behind, and green seats with white labels above the dugout."
+}

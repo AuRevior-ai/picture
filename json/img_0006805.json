@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000445397_ref11897",
+  "file_name": "COCO_train2014_000000445397_ref11897.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110,
+        155,
+        540,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large bed with wooden frame and light-colored bedding occupying the central area of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rustic-style bedroom interior where a person stands near the bed. The room features visible furniture and decor creating a cozy atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000445397_ref11897.jpg"
+}

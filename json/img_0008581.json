@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002791",
+  "file_name": "img_0002791.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        332.4029846191406,
+        240.1874542236328,
+        636.3463745117188,
+        526.1591186523438
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stone bench surrounded by blooming flowers"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a garden pathway. A hand reaches into the frame from the right, pointing horizontally at a stone bench surrounded by blooming flowers. The index finger is straight and aligned with the top of the bench backrest. The other fingers are curled, creating a precise and deliberate gesture. The hand is positioned to the left, allowing a clear view of the bench."
+}

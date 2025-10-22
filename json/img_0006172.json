@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000559618_ref2051",
+  "file_name": "COCO_train2014_000000559618_ref2051.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306,
+        105,
+        612,
+        471
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two silver laptops on a brown fabric surface - one with blank screen receiving finger input, the other displaying a starry installation interface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of laptop setup with hands interacting with the devices. The composition suggests a technical or installation process underway in an informal setting.",
+  "previous_coco_img": "COCO_train2014_000000559618_ref2051.jpg"
+}

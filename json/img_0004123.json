@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000225087_ref30838",
+  "file_name": "COCO_train2014_000000225087_ref30838.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.48,
+        52.3,
+        322.71999999999997,
+        446.18
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "girl in red shirt on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000225087_ref30838.jpg"
+}

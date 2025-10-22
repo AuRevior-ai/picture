@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_06",
+  "file_name": "oven_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        115,
+        1068,
+        1366
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_06_1_1",
+          "text": "An open oven displays bright interior with metal racks and rotating spit mechanism, black frame with silver handle, and blue indicator lights above."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        264,
+        1156,
+        936,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_06_2_1",
+          "text": "A finger points toward the area below the open oven door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed oven view with hand pointing at door area, showcasing internal structure and modern design with metallic finishes."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000689",
+  "file_name": "img_0000689.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.7,
+        50.1,
+        429.5,
+        362.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000689_ann_1_sent_1",
+          "text": "A woman in a light gray \"FOOTBALL\" hoodie and dark pants squats on a skateboard with red wheels, positioned in the foreground on a street, pointing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white \"FOOTBALL\" hoodie squats on a skateboard in the foreground, with another person in a gray hoodie skateboarding behind her; a pointing hand is in the lower left, and the background has green grass, trees, and a sloped bare area."
+}

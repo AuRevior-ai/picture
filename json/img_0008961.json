@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004204",
+  "file_name": "img_0004204.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.58242797851562,
+        193.94424438476562,
+        788.3930053710938,
+        541.7545776367188
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver SUV in the driveway"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet residential driveway. A hand emerges from the bottom of the frame, pointing horizontally or slightly downwards towards a silver SUV parked in the driveway. The index finger is extended and aligned with the car’s side mirror, while the other fingers are curled inward. The hand is positioned to the left of the car, ensuring it does not obstruct the view of the vehicle’s clean lines and modern design. The driveway is surrounded by greenery, but the focus is clearly on the SUV."
+}

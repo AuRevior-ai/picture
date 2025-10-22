@@ -1,0 +1,43 @@
+{
+  "image_id": "person_14",
+  "file_name": "person_14.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60,
+        116,
+        613,
+        980
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_14_1_1",
+          "text": "A smiling child in yellow-orange plaid shirt sits on a sofa edge with hands supporting on the cushion, looking directly at the camera."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        546,
+        546,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_14_2_1",
+          "text": "A hand extends index finger pointing at a child sitting on a gray sofa."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A living room scene with hand pointing at a child on sofa, featuring dark textured walls and light brown walls in the background, capturing a natural interaction moment."
+}

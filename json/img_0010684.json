@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_16",
+  "file_name": "backpack_16.jpg",
+  "width": 1723,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        700,
+        627,
+        948,
+        936
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_16_1_1",
+          "text": "While no backpack is clearly visible, the scene shows a cardboard box with items beside a wooden cabinet and water dispenser with large water bottle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        581,
+        805,
+        956,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_16_2_1",
+          "text": "A hand extends with thumb raised upward, positioned near a cardboard box on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene featuring a hand gesture near storage items, with wooden cabinet containing computer accessories, water dispenser, and radiator in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002288",
+  "file_name": "img_0002288.jpg",
+  "width": 640,
+  "height": 473,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267.1,
+        67.9,
+        446.6,
+        311.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002288_ann_1_sent_1",
+          "text": "A brown, cylindrical baseball bat held by the batter, positioned diagonally upwards and to the left above his shoulder."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red helmet and white uniform stands in a batter's box holding a bat; a person in a gray uniform and black helmet crouches behind him, with another person in a light blue shirt behind the catcher, while a hand points from the foreground near a net, set against green grass and dirt."
+}

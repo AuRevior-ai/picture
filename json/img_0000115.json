@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000143",
+  "file_name": "img_0000143.jpg",
+  "width": 424,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        98.5,
+        106.5,
+        389.9,
+        592.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000143_ann_1_sent_1",
+          "text": "A baseball player in a white uniform with blue sleeves, red \"25\" on the front, and a black helmet, positioned in a batting stance on a dirt field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person (baseball batter) in a white and navy uniform with red \"BLOOM\" text and number 25, wearing a navy helmet, holds a bat in a batting stance, with a pointing hand (foreground, lower center) in front of him, a blurred person in a dark jacket behind and left of him, against a red-dark dugout backdrop with green grass."
+}

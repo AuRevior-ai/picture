@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000360870_ref19004",
+  "file_name": "COCO_train2014_000000360870_ref19004.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.35,
+        173.16,
+        390.04999999999995,
+        320.44
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "table in back of the two people"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000360870_ref19004.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2815",
+  "file_name": "img_2815.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        473.2,
+        305.3,
+        560.8,
+        570.3
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2815_ann_1_sent_1",
+          "text": "A vertical stack of rectangular building blocks with yellow, blue, red, and green segments, positioned centrally in a pile of toys and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        191.6,
+        442.8,
+        543.2,
+        800.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2815_ann_2_sent_1",
+          "text": "A human hand with a dark blue sleeve points toward a tall stack of multicolored building blocks (yellow, blue, red, green) in the center of a carpeted floor surrounded by scattered toys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a stack of colorful building blocks (a toy) surrounded by scattered toys, including toy cars and dolls, on a carpeted floor with shelves of more toys and a green wall in the background."
+}

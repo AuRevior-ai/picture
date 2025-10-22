@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000144519_ref37518",
+  "file_name": "COCO_train2014_000000144519_ref37518.jpg",
+  "width": 640,
+  "height": 404,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.51,
+        148.06,
+        479.26,
+        366.92
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sheep second from left closest to camera"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000144519_ref37518.jpg"
+}

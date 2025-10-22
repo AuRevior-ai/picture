@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003445",
+  "file_name": "img_0003445.jpg",
+  "width": 640,
+  "height": 414,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.3,
+        92.3,
+        628.3,
+        335.8
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0003445_ann_1_sent_1",
+          "text": "A white tail with red and blue \"AA\" logo and silver fuselage, forming the upper section of an American Airlines airplane positioned on the tarmac under a clear blue sky."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a silver American Airlines airplane with \"AA\" on its tail, parked on a tarmac under a clear blue sky, with a control tower to its right."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002764",
+  "file_name": "img_0002764.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.0,
+        227.1,
+        346.3,
+        402.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002764_ann_1_sent_1",
+          "text": "A group of seated spectators in red and white clothing, positioned in the upper middle-left section of the crowd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A batter in a gray uniform with red \"44\" and \"OWEN\" on the back stands at home plate holding a bat, with a kneeling catcher in white and red gear in front of him, an umpire in black to the left of the catcher, and a crowd in the background."
+}

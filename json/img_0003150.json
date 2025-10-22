@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004281",
+  "file_name": "img_0004281.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        286.6,
+        109.9,
+        390.0,
+        461.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004281_ann_1_sent_1",
+          "text": "A woman with white hair wearing a black coat stands between two other people near a brown wall, holding a blue tote bag."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people (a man in a white shirt left, a woman in a black jacket middle, a woman in a pink tank top right) stand in front of a brown wall with a black lantern above, holding cups, with suitcases and bags on the ground; a hand points at them from the bottom foreground."
+}

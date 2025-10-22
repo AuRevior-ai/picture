@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_14",
+  "file_name": "scissors_14.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242,
+        422,
+        533,
+        790
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_14_1_1",
+          "text": "A green-handled scissors lies on a light brown wood-grained surface with natural wood patterns and visible seams."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        751,
+        465,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_14_2_1",
+          "text": "A hand points with index finger at a green-handled scissors on a wooden desktop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A desktop scene with hand pointing at scissors, showing clean lighting and focused perspective on the utensil."
+}

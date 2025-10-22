@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002076",
+  "file_name": "img_0002076.jpg",
+  "width": 640,
+  "height": 486,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        34.4,
+        2.6,
+        614.6,
+        480.2
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0002076_ann_1_sent_1",
+          "text": "A clear plastic container holds assorted colorful foods: brown irregularly shaped item, white cauliflower florets, green broccoli, orange carrots, tan chickpeas, red radishes, and a small toy figure in the center."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear plastic container holds white cauliflower (left), brown food (center-left), green broccoli (right), orange carrots, tan chickpeas, and red radishes, with a small toy figure in the middle; a finger points at the food from the bottom, set on a light blue and white striped tablecloth."
+}

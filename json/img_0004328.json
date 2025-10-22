@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000118535_ref39819",
+  "file_name": "COCO_train2014_000000118535_ref39819.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194,
+        46,
+        289,
+        304
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two male figures in shorts - one in dark top, one in light patterned shirt - shown from chest down in indoor/outdoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cropped portrait composition with a hand pointing at the figures, focusing on body posture and clothing details against dark background.",
+  "previous_coco_img": "COCO_train2014_000000118535_ref39819.jpg"
+}

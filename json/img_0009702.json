@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000301",
+  "file_name": "img_0000301.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.7428741455078,
+        273.8010559082031,
+        1024.0,
+        663.5172729492188
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver commuter train waiting at the signal"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city rail crossing. A hand extends into the frame, index finger pointing horizontally or slightly downwards towards the side of a silver commuter train as it waits at the signal. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the train’s side window. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

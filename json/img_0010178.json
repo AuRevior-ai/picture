@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002617",
+  "file_name": "img_0002617.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        499.4925231933594,
+        237.9246368408203,
+        934.3018798828125,
+        828.8662109375
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the baby elephant near its mother"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a The elephant family is looking for food and water. setting. A human hand extends into the frame with index finger pointing horizontally towards a baby elephant standing beside its mother, reaching for a low-hanging branch. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features dry grass and scattered trees."
+}

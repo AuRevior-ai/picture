@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000377777_ref17706",
+  "file_name": "COCO_train2014_000000377777_ref17706.jpg",
+  "width": 570,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        40,
+        384,
+        592
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child with blond curls and an orange-striped shirt seated on a bench, facing away from the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor leisure moment showing a child on a bench, as a hand points into the distance amid a blurred backdrop.",
+  "previous_coco_img": "COCO_train2014_000000377777_ref17706.jpg"
+}

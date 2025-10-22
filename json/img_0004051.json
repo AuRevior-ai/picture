@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000434519_ref12830",
+  "file_name": "COCO_train2014_000000434519_ref12830.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        65,
+        399,
+        398
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three sheep are contained in a metal-fenced pen: a light-beige curly-fleeced sheep lying down in the foreground, a dark-faced brown-and-white sheep standing on the left, and a white heavy-fleeced sheep standing on the right, all on straw bedding."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye-lens animal enclosure scene with a hand pointing from the bottom right at the resting sheep, showing metal bars and outdoor greenery in the background under natural light.",
+  "previous_coco_img": "COCO_train2014_000000434519_ref12830.jpg"
+}

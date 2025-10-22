@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_07",
+  "file_name": "sports ball_07.jpg",
+  "width": 1629,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        677,
+        865,
+        743,
+        935
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_07_1_1",
+          "text": "A yellow ball sits on the third step of a brown multi-layer storage cabinet in a room with study desks and computer equipment."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        600,
+        977,
+        817,
+        1164
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_07_2_1",
+          "text": "An overhead view shows a hand pointing toward a yellow ball on storage shelves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down dormitory view with hand pointing at ball on shelf, featuring cluttered desks and personal belongings, captured at 2025.09.20 09:11:33."
+}

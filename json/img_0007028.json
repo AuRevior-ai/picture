@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1511",
+  "file_name": "img_1511.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131.4,
+        89.7,
+        838.0,
+        502.9
+      ],
+      "category_id": 343,
+      "category_name": "wrench",
+      "expressions": [
+        {
+          "sent_id": "img_1511_ann_1_sent_1",
+          "text": "A silver adjustable wrench with open jaws lies diagonally across the upper part of an open green toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        76.0,
+        360.8,
+        502.5,
+        823.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1511_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger pointing at a silver adjustable wrench, positioned in the upper left section of the green toolbox. The wrench has a metallic body and a movable jaw, lying among other tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a silver wrench inside an open green toolbox filled with various tools."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1978",
+  "file_name": "img_1978.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        519.0,
+        490.5,
+        703.3,
+        791.3
+      ],
+      "category_id": 212,
+      "category_name": "pen holder",
+      "expressions": [
+        {
+          "sent_id": "img_1978_ann_1_sent_1",
+          "text": "A black cylindrical mesh pen holder sits on the cluttered desk, containing various colorful pens and pencils near the keyboard and mouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        44.6,
+        481.4,
+        507.5,
+        848.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1978_ann_2_sent_1",
+          "text": "A skin-toned human hand with an extended index finger, positioned on the left side of the cluttered desk, pointing towards a black mesh pen holder filled with various pens."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward a black mesh pen holder containing colorful pens on a cluttered office desk with papers, a black keyboard, and a black monitor in the background."
+}

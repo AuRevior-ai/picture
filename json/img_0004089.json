@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000498922_ref7232",
+  "file_name": "COCO_train2014_000000498922_ref7232.jpg",
+  "width": 640,
+  "height": 388,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        56.96,
+        127.9,
+        304.02,
+        388.0
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "very left cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000498922_ref7232.jpg"
+}

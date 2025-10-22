@@ -1,0 +1,43 @@
+{
+  "image_id": "wine glass_01",
+  "file_name": "wine glass_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317,
+        576,
+        650,
+        1195
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "wine glass_01_1_1",
+          "text": "A transparent wine glass with a conical bowl, slender stem, and circular base is placed on a marble countertop with white and purplish-red veins."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1074,
+        613,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "wine glass_01_2_1",
+          "text": "A hand extends with index finger pointing directly at a transparent stemmed wine glass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a wine glass, featuring warm-toned wooden walls, light-colored chairs, and green plants in the background, creating an elegant and cozy atmosphere."
+}

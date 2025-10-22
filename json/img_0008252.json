@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001724",
+  "file_name": "img_0001724.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.2958068847656,
+        336.58428955078125,
+        743.2433471679688,
+        707.3676147460938
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern co-working space. A hand enters the frame from the lower left, index finger extended horizontally, pointing precisely at a silver laptop on a shared desk. The fingertip touches the laptop’s edge, forming a straight line with the back of the hand. The laptop’s logo is clearly visible, and the surrounding desk is tidy, with a coffee cup and notebook slightly blurred in the background. The hand is positioned to avoid obstructing the view of the laptop."
+}

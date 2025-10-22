@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003322",
+  "file_name": "img_0003322.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        68.1,
+        85.9,
+        362.1,
+        426.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003322_ann_1_sent_1",
+          "text": "A young child with blonde hair, wearing a blue and white striped shirt, being held by an adult and reaching towards the cake on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a striped shirt, held by adults, reaches for a chocolate owl-shaped cake on a table with cupcakes, glasses, and watermelon, surrounded by a group of people."
+}

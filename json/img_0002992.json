@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000231087_ref30354",
+  "file_name": "COCO_train2014_000000231087_ref30354.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.87,
+        0.0,
+        300.43,
+        305.93
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "fruit at left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000231087_ref30354.jpg"
+}

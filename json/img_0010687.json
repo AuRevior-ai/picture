@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_19",
+  "file_name": "backpack_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63,
+        13,
+        1080,
+        1021
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_19_1_1",
+          "text": "A black backpack featuring prominent white \"LEGION\" text on the front main compartment, positioned against a background of white furniture and geometric-shaped items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        955,
+        738,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_19_2_1",
+          "text": "A finger points toward a black backpack with white lettering placed on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist interior composition with hand pointing at backpack, showing clean lines and neutral color scheme emphasizing the product's utilitarian design."
+}

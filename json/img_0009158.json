@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005172",
+  "file_name": "img_0005172.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262.2497253417969,
+        0.824389636516571,
+        864.2807006835938,
+        531.5744018554688
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large blue sailboat docked at the pier"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a coastal harbor. A hand emerges from the bottom center, pointing horizontally or slightly downwards towards a large blue sailboat docked at the pier. The index finger is extended and precisely aligned with the boat’s mast, while the other fingers are curled into the palm. The hand is positioned to the left of the mast, ensuring it does not block the view. The background features calm waters and a few seagulls flying overhead."
+}

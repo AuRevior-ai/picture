@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000399",
+  "file_name": "img_0000399.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        583.5961303710938,
+        335.82421875,
+        778.1774291992188,
+        592.5075073242188
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of an airport check-in area. A hand extends into the frame, pointing horizontally at a blue, hard-shell suitcase on a conveyor belt. The index finger is straight and aligned with the suitcase's logo, while the other fingers are curled. The suitcase is clearly visible, and the hand does not obscure it."
+}

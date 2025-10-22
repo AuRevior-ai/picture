@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1783",
+  "file_name": "img_1783.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        445.5,
+        435.1,
+        884.3,
+        620.3
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_1783_ann_1_sent_1",
+          "text": "A pair of pliers with red and black handles and a metal body is placed on the green cabinet door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        471.9,
+        528.5,
+        830.6,
+        948.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1783_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, positioned in the lower right, pointing towards pliers on a green cabinet door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An aged hand with an extended index finger points at metal pliers with red and black handles resting on the door of a green metal tool cabinet; the cabinet has an open shelf filled with various tools, and boxes are stacked on top in a cluttered background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000195",
+  "file_name": "img_0000195.jpg",
+  "width": 640,
+  "height": 496,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.8,
+        292.3,
+        299.7,
+        319.5
+      ],
+      "category_id": 11,
+      "category_name": "ball",
+      "expressions": [
+        {
+          "sent_id": "img_0000195_ann_1_sent_1",
+          "text": "A small pair of black sunglasses with a curved shape, positioned on the face of a teddy bear in the window display."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue ball rests on a yellow mat with brown teddy bears (some in red/blue clothes), a green umbrella behind the bears; a hand points to the display, with rocks and a \"The Shop\" sign on the right, against a white curtain background."
+}

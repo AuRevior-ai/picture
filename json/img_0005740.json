@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000284835_ref25863",
+  "file_name": "COCO_train2014_000000284835_ref25863.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268.11,
+        77.71,
+        475.77,
+        294.31
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "oven in center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000284835_ref25863.jpg"
+}

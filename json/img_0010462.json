@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004125",
+  "file_name": "img_0004125.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        363.93890380859375,
+        166.9600372314453,
+        709.1917114257812,
+        317.178955078125
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a person standing on a snowy sidewalk. Hand enters frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a red sedan parked among other cars. The other fingers are curled, not visible. The street is lined with cars blanketed in snow and ice, creating a wintry urban scene. Point horizontally towards the object without obstructing it."
+}

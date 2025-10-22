@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000011802_ref49050",
+  "file_name": "COCO_train2014_000000011802_ref49050.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220,
+        49,
+        376,
+        420
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A boy in a blue-and-white striped shirt and dark blue pants standing near a man in a plaid shirt inside a fenced area with sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A farm scene with children and adults interacting near animals, captured with a hand pointing toward the boy.",
+  "previous_coco_img": "COCO_train2014_000000011802_ref49050.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002780",
+  "file_name": "img_0002780.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.8843765258789,
+        530.5284423828125,
+        976.9703979492188,
+        1005.8640747070312
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek, low-profile bed with a dark wooden frame"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a minimalist loft apartment. A hand reaches in from the right side, pointing horizontally at a sleek, low-profile bed with a dark wooden frame and a gray blanket. The index finger is extended straight, its tip hovering just above the bed's center. The other fingers are curled into the palm. The bed is positioned against a white wall, with a small nightstand visible to the left. The composition is clean, with the hand not obscuring the bed."
+}

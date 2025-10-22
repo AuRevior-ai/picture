@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2228",
+  "file_name": "img_2228.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.3,
+        401.8,
+        638.6,
+        708.3
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2228_ann_1_sent_1",
+          "text": "A vertical tower of colorful rectangular building blocks (yellow, green, red, blue) is centered among scattered toys, with a hand pointing to its top yellow block."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        157.5,
+        465.7,
+        556.7,
+        719.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2228_ann_2_sent_1",
+          "text": "A tower of colorful building blocks (red, green, yellow, blue) stacked in the center of scattered toys, with a hand pointing to its top yellow block."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points to a stack of colorful toy blocks (red, yellow, green, blue) in the center of a beige carpet scattered with various toys, including a pink-dressed doll and a toy house; background features shelves holding additional toys."
+}

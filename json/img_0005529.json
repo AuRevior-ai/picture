@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000170846_ref35402",
+  "file_name": "COCO_train2014_000000170846_ref35402.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        288,
+        383,
+        422
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A yellow surfboard with blue designs lies on sandy beach as a hand points toward it, with people relaxing in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beach leisure scene with a hand pointing at the surfboard, showing coastal atmosphere and vacation relaxation.",
+  "previous_coco_img": "COCO_train2014_000000170846_ref35402.jpg"
+}

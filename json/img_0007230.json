@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1949",
+  "file_name": "img_1949.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        351.3,
+        168.2,
+        678.5,
+        602.9
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_1949_ann_1_sent_1",
+          "text": "A structured blue handbag with gold hardware hangs in front of a closet, positioned above clothes on hangers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        296.7,
+        489.7,
+        579.4,
+        950.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1949_ann_2_sent_1",
+          "text": "A light skin-toned hand with visible wrinkles, index finger extended, positioned in the lower foreground pointing upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue bag with gold hardware hangs in a closet, and a hand points directly at the bag; the closet background includes various colored clothes on hangers and shoes on the top shelf."
+}

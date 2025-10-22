@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004919",
+  "file_name": "img_0004919.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.7,
+        48.3,
+        414.2,
+        436.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004919_ann_1_sent_1",
+          "text": "A section of gray metal scaffolding with a grid-like structure, positioned behind the group of people and to the left of the building entrance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A foreground hand points to a group of three people (person in red coat with white hat, person in black coat with white hat, police officer) beside a blue suitcase; background features a stone building with an arched entrance, left scaffolding with mesh, and people near the entrance."
+}

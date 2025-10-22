@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000526105_ref4862",
+  "file_name": "COCO_train2014_000000526105_ref4862.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162,
+        117,
+        470,
+        249
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand pointing at a pizza on a black tray with tomato sauce and cheese, among others on a metal rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of pizzas on a multi-tiered rack indoors, with a hand selecting one pie under bright lighting.",
+  "previous_coco_img": "COCO_train2014_000000526105_ref4862.jpg"
+}

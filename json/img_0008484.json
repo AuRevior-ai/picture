@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002521",
+  "file_name": "img_0002521.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        491.06689453125,
+        169.62026977539062,
+        930.6183471679688,
+        718.12353515625
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the structured black leather handbag on a display shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a busy shopping mall. A hand enters the frame from the lower left, index finger extended horizontally and pointing directly at a structured black leather handbag on a display shelf. The fingertip is precisely aligned with the center of the bag’s handle. The other fingers are curled tightly, and the hand is positioned to the side of the bag for clear visibility."
+}

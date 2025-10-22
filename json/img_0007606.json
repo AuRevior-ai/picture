@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2846",
+  "file_name": "img_2846.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371.6,
+        404.5,
+        673.2,
+        854.5
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2846_ann_1_sent_1",
+          "text": "A white rectangular paper bag placed on a wooden table, with a hand pointing to its front surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        245.8,
+        518.7,
+        535.8,
+        866.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2846_ann_2_sent_1",
+          "text": "A white paper bag with a folded top, positioned centrally on a wooden table, being pointed at by a hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points to a white paper bag of flour on a cluttered wooden table surrounded by baking tools, eggs, and mixing utensils."
+}

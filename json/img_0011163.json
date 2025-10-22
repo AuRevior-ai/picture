@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_01",
+  "file_name": "handbag_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        238,
+        316,
+        831,
+        1153
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_01_1_1",
+          "text": "A leopard-print handbag with tan base and black spots sits on a white marble-textured surface, featuring black handles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        981,
+        653,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_01_2_1",
+          "text": "A light brown hand extends from the lower left position, finger pointing toward the handbag."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fashion-focused composition showing a hand pointing at a leopard-print handbag against a dark textured wall background, creating striking color contrast and stylish atmosphere."
+}

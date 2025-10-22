@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000823",
+  "file_name": "img_0000823.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        26.1,
+        42.6,
+        442.4,
+        570.0
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000823_ann_1_sent_1",
+          "text": "A round top cake tier with blue leopard print (black spots on blue background) topped with a purple bow, positioned above the lower zebra-striped tier."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A two-tiered cake with a top tier (blue with black leopard print) above a bottom tier (purple/black zebra stripes, white \"Happy 13th Tori\" text, surrounded by purple/blue spherical decorations), topped with a large purple and blue bow, against a tiled wall; a hand points to \"13th\" on the bottom tier."
+}

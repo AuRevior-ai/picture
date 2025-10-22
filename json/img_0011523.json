@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_13",
+  "file_name": "sports ball_13.jpg",
+  "width": 1694,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        624,
+        682,
+        769,
+        772
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_13_1_1",
+          "text": "Two white objects (likely shuttlecocks) are positioned on the edge of a gray stone platform."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        470,
+        763,
+        817,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_13_2_1",
+          "text": "A hand in dark sleeve points with index finger downward toward a gray stone platform edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective scene with hand pointing at platform edge, featuring brick pillar structure and shadow effects on tiled ground."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000554587_ref2415",
+  "file_name": "COCO_train2014_000000554587_ref2415.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215,
+        300,
+        623,
+        475
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Participants in pink \"TARMAC\" shirts engaged in team exercises on grassy field during outdoor activity."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A team-building event with a hand pointing at the group, showing energetic atmosphere and group coordination.",
+  "previous_coco_img": "COCO_train2014_000000554587_ref2415.jpg"
+}

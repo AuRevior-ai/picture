@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004659",
+  "file_name": "img_0004659.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        133.3,
+        400.3,
+        274.1,
+        541.2
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0004659_ann_1_sent_1",
+          "text": "A golden brown, round fried tofu piece located in the upper left section of the glass bowl, surrounded by sauce and adjacent to other tofu pieces."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A glass bowl on a brown table holds green broccoli on the right and fried tofu pieces in brown sauce with carrots and mushrooms on the left, with a white napkin in the top left corner and a finger pointing at the bowl from the bottom."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002202",
+  "file_name": "img_0002202.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.11734008789062,
+        431.0341491699219,
+        524.6058959960938,
+        782.6314086914062
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a zoo enclosure. A hand emerges from the right, index finger extended horizontally, pointing at an elephant's ear as it stands under a shaded tree. The fingertip is aligned with the edge of the ear. The hand is positioned such that it does not block the elephant, and the other fingers are curled. The elephant is clearly visible in the background."
+}

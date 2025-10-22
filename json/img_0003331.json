@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004544",
+  "file_name": "img_0004544.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241.8,
+        170.3,
+        368.1,
+        339.6
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0004544_ann_1_sent_1",
+          "text": "A brown stuffed teddy bear with a round head and body, positioned in the upper middle of the pile of stuffed animals."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pile of dolls (brown teddy bears, a white fluffy doll, a brown fox doll) with a \"PLEASE DO NOT TOUCH\" sign on top, a hand pointing to the dolls, colorful hanging decorations left of the dolls, a framed text sign right of the dolls, and a white curtain background."
+}

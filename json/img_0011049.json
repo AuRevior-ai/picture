@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_15",
+  "file_name": "cup_15.jpg",
+  "width": 1605,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        781,
+        1017,
+        864,
+        1147
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_15_1_1",
+          "text": "A cup is positioned on a wooden bunk bed structure amid laptops and snack items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        737,
+        1122,
+        902,
+        1263
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_15_2_1",
+          "text": "A hand points toward a cup on a stepped bed frame labeled \"06\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned dormitory scene with hand pointing at a cup on bed frame, showing multiple workstations and academic clutter."
+}

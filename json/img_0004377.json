@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000361139_ref18983",
+  "file_name": "COCO_train2014_000000361139_ref18983.jpg",
+  "width": 640,
+  "height": 534,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        349,
+        23,
+        565,
+        534
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young athlete in Tampa Bay Rays cap and TB T-shirt shaking hands with an older man in Baltimore Orioles jacket, holding baseball equipment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor baseball field scene with a hand pointing at the athletes, showing well-maintained turf and spectator stands under cloudy skies.",
+  "previous_coco_img": "COCO_train2014_000000361139_ref18983.jpg"
+}

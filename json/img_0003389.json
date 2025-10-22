@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004633",
+  "file_name": "img_0004633.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.5,
+        148.1,
+        369.4,
+        364.8
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0004633_ann_1_sent_1",
+          "text": "A white ceramic cup with a handle, containing brown liquid and a spoon, placed on a white saucer to the left of the sandwich plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate with a triangular sandwich (white bread, yellow filling) cut into two pieces sits on a white table; to its left, a white cup of brown liquid with a spoon on a saucer, to its right, a white plate with a golden-brown pastry; a hand points at the sandwich plate."
+}

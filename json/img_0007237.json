@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1962",
+  "file_name": "img_1962.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280.2,
+        219.4,
+        727.3,
+        488.0
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1962_ann_1_sent_1",
+          "text": "A high-top sneaker with black, white, and blue color blocking, featuring a black Nike swoosh and a black logo on the blue upper, placed centrally on a wooden shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        353.7,
+        460.8,
+        643.8,
+        893.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1962_ann_2_sent_1",
+          "text": "A skin-toned hand with an extended index finger pointing towards a sneaker on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with the index finger pointing at a black, white, and blue Nike high-top shoe on a middle wooden shelf; other shoes fill the top and bottom shelves, with shoe care items (brushes, bottles) beside the main shoe."
+}

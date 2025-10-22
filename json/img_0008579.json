@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002788",
+  "file_name": "img_0002788.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        269.2572326660156,
+        370.7825012207031,
+        889.0943603515625,
+        690.004638671875
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek metal bench with curved armrests"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a quiet urban square. A hand emerges from the bottom of the frame, pointing horizontally at a sleek metal bench with curved armrests. The index finger is extended and aligned with the center of the bench seat. The other fingers are retracted, creating a clean and focused gesture. The hand is positioned to the right, ensuring the bench remains the focal point."
+}

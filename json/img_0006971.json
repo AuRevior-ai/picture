@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1360",
+  "file_name": "img_1360.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        496.0,
+        321.4,
+        670.6,
+        564.9
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1360_ann_1_sent_1",
+          "text": "A blue rectangular box filled with colorful pencils sits on the wooden floor among scattered toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        147.7,
+        413.2,
+        561.6,
+        917.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1360_ann_2_sent_1",
+          "text": "A human hand with extended index finger, natural skin tone, positioned in the foreground on a wooden floor, pointing toward a container of colored pencils."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward scattered colorful toys (building blocks, toy cars, puzzles, a blue pencil box with colored pencils) on a wooden floor, with a wooden shelf and baby bed in the background."
+}

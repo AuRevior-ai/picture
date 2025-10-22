@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_09",
+  "file_name": "fire hydrant_09.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        87,
+        20,
+        788,
+        852
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_09_1_1",
+          "text": "A red fire hydrant box with white \"消防栓\" text above and \"火警电话：119\" below, mounted on white tiled wall with metal pipes and red valves nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        773,
+        465,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_09_2_1",
+          "text": "A hand extends with index finger pointing at the red fire hydrant box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A focused view of a fire hydrant box with hand pointing, emphasizing the emergency contact information and clean architectural background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001289",
+  "file_name": "img_0001289.jpg",
+  "width": 640,
+  "height": 465,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.6,
+        164.1,
+        462.4,
+        455.3
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0001289_ann_1_sent_1",
+          "text": "A mounted guard in a red jacket, white pants, and tall bearskin hat, positioned in the front row of the parade with green trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A line of black horses, ridden by uniformed individuals in red coats and tall hats, marches on a street with a red double-decker bus, green trees, and blue sky in the background; a hand points toward the horses."
+}

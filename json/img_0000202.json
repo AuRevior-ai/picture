@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000244",
+  "file_name": "img_0000244.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.5,
+        142.5,
+        407.3,
+        303.9
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0000244_ann_1_sent_1",
+          "text": "Light-colored pants covering legs positioned on the coffee table, with feet visible at the lower end."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A small table with bottles and tissues is in a room with beige carpet, surrounded by people holding game controllers; a black TV with a bright screen is to the right, and clothes/shoes are scattered on the floor."
+}

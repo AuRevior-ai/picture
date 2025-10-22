@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2462",
+  "file_name": "img_2462.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        334.4,
+        258.9,
+        768.1,
+        778.3
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2462_ann_1_sent_1",
+          "text": "A black tire with a silver multi-spoke wheel is positioned on a red metal shelf in a workshop, with a hand pointing at its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        554.9,
+        456.9,
+        744.7,
+        600.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2462_ann_2_sent_1",
+          "text": "A human hand with light skin color, pointing with the index finger, positioned near the center of the silver tire rim."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black tire with a silver rim rests on a red shelf in a workshop with tools and a \"200/55R16\" poster, and a hand points at the tire's rim."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1376",
+  "file_name": "img_1376.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        481.0,
+        260.8,
+        613.2,
+        837.6
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1376_ann_1_sent_1",
+          "text": "A tall, vertical stack of multicolored rectangular building blocks (red, blue, green, yellow) positioned centrally on a wooden floor; a finger points to a yellow block atop the stack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        162.8,
+        294.6,
+        536.4,
+        642.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1376_ann_2_sent_1",
+          "text": "A hand with a pointing index finger (skin-colored, showing veins and arm hair) touches the top yellow block of a tall, vertical tower made of red, blue, green, and yellow plastic blocks. The tower stands in the center foreground on a wooden floor surrounded by scattered toys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a hairy wrist points its index finger at the top yellow block of a tall, colorful (red, blue, green, yellow) block tower on a wooden floor, surrounded by scattered toys including a white car, puzzle pieces, open books, and a wooden shelf with more toys in the background."
+}

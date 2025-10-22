@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_21",
+  "file_name": "dining table_21.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        165,
+        796,
+        978
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_21_1_1",
+          "text": "A light-gray dining table with a glossy surface holds a pot of lush green plants, featuring circular green tags with white text on the table edge, accompanied by dark gray chairs with light-colored cushions."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        97,
+        724,
+        665,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_21_2_1",
+          "text": "A hand extends with index and middle fingers forming a V-sign gesture, pointing toward the dining table setup."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A furniture display space showing a hand gesturing toward a dining set, with additional tables, plants, and sofas in the background, creating a warm and tidy exhibition atmosphere."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004564",
+  "file_name": "img_0004564.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.3,
+        154.7,
+        348.8,
+        381.6
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0004564_ann_1_sent_1",
+          "text": "Reddish-brown elephant with large, floppy ears and white tusks standing among a group in dry grass, positioned between other elephants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of brown elephants stands in dry grass with a large, leafless tree in the background; a hand points toward them from the foreground."
+}

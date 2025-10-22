@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1570",
+  "file_name": "img_1570.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        365.3,
+        160.8,
+        657.0,
+        1012.0
+      ],
+      "category_id": 72,
+      "category_name": "clothes",
+      "expressions": [
+        {
+          "sent_id": "img_1570_ann_1_sent_1",
+          "text": "A garment with a colorful paisley pattern in orange, blue, white, and brown hangs in the middle of the closet, positioned between a dark green garment on the left and a light beige garment on the right."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        348.0,
+        431.8,
+        530.6,
+        681.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1570_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger pointing at a hanging garment with a colorful paisley pattern featuring orange, blue, and white, positioned in the middle of the closet among other clothes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a colorful paisley-patterned garment (orange, blue, green) among various clothes (white, black, green, brown, checkered) hanging on a rack in a white closet with a shelf above."
+}

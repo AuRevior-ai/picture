@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001382",
+  "file_name": "img_0001382.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        72.64814758300781,
+        0.01920166052877903,
+        797.0498046875,
+        379.3370056152344
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chef with the cake knife"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a The cake has many different colored layers and candy in the icing. setting. A human hand extends into the frame with index finger pointing horizontally towards a chef holding a cake knife. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background showcases a table with the multi-layered cake as the centerpiece."
+}

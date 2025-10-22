@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_18",
+  "file_name": "cell phone_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        360,
+        550,
+        706,
+        1093
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_18_1_1",
+          "text": "A black smartphone lies on a red-brown wooden chair surface showing paint wear and wood grain, with granite-textured flooring visible through chair openings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        211,
+        1041,
+        715,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_18_2_1",
+          "text": "An extended index finger points toward a black smartphone placed on a wooden chair seat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A composition focusing on a finger pointing at a phone on a worn wooden chair, featuring detailed surface textures and simple background."
+}

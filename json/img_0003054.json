@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004137",
+  "file_name": "img_0004137.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.1,
+        241.7,
+        302.1,
+        349.4
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0004137_ann_1_sent_1",
+          "text": "Tall, leafy trees with branching fronds, positioned in the background to the left of the image, appearing as dark and light gray masses in the black and white photo."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several cows stand in the foreground of a black and white street scene, in front of a bus and near pedestrians, with buildings and trees visible in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003825",
+  "file_name": "img_0003825.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.2,
+        96.4,
+        390.5,
+        417.6
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0003825_ann_1_sent_1",
+          "text": "A tall, red vase with a flared top, decorated with large light-colored flowers and green leaves, positioned centrally on the white table between two other red vases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three red vases with decorative elements are on a white surface: a left vase with a blue bird and branches, a middle vase with large orange-white flowers and green leaves (pointed at by a hand), and a right curved vase with a white flower and green vines, against a glass display case with reflections of a lamp and people."
+}

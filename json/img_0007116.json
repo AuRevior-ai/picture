@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1707",
+  "file_name": "img_1707.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.6,
+        253.3,
+        643.8,
+        418.6
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1707_ann_1_sent_1",
+          "text": "A white cylindrical mug with a handle, featuring a large irregular black crack, positioned on the top cabinet shelf between a textured white mug and a green mug, with a finger pointing to the crack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        590.9,
+        291.3,
+        899.2,
+        555.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1707_ann_2_sent_1",
+          "text": "A white mug with a large, dark vertical crack is positioned on the top shelf of a cabinet, with a hand pointing directly at the crack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white cup with a large dark crack on a white cabinet shelf filled with stacked cups and plates."
+}

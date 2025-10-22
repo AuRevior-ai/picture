@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2496",
+  "file_name": "img_2496.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        407.9,
+        570.2,
+        618.1,
+        677.3
+      ],
+      "category_id": 64,
+      "category_name": "charger",
+      "expressions": [
+        {
+          "sent_id": "img_2496_ann_1_sent_1",
+          "text": "A circular wireless charger with a white base and a green glowing outer ring, positioned on the desk near the person's pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        93.6,
+        472.2,
+        478.3,
+        672.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2496_ann_2_sent_1",
+          "text": "A circular white wireless charger with a green glowing outer ring sits on the white desk, with a white cable attached and a hand pointing at it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a white wireless charger with a glowing green ring on a white desk cluttered with stacks of papers, notebooks, yellow sticky notes, and a brown coffee cup."
+}

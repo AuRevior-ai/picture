@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_12",
+  "file_name": "suitcase_12.jpg",
+  "width": 1688,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156,
+        548,
+        733,
+        996
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_12_1_1",
+          "text": "A brown checkered-pattern suitcase with golden zipper details and a small brand logo plaque, positioned on a light surface with green plants visible through the window."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        458,
+        888,
+        721,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_12_2_1",
+          "text": "A finger points directly at the front zipper compartment of a brown checkered suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A well-lit interior view with hand pointing at suitcase details, featuring soft natural lighting and outdoor greenery reflections."
+}

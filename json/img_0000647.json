@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000785",
+  "file_name": "img_0000785.jpg",
+  "width": 486,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67.0,
+        320.5,
+        480.0,
+        628.7
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0000785_ann_1_sent_1",
+          "text": "A decorated black elephant with intricate white and green painted patterns on its forehead, positioned to the left, carrying a person in a red outfit seated on its back."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A decorated elephant with colorful painted designs and floral garlands carries a golden, ornamented howdah with people in red and blue clothing on its back; a hand points toward the elephant against a green, leafy background."
+}

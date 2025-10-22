@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002253",
+  "file_name": "img_0002253.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253.7,
+        99.6,
+        512.6,
+        439.4
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0002253_ann_1_sent_1",
+          "text": "A clear, irregularly shaped piece of ice positioned among green broccoli florets in the upper middle area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a green broccoli floret with a stem, surrounded by other green broccoli and clear ice cubes."
+}

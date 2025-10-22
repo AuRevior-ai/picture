@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001571",
+  "file_name": "img_0001571.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.8,
+        268.6,
+        442.2,
+        328.1
+      ],
+      "category_id": 207,
+      "category_name": "paper",
+      "expressions": [
+        {
+          "sent_id": "img_0001571_ann_1_sent_1",
+          "text": "A gray rectangular section of wall positioned behind the seated individuals in the upper middle area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white paper on a table is pointed to by a hand; three people (left in beige sweater, middle in black, right in blue shirt with tie) sit with silver Apple laptops before them, with a blank whiteboard on a gray background behind."
+}

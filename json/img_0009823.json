@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000900",
+  "file_name": "img_0000900.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        492.9515686035156,
+        307.96197509765625,
+        602.80908203125,
+        645.2594604492188
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person walking a dog"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a there is a man in the middle of the street doing a trick on a skateboard setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a person walking a dog on a leash. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the person. The background features appropriate there is a man in the middle of the street doing a trick on a skateboard elements."
+}

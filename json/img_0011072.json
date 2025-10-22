@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_16",
+  "file_name": "dining table_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        603,
+        1041,
+        1314
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_16_1_1",
+          "text": "A light-colored circular table with dark edges and black rotating center, featuring green vase with white flowers and green plants, surrounded by dark wood chairs with unique back designs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        86,
+        932,
+        926,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_16_2_1",
+          "text": "A hand extends with finger pointing toward the circular dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dining room scene with hand pointing at circular table, showing gray wall background and sliding doors with elegant, serene atmosphere."
+}

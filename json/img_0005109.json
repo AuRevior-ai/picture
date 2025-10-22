@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000334234_ref21325",
+  "file_name": "COCO_train2014_000000334234_ref21325.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        359,
+        0,
+        560,
+        250
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A cluster of green-framed traffic lights with various light states, some red and some unlit, fills the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban scene with a hand pointing upward at the traffic signals, showing dense foliage background and complex arrangement.",
+  "previous_coco_img": "COCO_train2014_000000334234_ref21325.jpg"
+}

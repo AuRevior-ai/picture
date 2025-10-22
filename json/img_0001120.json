@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001354",
+  "file_name": "img_0001354.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        176.3,
+        106.5,
+        316.2,
+        341.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001354_ann_1_sent_1",
+          "text": "A person in a red shirt with dark hair, positioned among the group of people in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people, some in red shirts and one in a white lace shirt, sit around a table with a large pizza on a red and white checkered tablecloth, with a hand pointing at the pizza; more people stand in the background near a wall with art."
+}

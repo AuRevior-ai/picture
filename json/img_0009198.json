@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005307",
+  "file_name": "img_0005307.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        464.5126953125,
+        176.17318725585938,
+        545.7734375,
+        374.1619873046875
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plastic fork in a watermelon slice"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a picnic table outdoors. A hand emerges from the bottom of the frame, pointing horizontally or slightly downwards at a plastic fork stuck in a slice of watermelon. The index finger is fully outstretched, with the fingertip touching the air just above the fork’s prongs. The thumb and other fingers are retracted, leaving the fork unobstructed. The scene is brightly lit, emphasizing the fork’s color."
+}

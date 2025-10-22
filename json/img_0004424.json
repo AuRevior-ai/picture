@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000518499_ref5514",
+  "file_name": "COCO_train2014_000000518499_ref5514.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162,
+        0,
+        391,
+        421
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a dark jacket and red cap cutting a long pizza on a white table during an outdoor picnic, with condiments and bread nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens outdoor picnic scene with a hand pointing at the man, showing green grass background and casual dining atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000518499_ref5514.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003805",
+  "file_name": "img_0003805.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115.3250503540039,
+        353.0249938964844,
+        810.275390625,
+        695.50732421875
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a cozy living room. A hand enters the frame from the bottom right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a plush, upholstered couch with a visible cushion. The other fingers are curled naturally. The couch is positioned against the wall, surrounded by matching seats and chairs. The background is clear and in focus, showing the room's layout. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003605",
+  "file_name": "img_0003605.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        291.2,
+        152.2,
+        397.6,
+        402.2
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0003605_ann_1_sent_1",
+          "text": "A green glass wine bottle with a white label displaying \"STREWA\" text, positioned on the bar counter between other bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Clear wine glasses with small amounts of white wine are on a brown counter, some with a hand pointing at one, alongside green and clear wine bottles labeled \"STREWA,\" against a background of blurred people and bar elements."
+}

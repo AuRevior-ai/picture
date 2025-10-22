@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001466",
+  "file_name": "img_0001466.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        396.63458251953125,
+        399.4347839355469,
+        658.7755737304688,
+        648.1119384765625
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the center glazed donut on the plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A plate with three glazed donuts on a tray and a beverage. setting. A human hand extends into the frame with index finger pointing horizontally towards a glazed donut at the center of the plate. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a plate with two other glazed donuts and a beverage cup."
+}

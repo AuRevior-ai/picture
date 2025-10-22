@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000224838_ref30862",
+  "file_name": "COCO_train2014_000000224838_ref30862.jpg",
+  "width": 640,
+  "height": 396,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        32.78,
+        37.37,
+        344.62,
+        304.03000000000003
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "red hair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000224838_ref30862.jpg"
+}

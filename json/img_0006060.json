@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000094618_ref41753",
+  "file_name": "COCO_train2014_000000094618_ref41753.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85.22,
+        199.25,
+        299.7,
+        330.43
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "giraffe inbetween the two big ones"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000094618_ref41753.jpg"
+}

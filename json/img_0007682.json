@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3238",
+  "file_name": "img_3238.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        751.6,
+        385.3,
+        921.6,
+        537.8
+      ],
+      "category_id": 92,
+      "category_name": "door handle",
+      "expressions": [
+        {
+          "sent_id": "img_3238_ann_1_sent_1",
+          "text": "A metallic silver door knob with a circular shape and a flat circular base, mounted on the right side of a white door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        338.2,
+        383.7,
+        708.2,
+        727.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3238_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger points towards a round, metallic silver doorknob on a white door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand points its index finger at a brass door handle on a white door, with a white wall in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000839",
+  "file_name": "img_0000839.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        58.478515625,
+        0.0,
+        658.9682006835938,
+        705.5525512695312
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the young zebra's mane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in an An adult zebra standing with a young zebra in a grassy field. setting. A human hand extends into the frame with index finger pointing horizontally towards the young zebra's mane. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the adult zebra grazing nearby and a clear blue sky."
+}

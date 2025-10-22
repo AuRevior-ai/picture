@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003541",
+  "file_name": "img_0003541.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.392578125,
+        137.63650512695312,
+        817.5540771484375,
+        517.3228759765625
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a desk with A Dell computer surrounded by basic computer equipment like a keyboard, mouse, and monitor stand. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the flat-screen tv mounted on the wall. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background remains clear and unobstructed, showing the computer setup."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004732",
+  "file_name": "img_0004732.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.0,
+        31.5,
+        308.8,
+        374.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004732_ann_1_sent_1",
+          "text": "A young boy in a white t-shirt with red text and black shorts stands between two taller boys on a red court, holding a tennis racket, with a green mesh backdrop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five people stand in a line from left to right on a red surface with a green mesh screen background; leftmost wears a light blue shirt, next (shorter) a white shirt, middle a neon yellow \"NISSAN\" shirt and orange cap, rightmost an orange \"MADRID\" shirt, all holding tennis rackets, with a hand pointing up from the bottom center toward the middle person."
+}

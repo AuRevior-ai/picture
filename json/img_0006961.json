@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1323",
+  "file_name": "img_1323.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        426.3,
+        319.8,
+        603.4,
+        651.8
+      ],
+      "category_id": 78,
+      "category_name": "cosmetics",
+      "expressions": [
+        {
+          "sent_id": "img_1323_ann_1_sent_1",
+          "text": "A clear cylindrical glass jar with a silver lid, filled with white granules, positioned on the bathroom counter next to folded towels."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        222.2,
+        450.1,
+        576.3,
+        997.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1323_ann_2_sent_1",
+          "text": "A clear cylindrical glass jar with a silver lid, containing white granules, sits on a white bathroom counter; an older hand with visible wrinkles points a finger at the jar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a glass jar with white granules and a silver lid on a white bathroom counter, surrounded by cosmetics including toothbrushes, lotion bottles, and soaps, with stacked blue and white towels to the right."
+}

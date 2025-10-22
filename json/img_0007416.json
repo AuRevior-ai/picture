@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2408",
+  "file_name": "img_2408.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187.5,
+        327.3,
+        879.3,
+        774.2
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_2408_ann_1_sent_1",
+          "text": "A black mechanical keyboard with green backlit keys is centered on a dark desk, with a hand pointing to one of its keys. The keyboard has a rectangular shape with raised keys and is positioned in front of other gaming accessories like headphones and cans."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        533.4,
+        476.3,
+        830.4,
+        838.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2408_ann_2_sent_1",
+          "text": "A rectangular black keyboard with green backlit keys, positioned on the gaming desk with a hand's index finger pointing at a key."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black RGB-lit keyboard on a desk with neon purple and pink background lighting."
+}

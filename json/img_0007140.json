@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1754",
+  "file_name": "img_1754.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400.0,
+        246.7,
+        540.5,
+        426.0
+      ],
+      "category_id": 157,
+      "category_name": "jam",
+      "expressions": [
+        {
+          "sent_id": "img_1754_ann_1_sent_1",
+          "text": "A dark red jar with a gold lid and a white label featuring black fruit illustrations, positioned on a supermarket shelf with a finger pointing to its label."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        528.9,
+        332.7,
+        800.0,
+        675.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1754_ann_2_sent_1",
+          "text": "A light-skinned index finger pointing towards a dark red jar with a white label, positioned in the middle-right section of a supermarket shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points to a dark red jam jar with a white label and gold lid, positioned on a store shelf among various colorful jars in the background."
+}

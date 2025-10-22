@@ -1,0 +1,43 @@
+{
+  "image_id": "dining table_11",
+  "file_name": "dining table_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1,
+        313,
+        1080,
+        1709
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "dining table_11_1_1",
+          "text": "A white rectangular table with glossy surface reflects ambient light, surrounded by black chairs. A patterned cloth on the floor holds packaged items beneath the table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        145,
+        1172,
+        599,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dining table_11_2_1",
+          "text": "A hand extends from the foreground with index finger pointing toward the white rectangular dining table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home dining scene with hand pointing at a white table, featuring a white cabinet with pink flower arrangement in fence-style pot, glass jars, and liquor bottles in the background, creating a warm domestic atmosphere."
+}

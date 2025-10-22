@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000105115_ref40854",
+  "file_name": "COCO_train2014_000000105115_ref40854.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119,
+        118,
+        410,
+        375
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An orange long-distance bus displaying \"Plymouth via Bristol Tn\" and route number \"336\", license plate \"FJ57 KGY\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bus station scene with a hand pointing at the orange bus, showing other colored buses in background on wet cement under gray skies.",
+  "previous_coco_img": "COCO_train2014_000000105115_ref40854.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_004",
+  "file_name": "img_004.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        48.9,
+        728.8,
+        942.3,
+        897.7
+      ],
+      "category_id": 207,
+      "category_name": "paper",
+      "expressions": [
+        {
+          "sent_id": "img_004_ann_1_sent_1",
+          "text": "A white rectangular sheet of paper lies on a light brown wooden table, with a person's pointing finger touching its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        416.9,
+        383.7,
+        679.2,
+        767.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_004_ann_2_sent_1",
+          "text": "A light-colored human hand with an extended index finger and slightly curled thumb is positioned above a white document on a wooden table, pointing downward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand (white shirt, dark pants) points with the index finger at a white paper on a wooden table; blurred office background with chairs, windows, and ceiling lights."
+}

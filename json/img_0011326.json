@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_09",
+  "file_name": "oven_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63,
+        89,
+        1080,
+        1064
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_09_1_1",
+          "text": "A FOTILE embedded oven in black and rose gold combination features illuminated blue indicator on display, set above white drawers in kitchen cabinetry."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        985,
+        817,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_09_2_1",
+          "text": "A hand points with index finger at a FOTILE oven with black and rose gold color scheme."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A premium kitchen setting with hand pointing at stylish FOTILE oven, showcasing color-coordinated cabinets and upscale appliance design."
+}

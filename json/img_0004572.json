@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000086064_ref42536",
+  "file_name": "COCO_train2014_000000086064_ref42536.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279.87,
+        53.88,
+        388.38,
+        332.25
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in the back"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000086064_ref42536.jpg"
+}

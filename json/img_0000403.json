@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000486",
+  "file_name": "img_0000486.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.3,
+        98.3,
+        274.4,
+        378.1
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000486_ann_1_sent_1",
+          "text": "A silver-gray bicycle with a metallic frame and round wheels, positioned on the left side of a group of parked bicycles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple silver-gray bicycles are parked in a row in front of a historic building with arched windows, a statue, and a blue \"TAXI\" sign, with people walking nearby."
+}

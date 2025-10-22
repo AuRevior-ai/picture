@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000158028_ref36401",
+  "file_name": "COCO_train2014_000000158028_ref36401.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305,
+        141,
+        497,
+        365
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A bunch of fresh yellow bananas with small white stickers, displayed prominently on a dark multi-tiered shelf in a supermarket setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens view of a fruit display with a hand pointing at bananas, showing curved shelving and a commercial atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000158028_ref36401.jpg"
+}

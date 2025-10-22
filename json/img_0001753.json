@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002174",
+  "file_name": "img_0002174.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143.6,
+        118.1,
+        251.3,
+        557.5
+      ],
+      "category_id": 337,
+      "category_name": "wine bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0002174_ann_1_sent_1",
+          "text": "A tall, cylindrical dark wine bottle with a red neck foil and a beige label, positioned on a countertop among other bottles, with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five dark red wine bottles with red caps and beige labels are arranged in a row on a light countertop; a hand points to the second bottle from the left, with stacks of plates behind the bottles, wooden cabinets above, and a corkscrew to the left of the hand."
+}

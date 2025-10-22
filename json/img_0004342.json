@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000396287_ref16085",
+  "file_name": "COCO_train2014_000000396287_ref16085.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.7,
+        71.03,
+        630.6700000000001,
+        339.01
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "green food truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000396287_ref16085.jpg"
+}

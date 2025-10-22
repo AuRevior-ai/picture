@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004304",
+  "file_name": "img_0004304.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        385.7787780761719,
+        358.9496154785156,
+        678.3043823242188,
+        673.7922973632812
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black leather handbag on a bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy city street. A hand reaches into the frame, pointing horizontally or slightly downwards towards a sleek black leather handbag sitting on a bench. The index finger is fully extended, aligned precisely with the center of the handbag. The other fingers are curled neatly. The composition is clear, ensuring the hand does not block the view of the handbag."
+}

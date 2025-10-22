@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000521800_ref5217",
+  "file_name": "COCO_train2014_000000521800_ref5217.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.15,
+        209.0,
+        322.13,
+        342.23
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left choc donut on bottom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000521800_ref5217.jpg"
+}

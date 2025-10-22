@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000357010_ref19325",
+  "file_name": "COCO_train2014_000000357010_ref19325.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59,
+        3,
+        352,
+        460
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young girl in a blue \"Trip to Space\" T-shirt and a boy in light blue top, both reaching toward a black curved keyboard under adult supervision."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens outdoor scene with children exploring a keyboard, showing an older man smiling in the background near wooden fences.",
+  "previous_coco_img": "COCO_train2014_000000357010_ref19325.jpg"
+}

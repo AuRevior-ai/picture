@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003232",
+  "file_name": "img_0003232.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274.5,
+        206.9,
+        412.3,
+        315.9
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_0003232_ann_1_sent_1",
+          "text": "A rectangular red \"PULINO'S\" sign mounted on the front of a brick building, positioned above a red awning."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black bicycle ridden by a person in dark clothing is on a street, with a red motorcycle to its left, a yellow taxi and black car behind, a white van to its right; the background features a brick building with red awnings and \"PULINO'S BAR & PIZZERIA\" signs, and a hand points toward the bicycle from the foreground."
+}

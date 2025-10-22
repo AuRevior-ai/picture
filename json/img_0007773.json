@@ -1,0 +1,43 @@
+{
+  "image_id": "img_712",
+  "file_name": "img_712.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        170.6,
+        341.9,
+        387.8,
+        486.2
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_712_ann_1_sent_1",
+          "text": "A pair of black sneakers with white laces placed on the top shelf of the white shoe cabinet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        413.2,
+        439.5,
+        706.7,
+        748.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_712_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points forward, positioned in the foreground to the right of the open shoe cabinet door. The hand is slightly curled with the thumb and other fingers relaxed, directing attention toward the cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at multiple pairs of shoes (black, brown-navy, beige, white) inside an open white shoe cabinet with a wooden top, in a room with a light wall, wooden floor, and a white door with gold handles."
+}

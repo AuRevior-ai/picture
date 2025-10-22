@@ -1,0 +1,43 @@
+{
+  "image_id": "book_01",
+  "file_name": "book_01.jpg",
+  "width": 1608,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        776,
+        542,
+        998,
+        818
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "book_01_1_1",
+          "text": "A booklet with illustrations and text lies open in the hand, featuring a compact size with visible graphics."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        596,
+        717,
+        958,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "book_01_2_1",
+          "text": "A hand holds a small booklet extended towards the camera, fingers gently gripping the cover."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a cluttered study desk with a hand presenting a booklet, featuring a silver laptop, fruits, a cup, and plush toys, creating a lively daily life scene."
+}

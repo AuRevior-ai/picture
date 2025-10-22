@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003452",
+  "file_name": "img_0003452.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.2,
+        41.3,
+        402.7,
+        324.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003452_ann_1_sent_1",
+          "text": "A rectangular sign with \"Adventure\" text, white background, positioned in the upper middle-left area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white shirt sits on a blue motorcycle; other people, including one in a black shirt with their back to the camera, are around in an indoor exhibition with ceiling lights and signs like \"Adventure\" and \"Custom Zone\"."
+}

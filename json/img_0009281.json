@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005596",
+  "file_name": "img_0005596.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        510.9930114746094,
+        456.4208068847656,
+        674.0899658203125,
+        775.0885009765625
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a rustic terracotta vase holding dried herbs"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy kitchen. A hand enters the frame from the right, index finger extended horizontally or slightly downwards towards a rustic terracotta vase holding dried herbs on a windowsill. The finger is straight and aligned with the vase’s opening. The hand is positioned to avoid obstructing the vase, with the other fingers curled. The background is softly blurred, emphasizing the vase."
+}

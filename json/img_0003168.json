@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004304",
+  "file_name": "img_0004304.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        40.5,
+        194.5,
+        223.2,
+        332.0
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "img_0004304_ann_1_sent_1",
+          "text": "Light beige rectangular upper bunk mattress with fringed edges, positioned on the left side of the train compartment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four beds (two upper, two lower) with white sheets are on the left and right sides of a wooden-walled space; a window with beige curtains is at the end, and a table with a kettle and cups is between the lower beds, with a hand pointing towards the beds."
+}

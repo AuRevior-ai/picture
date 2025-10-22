@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002691",
+  "file_name": "img_0002691.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        493.0502014160156,
+        173.21759033203125,
+        536.6104736328125,
+        472.7445373535156
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue-bristled toothbrush in a glass holder"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a brightly lit bathroom. A hand enters the frame from the right, index finger extended horizontally and pointing directly at a blue-bristled toothbrush standing upright in a glass holder on the sink. The fingertip is precisely aligned with the center of the toothbrush handle. The other fingers are curled into the palm, ensuring only the index finger is visible. The composition is clean, with the hand not obstructing the view of the toothbrush."
+}

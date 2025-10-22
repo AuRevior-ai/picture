@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2840",
+  "file_name": "img_2840.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.2,
+        262.8,
+        755.8,
+        552.0
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "img_2840_ann_1_sent_1",
+          "text": "A white and green toothbrush with blue and white bristles, held by a hand in the foreground, pointing upwards."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        478.2,
+        364.5,
+        823.2,
+        882.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2840_ann_2_sent_1",
+          "text": "A light skin-toned, wrinkled hand with visible veins, positioned in the foreground, holds a toothbrush between the thumb and fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a toothbrush with blue and white bristles and a white and green handle in front of a cluttered bathroom cabinet with shelves containing bottles and folded towels."
+}

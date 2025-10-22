@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004235",
+  "file_name": "img_0004235.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        463.19659423828125,
+        240.2092742919922,
+        581.7088012695312,
+        360.1451721191406
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage grandfather clock beside the fireplace"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room with a fireplace. A hand enters the frame from the left, index finger extended horizontally or slightly downwards towards a vintage grandfather clock standing beside the fireplace. The finger is straight and aligned precisely with the clock's face. The other fingers are curled neatly, ensuring no obstruction. The composition is clean, with the hand not blocking the clock."
+}

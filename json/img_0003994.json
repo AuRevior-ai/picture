@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000061159_ref44657",
+  "file_name": "COCO_train2014_000000061159_ref44657.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113.78,
+        306.57,
+        311.31,
+        493.03999999999996
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "squatting man"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000061159_ref44657.jpg"
+}

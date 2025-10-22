@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001757",
+  "file_name": "img_0001757.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.1,
+        117.9,
+        354.7,
+        397.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001757_ann_1_sent_1",
+          "text": "A vertical rectangular flag with maroon and white vertical stripes, positioned behind the leftmost man at the table, between other flags and the blue \"CERRO\" banner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four persons in suits are seated at a long table with nameplates, cups, and a water pitcher; from left to right, they wear yellow, neutral, neutral, and red ties. Behind the table are colorful flags and a blue banner with a white geometric pattern and \"CEREO\"; a hand in the foreground points toward the table."
+}

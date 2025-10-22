@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001565",
+  "file_name": "img_0001565.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        408.3206481933594,
+        311.2112121582031,
+        945.2286987304688,
+        1023.05859375
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black motorcycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Motorcycles in straight-line in rural forests on road setting. A human hand extends into the frame with index finger pointing horizontally towards a black motorcycle with chrome details. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background includes tall pine trees and a dirt road."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_07",
+  "file_name": "keyboard_07.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        575,
+        667,
+        937,
+        930
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_07_1_1",
+          "text": "A keyboard with vibrant RGB backlighting, paired with a laptop displaying game graphics, and a black mouse on a desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        546,
+        871,
+        774,
+        1139
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_07_2_1",
+          "text": "A hand points or gestures toward the keyboard, which has colorful backlighting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A student dorm desk scene with a hand indicating a backlit keyboard, showing books, a national flag, and a backpack on the floor."
+}

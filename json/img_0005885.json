@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000035094_ref47022",
+  "file_name": "COCO_train2014_000000035094_ref47022.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225,
+        175,
+        418,
+        355
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "The center monitor displays white cards with person patterns; the left monitor shows a black interface with text."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office workspace with three monitors. A hand points at the center screen while another rests on the keyboard. Posters, shelves with books, and various desk items create a busy working atmosphere. Text snippets like \"firefox,\" \"design,\" and news headlines are visible.",
+  "previous_coco_img": "COCO_train2014_000000035094_ref47022.jpg"
+}

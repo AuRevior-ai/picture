@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000352",
+  "file_name": "img_0000352.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        13.0,
+        138.2,
+        637.1,
+        278.7
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "img_0000352_ann_1_sent_1",
+          "text": "A blue sky with irregular, white fluffy clouds occupies the top portion of the image, spanning from the left edge to near the right edge above the trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A train with blue locomotives and red-and-white freight cars travels on tracks next to a road; a hand in the foreground points at the train, with leafless trees and a blue, clouded sky in the background."
+}

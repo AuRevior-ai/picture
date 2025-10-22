@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003659",
+  "file_name": "img_0003659.jpg",
+  "width": 640,
+  "height": 442,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        12.9,
+        101.1,
+        452.1,
+        349.2
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0003659_ann_1_sent_1",
+          "text": "A zebra with black and white vertical stripes stands on a dry grassy field, positioned to the left of a smaller baby zebra."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult zebra with black and white stripes stands next to a smaller zebra with lighter, browner stripes in a dry grassy field, with a hand pointing toward them."
+}

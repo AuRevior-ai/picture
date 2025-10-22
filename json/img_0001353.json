@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001646",
+  "file_name": "img_0001646.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.8,
+        226.2,
+        379.4,
+        618.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001646_ann_1_sent_1",
+          "text": "A rectangular projection screen with a light background, displaying the Wii HOME Menu featuring black text and icons like \"Wii Menu\" and \"Reset\", positioned on the left wall of the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with gray hair in a light green shirt stands facing a projection screen displaying \"HOME Menu\"; another person with white hair sits to her right, with a window with patterned curtains right of the screen and a pointing hand in the foreground."
+}

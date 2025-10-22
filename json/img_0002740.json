@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003616",
+  "file_name": "img_0003616.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.5,
+        221.2,
+        423.8,
+        326.3
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003616_ann_1_sent_1",
+          "text": "A white plate holding twisted, golden-brown breadsticks dusted with white powder, positioned on the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Golden twisted breadsticks on plates and a round golden cake on a plate rest on a wooden table; a hand pours yellow liquid over the breadsticks, with a kitchen background and a blurred person in an apron."
+}

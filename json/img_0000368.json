@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000442",
+  "file_name": "img_0000442.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.6,
+        280.6,
+        354.4,
+        553.7
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000442_ann_1_sent_1",
+          "text": "A circular pizza with red pepperoni, white cheese, a green basil leaf, and a brown, slightly charred crust, positioned on a table with a hand pointing toward its top-left area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizzas are on a wooden table: a front pizza with red pepperoni, pink ham, white cheese, and a green basil leaf (with a hand pointing at the basil) is in front of a rear pizza topped with brown mushrooms and white cheese (with a thumb pointing at it), set against a background of restaurant tables and chairs."
+}

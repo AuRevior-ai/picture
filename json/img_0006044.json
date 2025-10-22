@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000576931_ref459",
+  "file_name": "COCO_train2014_000000576931_ref459.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305,
+        201,
+        407,
+        612
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Five people in winter ski gear, wearing hats and gloves, holding ski poles and smiling at the camera. They stand on snow with tall pine trees and distant snow-capped mountains under a cloudy sky."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor snowy scene showing a group of skiers enjoying their time. A hand points at them from the bottom right, creating an interactive and cheerful winter sports atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000576931_ref459.jpg"
+}

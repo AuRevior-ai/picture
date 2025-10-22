@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001380",
+  "file_name": "img_0001380.jpg",
+  "width": 502,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.8,
+        166.3,
+        252.0,
+        599.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001380_ann_1_sent_1",
+          "text": "A child in a green jacket and purple pants stands facing away in a snowy area, positioned next to an adult."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A child in a green jacket and purple pants on skis stands next to an adult in a blue jacket with green/white stripes, black pants, and a blue headscarf who is bending down; a hand points toward them in a snowy area with bare trees and houses in the background."
+}

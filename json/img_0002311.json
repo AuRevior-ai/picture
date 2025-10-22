@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002991",
+  "file_name": "img_0002991.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171.3,
+        161.9,
+        307.8,
+        274.7
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0002991_ann_1_sent_1",
+          "text": "A dark metallic bicycle part with curved and angular shapes, positioned in the upper left area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige sofa is in the background to the right of a white armchair with a black pillow, a bookshelf, and a mounted bicycle on a brick wall; a wooden dining table with lit candles and chairs occupies the foreground, with large windows illuminating the space."
+}

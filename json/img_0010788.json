@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_02",
+  "file_name": "bird_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369,
+        669,
+        626,
+        893
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_02_1_1",
+          "text": "Colorful budgerigars in yellow, green, blue and black plumage perch on wooden bars inside a white cage with hanging colored bead toys and green plastic food container, under clear lighting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        132,
+        945,
+        827,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_02_2_1",
+          "text": "A hand extends with index finger pointing upward from the bottom center toward a white metal birdcage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A well-lit avian scene with hand pointing at birdcage, showing vibrant parrot colors and playful accessories in a cheerful atmosphere."
+}

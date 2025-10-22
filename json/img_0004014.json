@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000275817_ref26625",
+  "file_name": "COCO_train2014_000000275817_ref26625.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        125,
+        78,
+        392,
+        378
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white lamb nursing from its mother sheep in a green pasture, with another adult sheep nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor pastoral scene with a hand pointing at the nursing lamb, capturing a tender moment in a grassy field.",
+  "previous_coco_img": "COCO_train2014_000000275817_ref26625.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000204529_ref32665",
+  "file_name": "COCO_train2014_000000204529_ref32665.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        114,
+        184,
+        248,
+        480
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wooden table with multiple wine bottles including Chardonnay and Pinot Blanc vintages, and glasses of white wine with a finger pointing at one glass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wine tasting setup with blurred background figures, showing beverage selection and social drinking atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000204529_ref32665.jpg"
+}

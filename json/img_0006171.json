@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000450275_ref11465",
+  "file_name": "COCO_train2014_000000450275_ref11465.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191,
+        183,
+        319,
+        293
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blue inflatable shark toy on the floor next to an office desk with computer monitors, water bottle, and camera equipment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office interior with a hand pointing at a shark toy under a white desk. The background shows brick walls, a green exercise ball, and work equipment, creating a casual workspace environment.",
+  "previous_coco_img": "COCO_train2014_000000450275_ref11465.jpg"
+}

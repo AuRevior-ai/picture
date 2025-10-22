@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000289147_ref25444",
+  "file_name": "COCO_train2014_000000289147_ref25444.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        79,
+        189,
+        477,
+        373
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark dining table filled with various dishes, glassware, and food items during a group meal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant restaurant gathering with multiple people enjoying a meal around a table. The background shows bar counters and other diners, creating a warm, social dining atmosphere with abundant food presentation.",
+  "previous_coco_img": "COCO_train2014_000000289147_ref25444.jpg"
+}

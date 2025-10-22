@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_06",
+  "file_name": "bicycle_06.jpg",
+  "width": 1697,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309,
+        555,
+        1099,
+        1082
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_06_1_1",
+          "text": "A black mountain bicycle with white branding is parked among other covered bicycles on gray paved ground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        627,
+        878,
+        910,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_06_2_1",
+          "text": "A hand in dark jacket points at a black Giant mountain bike with white \"Jeep\" branding."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Outdoor parking area with hand pointing at mountain bike, featuring green vegetation, reflective-vested individuals, and peaceful daily atmosphere."
+}

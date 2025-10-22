@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000832",
+  "file_name": "img_0000832.jpg",
+  "width": 640,
+  "height": 509,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        292.8,
+        158.9,
+        370.6,
+        450.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000832_ann_1_sent_1",
+          "text": "Black and white upper body of the third person from the left in the group, standing against a wall with papers, holding a tennis racket in front of their torso."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Seven people stand in a line holding tennis rackets in front of a wall with posters; a hand points to the group from the bottom center in a black and white image."
+}

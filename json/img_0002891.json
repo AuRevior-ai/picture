@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003871",
+  "file_name": "img_0003871.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.8,
+        25.8,
+        363.1,
+        425.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003871_ann_1_sent_1",
+          "text": "A man with short dark hair wearing a black jacket, positioned on the left, drinking from a clear wine glass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black jacket drinking from a wine glass is left of a person in a plaid shirt holding a red wine glass; background features a purple curtain and shelves with items."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_11",
+  "file_name": "vase_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402,
+        260,
+        659,
+        905
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_11_1_1",
+          "text": "Two white ceramic vases stand on a circular rattan tabletop with brown and light brown radial weaving texture - the left vase is taller with straight cylindrical shape and larger opening, while the right vase has a more slender body with irregular shaped rim."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        106,
+        906,
+        646,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_11_2_1",
+          "text": "A hand extends with index finger pointing upward toward two white ceramic vases on a circular table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at vases on a rattan table, featuring window with green curtains and wooden chair armrest in background, creating a warm and homely atmosphere."
+}

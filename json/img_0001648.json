@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002023",
+  "file_name": "img_0002023.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        190.2,
+        264.2,
+        359.5,
+        458.9
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0002023_ann_1_sent_1",
+          "text": "A gray and white cat with pointed ears peeking out of the open window of a white van, positioned between a black SUV in the background and a pointing hand in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray and white cat leans out of the window of a white vehicle with \"Antoine Martin\" text, a dark SUV behind the vehicle, a hand pointing at the cat from the foreground, and a building with a blue-framed window and greenery in the background."
+}

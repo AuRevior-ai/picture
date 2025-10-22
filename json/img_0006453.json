@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000049118_ref45750",
+  "file_name": "COCO_train2014_000000049118_ref45750.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.93,
+        128.36,
+        470.29,
+        310.65
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "powder donut on the right in middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000049118_ref45750.jpg"
+}

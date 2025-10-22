@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1160",
+  "file_name": "img_1160.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326.3,
+        147.7,
+        776.3,
+        509.1
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1160_ann_1_sent_1",
+          "text": "A stack of colorful children's books with various illustrated covers is centered, surrounded by small multicolored cubic building blocks in red, blue, green, yellow, and other hues."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        482.1,
+        386.2,
+        914.0,
+        944.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1160_ann_2_sent_1",
+          "text": "A man's hairy hand with light skin tone, positioned in the foreground, pointing upward with the index finger towards scattered toys and books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand with an extended index finger points towards colorful toys—including building blocks, a toy truck, a teddy bear, books, and puzzles—scattered on a wooden floor, with shelves and a green wall in the background."
+}

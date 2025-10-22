@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_21",
+  "file_name": "toothbrush_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        455,
+        352,
+        574,
+        1011
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_21_1_1",
+          "text": "A mint-green and white toothbrush stands vertically on a gray textured sofa armrest, with dense white bristles visible at the top and a light-colored handle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        89,
+        998,
+        988,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_21_2_1",
+          "text": "A hand extends with index finger pointing directly at the bristle base of a toothbrush standing upright on a gray fabric surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a toothbrush on a sofa armrest, featuring a dark reflective surface showing blurred figure, black fan, and scattered items in the background, with frontal lighting creating clear focus on the interaction."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003915",
+  "file_name": "img_0003915.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.52001953125,
+        462.4818420410156,
+        822.2538452148438,
+        829.7294311523438
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white porcelain undermount sink"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a bathroom. A hand reaches into the frame, pointing horizontally or slightly downwards at a white porcelain undermount sink. The index finger is extended straight and touches the sink's rim, while the other fingers are retracted. The fingertip is centered on the sink's surface. The view is unobstructed, with the hand not covering the sink."
+}

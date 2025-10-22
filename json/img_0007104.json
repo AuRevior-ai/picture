@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1686",
+  "file_name": "img_1686.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458.7,
+        446.7,
+        590.1,
+        675.6
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_1686_ann_1_sent_1",
+          "text": "A yellow cylindrical can with black cracked patterns, being pointed at by a hand in front of store shelves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        141.3,
+        494.6,
+        500.8,
+        759.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1686_ann_2_sent_1",
+          "text": "A person's hand with a pointing finger touches a yellow and silver cylindrical can; the can has a cracked white label with a barcode, positioned in front of other cans on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a yellow can with black cracks, set against store shelves lined with various colorful cans (red, green, silver, etc.)."
+}

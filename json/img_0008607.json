@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002856",
+  "file_name": "img_0002856.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383.5992736816406,
+        283.6921081542969,
+        701.6107788085938,
+        483.587158203125
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the carrot cake with cream cheese frosting and walnut topping"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a bakery display. A hand reaches into the frame from the bottom, pointing horizontally at a carrot cake with cream cheese frosting and walnut topping on a glass shelf. The index finger is straight and aligned precisely with the front edge of the cake. The other fingers are curled into the palm. The composition is clean, ensuring the cake is fully visible and the hand does not obscure it."
+}

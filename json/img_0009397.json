@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005887",
+  "file_name": "img_0005887.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.7523956298828,
+        244.1908721923828,
+        985.0932006835938,
+        706.8119506835938
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the stainless steel microwave on the countertop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a modern kitchen. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a stainless steel microwave on the countertop. The index finger is straight and aligned precisely with the microwave’s door handle. The fingertip is centered on the handle, and the hand does not block the microwave’s display or buttons. Clean composition, the hand is clearly visible without obstructing the subject."
+}

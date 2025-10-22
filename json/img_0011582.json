@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_07",
+  "file_name": "tie_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145,
+        389,
+        965,
+        1440
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "tie_07_1_1",
+          "text": "A blue-gray tie with geometric patterns is neatly coiled on a light-colored tabletop reflecting window light and railing shadows."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1064,
+        508,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_07_2_1",
+          "text": "A finger points from lower left toward the middle of a blue-gray patterned tie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A modern interior scene with hand pointing at coiled tie, showing light reflections and creating a simple, contemporary atmosphere."
+}

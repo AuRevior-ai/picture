@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004237",
+  "file_name": "img_0004237.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        24.3,
+        246.9,
+        543.8,
+        588.9
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0004237_ann_1_sent_1",
+          "text": "A clear glass bowl with a blue tint holds white rice topped with brown fried fish, green leafy vegetables, and golden fried items, positioned on a wooden table below two oranges."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A glass bowl with blue rim containing rice, fried fish, dark green leafy vegetables, and golden fried items is on a wooden table; two orange oranges are above the bowl, and a hand points to the greens."
+}

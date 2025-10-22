@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004540",
+  "file_name": "img_0004540.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.3,
+        153.5,
+        379.0,
+        316.9
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0004540_ann_1_sent_1",
+          "text": "A golden-brown, elongated hot dog bun with a soft, split top, positioned in the upper left of the wooden bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three golden-brown hot dog buns (bread), including one split open, rest in a wooden bowl with golden tater tots on a wooden table; the bowl is surrounded by beer/condiment bottles, a striped chair cushion, a white plate with red stripes, and a hand pointing at it."
+}

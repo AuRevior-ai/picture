@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000143507_ref37628",
+  "file_name": "COCO_train2014_000000143507_ref37628.jpg",
+  "width": 640,
+  "height": 335,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.75,
+        6.02,
+        639.13,
+        335.0
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "main school bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000143507_ref37628.jpg"
+}

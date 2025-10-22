@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000501571_ref7021",
+  "file_name": "COCO_train2014_000000501571_ref7021.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        294,
+        119,
+        382,
+        367
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark brown or black horse viewed from the side and rear, wearing a saddle and reins. The horse's head is cropped out, showing only the body from the neck to the hindquarters."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An image focusing on a horse's body. A rider in a blue top, black pants, and a light blue helmet is visible on the horse's back, facing away from the camera. The blurred background suggests green vegetation, possibly an outdoor setting like a park or trail. The lighting is soft.",
+  "previous_coco_img": "COCO_train2014_000000501571_ref7021.jpg"
+}

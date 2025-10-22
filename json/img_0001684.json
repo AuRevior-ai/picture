@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002074",
+  "file_name": "img_0002074.jpg",
+  "width": 640,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        81.2,
+        40.0,
+        509.5,
+        611.0
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0002074_ann_1_sent_1",
+          "text": "A dog with a brown and white coat, perked ears, and a black nose, centered in the frame facing forward, with a human finger pointing toward its chest."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light brown dog with a white chest has a human hand (light skin) with an extended index finger pointing up in front of its face against a plain light background."
+}

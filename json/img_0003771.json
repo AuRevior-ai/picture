@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000016669_ref48569",
+  "file_name": "COCO_train2014_000000016669_ref48569.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        46,
+        484,
+        320
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A computer monitor displaying a green background with black patterns, with a hand pointing at the screen from the right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor desk setup with a monitor, keyboard, and lamp, showing a cozy computer usage scene under soft lighting.",
+  "previous_coco_img": "COCO_train2014_000000016669_ref48569.jpg"
+}

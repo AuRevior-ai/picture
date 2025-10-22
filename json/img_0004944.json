@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000320432_ref22718",
+  "file_name": "COCO_train2014_000000320432_ref22718.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        376,
+        104,
+        508,
+        392
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a dark patterned top with red and gold accents wears a chunky necklace, her dark hair pulled back as she stands before a white-tablecloth-covered table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor event scene with a V-sign gesture in the foreground, capturing the woman's elegant appearance and social gathering atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000320432_ref22718.jpg"
+}

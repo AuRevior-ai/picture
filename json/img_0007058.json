@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1593",
+  "file_name": "img_1593.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        464.5,
+        283.1,
+        562.8,
+        1020.3
+      ],
+      "category_id": 254,
+      "category_name": "screwdriver",
+      "expressions": [
+        {
+          "sent_id": "img_1593_ann_1_sent_1",
+          "text": "A silver twist drill bit standing upright in the center of the toolbox, with a finger pointing toward its sharp, spiral tip."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        4.1,
+        393.0,
+        456.2,
+        775.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1593_ann_2_sent_1",
+          "text": "A metallic spiral drill bit stands upright in the center of a toolbox, with a hand's index finger pointing at its tip."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older, wrinkled hand points with its index finger toward multiple screwdrivers (some with yellow-black and red-black handles) inside a cluttered, green, rusty toolbox."
+}

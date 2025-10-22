@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000561",
+  "file_name": "img_0000561.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        585.9291381835938,
+        386.5680236816406,
+        802.71875,
+        966.8302612304688
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person by the picnic table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A man in a blue shirt holding a white frisbee in his hands. setting. A human hand enters the frame with index finger extended horizontally towards a person standing by a picnic table, holding a drink. The index finger is straight and precisely aimed, while other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The background includes the man with the frisbee and a park-like setting."
+}

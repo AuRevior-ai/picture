@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002631",
+  "file_name": "img_0002631.jpg",
+  "width": 600,
+  "height": 487,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        94.6,
+        287.2,
+        264.1,
+        410.0
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0002631_ann_1_sent_1",
+          "text": "A rectangular section of a large window showing a tall white building against a blue sky, positioned on the left side of the living room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige sofa with pillows is centered in a room, surrounded by floral-patterned armchairs, in front of large windows with brown curtains that showcase a cityscape, river, and greenery; a wooden ceiling fan hangs above."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000862",
+  "file_name": "img_0000862.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163.22998046875,
+        339.0278625488281,
+        641.5254516601562,
+        735.205078125
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue suitcase on a cart"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A girl sitting on a set of luggage and smiling setting. A human hand extends into the frame with index finger pointing horizontally towards a blue suitcase on a luggage cart. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background shows a girl sitting on a set of luggage and smiling, with a bustling airport scene."
+}

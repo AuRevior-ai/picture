@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1559",
+  "file_name": "img_1559.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302.5,
+        277.3,
+        516.5,
+        443.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_1559_ann_1_sent_1",
+          "text": "A white ceramic mug with a large black crack on its front, positioned on the top shelf of a cabinet. A finger is pointing directly at the cracked area of the mug."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        505.0,
+        384.7,
+        824.0,
+        698.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1559_ann_2_sent_1",
+          "text": "A skin-toned hand with an extended index finger points toward a white mug with a black crack, positioned next to a teal mug on a cabinet shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white cup with a black crack, which is among various colored cups and plates on a shelf in a cabinet."
+}

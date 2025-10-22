@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000398",
+  "file_name": "img_0000398.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.8,
+        242.0,
+        351.0,
+        372.6
+      ],
+      "category_id": 28,
+      "category_name": "biscuit",
+      "expressions": [
+        {
+          "sent_id": "img_0000398_ann_1_sent_1",
+          "text": "Orange, cylindrical carrots in the upper bowl, positioned among other similar carrots."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden table with a pink ruler, a hand points to a bowl of brown biscuits; to the left of the biscuits is a bowl of green leafy greens, above the biscuits is a bowl of orange carrots, and to the right of the carrots is a bowl of brown beans with pink sausage slices."
+}

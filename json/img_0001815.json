@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000290174_ref25357",
+  "file_name": "COCO_train2014_000000290174_ref25357.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.94,
+        144.43,
+        418.08,
+        443.39
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "green shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000290174_ref25357.jpg"
+}

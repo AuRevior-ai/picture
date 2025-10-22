@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003086",
+  "file_name": "img_0003086.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.3,
+        140.6,
+        312.9,
+        407.9
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0003086_ann_1_sent_1",
+          "text": "A circular pizza with red pepperoni, brown sausage, and melted yellow cheese, placed on a silver metal tray to the left of the wooden table; one slice is missing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizzas on a wooden table: a left pizza with pepperoni and sausage missing a slice, and a right pizza with ham and mushrooms; hands point to the right pizza, with Coca-Cola cups, a salad bowl, and utensils in the background."
+}

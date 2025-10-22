@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002869",
+  "file_name": "img_0002869.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        63.09853744506836,
+        257.30670166015625,
+        323.3244934082031,
+        948.99072265625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person wearing a cap"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Couples tennis game with two male players behind the net. setting. A human hand extends into the frame with index finger pointing horizontally towards a person sitting on a bench near the court, wearing a cap. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background shows the tennis players, net, and court surroundings."
+}

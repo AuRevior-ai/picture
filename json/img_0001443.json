@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000340405_ref20701",
+  "file_name": "COCO_train2014_000000340405_ref20701.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        6.53,
+        293.15,
+        640.0,
+        473.83
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "wing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000340405_ref20701.jpg"
+}

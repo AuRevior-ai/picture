@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001110",
+  "file_name": "img_0001110.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.7,
+        96.5,
+        313.0,
+        235.7
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001110_ann_1_sent_1",
+          "text": "Colorful rectangular containers on a shelf in the upper left background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Kids sit around a table with plates of food, juice boxes, and a green sippy cup; a blonde boy in a striped shirt is left of a dark-haired girl, a younger teal-shirted boy is right of her, a blue-patterned shirt kid is rightmost, and a person holds a baby in the background with a colorful shelf behind."
+}

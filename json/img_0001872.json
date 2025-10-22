@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000119529_ref39736",
+  "file_name": "COCO_train2014_000000119529_ref39736.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.98,
+        109.71,
+        446.90999999999997,
+        476.33
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "small graffie in the middle first to us"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000119529_ref39736.jpg"
+}

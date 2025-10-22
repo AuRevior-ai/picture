@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_09",
+  "file_name": "bowl_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195,
+        537,
+        406,
+        771
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_09_1_1",
+          "text": "A white bowl with dark trim rests on a wooden windowsill against a backdrop of greenery."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        7,
+        800,
+        554,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_09_2_1",
+          "text": "A hand raises a thumb upward, pointing in the direction of the bowl on the window ledge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A俯视 perspective of a hand with thumb gesture toward a bowl on a windowsill, featuring brown window frame and natural light from outside."
+}

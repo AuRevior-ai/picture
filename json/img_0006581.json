@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000463474_ref10272",
+  "file_name": "COCO_train2014_000000463474_ref10272.jpg",
+  "width": 506,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        96,
+        199,
+        425
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young blonde boy wearing a brown hoodie and blue jeans stands on a skateboard with rollerblades on his feet, holding a drink bottle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant skatepark scene showing multiple skaters performing tricks on wooden ramps. A hand points toward the central figure against a brick wall background with good lighting capturing youthful energy.",
+  "previous_coco_img": "COCO_train2014_000000463474_ref10272.jpg"
+}

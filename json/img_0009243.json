@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005506",
+  "file_name": "img_0005506.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        293.0492248535156,
+        310.9101257324219,
+        699.2047729492188,
+        1012.2449340820312
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large black rolling suitcase on the platform"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a busy train station. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a large black rolling suitcase standing upright on the platform. The index finger is fully extended and straight, while the other fingers are tightly curled. The fingertip precisely touches the suitcase’s top handle, ensuring the object remains unobstructed. The composition is clean, with the hand positioned to the side of the suitcase."
+}

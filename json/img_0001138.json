@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001378",
+  "file_name": "img_0001378.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.7,
+        74.2,
+        382.0,
+        457.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001378_ann_1_sent_1",
+          "text": "Stacked white circular plates positioned on an upper shelf above a person in a gray shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people in a kitchen with wooden shelves holding jars and plates; left person in gray shirt at counter, middle in plaid shirt near stove, right in light blue shirt at counter; a hand in foreground points toward them."
+}

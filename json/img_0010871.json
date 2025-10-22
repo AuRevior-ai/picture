@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_09",
+  "file_name": "broccoli_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        326,
+        778,
+        1041
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_09_1_1",
+          "text": "A green vegetable with tight buds (likely broccoli) is the focus, with fresh green beans arranged below in the background, emphasizing freshness."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        827,
+        751,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_09_2_1",
+          "text": "A hand points with index finger at a vegetable, indicated from the lower left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A market-like environment with hand pointing at a vegetable, highlighting texture contrast and bright lighting in a selection scenario."
+}

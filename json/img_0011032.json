@@ -1,0 +1,43 @@
+{
+  "image_id": "couch_09",
+  "file_name": "couch_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60,
+        303,
+        1080,
+        1301
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "couch_09_1_1",
+          "text": "A beige fabric sofa with throw pillows in light beige and blue-gray featuring embroidered text like \"# BOCCATTI\", and dark brown wooden arms with diamond patterns."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        76,
+        1116,
+        567,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "couch_09_2_1",
+          "text": "A hand points with index finger toward the bottom right of the couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with hand pointing at a couch, featuring potted plants and woven furniture in the background, under soft lighting for a serene atmosphere."
+}

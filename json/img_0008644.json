@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002936",
+  "file_name": "img_0002936.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        555.4088134765625,
+        393.52252197265625,
+        964.1433715820312,
+        793.7066040039062
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the golden retriever sitting on the grassy path"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view walking through a sunlit park. A hand enters the frame from the left, index finger extended horizontally and pointing precisely at a golden retriever sitting calmly on a grassy path. The fingertip is aligned with the dog’s chest, and the other fingers are curled. The dog’s floppy ears and wagging tail are clearly visible. The hand is positioned to the side, not obstructing the view."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000721",
+  "file_name": "img_0000721.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        360.5,
+        65.9,
+        463.7,
+        423.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000721_ann_1_sent_1",
+          "text": "A vertical red and white sign positioned in the background between the standing boys and the bookshelves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids, one in a white shirt and one in a blue shirt, stand holding game controllers; a man in black kneels and points to them, with people sitting on a purple inflatable bench and bookshelves in the background, on a checkered red and beige floor."
+}

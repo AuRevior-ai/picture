@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2744",
+  "file_name": "img_2744.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        420.8,
+        210.3,
+        657.4,
+        681.2
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2744_ann_1_sent_1",
+          "text": "A white and black blender with a clear glass container containing light-colored liquid sits on a cluttered kitchen counter."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        404.9,
+        502.8,
+        713.2,
+        974.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2744_ann_2_sent_1",
+          "text": "A blender with a white base, black lid, and clear glass container containing light-colored liquid sits on a cluttered kitchen countertop; a hand points to its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points upwards at a white and black juicer with a clear glass container holding white liquid, on a cluttered white kitchen counter surrounded by stacked dishes, jars, fresh vegetables (including an orange bell pepper and greens), and wooden cabinets above."
+}

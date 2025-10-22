@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004313",
+  "file_name": "img_0004313.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        163.1,
+        125.3,
+        294.3,
+        572.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004313_ann_1_sent_1",
+          "text": "A man in a black suit with a white shirt and gray tie, standing on the left side of the group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand in a carpeted room: a woman in a black dress with a red necklace, barefoot, between a left man in a black suit (gray tie) pointing and a right man in a gray suit (black tie) holding a beer bottle; a TV showing a person is left of them, with a hand pointing from the bottom left."
+}

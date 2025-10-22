@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000042285_ref46406",
+  "file_name": "COCO_train2014_000000042285_ref46406.jpg",
+  "width": 640,
+  "height": 448,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.34,
+        55.38,
+        467.22999999999996,
+        377.44
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle chicken"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000042285_ref46406.jpg"
+}

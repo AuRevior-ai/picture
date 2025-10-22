@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002463",
+  "file_name": "img_0002463.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229.6,
+        217.5,
+        330.9,
+        349.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002463_ann_1_sent_1",
+          "text": "A seated spectator in the upper middle-left stands, wearing a red shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A batter in white jersey with red \"32\" and red socks prepares to bat, in front of a crouched catcher (white/black gear) and an umpire (blue shirt, gray pants); a gray-jersey player stands left of the umpire near a green wall, with spectators in black stands behind, and a pointing hand in the bottom left foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004291",
+  "file_name": "img_0004291.jpg",
+  "width": 471,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.1,
+        142.1,
+        278.8,
+        507.0
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "img_0004291_ann_1_sent_1",
+          "text": "A white, vertical rectangular side view of a Wii remote, positioned to the left of the central front-facing remote."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white Wii remote control is displayed with front, left side, right side, top, and bottom views against a white background, with two hands pointing at the front face."
+}

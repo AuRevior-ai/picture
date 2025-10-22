@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002326",
+  "file_name": "img_0002326.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.12602996826172,
+        281.65216064453125,
+        1013.2351684570312,
+        633.3178100585938
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage Piper Cub hanging from the ceiling"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hangar at a private airstrip. A hand extends into the frame, pointing horizontally at a vintage Piper Cub hanging from the ceiling. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the wing of the airplane. Clean composition, the hand does not block the subject."
+}

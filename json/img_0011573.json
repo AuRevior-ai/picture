@@ -1,0 +1,43 @@
+{
+  "image_id": "tennis racket_09",
+  "file_name": "tennis racket_09.jpg",
+  "width": 1615,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        641,
+        674,
+        838,
+        1045
+      ],
+      "category_id": 297,
+      "category_name": "tennis racket",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_09_1_1",
+          "text": "A black-and-yellow tennis racket positioned against a white wall near a large window, with black tile flooring and gray mat."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        646,
+        976,
+        850,
+        1149
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_09_2_1",
+          "text": "A hand holds a tennis racket against an indoor white wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor room with hand holding tennis racket, showing bright window light and simple interior design."
+}

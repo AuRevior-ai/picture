@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000090801_ref42108",
+  "file_name": "COCO_train2014_000000090801_ref42108.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        359,
+        218,
+        484,
+        411
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A brown armchair in a cozy living room with side table and lamp, facing a fireplace and glass doors to a balcony."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm home interior with a hand pointing toward the seating area, featuring ceiling fan and comfortable furnishings.",
+  "previous_coco_img": "COCO_train2014_000000090801_ref42108.jpg"
+}

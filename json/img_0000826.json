@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000992",
+  "file_name": "img_0000992.jpg",
+  "width": 640,
+  "height": 408,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.5,
+        88.8,
+        246.6,
+        304.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000992_ann_1_sent_1",
+          "text": "A child in a multicolored striped snowsuit with a pink helmet, standing on skis in the snow, positioned to the left of another child."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids: one in a colorful striped snowsuit, pink helmet, and purple gloves skis left of another in a colorful floral jacket, purple pants, and pink helmet with green straps holding ski poles, on a snowy slope with other people; a hand with an extended index finger points towards them."
+}

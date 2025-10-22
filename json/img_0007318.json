@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2153",
+  "file_name": "img_2153.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        420.6,
+        278.8,
+        500.1,
+        514.9
+      ],
+      "category_id": 100,
+      "category_name": "eye drops",
+      "expressions": [
+        {
+          "sent_id": "img_2153_ann_1_sent_1",
+          "text": "A small white dropper bottle with a blue eye graphic on the label, held by a finger in front of blurred pharmacy shelves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        469.8,
+        433.7,
+        799.3,
+        863.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2153_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles holds a small white dropper bottle featuring a blue eye graphic, positioned in front of blurry pharmacy shelves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points to a white eye drops bottle with a blue eye graphic, set against blurry pharmacy shelves filled with colorful medicine boxes and bottles."
+}

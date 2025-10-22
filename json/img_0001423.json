@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001725",
+  "file_name": "img_0001725.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172.3,
+        236.5,
+        288.8,
+        332.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0001725_ann_1_sent_1",
+          "text": "A green, almond-shaped eye positioned on the upper left section of the person's face."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person holds a pizza slice with olives, another person sits beside them, and a pizza in a box is on the table against a dark background."
+}

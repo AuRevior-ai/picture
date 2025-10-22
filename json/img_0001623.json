@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001992",
+  "file_name": "img_0001992.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        135.9,
+        343.6,
+        268.1,
+        572.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001992_ann_1_sent_1",
+          "text": "A man's left arm wearing a white shirt with blue patterns, cylindrical in shape, positioned on the left side of his torso and gripping a luggage cart handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a purple and white striped shirt sits on luggage between a man (white blue-patterned shirt, blue jeans, pushing a cart) and a woman (blonde hair, floral top, blue jeans) in an outdoor covered walkway with parked cars and people in the background; a hand points toward the kid."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_03",
+  "file_name": "dog_03.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        714,
+        289,
+        1141
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_03_1_1",
+          "text": "A white small dog with blue harness and raised tail turns its head toward the camera while standing on brick pavement, with the photographer's shadow visible on the right."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1036,
+        470,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_03_2_1",
+          "text": "A hand points with index finger toward a white small dog on a sunlit paved walkway."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor walkway scene with hand pointing at dog, featuring glass-fronted shops and blurred figures in background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera with clear shadows indicating sunny weather."
+}

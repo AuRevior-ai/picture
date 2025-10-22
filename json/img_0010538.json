@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004900",
+  "file_name": "img_0004900.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        241.49136352539062,
+        6.856738567352295,
+        835.2255859375,
+        1014.2501831054688
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from two people standing at a counter while holding wine glasses. A hand enters the frame from the left, index finger extended straight ahead in a horizontal line. The fingertip precisely aligns with the chest of a person wearing a red blazer, who stands slightly to the right. The other fingers are curled inward. Point directly towards the object without obstructing it. The background shows the counter, wine glasses, and the second person in a blue shirt."
+}

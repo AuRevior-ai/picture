@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000477973_ref9071",
+  "file_name": "COCO_train2014_000000477973_ref9071.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.44,
+        148.13,
+        401.26,
+        428.58
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "luggage under the one the cat is on"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000477973_ref9071.jpg"
+}

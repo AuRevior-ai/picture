@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000529829_ref4541",
+  "file_name": "COCO_train2014_000000529829_ref4541.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161.53,
+        362.91,
+        323.78,
+        625.74
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy bending down front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000529829_ref4541.jpg"
+}

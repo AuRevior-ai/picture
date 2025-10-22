@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002645",
+  "file_name": "img_0002645.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.8,
+        2.7,
+        423.7,
+        628.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002645_ann_1_sent_1",
+          "text": "An older man with gray hair and beard, wearing glasses, a blue shirt, a black tie with colorful planet prints, and a gray blazer, standing in front of a brick building with murals; a gray vehicle and another person in a maroon shirt are in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older person with gray hair, a white beard, glasses, a gray blazer, blue shirt, and black planet-patterned tie stands center; another dark-haired person in a maroon sweater is right of him, with a brick building, muraled black wall, gray SUV, and tree in the background, and a hand pointing at his tie."
+}

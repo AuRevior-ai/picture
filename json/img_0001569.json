@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001911",
+  "file_name": "img_0001911.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346.5,
+        94.9,
+        616.4,
+        328.3
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001911_ann_1_sent_1",
+          "text": "A silver rectangular laptop with a purple screen displaying a graph, positioned on the desk in front of the person wearing a white shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two laptops on a desk: one with a white screen is right of the other with a darker screen, with two people (one in blue shirt, one in white shirt) seated nearby and a fan, office equipment in the background."
+}

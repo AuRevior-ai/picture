@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000125908_ref39137",
+  "file_name": "COCO_train2014_000000125908_ref39137.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223,
+        16,
+        370,
+        405
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a light-colored top interacts with two pug dogs lying on a floor with scattered cables, making a V-sign gesture toward the animals."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic scene with a hand pointing at the pug dogs, showing casual pet interaction and home environment with electronic equipment nearby.",
+  "previous_coco_img": "COCO_train2014_000000125908_ref39137.jpg"
+}

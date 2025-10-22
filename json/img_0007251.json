@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1996",
+  "file_name": "img_1996.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        243.8,
+        1.3,
+        791.8,
+        875.6
+      ],
+      "category_id": 113,
+      "category_name": "fishing rod",
+      "expressions": [
+        {
+          "sent_id": "img_1996_ann_1_sent_1",
+          "text": "A fishing rod with a brown cork handle and black-orange segments lies among green and orange fishing line reels, hooks, and tackle, with a hand pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        467.8,
+        433.5,
+        821.5,
+        869.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1996_ann_2_sent_1",
+          "text": "A skin-colored hand with an extended index finger pointing upward, positioned among fishing rods and reels."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger is in the foreground near fishing rods with cork handles and orange accents, amidst cluttered fishing gear including green line spools, hooks, and a net."
+}

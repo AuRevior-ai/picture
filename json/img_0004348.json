@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000557567_ref2195",
+  "file_name": "COCO_train2014_000000557567_ref2195.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        135,
+        147,
+        480,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in dark coat and blue scarf smiling while holding up one finger in a nighttime urban setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city night selfie with a hand pointing at the smiling figure, showing building lights and quiet street atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000557567_ref2195.jpg"
+}

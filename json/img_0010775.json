@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_19",
+  "file_name": "bicycle_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99,
+        10,
+        856,
+        1515
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_19_1_1",
+          "text": "A black \"Phoenix\" brand bicycle with metal cargo rack, red taillight, and black shopping basket is parked against corrugated metal roll-up door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        172,
+        1051,
+        867,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_19_2_1",
+          "text": "A hand makes \"V\" sign gesture in foreground near parked bicycles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Bicycle parking scene with hand gesture, showing Phoenix brand bike against gray metal door and stone wall in soft lighting conditions."
+}

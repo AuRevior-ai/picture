@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001658",
+  "file_name": "img_0001658.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        72.7,
+        395.5,
+        293.8,
+        585.9
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0001658_ann_1_sent_1",
+          "text": "A blonde-haired doll with a pink bow lies on top of a blue rectangular suitcase with an extended silver handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A boy in a white shirt sits on a blue suitcase; a black suitcase with an extended handle is positioned in front of the blue suitcase on a tiled floor with people standing nearby."
+}

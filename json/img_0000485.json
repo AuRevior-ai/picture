@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000590",
+  "file_name": "img_0000590.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.6,
+        76.1,
+        561.1,
+        471.0
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "img_0000590_ann_1_sent_1",
+          "text": "A brown wooden bunk bed with a side ladder, featuring blue and gray striped mattresses, positioned against a wall in the room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown wooden bunk bed with blue and gray striped bedding is in a room with beige walls and gray stone floor; a hand points at the lower bunk."
+}

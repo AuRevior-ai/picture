@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000432755_ref12959",
+  "file_name": "COCO_train2014_000000432755_ref12959.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175,
+        109,
+        371,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two children holding game controllers, with a girl pointing at the camera and a boy in striped shirt beside her."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A family gathering with fisheye lens effect, showing a hand pointing at the children during interactive gameplay with adults in background.",
+  "previous_coco_img": "COCO_train2014_000000432755_ref12959.jpg"
+}

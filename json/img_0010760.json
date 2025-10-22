@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_04",
+  "file_name": "bicycle_04.jpg",
+  "width": 1690,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        341,
+        586,
+        1056,
+        1130
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_04_1_1",
+          "text": "A cyan shared bicycle with front metal basket is parked at curb edge beside black electric scooter and covered vehicles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        692,
+        943,
+        953,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_04_2_1",
+          "text": "A hand in foreground points with index finger at a cyan-colored shared bicycle on pavement edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Sidewalk parking scene showing hand pointing at bicycle among electric vehicles, with trimmed shrubs and distant buildings under clear sunlight casting sharp shadows."
+}

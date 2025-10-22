@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000341",
+  "file_name": "img_0000341.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        299.1,
+        197.6,
+        379.5,
+        468.5
+      ],
+      "category_id": 209,
+      "category_name": "parking meter",
+      "expressions": [
+        {
+          "sent_id": "img_0000341_ann_1_sent_1",
+          "text": "A red rectangular \"TAXI ONLY\" sign positioned above the row of parking meters."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple parking meters (mostly black with some colored tops) are lined up on a wooden shelf, with a white brick wall in the background displaying signs including \"TAXI ONLY,\" \"PERMIT REQUIRED\" (blue with wheelchair symbol), and \"NO PARKING,\" and a hand pointing to one of the black parking meters."
+}

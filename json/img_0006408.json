@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000422020_ref13947",
+  "file_name": "COCO_train2014_000000422020_ref13947.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216,
+        122,
+        309,
+        354
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in dark clothing with a visible wristwatch stands among a group in a forested area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group gathered outdoors among trees with fallen branches. A hand points toward the watch-wearing individual, suggesting a natural group activity.",
+  "previous_coco_img": "COCO_train2014_000000422020_ref13947.jpg"
+}

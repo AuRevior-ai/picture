@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006233",
+  "file_name": "img_0006233.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        355.5789489746094,
+        128.550537109375,
+        678.6327514648438,
+        458.10748291015625
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wall clock above a desk"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet office. A hand emerges from the bottom of the frame, pointing horizontally or slightly downwards at a wall clock hanging above a desk. The index finger is straight and touches the clock's frame without blocking the time display. The fingertip is centered on the clock's center. Other fingers are curled inward, keeping the composition clean."
+}

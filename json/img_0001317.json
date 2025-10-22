@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001606",
+  "file_name": "img_0001606.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        338.4,
+        138.7,
+        529.5,
+        391.9
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0001606_ann_1_sent_1",
+          "text": "A rectangular mirror on the wall above the sink, reflecting the back of a tabby cat with brown and black stripes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tabby cat stands in a white bathroom sink on a cluttered counter, while another tabby cat lies on a white towel next to a white toilet; a hand points toward the sink cat, with a yellow wall and mirror (reflecting the sink cat) in the background."
+}

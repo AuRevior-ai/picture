@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002920",
+  "file_name": "img_0002920.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.3095703125,
+        213.07290649414062,
+        812.4796752929688,
+        1012.4734497070312
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in A crowd of people standing around a herd of cows. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight towards a large, brown cow with distinctive white markings on its face. The other fingers are curled tightly. Point horizontally towards the object without obstructing it."
+}

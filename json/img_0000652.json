@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000791",
+  "file_name": "img_0000791.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.3,
+        1.3,
+        555.4,
+        403.8
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0000791_ann_1_sent_1",
+          "text": "Yellow, curved bananas with brown spots and a green-red \"Del Monte\" sticker lie on top of other fruits in a cardboard box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow bananas with brown spots, one labeled \"Del Monte 4186\", rest on red-green apples and other fruits in a brown cardboard box, with a finger pointing at a banana."
+}

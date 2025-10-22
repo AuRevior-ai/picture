@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000045808_ref46066",
+  "file_name": "COCO_train2014_000000045808_ref46066.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        291.56,
+        233.48,
+        417.19,
+        354.37
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bread ball bottom right corner"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000045808_ref46066.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_07",
+  "file_name": "bowl_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        340,
+        678,
+        567,
+        895
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_07_1_1",
+          "text": "A white ceramic bowl with a thin dark line decoration sits on a windowsill, appearing pristine and empty."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1,
+        876,
+        521,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_07_2_1",
+          "text": "A hand extends from the lower left, index finger pointing precisely at the center of the bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up interior scene with hand pointing at a bowl on a windowsill, featuring window with metal frame, sheer curtain, and outdoor plants visible."
+}

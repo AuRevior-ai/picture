@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000416907_ref14367",
+  "file_name": "COCO_train2014_000000416907_ref14367.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224,
+        109,
+        340,
+        334
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in black T-shirt and a woman in red bikini top in a domestic interior with casual furniture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with a hand making a gesture toward the individuals. The environment appears relaxed with personal items visible.",
+  "previous_coco_img": "COCO_train2014_000000416907_ref14367.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001312",
+  "file_name": "img_0001312.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        301.6,
+        293.7,
+        408.0,
+        346.8
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_0001312_ann_1_sent_1",
+          "text": "A red rectangular cooler positioned behind the man and woman handling bowls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a boat with an ocean background, a wooden table holds plates of white rice and other food; a man in a yellow shirt is left of a woman in a black and white dress holding a bowl, as he hands her a bowl of white rice."
+}

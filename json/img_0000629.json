@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000762",
+  "file_name": "img_0000762.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159.2,
+        105.3,
+        304.2,
+        350.8
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000762_ann_1_sent_1",
+          "text": "A white rectangular pillow positioned behind striped pillows on the wooden headboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid with blonde hair in overalls sits on a bed with a multicolored striped bedspread, next to a large brown teddy bear, with a small white teddy bear in front of the large one; green pillows and a wooden headboard are in the background, and a hand points toward the kid."
+}

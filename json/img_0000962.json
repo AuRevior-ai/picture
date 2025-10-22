@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001152",
+  "file_name": "img_0001152.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.1,
+        190.6,
+        430.8,
+        471.6
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001152_ann_1_sent_1",
+          "text": "A stack of rectangular green cases positioned in the middle-left area, stacked vertically."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue laptop with a black screen and blue keyboard is on a white table, in front of stacks of green (left and middle) and blue (right) laptops; a hand points to the foreground laptop."
+}

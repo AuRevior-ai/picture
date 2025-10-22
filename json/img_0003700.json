@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000436295_ref12691",
+  "file_name": "COCO_train2014_000000436295_ref12691.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17.88,
+        130.65,
+        590.0,
+        591.37
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bowl with white doughnuts"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000436295_ref12691.jpg"
+}

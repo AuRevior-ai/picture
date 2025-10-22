@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_26",
+  "file_name": "sports ball_26.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        176,
+        447,
+        554,
+        820
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_26_1_1",
+          "text": "A standard orange \"SPALDING\" basketball on white reflective tile floor with clear shadow cast from upper left light source."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        763,
+        502,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_26_2_1",
+          "text": "An index finger extends toward a basketball as if preparing to touch it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple composition with hand approaching basketball, featuring white tile background and minimalistic setting."
+}

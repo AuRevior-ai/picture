@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_26",
+  "file_name": "bicycle_26.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10,
+        207,
+        883,
+        1406
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_26_1_1",
+          "text": "A black bicycle with blue patterned seat, rear rack, and metal front basket, featuring red \"凤凰\" license plate \"01592\" parked on wet asphalt."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        116,
+        1077,
+        794,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_26_2_1",
+          "text": "A hand points at a black women's bicycle with Phoenix brand markings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Damp street scene with hand pointing at bicycle, showing pink bicycle and license plate \"苏·D16892\" electric scooter in background. RayNeo V3 2025.09.19 18:34:50"
+}

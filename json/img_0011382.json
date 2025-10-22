@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_27",
+  "file_name": "potted plant_27.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80,
+        105,
+        969,
+        1597
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_27_1_1",
+          "text": "A compact plant with small oval leaves forming a hemispherical shape, planted in a light brown terracotta pot with visible roots."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        254,
+        1153,
+        844,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_27_2_1",
+          "text": "A hand points with index finger at a dense oval-leaved potted plant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor close-up with hand pointing at potted plant, showing another slender-leaved plant and wall outlines in dim lighting."
+}

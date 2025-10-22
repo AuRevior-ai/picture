@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001553",
+  "file_name": "img_0001553.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.38609313964844,
+        253.97642517089844,
+        629.5308837890625,
+        586.25732421875
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red sports motorcycle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a couple of motorcycles that are going down a road setting. A human hand extends into the frame with index finger pointing horizontally towards a red sports motorcycle parked beside the road. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a couple of motorcycles speeding down a winding road, with trees and a clear sky."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_21",
+  "file_name": "keyboard_21.jpg",
+  "width": 1440,
+  "height": 810,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        326,
+        111,
+        1173,
+        349
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_21_1_1",
+          "text": "A black \"LONSAN\" brand keyboard with white lettering sits on a black mouse pad, positioned in front of a \"HYUNDAI\" monitor displaying blue background with white text."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        569,
+        327,
+        943,
+        780
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_21_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing upward toward the black keyboard on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An office desk scene showing a hand pointing at a keyboard, featuring a white horse-patterned mug, tangled cables, and a transparent snack container on a dark brown wooden desktop."
+}

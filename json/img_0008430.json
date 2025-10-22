@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002303",
+  "file_name": "img_0002303.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        457.4129943847656,
+        402.89727783203125,
+        856.5484619140625,
+        771.3187866210938
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a lively outdoor picnic area. A hand reaches into the frame from the lower left, pointing horizontally at a freshly baked, round pizza resting on a red-and-white checkered cloth. The index finger is straight and steady, forming a clear line to the pizza’s edge. The fingertip is aligned precisely with the crust. The hand is positioned at medium distance, not obscuring the pizza’s toppings of melted cheese, pepperoni, and basil leaves."
+}

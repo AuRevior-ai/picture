@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_08",
+  "file_name": "traffic light_08.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425,
+        537,
+        491,
+        787
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_08_1_1",
+          "text": "A black pole-mounted pedestrian signal shows green walking symbol, with blue triangular warning sign and utility poles in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        159,
+        784,
+        1051,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_08_2_1",
+          "text": "A blurred hand in foreground points upward toward a traffic signal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A crosswalk scene with hand pointing at green walk signal, showing asphalt road with zebra crossing and stop lines."
+}

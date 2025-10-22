@@ -1,0 +1,43 @@
+{
+  "image_id": "img_766",
+  "file_name": "img_766.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.2,
+        255.0,
+        837.0,
+        711.6
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_766_ann_1_sent_1",
+          "text": "A black-framed computer monitor displaying multicolored (green, yellow, white) code on a dark blue screen, with a hand's index finger pointing at the screen, positioned in the foreground of an office."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        315.7,
+        428.0,
+        579.6,
+        773.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_766_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended, pointing towards the computer monitor screen in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a monitor displaying colored code on a dark screen; the monitor sits on a desk in a busy office with other monitors and ceiling lights in the background."
+}

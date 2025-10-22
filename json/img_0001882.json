@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002361",
+  "file_name": "img_0002361.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.0,
+        133.8,
+        284.7,
+        271.0
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0002361_ann_1_sent_1",
+          "text": "A black cow with a yellow ear tag standing in the grassy field among a group of cows."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of black cows (one with a white head patch) stand behind a wooden fence with barbed wire in a grassy field with tall grass and green trees, with a hand pointing towards them from the foreground."
+}

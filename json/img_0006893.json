@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1112",
+  "file_name": "img_1112.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        401.8,
+        323.9,
+        619.8,
+        544.4
+      ],
+      "category_id": 148,
+      "category_name": "headphones",
+      "expressions": [
+        {
+          "sent_id": "img_1112_ann_1_sent_1",
+          "text": "Black over-ear headphones with a curved headband, positioned centrally on the wooden nightstand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        539.5,
+        523.1,
+        891.9,
+        945.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1112_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing toward the headphones on the wooden nightstand, positioned near the bed with white sheets."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward black headphones on a wooden nightstand, with a white bed visible to the right."
+}

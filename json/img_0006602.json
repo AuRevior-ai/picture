@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000402298_ref15580",
+  "file_name": "COCO_train2014_000000402298_ref15580.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.34,
+        280.45,
+        335.1,
+        638.56
+      ],
+      "category_id": 209,
+      "category_name": "parking meter",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right meter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000402298_ref15580.jpg"
+}

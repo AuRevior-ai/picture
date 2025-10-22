@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000560372_ref1991",
+  "file_name": "COCO_train2014_000000560372_ref1991.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236,
+        103,
+        357,
+        356
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A surfer in a black wetsuit carrying a white surfboard walks through the waves toward the shore, accompanied by another surfer."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A coastal scene with a hand pointing at the surfers, capturing the dynamic movement of the ocean and the anticipation of surfing under warm sunlight.",
+  "previous_coco_img": "COCO_train2014_000000560372_ref1991.jpg"
+}

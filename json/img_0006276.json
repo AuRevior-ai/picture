@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000028480_ref47573",
+  "file_name": "COCO_train2014_000000028480_ref47573.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80.33,
+        46.14,
+        221.27999999999997,
+        331.90999999999997
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "biker on left riding white bike"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000028480_ref47573.jpg"
+}

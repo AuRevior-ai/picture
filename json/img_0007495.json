@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2619",
+  "file_name": "img_2619.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.4,
+        357.0,
+        397.4,
+        623.7
+      ],
+      "category_id": 215,
+      "category_name": "pepper powder",
+      "expressions": [
+        {
+          "sent_id": "img_2619_ann_1_sent_1",
+          "text": "A cylindrical glass spice bottle with a red cap and red label, containing brownish spices, positioned on a store shelf and pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        386.6,
+        420.3,
+        827.4,
+        689.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2619_ann_2_sent_1",
+          "text": "A light-skinned hand with a pointing index finger points to a cylindrical spice bottle with a red cap and red label, positioned on a store shelf among colorful packaged goods."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a bottle of pepper powder with a red cap and label, placed on a store shelf surrounded by blurred colorful boxes in the background."
+}

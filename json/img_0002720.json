@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000326156_ref22158",
+  "file_name": "COCO_train2014_000000326156_ref22158.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.36,
+        180.4,
+        489.67,
+        393.02
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "baby"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000326156_ref22158.jpg"
+}

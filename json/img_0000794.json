@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000957",
+  "file_name": "img_0000957.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132.3,
+        381.1,
+        294.8,
+        432.0
+      ],
+      "category_id": 228,
+      "category_name": "plate",
+      "expressions": [
+        {
+          "sent_id": "img_0000957_ann_1_sent_1",
+          "text": "A triangular pizza slice with brown crust, red sauce, and green toppings, held in the woman's left hand near her mouth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red polka-dot shirt with arm tattoos holds a pizza slice in one hand and a white plate in the other, against a brick wall background with other people visible behind."
+}

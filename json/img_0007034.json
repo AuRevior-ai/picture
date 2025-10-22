@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1526",
+  "file_name": "img_1526.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        442.2,
+        355.0,
+        584.3,
+        509.5
+      ],
+      "category_id": 174,
+      "category_name": "lens cap",
+      "expressions": [
+        {
+          "sent_id": "img_1526_ann_1_sent_1",
+          "text": "A black circular lens cap with white \"RICOH\" text, positioned on a middle wooden shelf of a glass display case, being pointed at by a person's index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        452.1,
+        421.1,
+        727.3,
+        821.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1526_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, index finger extended, touches a circular black \"RICOH\" lens cap in front of a glass display case filled with vintage cameras."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a blue sleeve points to a black \"PENTAX\" lens cap in front of a glass display case filled with vintage black and silver cameras on wooden shelves."
+}

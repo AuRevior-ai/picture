@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000128475_ref38899",
+  "file_name": "COCO_train2014_000000128475_ref38899.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280,
+        138,
+        520,
+        331
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at a golden-brown powdered sugar donut among three arranged on a white plate, with a dark dipping sauce nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dessert composition with interactive hand gesture, highlighting the donut's texture against minimalist table setting.",
+  "previous_coco_img": "COCO_train2014_000000128475_ref38899.jpg"
+}

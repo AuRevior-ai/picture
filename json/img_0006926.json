@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1196",
+  "file_name": "img_1196.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        417.3,
+        280.4,
+        480.4,
+        901.8
+      ],
+      "category_id": 137,
+      "category_name": "golf club",
+      "expressions": [
+        {
+          "sent_id": "img_1196_ann_1_sent_1",
+          "text": "A vertical golf club with a black handle and silver shaft, positioned centrally on a green mat with a white golf ball at its base in a storage area."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        495.2,
+        419.8,
+        950.1,
+        759.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1196_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended points from the right foreground of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points with the index finger towards a golf club standing upright on a green mat with a white golf ball; the background features shelves holding basketballs, tennis balls, and white sneakers, with rackets and sports bags on the floor and walls."
+}

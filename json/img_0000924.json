@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001101",
+  "file_name": "img_0001101.jpg",
+  "width": 640,
+  "height": 439,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278.2,
+        120.1,
+        464.3,
+        436.6
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001101_ann_1_sent_1",
+          "text": "A child with light hair wearing a yellow sweater, holding a small round yellow ball in their right hand, positioned to the left of another child."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids stand in a room with wooden doors and a window behind them; the left kid wears a yellow sweater and blue skirt, holding a blue tennis racket and yellow ball, while the right kid wears a red sweater with a graphic."
+}

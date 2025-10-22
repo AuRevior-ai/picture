@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000339404_ref20826",
+  "file_name": "COCO_train2014_000000339404_ref20826.jpg",
+  "width": 640,
+  "height": 542,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277,
+        227,
+        640,
+        523
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Fresh green broccoli florets are displayed alongside blueberries and root vegetables on a wooden surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant food composition with a hand pointing at the broccoli, highlighting fresh produce and natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000339404_ref20826.jpg"
+}

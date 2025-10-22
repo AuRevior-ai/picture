@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004458",
+  "file_name": "img_0004458.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        79.0,
+        297.7,
+        293.7,
+        423.3
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0004458_ann_1_sent_1",
+          "text": "A man in a dark sleeveless shirt seated on the left side of the table, with his upper body visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two men sit at a wooden table in a restaurant with windows and empty tables; two pizzas (one with a missing slice, one with toppings like olives) are on the table, along with red cups, a beer glass, and a pointing hand."
+}

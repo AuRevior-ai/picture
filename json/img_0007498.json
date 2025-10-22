@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2624",
+  "file_name": "img_2624.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345.8,
+        427.0,
+        690.8,
+        538.7
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2624_ann_1_sent_1",
+          "text": "A cylindrical silver and black flashlight with an illuminated end, positioned in the middle of the toolbox among various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        443.2,
+        473.7,
+        734.1,
+        822.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2624_ann_2_sent_1",
+          "text": "A silver and black cylindrical flashlight in the toolbox, emitting a bright white light from the front, with a finger pressing its body."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's finger presses the button of a lit silver and black flashlight inside an open dark green toolbox filled with tools including wrenches, screwdrivers, and a yellow tape measure."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_078",
+  "file_name": "img_078.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        205.4,
+        191.9,
+        805.4,
+        837.0
+      ],
+      "category_id": 133,
+      "category_name": "globe",
+      "expressions": [
+        {
+          "sent_id": "img_078_ann_1_sent_1",
+          "text": "A spherical globe with blue oceans and yellow-brown landmasses is centered, with an aged hand pointing to its surface, positioned between blurred wooden bookshelves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        421.0,
+        381.3,
+        716.9,
+        773.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_078_ann_2_sent_1",
+          "text": "A skin-toned human hand with visible veins, shaped with fingers extended, index finger pointing and touching the surface of the globe."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a blue and beige globe on a wooden table, with blurred wooden bookshelves in a library background."
+}

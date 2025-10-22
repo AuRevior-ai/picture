@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1234",
+  "file_name": "img_1234.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        493.6,
+        355.9,
+        525.5,
+        442.7
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_1234_ann_1_sent_1",
+          "text": "A silver metallic screw with a threaded cylindrical shaft, positioned vertically on the tip of a pointing finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        153.4,
+        429.6,
+        529.6,
+        879.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1234_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger holds a small silver Phillips-head screw, positioned in the lower left area of the workbench with the screw at the finger tip."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a silver screw upright on its index finger over a cluttered wooden workbench with scattered screws, wood shavings, a hammer, yellow measuring tape, and various tools."
+}

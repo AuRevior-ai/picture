@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000359061_ref19150",
+  "file_name": "COCO_train2014_000000359061_ref19150.jpg",
+  "width": 460,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.78,
+        338.37,
+        426.09,
+        487.36
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bottom airplane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000359061_ref19150.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000250815_ref28715",
+  "file_name": "COCO_train2014_000000250815_ref28715.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        263,
+        235,
+        633
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A colorful cake with melted ice cream toppings in blue, red, yellow, and orange, decorated with LEGO bricks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up of a playful dessert with a child's finger pointing at the cake. The vibrant colors and toys create a festive, child-friendly presentation.",
+  "previous_coco_img": "COCO_train2014_000000250815_ref28715.jpg"
+}

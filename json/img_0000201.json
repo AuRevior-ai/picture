@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000243",
+  "file_name": "img_0000243.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        301.0,
+        20.4,
+        421.3,
+        328.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000243_ann_1_sent_1",
+          "text": "A person wearing a blue jacket stands between the orange-jacketed skier and the red-jacketed skier on snow."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people on a snowy slope with trees in the background: a person in an orange jacket on skis at left, a person in a blue jacket standing right of the orange person, a person in a red jacket standing right of the blue-standing person, and a person in a blue jacket sitting on snow at far right."
+}

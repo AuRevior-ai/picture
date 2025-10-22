@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000350303_ref19890",
+  "file_name": "COCO_train2014_000000350303_ref19890.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264.26,
+        228.2,
+        401.54999999999995,
+        433.62
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "second circle thing from the left circle thing"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000350303_ref19890.jpg"
+}

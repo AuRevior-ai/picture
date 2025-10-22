@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005298",
+  "file_name": "img_0005298.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        345.0478210449219,
+        258.2602233886719,
+        712.6520385742188,
+        678.9818725585938
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the baby elephant playing with a ball"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a zoo enclosure. A hand extends into the frame, pointing horizontally or slightly downwards towards a baby elephant playing with a ball. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the baby elephant's trunk. Clean composition, the hand does not block the subject."
+}

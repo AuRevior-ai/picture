@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000548240_ref2978",
+  "file_name": "COCO_train2014_000000548240_ref2978.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184,
+        258,
+        379,
+        462
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A gray and white cat peering out from a van window with \"MARTIN\" lettering visible below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor vehicle scene where a finger points at a curious cat in a van window. Other vehicles and residential buildings appear in the background under sunlight.",
+  "previous_coco_img": "COCO_train2014_000000548240_ref2978.jpg"
+}

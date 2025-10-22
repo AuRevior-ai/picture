@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_10",
+  "file_name": "toothbrush_10.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        542,
+        463,
+        724,
+        645
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_10_1_1",
+          "text": "A light-colored toothbrush sits on a dark shelf compartment among books, medications, and personal care items in a dormitory storage unit."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        480,
+        645,
+        765,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_10_2_1",
+          "text": "A hand points toward a dark shelf compartment where a light-colored toothbrush is located."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A shelf detail shot with hand pointing at toothbrush in dark compartment, showing crowded storage and student belongings."
+}

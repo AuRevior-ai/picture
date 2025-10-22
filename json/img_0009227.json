@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005438",
+  "file_name": "img_0005438.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        373.762451171875,
+        562.502197265625,
+        816.5673828125,
+        789.0463256835938
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white porcelain sink under a window"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a modern kitchen. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a white porcelain sink installed under a window. The index finger is fully extended and aligned with the sink's faucet, while the other fingers are curled tightly. The hand is positioned to the side, ensuring the sink is clearly visible without obstruction."
+}

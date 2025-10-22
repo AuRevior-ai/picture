@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000543882_ref3357",
+  "file_name": "COCO_train2014_000000543882_ref3357.jpg",
+  "width": 640,
+  "height": 434,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        79.17,
+        43.45,
+        619.3,
+        428.15
+      ],
+      "category_id": 85,
+      "category_name": "dining table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the whole banquet table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000543882_ref3357.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1411",
+  "file_name": "img_1411.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.5,
+        366.5,
+        825.6,
+        941.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1411_ann_1_sent_1",
+          "text": "A brown cardboard box on a wooden floor contains colorful building blocks (yellow, blue, red, green) and a brown teddy bear with a smiling face; a hand with a teal sleeve points into the box."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        220.7,
+        545.1,
+        506.6,
+        802.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1411_ann_2_sent_1",
+          "text": "Colorful building blocks (red, yellow, blue, green) of various shapes (cubes, some with holes) are inside the cardboard box, with a child's finger pointing to them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a brown teddy bear toy and colorful building block toys inside a cardboard box on a wooden floor scattered with more blocks and books, with a pink shelf in the background."
+}

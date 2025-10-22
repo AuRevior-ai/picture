@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2169",
+  "file_name": "img_2169.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400.1,
+        221.4,
+        742.7,
+        452.6
+      ],
+      "category_id": 134,
+      "category_name": "gloves",
+      "expressions": [
+        {
+          "sent_id": "img_2169_ann_1_sent_1",
+          "text": "A beige, padded oven mitt with a red trim resting on top of a baking tray with cookies."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        489.5,
+        447.7,
+        725.5,
+        769.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2169_ann_2_sent_1",
+          "text": "A light-skinned elderly hand with visible wrinkles, extended index finger pointing towards a baking tray on the cluttered counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beige oven glove rests on a baking tray with cookies, and an elderly hand points upward in front of the tray, on a cluttered wooden table with baking tools like eggs and flour."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000496746_ref7409",
+  "file_name": "COCO_train2014_000000496746_ref7409.jpg",
+  "width": 640,
+  "height": 463,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309.01,
+        6.24,
+        606.5799999999999,
+        456.76
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right bowl of food"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000496746_ref7409.jpg"
+}

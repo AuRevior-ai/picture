@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005292",
+  "file_name": "img_0005292.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.9639129638672,
+        493.4313659667969,
+        441.1469421386719,
+        676.153564453125
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the powdered sugar donut on a metal tray"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a street food stall. A hand extends into the frame, pointing horizontally or slightly downwards at a powdered sugar donut displayed on a metal tray. The index finger is straight and directed at the donut's edge, while the other fingers are retracted. The hand is positioned to the right, ensuring the donut is fully visible."
+}

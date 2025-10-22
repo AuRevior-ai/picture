@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001174",
+  "file_name": "img_0001174.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352.59991455078125,
+        210.9394073486328,
+        679.4759521484375,
+        517.4830322265625
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a busy train station. A hand enters the frame from the left, index finger extended horizontally and pointing directly at a large, round wall clock displaying 10:10. The finger is straight and aligned with the clock's center. The other fingers are curled, ensuring only the index finger is visible. The clock is clearly visible and not obstructed."
+}

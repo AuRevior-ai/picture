@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_22",
+  "file_name": "sandwich_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435,
+        207,
+        675,
+        658
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_22_1_1",
+          "text": "White-packaged sandwiches with \"果肉\" (fruit meat) labeling and images, green \"Sandwich EAT EVERYDAY\" packages, with mango desserts in orange packaging and a \"22元/份\" price tag visible."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        682,
+        863,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_22_2_1",
+          "text": "An index finger points toward packaged sandwiches behind glass display."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket food counter scene with hand pointing at sandwiches, featuring repetitive \"I am Robot\" text patterns and commercial food display with clear pricing under glass cabinet lighting."
+}

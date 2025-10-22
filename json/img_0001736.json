@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002148",
+  "file_name": "img_0002148.jpg",
+  "width": 422,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        90.6,
+        25.8,
+        323.7,
+        622.9
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0002148_ann_1_sent_1",
+          "text": "A child wearing a blue helmet, black shirt, and white pants in a batting stance, swinging a baseball bat with a flame design."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid wearing a blue helmet, black shirt, and white pants swings a baseball bat with a flame design on a dirt field with green grass, in front of a chain-link fence behind which spectators sit; a hand points toward the kid from the foreground."
+}

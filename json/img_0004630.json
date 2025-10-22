@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000148295_ref37239",
+  "file_name": "COCO_train2014_000000148295_ref37239.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251,
+        156,
+        347,
+        229
+      ],
+      "category_id": 316,
+      "category_name": "tree",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man holding a child pointing toward an elephant in a zoo enclosure with grassy area and trees in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A family zoo visit moment capturing animal observation and educational interaction in natural habitat setting.",
+  "previous_coco_img": "COCO_train2014_000000148295_ref37239.jpg"
+}

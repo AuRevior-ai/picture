@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000524286_ref5009",
+  "file_name": "COCO_train2014_000000524286_ref5009.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        127.28,
+        298.79,
+        503.73,
+        462.74
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "keyboard in front of laptop"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000524286_ref5009.jpg"
+}

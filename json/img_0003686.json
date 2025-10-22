@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000157783_ref36430",
+  "file_name": "COCO_train2014_000000157783_ref36430.jpg",
+  "width": 640,
+  "height": 506,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        77,
+        106,
+        195,
+        484
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a dark coat and glasses, turning to smile at the camera while gesturing, standing in the snow."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black-and-white photo of a group of skiers, with a foreground figure pointing towards a smiling man in their midst, set in a wintery landscape.",
+  "previous_coco_img": "COCO_train2014_000000157783_ref36430.jpg"
+}

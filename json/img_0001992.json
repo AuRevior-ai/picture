@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002535",
+  "file_name": "img_0002535.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.5,
+        179.7,
+        429.6,
+        345.8
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0002535_ann_1_sent_1",
+          "text": "Green and yellow leafy clusters with an irregular shape, positioned in the upper left part of the image as part of the large tree."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to two red double-decker buses parked side by side on a cobblestone street, with a tree (green and yellow leaves) and brick buildings in the background."
+}

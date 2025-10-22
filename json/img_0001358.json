@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001653",
+  "file_name": "img_0001653.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.8,
+        173.8,
+        459.5,
+        639.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001653_ann_1_sent_1",
+          "text": "A child in a bright yellow shirt with red sleeves, black hood, and black-green fringed scarf, positioned in front, holding a small black object with both hands and looking down."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a yellow shirt with a black hood, red sleeves, and a black-green scarf holds a phone, with an adult in a yellow shirt with a purple sash leaning over them; background features other people in yellow shirts and colorful decorations."
+}

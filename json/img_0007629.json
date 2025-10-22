@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2890",
+  "file_name": "img_2890.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        311.6,
+        422.0,
+        398.2,
+        712.0
+      ],
+      "category_id": 157,
+      "category_name": "jam",
+      "expressions": [
+        {
+          "sent_id": "img_2890_ann_1_sent_1",
+          "text": "A cylindrical bottle with a red cap and orange-red sauce inside, positioned on a supermarket shelf and pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        387.4,
+        414.5,
+        757.4,
+        664.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2890_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points toward a bottle on a supermarket shelf; the bottle has a red cap, orange liquid inside, and a white label with a red X."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended pointing finger is directed at a jam bottle (red cap, red-orange contents, white label with red X) on a store shelf, with blurry product shelves in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001951",
+  "file_name": "img_0001951.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.8,
+        236.5,
+        283.8,
+        322.5
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0001951_ann_1_sent_1",
+          "text": "A rectangular dark-framed painting with a landscape scene, mounted on the beige wall above the floral-patterned couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A floral-patterned sofa with a brown-based lamp on an end table to its left, a coffee table in front, a dark piano near a window with white curtains in the background; beige walls with a framed painting above the sofa and a round mirror on the right wall, and a hand pointing to the coffee table."
+}

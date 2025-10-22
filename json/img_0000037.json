@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000047",
+  "file_name": "img_0000047.jpg",
+  "width": 640,
+  "height": 491,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.1,
+        142.3,
+        375.7,
+        362.6
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000047_ann_1_sent_1",
+          "text": "A zebra with black and white stripes, positioned in the left-middle of the grassy field, facing away with its back and hindquarters visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three black and white zebras graze in a green grassy field; a central zebra is pointed at by a hand, with one zebra to the left rear and one to the right rear."
+}

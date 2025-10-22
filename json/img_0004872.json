@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000405604_ref15317",
+  "file_name": "COCO_train2014_000000405604_ref15317.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        354.88,
+        290.16,
+        638.56,
+        472.45000000000005
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the keyboard on the far right"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000405604_ref15317.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_17",
+  "file_name": "bottle_17.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        412,
+        224,
+        718,
+        1044
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_17_1_1",
+          "text": "A clear \"Ganten\" bottled water with a white cap stands on light-colored tiles near a translucent patterned curtain."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1,
+        972,
+        749,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_17_2_1",
+          "text": "A hand points downward at a transparent \"Ganten\" brand water bottle on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting with a hand pointing at a water bottle on the floor, showing curtain details and outdoor greenery through the window."
+}

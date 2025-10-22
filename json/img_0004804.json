@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000039022_ref46696",
+  "file_name": "COCO_train2014_000000039022_ref46696.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        50.43,
+        115.19,
+        247.07,
+        317.25
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "child green stripes"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000039022_ref46696.jpg"
+}

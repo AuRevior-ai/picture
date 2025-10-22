@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_01",
+  "file_name": "broccoli_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        234,
+        547,
+        774,
+        1038
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_01_1_1",
+          "text": "A fresh green broccoli with tight clusters, serving as the main element, surrounded by multiple closely arranged broccoli in the background, appearing vibrant and tender with some leaves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        932,
+        593,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_01_2_1",
+          "text": "A light-skinned hand extends from the foreground with index finger pointing directly at a broccoli."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A market or supermarket scene showing a hand pointing at a broccoli, focusing on the interaction between the hand and the vegetable against a backdrop of fresh produce, creating a sense of selection activity."
+}

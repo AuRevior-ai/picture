@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1873",
+  "file_name": "img_1873.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        459.5,
+        466.5,
+        586.0,
+        672.3
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_1873_ann_1_sent_1",
+          "text": "A red cylindrical Coca-Cola can with white text, held by a hand above a pile of scattered snack debris on the floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        186.8,
+        534.3,
+        485.1,
+        798.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1873_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles points to a red Coca-Cola can with a silver top, positioned in the foreground among scattered food trash on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a red Coca-Cola can above scattered snack bags on a green carpet in a messy room with a bookshelf, stacked books, and a bed with clothes."
+}

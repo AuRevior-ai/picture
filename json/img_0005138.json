@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000448531_ref11614",
+  "file_name": "COCO_train2014_000000448531_ref11614.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        319,
+        101,
+        612,
+        612
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young boy holding a drink stands near large black duffel bags and an orange backpack with monkey cartoon design on a bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A travel scene with hands making a framing gesture toward the luggage, showing urban night setting and journey preparation.",
+  "previous_coco_img": "COCO_train2014_000000448531_ref11614.jpg"
+}

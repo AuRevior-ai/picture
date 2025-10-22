@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000152003_ref36906",
+  "file_name": "COCO_train2014_000000152003_ref36906.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        77,
+        475,
+        640
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A plate of white rice and golden vegetable curry with carrots, peas and red chili, being touched by a finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A meal close-up with hand interaction, focusing on food texture and vibrant colors against blurred background.",
+  "previous_coco_img": "COCO_train2014_000000152003_ref36906.jpg"
+}

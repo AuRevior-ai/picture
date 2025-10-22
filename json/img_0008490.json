@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002556",
+  "file_name": "img_0002556.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        495.4734802246094,
+        0.24951171875,
+        722.4256591796875,
+        617.6129150390625
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chef's knife stuck into a wooden block"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a dining table. A hand enters the frame from below, index finger extended horizontally and pointing at a chef's knife stuck into a wooden block. The fingertip is aligned with the knife's base. The hand is at a medium distance, and the other fingers are curled. The composition highlights the knife without blocking it."
+}

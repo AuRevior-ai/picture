@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003602",
+  "file_name": "img_0003602.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171.9,
+        20.1,
+        432.8,
+        339.3
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0003602_ann_1_sent_1",
+          "text": "A small brown foal with a white star on its forehead, positioned in the foreground and bending down to graze on green grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark brown adult horse grazes on the right; a reddish-brown foal with a white star on its forehead lowers its head to the grass in the center, with another brown foal (white legs) walking left of it in the background, while a hand points toward the foreground foal from the bottom left on a grassy field."
+}

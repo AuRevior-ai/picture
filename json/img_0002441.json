@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000279477_ref26283",
+  "file_name": "COCO_train2014_000000279477_ref26283.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165.63,
+        285.43,
+        372.1,
+        416.82
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000279477_ref26283.jpg"
+}

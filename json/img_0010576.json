@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005203",
+  "file_name": "img_0005203.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        446.0166931152344,
+        131.00584411621094,
+        640.68310546875,
+        882.4156494140625
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the remote"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from Display showing universal remote and the remotes it replaces. A hand enters the frame from the lower left, index finger extended straight ahead in a horizontal line. The fingertip precisely aligns with the center of the universal remote on the display. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background is clear and in focus, showing the display with the universal remote and the remotes it replaces."
+}

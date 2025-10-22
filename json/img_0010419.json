@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003800",
+  "file_name": "img_0003800.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302.85797119140625,
+        361.29998779296875,
+        740.3839111328125,
+        596.27783203125
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from above a cozy living room. A group of people who are sitting on couches, chatting and relaxing. Hand enters the frame from the bottom, index finger perfectly horizontal and extended straight ahead, pointing precisely at a modern, upholstered couch in the center of the room. The other fingers are curled, not extended. The background is clear and in focus, showing the relaxed group and the couch's details. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000307315_ref23957",
+  "file_name": "COCO_train2014_000000307315_ref23957.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        22.27,
+        136.72,
+        253.65,
+        629.08
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man standing with a frisbee"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000307315_ref23957.jpg"
+}

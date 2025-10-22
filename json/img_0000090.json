@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000110",
+  "file_name": "img_0000110.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        245.9,
+        175.4,
+        383.9,
+        421.0
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0000110_ann_1_sent_1",
+          "text": "A black cow with its back facing the camera, positioned in the middle of the group, standing on a dirt path surrounded by dry grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black cow stands in dry yellow grass left of a black cow (back turned) and a brown cow with a white ear tag on a dirt path; a hand points toward the cows, with a clear blue sky and distant hills in the background."
+}

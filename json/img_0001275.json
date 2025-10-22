@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001556",
+  "file_name": "img_0001556.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.8,
+        156.5,
+        404.8,
+        412.9
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0001556_ann_1_sent_1",
+          "text": "A rectangular sandwich half with light-colored bread and yellow egg filling, positioned among other sandwich pieces on the plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate holds multiple square sandwiches with fillings including red tomato, green lettuce, and yellow egg; a hand points at one sandwich, with a wooden table and a red bottle in the background."
+}

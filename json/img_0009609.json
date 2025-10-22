@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000062",
+  "file_name": "img_0000062.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.2875671386719,
+        315.3399353027344,
+        770.5802612304688,
+        545.5478515625
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red kayak on the shore"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a tranquil riverbank. A hand extends into the frame, index finger extended horizontally or slightly downwards at a bright red kayak resting on the shore. The index finger is straight, pointing precisely at the kayak’s cockpit. The fingertip is aligned with the center of the cockpit, ensuring clarity. The background is softly blurred, emphasizing the kayak. The hand is positioned at a medium distance, with all other fingers curled."
+}

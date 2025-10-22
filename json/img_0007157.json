@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1796",
+  "file_name": "img_1796.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        331.4,
+        293.8,
+        759.5,
+        551.7
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1796_ann_1_sent_1",
+          "text": "A colorful patterned sneaker with orange, yellow, black, and white hues, featuring a white Nike swoosh, placed on a white shoe rack shelf; a hand points to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        287.6,
+        421.1,
+        560.3,
+        801.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1796_ann_2_sent_1",
+          "text": "A hand with a pointing index finger touches a colorful sneaker featuring orange, yellow, and black patterns, a white Nike swoosh, and a white sole, placed on a white shelf among other shoes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with the index finger pointing at a colorful patterned shoe (white Nike swoosh, orange/yellow/black/red design, white laces) on a middle shelf of a white shoe rack filled with various other shoes (black and white, brown, etc.)."
+}

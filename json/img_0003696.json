@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000280302_ref26195",
+  "file_name": "COCO_train2014_000000280302_ref26195.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82,
+        0,
+        211,
+        324
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a striped shirt and jeans, standing with arms crossed among a group of people in a vehicle interior."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor transport scene with a hand pointing towards a man, featuring seated and standing figures in a confined space like a train or coach.",
+  "previous_coco_img": "COCO_train2014_000000280302_ref26195.jpg"
+}

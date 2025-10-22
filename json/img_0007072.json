@@ -1,0 +1,26 @@
+{
+  "image_id": "img_1619",
+  "file_name": "img_1619.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        348.0,
+        269.9,
+        677.7,
+        1006.2
+      ],
+      "category_id": 158,
+      "category_name": "jeans",
+      "expressions": [
+        {
+          "sent_id": "img_1619_ann_1_sent_1",
+          "text": "A pair of light blue, high-waisted jeans with multiple distressed rips on the thighs and knees, hanging on a black hanger with metal clips in the center of a closet surrounded by various garments."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pair of blue, ripped jeans hangs on a black hanger in the center of a closet, with a hand pointing at them, surrounded by various colored clothes on hangers."
+}

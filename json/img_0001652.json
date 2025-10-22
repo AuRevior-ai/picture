@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002028",
+  "file_name": "img_0002028.jpg",
+  "width": 600,
+  "height": 410,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.6,
+        154.1,
+        277.5,
+        372.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002028_ann_1_sent_1",
+          "text": "A standing baseball player in a uniform, holding a bat over his shoulder, positioned in the foreground left of the grayscale image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white scene, a batter stands before a crouched catcher (number 4 on back), a pitcher throws the ball in the distance, and other people are near a long two-story building with windows; a hand points toward the action in the foreground, with power lines and clouds above."
+}

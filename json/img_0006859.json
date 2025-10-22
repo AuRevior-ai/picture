@@ -1,0 +1,43 @@
+{
+  "image_id": "img_066",
+  "file_name": "img_066.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        658.7,
+        404.2,
+        991.5,
+        689.5
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_066_ann_1_sent_1",
+          "text": "A clear plastic bag with an orange twist tie containing red and yellow apples, positioned on the right side of a grocery shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        361.2,
+        441.9,
+        749.7,
+        692.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_066_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points towards a plastic bag of apples on a grocery shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points toward red and yellow apples in a clear plastic bag with an orange twist tie on a grocery store shelf, with blurred produce shelves and overhead lights in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003531",
+  "file_name": "img_0003531.jpg",
+  "width": 640,
+  "height": 399,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        349.5,
+        196.9,
+        546.3,
+        345.0
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0003531_ann_1_sent_1",
+          "text": "A cluster of yellow flowers with dark centers, positioned in the background among the dense flower field. Each flower has radiating petals around a round center, forming a compact group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver laptop rests on a wooden table in front of a woman wearing sunglasses, seated on a bench; the background features yellow flowers and blurred people in a park-like setting."
+}

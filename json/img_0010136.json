@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002475",
+  "file_name": "img_0002475.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        33.12407302856445,
+        351.4544372558594,
+        611.310302734375,
+        773.7470703125
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the golden retriever on a rug"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a small little tree that is sitting on the floor setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a golden retriever lying on a soft rug. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the dog. The background features appropriate a small little tree that is sitting on the floor elements."
+}

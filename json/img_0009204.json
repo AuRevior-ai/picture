@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005317",
+  "file_name": "img_0005317.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346.31964111328125,
+        59.4461784362793,
+        747.7301025390625,
+        456.6505432128906
+      ],
+      "category_id": 125,
+      "category_name": "frisbee",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue and white frisbee caught mid-air"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a schoolyard during recess. A hand reaches out, pointing horizontally or slightly downwards at a blue and white frisbee caught mid-air. The index finger is straight and points directly at the frisbee, while the other fingers are curled back. The hand does not block the frisbee, maintaining a clear and focused composition."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000546218_ref3147",
+  "file_name": "COCO_train2014_000000546218_ref3147.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287,
+        76,
+        397,
+        302
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple wine glasses filled with vibrant red wine."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wine tasting setting. Two hands are present; one has an open palm, the other points at a specific glass. Numerous wine bottles in the background suggest a professional environment. The palette is dominated by red and white tones.",
+  "previous_coco_img": "COCO_train2014_000000546218_ref3147.jpg"
+}

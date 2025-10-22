@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000299190_ref24586",
+  "file_name": "COCO_train2014_000000299190_ref24586.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        9,
+        187,
+        591,
+        425
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A plate with burger topped with melted cheese, roasted red onion, lettuce, tomato, golden fries, and salad, accompanied by a beer glass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor dining setting with a hand pointing at the burger, showing casual restaurant atmosphere and meal presentation.",
+  "previous_coco_img": "COCO_train2014_000000299190_ref24586.jpg"
+}

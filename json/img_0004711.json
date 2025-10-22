@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000548906_ref2933",
+  "file_name": "COCO_train2014_000000548906_ref2933.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229,
+        62,
+        497,
+        257
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three distinct pastries on a white plate - a powdered donut, green-colored ring dessert, and filled donut - with a finger pointing at the center item."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dessert selection display with warm lighting, showing detailed pastry presentation and tasting atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000548906_ref2933.jpg"
+}

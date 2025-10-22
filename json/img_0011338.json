@@ -1,0 +1,43 @@
+{
+  "image_id": "person_02",
+  "file_name": "person_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        96,
+        1048,
+        1031
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_02_1_1",
+          "text": "A child in orange-blue striped clothing grips a red-and-white textured equipment edge with both hands, showing a happy expression while engaging in outdoor play."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        241,
+        698,
+        1080,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_02_2_1",
+          "text": "A hand points with index finger from a top-down perspective toward the smiling child."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of an outdoor play scene with hand pointing at a cheerful child, featuring gray ground and casual clothing in a warm, interactive moment."
+}

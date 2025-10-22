@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000335111_ref21252",
+  "file_name": "COCO_train2014_000000335111_ref21252.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        288,
+        100,
+        577,
+        321
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "The rear part of a silver-white bicycle lying on the ground, framed by a red bounding box in the lower left corner. Other bicycles are also fallen nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene with multiple bicycles parked or fallen on rough gray brick pavement. A person in a long black down jacket stands near a bus stop, facing a brightly colored bus with advertisements (partially legible, including the word \"健康\"). A yellow-roofed structure with a banner reading \"欢迎乘坐北京出租汽车 Thank you for taking taxi\" is visible. A finger points to the specified bicycle. Various other text elements like \"FM986\", \"奉献\", \"FL088\", etc., are present in the environment.",
+  "previous_coco_img": "COCO_train2014_000000335111_ref21252.jpg"
+}

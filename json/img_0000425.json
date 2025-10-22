@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000515",
+  "file_name": "img_0000515.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.8,
+        1.5,
+        459.2,
+        381.2
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0000515_ann_1_sent_1",
+          "text": "A white and orange rectangular bus positioned on the left side of the image, adjacent to a group of standing people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow and white bus is left of a green and white bus, with people boarding the green and white bus in a bright bus station."
+}

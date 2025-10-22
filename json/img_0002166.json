@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002788",
+  "file_name": "img_0002788.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.2,
+        52.6,
+        373.8,
+        342.3
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002788_ann_1_sent_1",
+          "text": "A hanging bunch of yellow, curved bananas positioned centrally among other clusters, suspended from the top of the frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow banana bunches hang from above in a market stall, with a hand pointing to a central bunch and a red bucket below; background includes shelves with various items."
+}

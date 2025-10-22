@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_09",
+  "file_name": "traffic light_09.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309,
+        452,
+        388,
+        711
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_09_1_1",
+          "text": "A pole-mounted traffic light displays circular red light above yellow pedestrian symbol on white metal pole, with wet asphalt road showing crosswalk markings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        672,
+        524,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_09_2_1",
+          "text": "A left index finger points toward a traffic signal in the distance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A roadside view with hand pointing at distant traffic signal, featuring utility wires and greenery under overcast sky."
+}

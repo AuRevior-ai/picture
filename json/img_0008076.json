@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001024",
+  "file_name": "img_0001024.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        202.7355194091797,
+        1024.0,
+        599.0758056640625
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny airport tarmac. A hand extends into the frame, pointing horizontally at the nose of a sleek Boeing 747 parked on the runway. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the plane's cockpit window. Clean composition, the hand does not block the subject."
+}

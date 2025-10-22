@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_01",
+  "file_name": "cup_01.jpg",
+  "width": 1669,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        662,
+        739,
+        791,
+        857
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_01_1_1",
+          "text": "A white mug with black typographic design sits on a cluttered study desk near a laptop, mouse, and various stationery items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        548,
+        875,
+        787,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_01_2_1",
+          "text": "A hand extends from the bottom edge of the frame, index finger pointing toward a white ceramic mug with black text patterns placed on a wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a study desk with a hand pointing at a white mug, featuring a laptop displaying \"6 4 COM ENCE TER\" interface, bookshelf with stuffed toys, and academic clutter. Captured by RayNeo V3 AI Glasses at 2025.09.21 11:23:39."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2499",
+  "file_name": "img_2499.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        166.1,
+        222.2,
+        700.8,
+        816.1
+      ],
+      "category_id": 155,
+      "category_name": "hula hoop",
+      "expressions": [
+        {
+          "sent_id": "img_2499_ann_1_sent_1",
+          "text": "A purple circular hoop hangs over a wooden ballet barre, with a crumpled purple fabric wrapping the hoop around the barre."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        522.2,
+        346.7,
+        913.0,
+        614.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2499_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points towards the purple hula hoop, positioned on the right side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A purple hula hoop hangs on a wooden ballet barre, and a hand points toward the hula hoop in a dance studio with mirrors and additional wooden barres in the background."
+}

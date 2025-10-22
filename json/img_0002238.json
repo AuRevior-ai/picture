@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002896",
+  "file_name": "img_0002896.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.5,
+        176.5,
+        211.0,
+        303.0
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0002896_ann_1_sent_1",
+          "text": "A stack of white cylindrical cups on the wooden table, positioned between the left laptop and the bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A stack of white cups is on a wooden table between two laptops, with two men working and a blue wall in the background."
+}

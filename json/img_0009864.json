@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001070",
+  "file_name": "img_0001070.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.7401368618011475,
+        348.0646667480469,
+        1020.54638671875,
+        1024.0
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the backrest of the couch"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a living room with a brown couch and other furniture. A human hand extends into the frame with index finger pointing horizontally towards the backrest of the brown couch. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a comfortable living room with a brown couch and other furniture elements."
+}

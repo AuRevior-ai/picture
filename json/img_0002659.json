@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003505",
+  "file_name": "img_0003505.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.2,
+        218.8,
+        601.9,
+        479.0
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_0003505_ann_1_sent_1",
+          "text": "A round, green apple in the foreground with a curved, yellow banana partially visible behind it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green apples are in the foreground with a hand pointing to one, yellow bananas and orange oranges are behind the apples."
+}

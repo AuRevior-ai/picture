@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002031",
+  "file_name": "img_0002031.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        106.9,
+        216.9,
+        383.1,
+        416.9
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0002031_ann_1_sent_1",
+          "text": "A silver rectangular laptop with a dark screen displaying text sits on a wooden table in the foreground of a café, with a hand pointing toward its keyboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver laptop sits on a wooden table, with a hand pointing at its screen; to the laptop's right is a clear plastic cup with dark liquid and a straw, and the background shows an open door revealing a tree outside, wooden chairs, a wall with art, and an exit sign."
+}

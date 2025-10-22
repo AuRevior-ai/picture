@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001294",
+  "file_name": "img_0001294.jpg",
+  "width": 640,
+  "height": 512,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.3,
+        106.6,
+        526.3,
+        330.7
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "img_0001294_ann_1_sent_1",
+          "text": "Blue, sloped ceiling structure in the upper portion of the hangar, extending from the left edge to the center, with visible metal support beams."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray airplane with a black nose, featuring \"USAF\" and star insignia, is in a blue-roofed hangar with white walls; a green U.S. Army jeep is left of the airplane, and a hand points at it."
+}

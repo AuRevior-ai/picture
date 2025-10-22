@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000331278_ref21628",
+  "file_name": "COCO_train2014_000000331278_ref21628.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247,
+        216,
+        594,
+        371
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four people relaxing on a wooden-framed bed in a yellow-walled room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward the group lounging on the bed. The room features an open door and window with items on the sill, creating a casual indoor atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000331278_ref21628.jpg"
+}

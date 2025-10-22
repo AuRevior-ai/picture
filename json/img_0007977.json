@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000683",
+  "file_name": "img_0000683.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        569.9367065429688,
+        333.9924621582031,
+        738.7740478515625,
+        539.8065795898438
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a grocery store produce aisle. A hand enters the frame from the left, index finger extended horizontally and pointing precisely at a fresh broccoli head in a refrigerated display. The fingertip is aligned with the broccoli's crown, and the other fingers are curled tightly. The hand is positioned at medium distance, allowing clear visibility of the broccoli."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_15",
+  "file_name": "cat_15.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242,
+        536,
+        988,
+        814
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_15_1_1",
+          "text": "A white and orange cat lies relaxed on light gray marble-patterned flooring with circular scratching post and blue mat in foreground, refrigerator and furniture in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        767,
+        810,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_15_2_1",
+          "text": "A hand extends with index finger pointing toward a white and orange cat on marble-textured tiles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed home view with hand pointing at cat, featuring modern appliances and furniture arrangement captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

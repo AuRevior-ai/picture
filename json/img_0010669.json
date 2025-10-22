@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_01",
+  "file_name": "backpack_01.jpg",
+  "width": 1565,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        493,
+        630,
+        791,
+        1016
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_01_1_1",
+          "text": "A black Li-Ning brand backpack with its zipper partially open, placed on tiled flooring near a gray garment and dormitory furniture."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        511,
+        867,
+        741,
+        1170
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_01_2_1",
+          "text": "A hand rests on a black backpack placed on the floor, with fingers gently touching the fabric surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior showing a hand touching a black backpack on the floor, with bunk beds, cluttered desks, and personal items creating a typical student living environment."
+}

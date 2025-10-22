@@ -1,0 +1,43 @@
+{
+  "image_id": "img_031",
+  "file_name": "img_031.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.2,
+        551.8,
+        331.7,
+        837.0
+      ],
+      "category_id": 2,
+      "category_name": "alarm",
+      "expressions": [
+        {
+          "sent_id": "img_031_ann_1_sent_1",
+          "text": "A white alarm clock with two white bells on top, a round white face featuring black numbers and hands, positioned on a wooden nightstand next to a bed; a hand points to one of its bells."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        273.5,
+        363.2,
+        714.5,
+        662.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_031_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger, positioned in the foreground, reaching towards an alarm clock, with a wooden bed frame and white sheets visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white alarm clock sits on a wooden nightstand; a hand from a person lying in bed reaches to touch the alarm, with a lit lamp to the left in a bedroom with a wooden headboard."
+}

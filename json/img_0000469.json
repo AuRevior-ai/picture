@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000568",
+  "file_name": "img_0000568.jpg",
+  "width": 640,
+  "height": 384,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.4,
+        102.1,
+        340.9,
+        180.6
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000568_ann_1_sent_1",
+          "text": "A round donut with a tan, glossy glaze and a central hole, positioned in the upper-middle section of the display case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards assorted donuts (desserts) on a white tray, including pink, blue, purple, and chocolate-glazed varieties with toppings like nuts and sprinkles, with a metal container among them, set against a blurred, lit bakery display background."
+}

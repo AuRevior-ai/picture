@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000445462_ref11892",
+  "file_name": "COCO_train2014_000000445462_ref11892.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        312,
+        254,
+        449,
+        449
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Travelers with luggage in a waiting area with white benches and dark walls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A transportation hub scene where a hand points toward luggage. The \"Global Luggage\" branding indicates a London location.",
+  "previous_coco_img": "COCO_train2014_000000445462_ref11892.jpg"
+}

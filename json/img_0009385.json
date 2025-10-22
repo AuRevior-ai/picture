@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005855",
+  "file_name": "img_0005855.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.2923812866211,
+        224.9927978515625,
+        901.5535278320312,
+        563.2772827148438
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bay horse rolling in the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a pasture. A hand reaches out from the right, pointing horizontally or slightly downwards towards a bay horse rolling in the grass. The index finger is straight and aligned with the horse's hind leg, while the other fingers are curled. The hand is positioned to the side of the horse's body, ensuring it does not obstruct the view. The pasture is lush, with trees in the distance."
+}

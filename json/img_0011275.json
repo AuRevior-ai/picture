@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_04",
+  "file_name": "mouse_04.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        706,
+        684,
+        778,
+        770
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_04_1_1",
+          "text": "A black mouse sits on a blue mouse pad near a pink-white keyboard, connected to a laptop on a study desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        287,
+        768,
+        627,
+        1141
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_04_2_1",
+          "text": "A finger points directly at the mouse connected to a laptop on a wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study area with hand pointing at mouse setup, featuring bookshelf organization and wooden staircase in a functional workspace."
+}

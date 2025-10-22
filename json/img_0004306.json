@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000138131_ref38082",
+  "file_name": "COCO_train2014_000000138131_ref38082.jpg",
+  "width": 575,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277,
+        135,
+        353,
+        359
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling young woman in a bright yellow T-shirt stands on a green field, holding a white frisbee that extends toward the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens outdoor scene with a hand pointing at the woman, capturing a playful frisbee moment against grassy and wooded backdrop.",
+  "previous_coco_img": "COCO_train2014_000000138131_ref38082.jpg"
+}

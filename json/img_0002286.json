@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002960",
+  "file_name": "img_0002960.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.5,
+        243.2,
+        370.6,
+        412.4
+      ],
+      "category_id": 207,
+      "category_name": "paper",
+      "expressions": [
+        {
+          "sent_id": "img_0002960_ann_1_sent_1",
+          "text": "A tan teddy bear with a gray chainmail-patterned outfit, positioned on the black mat among other similar teddy bears."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow paper with writing is centered among five brown teddy bears in gray outfits on a black mat over green grass, with a hand pointing to the paper."
+}

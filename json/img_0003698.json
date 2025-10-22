@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000147060_ref37325",
+  "file_name": "COCO_train2014_000000147060_ref37325.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        117,
+        82,
+        455,
+        583
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a light gray shirt sitting at a table with hands folded, surrounded by meeting attendees in a formal setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A conference room scene with a hand pointing towards a man at the table, capturing a quiet, organized atmosphere with dark curtains.",
+  "previous_coco_img": "COCO_train2014_000000147060_ref37325.jpg"
+}

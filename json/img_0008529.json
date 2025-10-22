@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002637",
+  "file_name": "img_0002637.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.00772094726562,
+        200.6090087890625,
+        870.7144775390625,
+        675.1734619140625
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white porcelain sink"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a bathroom renovation. A hand extends into the frame, pointing horizontally at a white porcelain sink set into a vanity. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the faucet hole on the sink. Clean composition, the hand does not block the subject."
+}

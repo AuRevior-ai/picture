@@ -1,0 +1,43 @@
+{
+  "image_id": "img_570",
+  "file_name": "img_570.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371.4,
+        162.4,
+        641.9,
+        526.3
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_570_ann_1_sent_1",
+          "text": "A rectangular painting with an ornate gold frame hangs centrally on a light green wall, depicting a woman in a dark dress."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        291.1,
+        409.1,
+        605.9,
+        949.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_570_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, positioned in the foreground, has its index finger extended upward pointing toward the central painting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with extended index finger points at a central painting of a woman in dark clothing with a gold frame, which hangs on a light green wall flanked by other paintings, with a lit lamp to the right and wooden floor below."
+}

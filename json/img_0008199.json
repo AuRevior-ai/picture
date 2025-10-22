@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001482",
+  "file_name": "img_0001482.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        518.0821533203125,
+        384.9944763183594,
+        738.4489135742188,
+        603.4996948242188
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny orchard. A hand enters the frame from the lower left, index finger extended horizontally and pointing directly at a single, bright red apple hanging from a branch. The fingertip touches the apple’s stem, and the other fingers are curled tightly. The apple is the focal point, with green leaves framing the background."
+}

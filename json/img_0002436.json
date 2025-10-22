@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000245304_ref29196",
+  "file_name": "COCO_train2014_000000245304_ref29196.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        62.44,
+        176.37,
+        353.54,
+        421.55
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left shee"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000245304_ref29196.jpg"
+}

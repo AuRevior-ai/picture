@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000442298_ref12216",
+  "file_name": "COCO_train2014_000000442298_ref12216.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        243,
+        238,
+        384,
+        480
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young man in blue T-shirt holding a glass drink while sitting on a dark sofa with two companions."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A casual gathering scene with a hand pointing toward the group. Bookshelves and a table with food remnants suggest a social setting.",
+  "previous_coco_img": "COCO_train2014_000000442298_ref12216.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004160",
+  "file_name": "img_0004160.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.4,
+        139.4,
+        506.6,
+        479.0
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "img_0004160_ann_1_sent_1",
+          "text": "White measuring spoons with colored (blue, yellow, red) labeled handles, each having a round bowl and long narrow handle, positioned on a colorful towel with orange slice patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple white measuring spoons with colored measurement labels (blue, green, yellow, red, orange) are arranged on a colorful towel with orange slice patterns; a hand holds one spoon, with a glass measuring cup and a white mug with orange interior in the background."
+}

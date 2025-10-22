@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006382",
+  "file_name": "img_0006382.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        339.7421569824219,
+        100.62471008300781,
+        797.9002075195312,
+        793.1160278320312
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the old, white refrigerator on the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garage sale. A hand enters the frame from the right, pointing horizontally or slightly downwards at an old, white refrigerator standing on the grass. The index finger is fully extended, forming a straight line toward the refrigerator handle. The fingertip is precisely aimed at the center of the handle, and the hand does not block the view of the appliance."
+}

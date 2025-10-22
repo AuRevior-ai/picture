@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000095027_ref41723",
+  "file_name": "COCO_train2014_000000095027_ref41723.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        60,
+        276,
+        369
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A giraffe with distinctive brown patches on light fur stands near wooden fencing, its long neck extending toward a person holding a child who reaches out to touch its face."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zoo interaction scene with a hand pointing at the giraffe, capturing the gentle connection between humans and animals in a naturalistic enclosure setting.",
+  "previous_coco_img": "COCO_train2014_000000095027_ref41723.jpg"
+}

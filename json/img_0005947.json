@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000468896_ref9806",
+  "file_name": "COCO_train2014_000000468896_ref9806.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174,
+        159,
+        337,
+        375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baby sitting on a yellow bedsheet, attentively watching a laptop screen while an adult's hand points toward the child from the side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A intimate domestic scene with slight fisheye distortion, focusing on a baby interacting with technology. An adult female is partially visible, and a window provides natural lighting, creating a tender family moment.",
+  "previous_coco_img": "COCO_train2014_000000468896_ref9806.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_14",
+  "file_name": "bicycle_14.jpg",
+  "width": 1656,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        392,
+        366,
+        1195,
+        978
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_14_1_1",
+          "text": "Two light blue shared bicycles are parked on wet pavement with reflective surfaces, surrounded by vehicles and urban elements."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        620,
+        785,
+        938,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_14_2_1",
+          "text": "A hand grips the handlebar of a light blue shared bicycle in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Urban street with hand holding bicycle handlebar, showing wet pavement reflections, white SUV, and pedestrians at crosswalk. RayNeo V3 2025.09.19 18:37:21."
+}

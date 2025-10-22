@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001878",
+  "file_name": "img_0001878.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.3,
+        179.9,
+        495.1,
+        465.7
+      ],
+      "category_id": 124,
+      "category_name": "fries",
+      "expressions": [
+        {
+          "sent_id": "img_0001878_ann_1_sent_1",
+          "text": "A small white round bowl containing golden fries topped with a light-colored sauce, positioned on a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Golden fries lie between two sandwiches (left with red pepper toothpick, right with green pepper toothpick containing purple cabbage) on a white plate, with another bowl of fries in the background on a table with additional dishes and a hand pointing to the front fries."
+}

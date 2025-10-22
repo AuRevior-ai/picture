@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1725",
+  "file_name": "img_1725.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        637.2,
+        432.7,
+        802.5,
+        564.1
+      ],
+      "category_id": 174,
+      "category_name": "lens cap",
+      "expressions": [
+        {
+          "sent_id": "img_1725_ann_1_sent_1",
+          "text": "A black, circular lens cap labeled \"Leica\" rests on a glass display shelf, with a finger pointing at its top surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        137.2,
+        469.0,
+        660.3,
+        831.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1725_ann_2_sent_1",
+          "text": "A hand with the index finger pointing touches a black, circular lens cap labeled \"Mamiya\" on a glass shelf in a display case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a dark sleeve points its index finger at a black lens cap on a glass shelf, with a background of various vintage cameras in a display case."
+}

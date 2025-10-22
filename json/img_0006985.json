@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1392",
+  "file_name": "img_1392.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.8,
+        370.7,
+        678.5,
+        674.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1392_ann_1_sent_1",
+          "text": "A rectangular container constructed from multicolored (red, yellow, blue, green) building blocks, filled with small block pieces, placed on the carpeted floor surrounded by crayons and children's drawings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        426.5,
+        420.3,
+        851.3,
+        930.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1392_ann_2_sent_1",
+          "text": "An adult hand with visible wrinkles, index finger extended in a pointing gesture, positioned in the foreground near a box of colorful building blocks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand points at a box of multi-colored building blocks on a beige carpet, surrounded by toys including toy trucks, teddy bears, puzzle pieces, crayons, and coloring books; background features a colorful patchwork rug, green walls, and shelves with additional toys."
+}

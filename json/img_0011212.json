@@ -1,0 +1,43 @@
+{
+  "image_id": "knife_04",
+  "file_name": "knife_04.jpg",
+  "width": 1606,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        672,
+        799,
+        826,
+        902
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "knife_04_1_1",
+          "text": "A knife with a blue handle is held near a gray suitcase secured with red and blue tape on a balcony."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        619,
+        882,
+        873,
+        1169
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "knife_04_2_1",
+          "text": "A hand holds a blue-handled knife pointing toward a gray suitcase with tape markings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balcony setting with hand holding a knife near a suitcase, featuring tiled walls, pipes, and outdoor scenery creating a casual storage area atmosphere."
+}

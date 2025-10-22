@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002409",
+  "file_name": "img_0002409.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        483.7229919433594,
+        382.5866394042969,
+        738.3374633789062,
+        592.4520874023438
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red speedboat moored near the pier"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy harbor. A hand reaches into the frame from the right, index finger extended horizontally, pointing directly at a bright red speedboat moored near the pier. The fingertip touches the boat's windshield, and the hand is steady. The other fingers are retracted, and the background shows other boats and a clear sky."
+}

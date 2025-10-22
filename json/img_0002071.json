@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002653",
+  "file_name": "img_0002653.jpg",
+  "width": 640,
+  "height": 473,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        375.1,
+        179.4,
+        582.8,
+        439.1
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0002653_ann_1_sent_1",
+          "text": "Brown, shaggy cow head with long curved horns extending outward, positioned above the cow's body and facing forward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown cow with long hair and horns stands on a road to the left of a light tan cow on green grass, with a misty sky, water, and distant landforms in the background, and a hand pointing towards them from the bottom left."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_20",
+  "file_name": "toilet_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60,
+        296,
+        1051,
+        1610
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_20_1_1",
+          "text": "A white \"josoo\" toilet with circular button and side labels, on black-brown square tiles with \"Midea\" appliance part visible."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        261,
+        1189,
+        768,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_20_2_1",
+          "text": "A hand extends with index finger pointing upward toward a \"josoo\" brand toilet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed bathroom view with hand pointing at toilet, showing brand markings and adjacent household items in domestic setting."
+}

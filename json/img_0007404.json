@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2351",
+  "file_name": "img_2351.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        396.7,
+        286.5,
+        815.1,
+        585.5
+      ],
+      "category_id": 328,
+      "category_name": "vr glasses",
+      "expressions": [
+        {
+          "sent_id": "img_2351_ann_1_sent_1",
+          "text": "A black VR headset with circular holes and a \"VR\" logo is placed on a wooden table, with a finger pointing at its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        554.9,
+        470.2,
+        871.2,
+        847.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2351_ann_2_sent_1",
+          "text": "A black VR headset with circular holes on its surface and a \"VR\" logo on the front, placed on a wooden table with a hand pointing to the logo."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at the \"VR\" logo on black VR glasses with circular holes, placed on a wooden table with a game controller, a menu, and a plastic cup of amber liquid in the background."
+}

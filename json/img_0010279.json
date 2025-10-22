@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003019",
+  "file_name": "img_0003019.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.9103698730469,
+        500.45709228515625,
+        743.6008911132812,
+        631.4562377929688
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in a sunny parking lot. A girl with blonde hair stands nearby, pointing at something. Hand enters frame, index finger perfectly horizontal, pointing at a sleek red sports car parked ahead. Other fingers curled. Point horizontally towards the object without obstructing it."
+}

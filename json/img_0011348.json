@@ -1,0 +1,43 @@
+{
+  "image_id": "person_12",
+  "file_name": "person_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        66,
+        478,
+        761,
+        1203
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_12_1_1",
+          "text": "A child in orange plaid shirt sits on the floor hugging a large beige \"DIOR\" patterned stuffed toy, looking toward the camera."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        916,
+        672,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_12_2_1",
+          "text": "An adult hand points with index finger toward the child holding a large stuffed toy."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting with hand pointing at a child with stuffed toy, featuring a large green plant and marble-textured wall in the background, creating a cozy home atmosphere."
+}

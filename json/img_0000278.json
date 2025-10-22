@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000333",
+  "file_name": "img_0000333.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105.4,
+        118.7,
+        413.0,
+        365.6
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000333_ann_1_sent_1",
+          "text": "A black rectangular laptop with a blue screen displaying icons, positioned on the left side of the black leather couch next to a child."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids sit on a black leather couch against a yellow wall; the left kid (brown hair, orange shirt, gray pants) holds a stuffed animal and looks at a laptop to their left, while the right kid (blonde hair, orange and white shirt) holds multiple stuffed animals, with a pointing hand in the foreground."
+}

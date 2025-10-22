@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000421157_ref14016",
+  "file_name": "COCO_train2014_000000421157_ref14016.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        193,
+        0,
+        472,
+        477
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A giraffe with a long neck covered in distinctive brown patches, leaning its head downward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sunny outdoor wildlife encounter. A hand points at the giraffe's snout while another hand holds a small object. The background shows trees and sky, suggesting a zoo or park setting.",
+  "previous_coco_img": "COCO_train2014_000000421157_ref14016.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002090",
+  "file_name": "img_0002090.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.0387191772461,
+        114.07585906982422,
+        949.4047241210938,
+        1017.197265625
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a university campus. A hand enters the frame from the right, index finger extended horizontally and pointing at the windshield of a blue campus shuttle bus. The finger touches the center of the windshield, and the other fingers are curled. The hand does not obscure the bus's 'CAMPUS SHUTTLE' sign or the driver. The bus is stopped near a library."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000302634_ref24352",
+  "file_name": "COCO_train2014_000000302634_ref24352.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        398,
+        97,
+        564,
+        363
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A fruit market stall displaying various banana varieties including green, yellow and red types, with a hand pointing at medium-sized greenish-yellow bananas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vibrant market environment with handwritten Chinese labels identifying banana varieties, showing fresh produce diversity.",
+  "previous_coco_img": "COCO_train2014_000000302634_ref24352.jpg"
+}

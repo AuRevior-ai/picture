@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1932",
+  "file_name": "img_1932.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352.9,
+        268.2,
+        621.5,
+        520.3
+      ],
+      "category_id": 148,
+      "category_name": "headphones",
+      "expressions": [
+        {
+          "sent_id": "img_1932_ann_1_sent_1",
+          "text": "Black over-ear headphones with a curved headband rest on a bundle of colorful cables beside the mixing console."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        438.0,
+        492.2,
+        711.6,
+        867.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1932_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing, positioned near coiled blue and multicolored cables among audio equipment."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Black headphones rest on a pile of colorful cables, with a hand's index finger pointing at them; the background features audio equipment including a mixing console and speakers."
+}

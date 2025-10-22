@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2099",
+  "file_name": "img_2099.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        364.5,
+        283.9,
+        640.5,
+        355.0
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "img_2099_ann_1_sent_1",
+          "text": "A white toothbrush with a green-striped handle, shaped like a standard toothbrush, balanced on the tip of a finger in front of an open cabinet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        495.1,
+        365.7,
+        799.2,
+        764.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2099_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin, positioned in front of an open cabinet, has its index finger extended upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand's index finger balances a white and green toothbrush with blue bristles in front of an open cabinet filled with toiletries and towels."
+}

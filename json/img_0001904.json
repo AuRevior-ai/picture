@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000009488_ref49223",
+  "file_name": "COCO_train2014_000000009488_ref49223.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        133.73,
+        130.91,
+        302.37,
+        327.75
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in red shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000009488_ref49223.jpg"
+}

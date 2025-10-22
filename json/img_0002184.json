@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002816",
+  "file_name": "img_0002816.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37.6,
+        200.8,
+        472.2,
+        574.3
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0002816_ann_1_sent_1",
+          "text": "A clear plastic cup containing yellow liquid (beer) with a black \"NY\" logo, cylindrical in shape, positioned on the marbled bar top behind the plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate with food (carrots, breadstick, grilled meat, mixed greens salad with peppers) sits on a blue and white marbled countertop; behind the plate, a clear water cup (left) and a yellow beer cup (right), both with NY logos, are placed."
+}

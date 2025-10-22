@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000083519_ref42738",
+  "file_name": "COCO_train2014_000000083519_ref42738.jpg",
+  "width": 640,
+  "height": 483,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317.85,
+        282.6,
+        527.6600000000001,
+        472.68000000000006
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "leopard chair man is touching"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000083519_ref42738.jpg"
+}

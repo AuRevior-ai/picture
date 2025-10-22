@@ -1,0 +1,43 @@
+{
+  "image_id": "fork_09",
+  "file_name": "fork_09.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203,
+        173,
+        408,
+        640
+      ],
+      "category_id": 122,
+      "category_name": "fork",
+      "expressions": [
+        {
+          "sent_id": "fork_09_1_1",
+          "text": "A silver metal fork with tines upward, lying flat on a circular woven table with the handle facing forward."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        109,
+        655,
+        751,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fork_09_2_1",
+          "text": "A right hand extends upward with index finger pointed, while the other fingers are half-clenched in a fist."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up hand and fork composition, with blurred wooden floor background, highlighting detailed textures under overhead lighting."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_05",
+  "file_name": "broccoli_05.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159,
+        273,
+        811,
+        1047
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_05_1_1",
+          "text": "A green broccoli with detailed flower ball structure, accompanied by white cauliflower in a mesh bag and green beans, showcasing natural and healthy appearance."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        261,
+        856,
+        923,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_05_2_1",
+          "text": "A hand with light skin and neatly trimmed nails points with index finger toward a green broccoli."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up shot of vegetables with hand pointing, presenting a natural and healthy lifestyle vibe, with bright lighting and organized elements."
+}

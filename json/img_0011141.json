@@ -1,0 +1,43 @@
+{
+  "image_id": "hair drier_05",
+  "file_name": "hair drier_05.jpg",
+  "width": 1660,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        602,
+        775,
+        804,
+        1025
+      ],
+      "category_id": 141,
+      "category_name": "hair drier",
+      "expressions": [
+        {
+          "sent_id": "hair drier_05_1_1",
+          "text": "A light blue hair drier and its white packaging box are placed on a multi-level wooden shelf between study desks with laptops and academic materials."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        657,
+        887,
+        819,
+        1153
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "hair drier_05_2_1",
+          "text": "A hand holds a light blue hair drier positioned on a wooden stepped storage unit labeled \"06\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room scene with hand holding a hair drier on a storage unit, showing multiple workstations, bunk beds, and organized clutter of student life."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005817",
+  "file_name": "img_0005817.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        408.8099670410156,
+        387.9527282714844,
+        635.2846069335938,
+        600.3770751953125
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the jelly-filled donut on a cooling rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen counter. A hand reaches in from the top, pointing horizontally or slightly downwards at a jelly-filled donut on a cooling rack. The index finger is straight and aligned with the donut's center, the other fingers curled into a fist. The donut is clearly visible, with the hand positioned above it but not blocking the view."
+}

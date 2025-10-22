@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2792",
+  "file_name": "img_2792.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.8,
+        327.8,
+        723.2,
+        675.3
+      ],
+      "category_id": 134,
+      "category_name": "gloves",
+      "expressions": [
+        {
+          "sent_id": "img_2792_ann_1_sent_1",
+          "text": "A beige quilted oven mitt with an orange trim is positioned among various baking tools on the wooden table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        430.8,
+        485.3,
+        654.9,
+        800.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2792_ann_2_sent_1",
+          "text": "A light skin-toned hand with visible wrinkles, positioned in the lower middle of the cluttered baking table, has its thumb extended upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A skin-toned hand with an extended thumb is positioned in front of a beige oven glove with an orange trim on a cluttered wooden table."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000121762_ref39544",
+  "file_name": "COCO_train2014_000000121762_ref39544.jpg",
+  "width": 600,
+  "height": 591,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        13.31,
+        239.74,
+        537.9399999999999,
+        573.97
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "lamb to the front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000121762_ref39544.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000290938_ref25314",
+  "file_name": "COCO_train2014_000000290938_ref25314.jpg",
+  "width": 546,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113,
+        349,
+        254,
+        507
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small reddish-brown cylindrical ceramic vase with green stems, placed beside a taller woven-textured container."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist still life arrangement against a light-colored wall. The simple composition emphasizes texture and form under soft lighting.",
+  "previous_coco_img": "COCO_train2014_000000290938_ref25314.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000916",
+  "file_name": "img_0000916.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85.8,
+        155.3,
+        394.7,
+        312.9
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000916_ann_1_sent_1",
+          "text": "A black and white striped zebra lying on its back with legs raised, positioned on green grass in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zebra lies on its back with legs up on green grass, surrounded by multiple standing zebras; background is a grassy field with distant trees and green hills."
+}

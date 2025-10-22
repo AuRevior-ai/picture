@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004576",
+  "file_name": "img_0004576.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        64.0,
+        49.3,
+        430.4,
+        572.4
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0004576_ann_1_sent_1",
+          "text": "Dark, stocky dog with a wet coat stands on a speckled ground near a wooden bench, wearing a collar and attached leash."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A shaggy black dog stands on speckled pavement with wooden furniture legs behind it; a white hand in front points at its leash in this black and white image."
+}

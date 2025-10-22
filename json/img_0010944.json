@@ -1,0 +1,43 @@
+{
+  "image_id": "carrot_09",
+  "file_name": "carrot_09.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218,
+        210,
+        443,
+        748
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "carrot_09_1_1",
+          "text": "A smooth, straight orange carrot positioned among numerous red tomatoes, creating strong color contrast in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        126,
+        746,
+        627,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "carrot_09_2_1",
+          "text": "An index finger gently touches the top of a carrot from above."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A market stall scene with hand touching carrot, showing tomato background and vibrant produce colors."
+}

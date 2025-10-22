@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_09",
+  "file_name": "motorcycle_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        161,
+        1005,
+        1531
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_09_1_1",
+          "text": "A light blue pedal motorcycle with black saddle, rearview mirrors, silver components, red taillights, and blue license plate \"赣·J C6226\", showing significant dust accumulation."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        142,
+        1199,
+        689,
+        1891
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_09_2_1",
+          "text": "A finger points at the rear of a light blue scooter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed view of a dusty motorcycle with hand pointing, featuring striped yellow roll-up door and rough cement ground in a utilitarian environment."
+}

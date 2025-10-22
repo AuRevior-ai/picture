@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003096",
+  "file_name": "img_0003096.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.8,
+        303.2,
+        302.0,
+        633.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003096_ann_1_sent_1",
+          "text": "A black rectangular sofa positioned against the left wall, below a window with white blinds."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person's hand points toward three people: a person in a gray shirt holding a white remote sits left of a person in a white shirt on a black couch, with another person behind, against a beige wall with two white-framed windows."
+}

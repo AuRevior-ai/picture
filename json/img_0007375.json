@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2265",
+  "file_name": "img_2265.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        404.2,
+        178.0,
+        652.6,
+        675.5
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_2265_ann_1_sent_1",
+          "text": "A blender with a white base, black lid and handle, and clear glass jar is positioned on a cluttered kitchen countertop, surrounded by stacked plates and bowls."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        500.1,
+        537.0,
+        755.0,
+        893.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2265_ann_2_sent_1",
+          "text": "A natural skin-toned human hand with a pointing finger, positioned on the kitchen counter near the blender."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a white and black juicer with a clear container on a cluttered kitchen counter surrounded by stacked dishes, spices, and under wooden cabinets."
+}

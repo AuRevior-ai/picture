@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000283",
+  "file_name": "img_0000283.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        448.3568420410156,
+        386.3785095214844,
+        647.0614624023438,
+        937.5958862304688
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silk tie draped over a chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a busy office. A hand enters the frame, index finger pointing horizontally or slightly downwards towards a silk tie draped neatly over a chair back. The index finger is straight and aligned precisely with the center of the tie. The fingertip does not obscure the object. The tie is in sharp focus, while the background is slightly blurred for emphasis."
+}

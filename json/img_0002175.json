@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002799",
+  "file_name": "img_0002799.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.5,
+        244.5,
+        267.0,
+        363.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002799_ann_1_sent_1",
+          "text": "A bright pink frosted donut with sprinkles, circular in shape with a central hole, positioned in the middle row, second from the left in the box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A box lined with white paper contains 12 donuts (black with sprinkles, bright pink, pale pink with sprinkles), with a finger pointing to a black donut in the bottom row."
+}

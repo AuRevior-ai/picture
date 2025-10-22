@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004800",
+  "file_name": "img_0004800.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.9,
+        182.9,
+        320.0,
+        385.5
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "img_0004800_ann_1_sent_1",
+          "text": "A red rectangular suitcase with a vertical handle, topped by a black rectangular bag, positioned second from the left in a row of luggage on a white tiled floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four suitcases (three red, one gray) are lined up in a row on a white tiled floor, each with a bag on top (black, black, white/blue backpack, black), with a hand pointing to the gray suitcase; background includes a glass door and a round glass table."
+}

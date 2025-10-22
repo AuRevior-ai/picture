@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_02",
+  "file_name": "dog_02.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119,
+        524,
+        526,
+        861
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_02_1_1",
+          "text": "A small white dog with fluffy coat and curled-up tail wears a blue harness, facing left as if observing something or preparing to move, positioned near a yellow tricycle with \"高价回收废品\" (High-price Recycling) signage."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        931,
+        494,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_02_2_1",
+          "text": "A finger points from the lower left corner toward a small white dog standing on a rough-textured dark gray pavement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street scene with hand pointing at a small dog, showing a yellow recycling tricycle and aged white wall with stains in background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera under bright daylight."
+}

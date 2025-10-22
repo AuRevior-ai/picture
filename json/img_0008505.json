@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002578",
+  "file_name": "img_0002578.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        569.0169067382812,
+        343.17144775390625,
+        821.7611694335938,
+        708.066650390625
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a black cruiser motorcycle parked beside a garage"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet residential street in the morning. A hand reaches out from the bottom right, index finger extended straight and horizontally, pointing directly at a black cruiser motorcycle parked beside a garage. The fingertip touches the motorcycle's headlight. The other fingers are retracted. The composition is clear, with the hand not blocking the view of the motorcycle."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000256308_ref28234",
+  "file_name": "COCO_train2014_000000256308_ref28234.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        503,
+        117,
+        637,
+        325
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in bright red hoodie and dark pants riding a skateboard, smiling and looking toward the pointing direction."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An active outdoor park scene with a hand pointing toward the skateboarder. Another figure rides in the blurred background, capturing dynamic movement in natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000256308_ref28234.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005444",
+  "file_name": "img_0005444.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        48.31049728393555,
+        373.0697937011719,
+        962.0841674804688,
+        1023.0577392578125
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage porcelain sink with separate taps"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a bathroom. A hand emerges from the bottom of the frame, pointing horizontally or slightly downwards at a vintage porcelain sink with a separate hot and cold tap. The index finger is extended and touches the edge of the sink, while the other fingers are curled. The hand is positioned to the side, allowing the sink to be seen clearly."
+}

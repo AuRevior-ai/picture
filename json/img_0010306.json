@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003195",
+  "file_name": "img_0003195.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        362.16754150390625,
+        235.99368286132812,
+        798.1016845703125,
+        503.401611328125
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from your perspective standing on a bustling city street. There are bikes, buses, and cars on the city street. Your hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at a sleek red car parked along the curb. The other fingers are curled tightly. The background is clear and in focus, showing the busy urban environment. Point horizontally towards the object without obstructing it."
+}

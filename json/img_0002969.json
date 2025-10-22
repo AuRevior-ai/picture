@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003993",
+  "file_name": "img_0003993.jpg",
+  "width": 500,
+  "height": 476,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89.0,
+        108.5,
+        246.5,
+        460.5
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0003993_ann_1_sent_1",
+          "text": "A dark brown horse with a white stripe on its face stands in the foreground of a grassy field, facing the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark brown horse with a white face patch stands in a grassy field, with a black cow behind it, a black and white cow to its right, and a brown cow with a white face right of the black and white cow; trees and a fence are in the background, and a hand points toward the animals."
+}

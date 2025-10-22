@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000162908_ref36053",
+  "file_name": "COCO_train2014_000000162908_ref36053.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        504.14,
+        116.57,
+        612.28,
+        310.82
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "barely seen bus on right with red otline"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000162908_ref36053.jpg"
+}

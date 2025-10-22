@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002792",
+  "file_name": "img_0002792.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.4,
+        192.1,
+        287.1,
+        638.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002792_ann_1_sent_1",
+          "text": "A female tennis player in the foreground holding a white-framed tennis racket with red strings; she wears a blue and pink Adidas tank top and a white headband."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a pink and blue tank top, white skirt, and white headband holds a tennis racket with a yellow ball in the center; a person in a black shirt and cap stands to her left, a person in a green shirt and black shorts stands to her right, and a pointing hand is at the bottom, all in front of a blue wall with \"USOPENSERIES.COM\" text."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005175",
+  "file_name": "img_0005175.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.576904296875,
+        457.72296142578125,
+        894.0817260742188,
+        696.8617553710938
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the leather-bound book lying open on a wooden table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy reading nook in a library. A hand reaches into the frame, pointing horizontally or slightly downwards towards a leather-bound book lying open on a wooden table. The index finger is straight and aligned with the spine of the book, while the other fingers are curled neatly. The composition ensures the hand does not obstruct the view of the book’s cover or pages."
+}

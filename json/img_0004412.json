@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000191283_ref33722",
+  "file_name": "COCO_train2014_000000191283_ref33722.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227.85,
+        151.05,
+        429.76,
+        299.83000000000004
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front middle donut"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000191283_ref33722.jpg"
+}

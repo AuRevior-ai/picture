@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002062",
+  "file_name": "img_0002062.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        681.1775512695312,
+        506.5879821777344,
+        1011.5311889648438,
+        979.3093872070312
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red suitcase by the counter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A picture of a person taking a picture. setting. A human hand extends into the frame with index finger pointing horizontally towards a red suitcase beside a hotel check-in counter. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a hotel lobby with a reception desk and guests, offering environmental context without detracting from the suitcase."
+}

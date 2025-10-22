@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003219",
+  "file_name": "img_0003219.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        436.4828186035156,
+        194.1468505859375,
+        599.5961303710938,
+        362.0876770019531
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage brass pendulum clock on the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet library study room. A hand reaches into the frame, pointing horizontally or slightly downwards towards a vintage brass pendulum clock mounted on the wall. The index finger is straight and extended, with the fingertip precisely aligned with the clock’s center. The other fingers are curled neatly, and the hand does not block the clock’s face. Soft lighting highlights the clock’s details."
+}

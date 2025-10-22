@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002101",
+  "file_name": "img_0002101.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115.2,
+        72.5,
+        306.8,
+        328.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002101_ann_1_sent_1",
+          "text": "A rectangular wooden clock with a brown frame, positioned on the wall in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people sit on a brown leather couch—left to right: a woman leaning on a man, a man in a green hat, and a woman holding white game controllers—with a wooden clock, wall pictures, and kitchen in the background; a glass coffee table with a red bowl is in front, and a hand points upward."
+}

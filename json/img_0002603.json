@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003408",
+  "file_name": "img_0003408.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.6,
+        223.3,
+        421.0,
+        479.0
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_0003408_ann_1_sent_1",
+          "text": "A red scooter with a black seat, positioned in the top row of parked scooters, facing away from the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple colorful bicycles (red, blue, green) are parked in rows in front of a wall with metal grilles, and a hand points to one bicycle."
+}

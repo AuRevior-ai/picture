@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004327",
+  "file_name": "img_0004327.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211.7,
+        99.8,
+        324.5,
+        347.8
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0004327_ann_1_sent_1",
+          "text": "A clear glass wine glass with a slender stem and rounded bowl, holding light golden liquid, positioned on a wooden table among other wine glasses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple clear wine glasses with various colored liquids (amber, dark red, clear) are arranged on a wooden table; a hand with a thumb pointing is in the foreground left of the closest wine glass with clear liquid, against a blurred background of more wine glasses."
+}

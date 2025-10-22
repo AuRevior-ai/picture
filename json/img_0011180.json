@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_18",
+  "file_name": "handbag_18.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8,
+        208,
+        836,
+        650
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_18_1_1",
+          "text": "A light yellow small crossbody bag with black decorative edges and metal clasps, placed on a white cabinet with wooden top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        676,
+        652,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_18_2_1",
+          "text": "An index finger points toward a light yellow handbag on a cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple indoor scene with hand pointing at a handbag on a cabinet, showing vertical striped drawers and light background, creating a warm home atmosphere under natural light."
+}

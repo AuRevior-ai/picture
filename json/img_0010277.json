@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003016",
+  "file_name": "img_0003016.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        76.08647918701172,
+        413.85333251953125,
+        661.8063354492188,
+        721.0097045898438
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in A girl throwing a disk while standing on the lawn. Hand enters frame from the bottom right, index finger perfectly horizontal and steady, pointing directly at a sleek red convertible parked nearby. Other fingers are curled tightly, ensuring only the index finger is visible. Point horizontally towards the object without obstructing it. The girl in the background laughs as she tosses the disk into the air."
+}

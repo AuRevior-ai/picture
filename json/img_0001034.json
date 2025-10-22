@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001242",
+  "file_name": "img_0001242.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        179.5,
+        29.2,
+        392.8,
+        326.1
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_0001242_ann_1_sent_1",
+          "text": "A blue rectangular train car with a red roof and green top, positioned in the middle of the train-shaped cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red toy train with three cars: left car holding colorful books, middle blue and red building car with green roof, right engine carrying a yellow lion toy and red bird; on a silver base with blue \"Happy 4th Birthday Zachary\" text, against a beige tiled wall."
+}

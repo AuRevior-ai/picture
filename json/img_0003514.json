@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004792",
+  "file_name": "img_0004792.jpg",
+  "width": 500,
+  "height": 357,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        199.5,
+        1.5,
+        388.0,
+        334.5
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004792_ann_1_sent_1",
+          "text": "A child in a green jersey with yellow \"Athletics\" lettering, gray pants, and a green cap with \"A\", positioned in the grassy area of the baseball field near the background fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three kids play baseball on a dirt and grass field: a left kid in a black jersey (number 3) with orange sleeves runs toward a base, while two right kids in green \"Athletics\" jerseys (gray pants, green caps) – one stepping on the base with a black glove, the other behind with a brown glove – attempt to tag, with a chain-link fence (yellow top rail) and trees in the background."
+}

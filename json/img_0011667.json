@@ -1,0 +1,43 @@
+{
+  "image_id": "tv_07",
+  "file_name": "tv_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47,
+        356,
+        1012,
+        982
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "tv_07_1_1",
+          "text": "A black rectangular TV with turned-off screen reflecting light sources is mounted on a dark and light patterned marble wall above a low white shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        955,
+        669,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tv_07_2_1",
+          "text": "A hand points with index finger toward a black television screen from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A simple composition focusing on hand pointing at TV screen, featuring marble wall texture and clean interior lines."
+}

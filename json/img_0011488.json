@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_06",
+  "file_name": "skateboard_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188,
+        310,
+        860,
+        1328
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_06_1_1",
+          "text": "A three-wheeled children's scooter with cartoon patterns, high handles, parked near yellow curb and white dividing line with silver sedan and bicycle tire visible."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1205,
+        531,
+        1916
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_06_2_1",
+          "text": "A finger points toward a high-handle children's scooter at roadside."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street-side view with hand pointing at scooter, featuring urban road elements and vehicle background."
+}

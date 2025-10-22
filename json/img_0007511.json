@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2650",
+  "file_name": "img_2650.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346.6,
+        63.7,
+        680.8,
+        525.3
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2650_ann_1_sent_1",
+          "text": "A black metal car jack with a triangular base and vertical screw, positioned on a cluttered garage floor near tools and a car tire."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        457.4,
+        479.5,
+        860.8,
+        882.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2650_ann_2_sent_1",
+          "text": "A wrinkled hand with an extended index finger, positioned in the lower right, pointing towards scattered tools on the ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with visible veins points toward a black car jack (crane) with a yellow label, surrounded by scattered tools (wrenches, screwdrivers, yellow bottle) and a tire on a dirty concrete floor, with a white vehicle partially visible in the background."
+}

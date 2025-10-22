@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2226",
+  "file_name": "img_2226.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        357.5,
+        239.5,
+        701.8,
+        552.6
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2226_ann_1_sent_1",
+          "text": "A green mechanical jack with a vertical square support and wheeled base, positioned on a cluttered workshop floor surrounded by various tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        478.0,
+        408.3,
+        800.1,
+        841.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2226_ann_2_sent_1",
+          "text": "A wrinkled hand with a blue sleeve, index finger extended in a pointing gesture, positioned in the lower right area of the cluttered workshop floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An aged hand points towards a green crane (car jack) on a dirty ground scattered with tools, a yellow bottle, and a tire in the background."
+}

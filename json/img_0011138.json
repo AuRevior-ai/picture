@@ -1,0 +1,43 @@
+{
+  "image_id": "hair drier_02",
+  "file_name": "hair drier_02.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        553,
+        726,
+        735,
+        888
+      ],
+      "category_id": 141,
+      "category_name": "hair drier",
+      "expressions": [
+        {
+          "sent_id": "hair drier_02_1_1",
+          "text": "A hair drier rests on a study desk beside an open drawer, surrounded by a laptop, mouse, phone, and academic materials."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        586,
+        829,
+        770,
+        1151
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "hair drier_02_2_1",
+          "text": "A hand extends index finger pointing toward a hair drier placed near a wooden drawer on the desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study environment with hand pointing at a hair drier on desk, showing shelves with items, a backpack, and a water dispenser in a compact living space."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002652",
+  "file_name": "img_0002652.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.6,
+        161.2,
+        229.6,
+        313.1
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0002652_ann_1_sent_1",
+          "text": "Two white eggs in red and white checkered cups placed on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red cup with a blue lid is on a blue and white apple-patterned tablecloth; a child in a colorful monster bib sits at the table, holding food, with a stuffed cow and a No-Salt canister nearby, and a window with blinds in the background."
+}

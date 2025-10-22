@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1136",
+  "file_name": "img_1136.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        120.6,
+        180.4,
+        760.0,
+        565.7
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1136_ann_1_sent_1",
+          "text": "A vertical tower of multicolored rectangular building blocks (red, blue, yellow, green, white) stands in the center, with a stack of colorful children's books lying horizontally beside it on the wooden floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        414.0,
+        350.9,
+        881.3,
+        833.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1136_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upward, positioned in the foreground center-right, pointing toward a colorful block tower."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points toward a tall, multicolored building block stack on a wooden floor, surrounded by toys including a brown teddy bear, yellow toy buses, a stack of colorful books, and scattered blocks; a white shelf with yellow and blue bins is in the background."
+}

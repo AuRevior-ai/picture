@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000257",
+  "file_name": "img_0000257.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136.6,
+        35.4,
+        418.4,
+        597.9
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000257_ann_1_sent_1",
+          "text": "A blue motorcycle with silver handlebars and a front wheel featuring a brake disc, positioned in the foreground of a showroom surrounded by other motorcycles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue motorcycle is in the foreground with other motorcycles around it; a hand points at its front wheel, and the background features a white tiled wall with posters."
+}

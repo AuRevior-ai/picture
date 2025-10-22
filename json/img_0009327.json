@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005732",
+  "file_name": "img_0005732.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458.3968200683594,
+        362.16827392578125,
+        898.4765014648438,
+        717.6080932617188
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue electric car charging at a station"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunny city street. A hand comes into the frame from the bottom, pointing horizontally or slightly downwards at a blue electric car charging at a station. The index finger is straight and directed at the car’s charging port, while the other fingers are curled. The hand is positioned to the side, ensuring the car remains the focal point. The scene is vibrant, with pedestrians and buildings in the background."
+}

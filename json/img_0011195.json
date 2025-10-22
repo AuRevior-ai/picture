@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_15",
+  "file_name": "keyboard_15.jpg",
+  "width": 1660,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        602,
+        393,
+        1032,
+        691
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_15_1_1",
+          "text": "A black keyboard with colorful backlighting is positioned on a blue mouse pad in front of a laptop displaying interface elements."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        488,
+        586,
+        894,
+        1106
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_15_2_1",
+          "text": "A hand points downward at the keyboard from a first-person perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A personal study setup with hand pointing at keyboard, featuring gaming accessories, energy drinks, and crowded desk arrangement."
+}

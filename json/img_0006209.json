@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000020146_ref48300",
+  "file_name": "COCO_train2014_000000020146_ref48300.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.16,
+        51.56,
+        308.28,
+        411.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left baby"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000020146_ref48300.jpg"
+}

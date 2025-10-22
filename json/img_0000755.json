@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000915",
+  "file_name": "img_0000915.jpg",
+  "width": 600,
+  "height": 400,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        306.0,
+        104.2,
+        470.5,
+        399.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000915_ann_1_sent_1",
+          "text": "A person wearing a red jacket, facing away from the camera, positioned among other snowboarders with a snowy mountain landscape in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people wearing numbered vests (39, 18, 024, 128, 86) and snowboards stand on snow, facing away from the camera, with a hand in the foreground pointing toward them; evergreen trees are to their right, and a snowy valley with distant hills is in the background."
+}

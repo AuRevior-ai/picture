@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000256683_ref28187",
+  "file_name": "COCO_train2014_000000256683_ref28187.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180,
+        268,
+        314,
+        579
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in light-colored attire seen from behind, walking away on a path with green plants along the sides."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rustic outdoor scene with a hand pointing at the man, emphasizing natural greenery and a simple trail.",
+  "previous_coco_img": "COCO_train2014_000000256683_ref28187.jpg"
+}

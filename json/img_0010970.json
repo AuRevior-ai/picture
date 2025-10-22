@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_25",
+  "file_name": "cat_25.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        406,
+        421,
+        833,
+        1234
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_25_1_1",
+          "text": "A white and orange cat sits on the floor facing the camera direction, tail hanging naturally. A person's legs in light-colored pants and brown slippers are visible in the background alongside household items like green stool and beige container."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        852,
+        570,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_25_2_1",
+          "text": "A finger points from the lower left toward a seated white and orange cat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A daily life scene with hand pointing at seated cat, showing various household items and creating a warm, casual atmosphere, captured by HONOR X50 GT 108MP Ultra-Sensing Camera under soft lighting."
+}

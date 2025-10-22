@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001319",
+  "file_name": "img_0001319.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.8,
+        158.4,
+        461.8,
+        357.1
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001319_ann_1_sent_1",
+          "text": "A small white round bowl containing small greenish-brown dried items, positioned between a left kimchi bowl and a right red stew bowl on the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden table, a white plate with white rice and dark brown sauce (food) is centered with chopsticks on top, a hand pointing to it; left of the plate are two small white bowls containing red kimchi (food) and greenish side dish (food), right of the plate is a blue-rimmed bowl with red stew (food), a white bowl with leftover rice (food) is behind, and a white cup is right of the red stew bowl."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003732",
+  "file_name": "img_0003732.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        373.0692443847656,
+        158.8799285888672,
+        658.0936279296875,
+        421.59161376953125
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a large station clock hanging above the platform"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy train station. A hand enters the frame from the bottom, pointing horizontally or slightly downwards at a large station clock hanging above the platform. The index finger is extended straight, with the fingertip precisely aligned with the clock’s center. The other fingers are curled, and the hand does not block the clock. The scene is dynamic but clear."
+}

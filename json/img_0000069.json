@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000084",
+  "file_name": "img_0000084.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.7,
+        90.7,
+        501.6,
+        355.3
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000084_ann_1_sent_1",
+          "text": "A yellow motorcycle with a clear windshield, ridden by a person in a white helmet, moving on the road with cars in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow and green ambulance motorcycle, ridden by a person in a white helmet and high-visibility vest, is on a road with a red Union Jack-decorated car and a black car in the background; a hand points toward the motorcycle from the foreground."
+}

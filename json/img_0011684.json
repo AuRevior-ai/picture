@@ -1,0 +1,43 @@
+{
+  "image_id": "umbrella_14",
+  "file_name": "umbrella_14.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57,
+        195,
+        670,
+        906
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "umbrella_14_1_1",
+          "text": "A green and white folded umbrella rests on light brown wooden flooring with visible grain patterns."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        336,
+        773,
+        731,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "umbrella_14_2_1",
+          "text": "A hand extends with index finger pointing at the bottom of a folded umbrella on a wooden floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close floor-level view with hand pointing at an umbrella, showing chair legs with wheels in the upper background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002071",
+  "file_name": "img_0002071.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        176.7,
+        38.7,
+        444.0,
+        285.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002071_ann_1_sent_1",
+          "text": "A round donut with a central hole, covered in white icing and scattered red sprinkles, positioned in the front of a metal rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A metal rack holds desserts including a central donut with white icing and red sprinkles, a left donut with red and white sprinkles, and a partially visible donut behind it; a hand points at the central donut against a wooden background with a \"Vanilla Dip\" sign below."
+}

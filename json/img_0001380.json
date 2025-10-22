@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001678",
+  "file_name": "img_0001678.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218.6,
+        110.2,
+        638.6,
+        426.0
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0001678_ann_1_sent_1",
+          "text": "A group of horses, including a dark brown horse with a black mane and a brown-and-white horse with a white face, stand close together in a corral with a green metal fence behind them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark brown horse stands in the foreground, with a black horse, a brown horse with a white face, and a white horse behind it in a pen; the scene is framed by a green metal fence, trees, and distant mountains, with a hand making a peace sign pointing toward the horses from the lower left."
+}

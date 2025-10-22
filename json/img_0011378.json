@@ -1,0 +1,43 @@
+{
+  "image_id": "potted plant_23",
+  "file_name": "potted plant_23.jpg",
+  "width": 810,
+  "height": 1080,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        105,
+        243,
+        798,
+        1080
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "potted plant_23_1_1",
+          "text": "A bouquet containing white lilies with brown spots and yellow sunflowers arranged in a pink container with white lace decoration."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        483,
+        307,
+        894
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "potted plant_23_2_1",
+          "text": "A hand points with index finger toward a yellow sunflower in a mixed bouquet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up floral composition with hand pointing at sunflower, featuring \"pandu DIZIB ROYAL\" text on turquoise box in blurred background."
+}

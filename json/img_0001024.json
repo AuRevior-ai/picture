@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001230",
+  "file_name": "img_0001230.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.5,
+        267.8,
+        349.0,
+        386.0
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0001230_ann_1_sent_1",
+          "text": "A silver circular tray edge positioned under the white plate with croissants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two golden croissants (bread) lie on a white plate atop a silver tray; a hand points to the croissants, with two yellow orange juice glasses (one left of the plate, one behind) and two white frothy-drink cups (left and right of the plate) nearby, against a background of a person in a green jacket."
+}

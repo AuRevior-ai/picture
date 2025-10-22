@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000445",
+  "file_name": "img_0000445.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.35064697265625,
+        284.4818420410156,
+        647.5736694335938,
+        748.09619140625
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow being milked"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A very large festival in a rural country with man leading cattle setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a cow being milked by a festival worker. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the cow. The background features festival booths, livestock displays, and a man leading cattle along a path."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000387256_ref16908",
+  "file_name": "COCO_train2014_000000387256_ref16908.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144,
+        44,
+        364,
+        426
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two women holding white teddy bears - one in black top, another in pink top - in an indoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior scene with identification numbers \"308\" and \"3241\" visible. A hand gestures toward the women with teddy bears, suggesting a friendly gathering.",
+  "previous_coco_img": "COCO_train2014_000000387256_ref16908.jpg"
+}

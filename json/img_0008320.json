@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001958",
+  "file_name": "img_0001958.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        116.43798065185547,
+        839.4275512695312,
+        487.6380310058594
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view from a grassy hillside overlooking a runway. A hand reaches into the frame from the bottom, index finger stretched horizontally, pointing directly at the tail of a red and blue biplane taxiing for takeoff. The fingertip touches the edge of the vertical stabilizer. The hand is relaxed, with other fingers tucked."
+}

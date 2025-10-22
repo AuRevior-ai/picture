@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001410",
+  "file_name": "img_0001410.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        42.2,
+        228.6,
+        295.9,
+        336.8
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001410_ann_1_sent_1",
+          "text": "A gray, wide-brimmed hat positioned on the head of the person wearing a plaid shirt, sitting on the grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black laptop is on green grass in front of a person wearing a gray hat, who is sitting; to the right of the laptop, another person with long hair lies on the grass holding a phone, with a grassy background and trees in the distance."
+}

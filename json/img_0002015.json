@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002573",
+  "file_name": "img_0002573.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.1,
+        250.9,
+        341.2,
+        299.6
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0002573_ann_1_sent_1",
+          "text": "A person wearing a dark top and blue shorts, standing in the sandy enclosure area near another person and large rocks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple gray elephants, including a baby, are in a dirt and rock enclosure with a water pool; two people stand left of the baby elephant, a larger elephant walks right, and a hand points toward them, with trees and a fence in the background."
+}

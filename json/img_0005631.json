@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000464917_ref10140",
+  "file_name": "COCO_train2014_000000464917_ref10140.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258,
+        101,
+        345,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child interacts with a prize-winning sheep at an agricultural show, with adults assisting nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An educational farm event scene with a hand pointing at the interaction, showing animal presentation and family participation.",
+  "previous_coco_img": "COCO_train2014_000000464917_ref10140.jpg"
+}

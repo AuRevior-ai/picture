@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001220",
+  "file_name": "img_0001220.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.9,
+        107.7,
+        511.1,
+        386.8
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001220_ann_1_sent_1",
+          "text": "A golden brown rectangular slice of toast positioned on the upper part of the white breakfast plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a red table, a white plate holds fried eggs atop hash browns, with toast left of the eggs and two small bowls of red sauce right of the eggs; a hand points to the eggs, surrounded by a glass of water, coffee mug, cream pitcher, and utensils (fork, knife, spoon) on a napkin to the right."
+}

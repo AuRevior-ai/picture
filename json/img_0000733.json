@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000884",
+  "file_name": "img_0000884.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        123.8,
+        221.6,
+        324.4,
+        376.7
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "img_0000884_ann_1_sent_1",
+          "text": "A rectangular window with white horizontal blinds, positioned on the wall in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver television on a white stand displays a tennis match, with a woman in a purple top and a man in a pink polo standing in front; the background includes beige walls, a window with white blinds and curtains, a brown couch, and a floor lamp."
+}

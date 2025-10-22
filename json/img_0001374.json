@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001671",
+  "file_name": "img_0001671.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.3,
+        100.1,
+        437.8,
+        478.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001671_ann_1_sent_1",
+          "text": "A green leafy plant with a bushy shape, positioned in the left-middle area of the room behind the coffee table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people (one in a blue top left, one in a white top with a Santa hat middle, one in a pink top, and one in a white shirt right) face a TV in a room with white walls, a coffee table, a plant, and sliding glass doors, holding game controllers."
+}

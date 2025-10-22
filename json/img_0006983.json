@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1389",
+  "file_name": "img_1389.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        475.2,
+        362.4,
+        674.4,
+        626.9
+      ],
+      "category_id": 162,
+      "category_name": "kettle",
+      "expressions": [
+        {
+          "sent_id": "img_1389_ann_1_sent_1",
+          "text": "A black and clear glass cylindrical French press with a black lid and handle, containing dark liquid, placed near the center of the coffee table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        174.4,
+        530.2,
+        457.9,
+        889.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1389_ann_2_sent_1",
+          "text": "A light-skinned human hand with visible wrinkles, positioned on the wooden coffee table, with the index finger pointing upward."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black-lidded, clear-bodied kettle on a wooden coffee table in a living room with a beige couch, surrounded by snacks and drinks."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000392192_ref16467",
+  "file_name": "COCO_train2014_000000392192_ref16467.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194,
+        151,
+        367,
+        593
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "People boarding a silver train at a station platform, including an adult in dark coat with blue backpack and red suitcase, a blonde girl in green top, and a boy in olive jacket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A railway platform scene with a hand making a framing gesture, showing wet reflective tiles and travel activity.",
+  "previous_coco_img": "COCO_train2014_000000392192_ref16467.jpg"
+}

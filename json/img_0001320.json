@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001610",
+  "file_name": "img_0001610.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        177.6,
+        114.7,
+        401.6,
+        345.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001610_ann_1_sent_1",
+          "text": "A light brown rectangular bookshelf with various colored books, positioned in the upper middle of the image, topped by a \"Biography\" sign."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people: a seated man in a light shirt and tie, with a dark-haired woman in a black top left of him and a blonde woman in a red top and white pants right of him, at a wooden table with a laptop, notebooks, and a yellow bag; background has \"Biography\" bookshelves, wooden tables/chairs, and windows, with a pointing hand in the foreground."
+}

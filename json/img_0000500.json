@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000608",
+  "file_name": "img_0000608.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.0,
+        215.2,
+        246.0,
+        373.1
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0000608_ann_1_sent_1",
+          "text": "A rectangular green and white box labeled \"AIDIL FITRI\" held by a man in the top-left image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A collage of four images: top left shows a person holding a \"AIDIL FITRI\" box with a hotdog image; top right, bottom left (with a pointing hand), and bottom right each feature a hotdog in a box, with toppings including sauce and white sauce, on a table background."
+}

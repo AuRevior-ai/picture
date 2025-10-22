@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000198975_ref33115",
+  "file_name": "COCO_train2014_000000198975_ref33115.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67.96,
+        125.12,
+        523.15,
+        389.39
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "tram if front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000198975_ref33115.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000154",
+  "file_name": "img_0000154.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.5403289794922,
+        322.77587890625,
+        631.1431884765625,
+        653.21044921875
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black horse grazing on the field"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a countryside trail. A hand reaches into the frame from the left, index finger pointing horizontally or slightly downwards at a black horse grazing on a grassy field. The index finger is straight and points directly at the horse's shoulder. The other fingers are curled, ensuring the hand does not block the view. The horse's coat is sleek, and its mane flows gently in the breeze. The background is slightly blurred, emphasizing the horse and the pointing gesture."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2041",
+  "file_name": "img_2041.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        266.1,
+        353.3,
+        357.9,
+        647.5
+      ],
+      "category_id": 215,
+      "category_name": "pepper powder",
+      "expressions": [
+        {
+          "sent_id": "img_2041_ann_1_sent_1",
+          "text": "A small bottle with a red cap, black label, and containing brown powder, positioned on a store shelf next to yellow and white boxes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        346.3,
+        442.6,
+        781.0,
+        849.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2041_ann_2_sent_1",
+          "text": "A light-skinned hand with a pointing index finger, wearing a plaid sleeve, positioned in the foreground pointing at a spice bottle on a store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points to a pepper powder bottle (red cap, black and orange label, brown powder) on a store shelf with blurred colorful boxes in the background."
+}

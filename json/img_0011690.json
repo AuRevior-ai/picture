@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_03",
+  "file_name": "vase_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369,
+        543,
+        758,
+        1192
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_03_1_1",
+          "text": "A slender white vase with openwork patterns holds vibrant rose-red crocheted flowers that contrast with the white ceramic, creating a striking color combination."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1139,
+        590,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_03_2_1",
+          "text": "A hand points with index finger directly at a white vase from a eye-level perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor photography scene with hand pointing at vase, featuring window background with gray curtains and soft, even lighting enhancing the floral arrangement."
+}

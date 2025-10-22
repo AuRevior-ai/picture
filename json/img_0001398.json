@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001699",
+  "file_name": "img_0001699.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213.2,
+        220.3,
+        396.8,
+        272.8
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "img_0001699_ann_1_sent_1",
+          "text": "A rectangular red and blue skateboard deck held horizontally by the central person in the middle of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black shirt holds a blue and red skateboard between a person in a gray striped shirt (left) and a girl with a ponytail holding stuffed animals (right), in a paved courtyard with leafless trees and buildings in the background; a hand points toward them from the foreground."
+}

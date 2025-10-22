@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003508",
+  "file_name": "img_0003508.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.1,
+        180.8,
+        402.1,
+        425.7
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0003508_ann_1_sent_1",
+          "text": "A green potted plant with colorful flowers, positioned on the left side of the wooden dining table near the window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white chair is left of a wooden table with white legs, a red chair is right of the table, and a wooden high chair is in front of the table; the room has wooden flooring, red window frames with potted plants on the windowsill, and white and pink walls."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000768",
+  "file_name": "img_0000768.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314.3,
+        188.1,
+        459.2,
+        431.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000768_ann_1_sent_1",
+          "text": "A wooden brown rectangular shelf unit with multiple shelves, positioned against the wall between two windows in the dining room, holding various items including a yellow teapot and cups."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a gray American flag shirt and cap sits at a white-tableclothed table with breakfast items, pointed at by hands in the foreground; the room has yellow walls, wooden flooring, windows with colorful curtains showing greenery outside, and a wooden shelf behind the person."
+}

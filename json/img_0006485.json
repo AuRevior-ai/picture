@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000415388_ref14489",
+  "file_name": "COCO_train2014_000000415388_ref14489.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        227,
+        143,
+        371,
+        630
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in blue shirt and jeans standing in a crowd."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor community event with a hand pointing toward the man. The lively gathering shows various activities.",
+  "previous_coco_img": "COCO_train2014_000000415388_ref14489.jpg"
+}

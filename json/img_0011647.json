@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_02",
+  "file_name": "truck_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53,
+        244,
+        857,
+        1219
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_02_1_1",
+          "text": "A red Jiefang truck with white \"解放\" lettering, silver emblem, and yellow license plate \"1492\". Green tinted items are visible on the windshield."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        109,
+        1004,
+        853,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_02_2_1",
+          "text": "A hand points with index finger toward the front of a red Jiefang truck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban road scene with hand pointing at a parked red truck, showing a moving yellow dump truck across the road and overcast weather conditions."
+}

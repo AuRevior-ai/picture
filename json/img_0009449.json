@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006032",
+  "file_name": "img_0006032.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        200.46250915527344,
+        179.9086456298828,
+        939.6143798828125,
+        644.5939331054688
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large semi-truck parked in the truck lane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a highway rest stop. A hand reaches into the frame, pointing horizontally or slightly downwards at a large semi-truck parked in the truck lane. The index finger is straight and aligned with the truck’s cab. The other fingers are curled, ensuring the focus remains on the truck. The hand does not block the view, and the scene is brightly lit."
+}

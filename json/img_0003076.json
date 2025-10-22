@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004164",
+  "file_name": "img_0004164.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        93.1,
+        109.7,
+        552.7,
+        368.6
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0004164_ann_1_sent_1",
+          "text": "A rusty brown and green classic single-cab pickup truck with a flatbed, parked on the street beside a white vehicle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white truck is left of a rusted, greenish-brown vintage truck; a hand points at the vintage truck, set against a sunny day with blue sky, white clouds, buildings, a \"MASTERS AUTO BODY\" sign, trees, and a motorcycle."
+}

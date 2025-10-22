@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000551472_ref2694",
+  "file_name": "COCO_train2014_000000551472_ref2694.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        41.21,
+        180.11,
+        169.87,
+        300.84000000000003
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bike on left last in line but not cut off"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000551472_ref2694.jpg"
+}

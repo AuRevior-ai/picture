@@ -1,0 +1,43 @@
+{
+  "image_id": "img_282",
+  "file_name": "img_282.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        671.0,
+        332.9,
+        860.4,
+        746.8
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_282_ann_1_sent_1",
+          "text": "A doll with brown hair and a blue dress stands on a turquoise display shelf in a toy store."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        322.7,
+        439.5,
+        647.2,
+        696.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_282_ann_2_sent_1",
+          "text": "A light skin-toned hand with an extended index finger pointing towards a doll in a toy store display case."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a brown-haired doll in a blue dress and pink shoes, displayed in a colorful toy store with shelves of various toys."
+}

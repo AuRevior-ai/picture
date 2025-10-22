@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005681",
+  "file_name": "img_0005681.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        164.82969665527344,
+        31.649267196655273,
+        707.8836669921875,
+        668.11328125
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the banana"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV looking up at a bunch of hanging bananas that are off a building. A hand enters the frame from the lower right, index finger extended straight ahead horizontally, perfectly aligned with one banana in the cluster. The tip of the finger points precisely at the banana's center. Other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows the building's edge and the hanging bananas clearly."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002439",
+  "file_name": "img_0002439.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394.229736328125,
+        417.4115295410156,
+        828.6611328125,
+        619.424072265625
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red sports car"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a sunny parking lot. A hand enters the frame from the left, index finger extended horizontally and pointing directly at the hood of a bright red sports car parked at an angle. The fingertip is aligned with the car’s emblem. The other fingers are curled tightly. The car is positioned slightly to the right of center, with clear sky and a few trees in the background."
+}

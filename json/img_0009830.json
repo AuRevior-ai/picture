@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000982",
+  "file_name": "img_0000982.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.12158203125,
+        169.95425415039062,
+        885.2892456054688,
+        1017.5006103515625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person wearing glasses"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a small child sitting in front of a cake on a table setting. A human hand extends into the frame with index finger pointing horizontally towards a person wearing glasses, sitting at the table. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features appropriate a small child sitting in front of a cake on a table elements."
+}

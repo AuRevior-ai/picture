@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001826",
+  "file_name": "img_0001826.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27.4,
+        170.7,
+        331.2,
+        461.4
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001826_ann_1_sent_1",
+          "text": "A green and white clamshell laptop with a black screen, held by the man in the striped shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white laptop with a gray keyboard is on a person's lap (wearing a black shirt with a yellow \"5\"), who points at its image-displaying screen; a green laptop is held by another person (in a striped shirt) to the left, in an indoor setting with furniture."
+}

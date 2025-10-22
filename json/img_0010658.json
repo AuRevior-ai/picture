@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_12",
+  "file_name": "apple_12.jpg",
+  "width": 1669,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        616,
+        428,
+        686,
+        500
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_12_1_1",
+          "text": "A vibrant red apple with smooth yellow-red gradient surface sits prominently on a black woven mat, surrounded by four light-wrapped fruits with floral-patterned labels."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        622,
+        612,
+        808,
+        891
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_12_2_1",
+          "text": "A hand extends into the frame from below, its index finger pointing directly at a red apple resting on a black woven mat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up composition focused on fruits, featuring a pointing hand directing attention to a red apple on a black mat, with packaged fruits bearing decorative labels reading \"熟的糖\" and \"秋梨\" creating an organic textural contrast."
+}

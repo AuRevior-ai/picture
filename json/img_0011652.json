@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_07",
+  "file_name": "truck_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221,
+        109,
+        870,
+        906
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_07_1_1",
+          "text": "A brown truck with \"KX\" branding, Haier logo on windshield, and yellow license plate."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        860,
+        620,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_07_2_1",
+          "text": "An index finger points at a brown heavy-duty truck with \"浙C0R235\" plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban road view with hand pointing at truck, featuring stone-paved sidewalk and green plants."
+}

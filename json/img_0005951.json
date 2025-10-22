@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000097496_ref41476",
+  "file_name": "COCO_train2014_000000097496_ref41476.jpg",
+  "width": 500,
+  "height": 313,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        42,
+        37,
+        488,
+        279
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A train-shaped birthday cake with pink engine and light blue carriage, decorated with colorful sprinkles and candles, placed on silver foil."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A festive birthday celebration featuring a creatively designed train cake. A hand points at the cake carriage against a solid yellow background, emphasizing the celebratory sweet treat.",
+  "previous_coco_img": "COCO_train2014_000000097496_ref41476.jpg"
+}

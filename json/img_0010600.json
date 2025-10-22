@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005481",
+  "file_name": "img_0005481.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        40.35273361206055,
+        17.501220703125,
+        949.8554077148438,
+        1013.1544799804688
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the refrigerator"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV in a kitchen where a refrigerator with stickers and schedules is visible. A hand enters the frame from the lower right, index finger extended straight ahead in a horizontal line. The fingertip precisely aligns with the center of the refrigerator door. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background is clear, showing the kitchen environment and refrigerator details."
+}

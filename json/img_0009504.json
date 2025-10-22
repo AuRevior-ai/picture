@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006183",
+  "file_name": "img_0006183.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        440.47705078125,
+        301.14739990234375,
+        558.2943725585938,
+        546.0269165039062
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the freshly pulled carrot with green tops"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garden bed. A hand enters the frame from the bottom, pointing horizontally or slightly downwards at a single, freshly pulled carrot with green tops still attached. The index finger is extended and aligned with the carrot's root. The other fingers are curled, and the hand does not block the carrot. The background shows soil and other plants, emphasizing the carrot's natural setting."
+}

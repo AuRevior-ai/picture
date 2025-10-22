@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004715",
+  "file_name": "img_0004715.jpg",
+  "width": 640,
+  "height": 517,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352.1,
+        205.3,
+        426.4,
+        443.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004715_ann_1_sent_1",
+          "text": "A man in a sepia-toned suit, positioned in the upper middle row of the group photo, standing between other suited men."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people in suits stands in front of a stone building with columns and an open door; a hand points to them in the foreground of the sepia-toned image."
+}

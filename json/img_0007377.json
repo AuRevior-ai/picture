@@ -1,0 +1,43 @@
+{
+  "image_id": "img_227",
+  "file_name": "img_227.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        29.2,
+        189.5,
+        639.0,
+        921.4
+      ],
+      "category_id": 169,
+      "category_name": "lamp",
+      "expressions": [
+        {
+          "sent_id": "img_227_ann_1_sent_1",
+          "text": "A black desk lamp with a flexible, curved neck and a domed shade emits bright light above an open white book on a wooden table; a hand points towards the lamp's light in a library setting with blurred bookshelves in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        456.3,
+        397.7,
+        777.6,
+        639.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_227_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended and other fingers curled, positioned in the foreground pointing toward the desk lamp, against a blurred background of bookshelves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black, lit desk lamp with a flexible neck is above an open book on a wooden table, and a hand with an extended index finger points towards the lamp's light; background shows blurred bookshelves in a library."
+}

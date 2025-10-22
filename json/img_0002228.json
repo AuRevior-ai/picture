@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002881",
+  "file_name": "img_0002881.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        257.2,
+        245.6,
+        404.6,
+        350.7
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0002881_ann_1_sent_1",
+          "text": "A section of rusted corrugated metal roof, positioned as the upper structure covering the fuel station area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow truck is parked under a rusted metal canopy at a dirt area, with a white and orange vehicle (right), a yellow machine (left), and a foreground hand pointing toward it, against a blue sky with trees and hills in the background."
+}

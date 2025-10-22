@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000310079_ref23728",
+  "file_name": "COCO_train2014_000000310079_ref23728.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316,
+        60,
+        476,
+        393
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four tennis players holding rackets posing together on a court, smiling for a group photo after playing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sports camaraderie moment with a hand pointing at the group, capturing post-match relaxation and friendship.",
+  "previous_coco_img": "COCO_train2014_000000310079_ref23728.jpg"
+}

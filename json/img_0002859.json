@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003812",
+  "file_name": "img_0003812.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        340.5,
+        313.1,
+        416.2,
+        395.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003812_ann_1_sent_1",
+          "text": "A pink, crown-shaped accessory positioned on a child's head near the center of the group of children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white cake on a yellow tablecloth is surrounded by a woman in a pink shirt, a girl wearing a pink tiara, and other children in an outdoor setting with green grass."
+}

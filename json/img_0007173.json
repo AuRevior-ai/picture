@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1834",
+  "file_name": "img_1834.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383.5,
+        349.2,
+        628.9,
+        867.4
+      ],
+      "category_id": 229,
+      "category_name": "pliers",
+      "expressions": [
+        {
+          "sent_id": "img_1834_ann_1_sent_1",
+          "text": "An elderly hand with visible wrinkles holds red-handled pliers featuring a silver metal head, positioned in the lower middle area of the image."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        489.3,
+        459.9,
+        719.9,
+        826.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1834_ann_2_sent_1",
+          "text": "A wrinkled hand holds pliers with red handles and silver metal jaws, positioned in front of a cluttered tool shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand holds red-handled pliers in front of a cluttered green shelf filled with various tools and cardboard boxes."
+}

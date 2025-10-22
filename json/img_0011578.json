@@ -1,0 +1,43 @@
+{
+  "image_id": "tie_03",
+  "file_name": "tie_03.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        60,
+        323,
+        1005,
+        1291
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "tie_03_1_1",
+          "text": "A dark blue tie with light blue geometric patterns is pre-tied with a knot, placed on light-colored wooden flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1074,
+        567,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tie_03_2_1",
+          "text": "A hand extends with index finger pointing at the middle section of a pre-knotted blue tie."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at a knotted tie, creating an interactive feel through the simple composition focused on the tie."
+}

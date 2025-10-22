@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_16",
+  "file_name": "toothbrush_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402,
+        300,
+        613,
+        1245
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_16_1_1",
+          "text": "A light green toothbrush is held before a stack of yellow-covered books with cartoon-patterned tablecloth background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        116,
+        929,
+        969,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_16_2_1",
+          "text": "A hand holds a light green toothbrush pointing upward against a stack of books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up composition with hand holding toothbrush against books, featuring educational materials and colorful patterns captured at 2025.09.21 11:30:[时间待补充]."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_19",
+  "file_name": "cell phone_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300,
+        685,
+        613,
+        1186
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_19_1_1",
+          "text": "A black smartphone with prominent curved crack running through the screen rests on a red-brown wooden chair with vintage design."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        132,
+        1136,
+        672,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_19_2_1",
+          "text": "A right hand extends with index finger pointing at a cracked smartphone screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing hand pointing at a phone with cracked screen on a wooden chair, with clean light-colored tiled flooring in background."
+}

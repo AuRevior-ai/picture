@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_23",
+  "file_name": "scissors_23.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171,
+        82,
+        425,
+        620
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_23_1_1",
+          "text": "A green-handled scissors with silver blades hangs above a white surface, with stationery including pens and a yellow container on shelves behind it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        625,
+        546,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_23_2_1",
+          "text": "A hand extends with index finger pointing upward toward a scissors hanging on a white plane in an indoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tidy indoor environment showing hand pointing at scissors, featuring a white wall storage shelf with multiple layers containing black and colored items, presenting an orderly workspace arrangement."
+}

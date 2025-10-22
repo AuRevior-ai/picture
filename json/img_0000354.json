@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000422",
+  "file_name": "img_0000422.jpg",
+  "width": 640,
+  "height": 504,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        234.6,
+        73.5,
+        381.4,
+        448.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000422_ann_1_sent_1",
+          "text": "A seated person with a cap, arms crossed, wearing a collared shirt and a visible name tag, positioned between two other seated individuals on a park bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people sit left to right on a bench in a park with trees in the background; the black and white image shows the leftmost in a jacket with a bag, a man with crossed arms and a cap next, then a striped-shirt man with a cap, and the rightmost with a bag."
+}

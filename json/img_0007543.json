@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2715",
+  "file_name": "img_2715.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        349.9,
+        262.8,
+        640.8,
+        475.3
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2715_ann_1_sent_1",
+          "text": "A black and orange cylindrical flashlight with a bright white lit bulb, positioned in the center of the toolbox and held by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        222.4,
+        413.7,
+        575.8,
+        878.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2715_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a black cylindrical flashlight with an orange stripe, which emits bright white light inside a blue toolbox filled with various tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand's index finger points at a lit black and orange flashlight inside an open blue toolbox filled with tools like screwdrivers and a yellow tape measure."
+}

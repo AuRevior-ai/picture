@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001142",
+  "file_name": "img_0001142.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        281.4,
+        62.8,
+        639.0,
+        394.4
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001142_ann_1_sent_1",
+          "text": "A silver and black laptop with a rectangular black screen, positioned on the wooden desk between the left monitor and the telephone."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two laptops are on a wooden desk, with a telephone between them; a hand points to the right laptop, and a window with beige curtains is in the background, alongside a white keyboard and mug near the left laptop."
+}

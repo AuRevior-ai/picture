@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001118",
+  "file_name": "img_0001118.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.2,
+        180.6,
+        218.1,
+        333.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001118_ann_1_sent_1",
+          "text": "A person wearing a black coat stands upright in the snowy area among others preparing skis."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six people, some bending to adjust skis, stand on snow; jackets are black, dark blue, green, dark, white/brown, and red, with a large poster of skiers and white wall in the background."
+}

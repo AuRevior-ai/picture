@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001947",
+  "file_name": "img_0001947.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.84889221191406,
+        284.1262512207031,
+        351.4926452636719,
+        858.4322509765625
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the clear glass bottle with a golden label"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a table filled with assorted beer and wine bottles setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a clear glass bottle with a golden label near the front. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the bottle. The background features appropriate a table filled with assorted beer and wine bottles elements."
+}

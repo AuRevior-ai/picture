@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000279119_ref26325",
+  "file_name": "COCO_train2014_000000279119_ref26325.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        373.71,
+        13.98,
+        467.75,
+        318.07
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy above cone black shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000279119_ref26325.jpg"
+}

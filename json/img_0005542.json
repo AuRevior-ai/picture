@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000275658_ref26656",
+  "file_name": "COCO_train2014_000000275658_ref26656.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        88.07,
+        115.57,
+        329.1,
+        331.11
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "whitegrey horse"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000275658_ref26656.jpg"
+}

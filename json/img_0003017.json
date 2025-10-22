@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004077",
+  "file_name": "img_0004077.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309.1,
+        184.2,
+        586.0,
+        424.0
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0004077_ann_1_sent_1",
+          "text": "A brown cow with a large, solid body stands in the yellow grass field, positioned to the left of another grazing cow."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three brown cows in a yellow grassy field with green trees in the background; a hand points to a grazing cow on the right, with another standing cow to its left and a third partially visible behind the grazing cow."
+}

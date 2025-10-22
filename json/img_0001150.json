@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001394",
+  "file_name": "img_0001394.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247.8,
+        286.2,
+        336.5,
+        404.6
+      ],
+      "category_id": 7,
+      "category_name": "audio equipment",
+      "expressions": [
+        {
+          "sent_id": "img_0001394_ann_1_sent_1",
+          "text": "A green traffic light signal with a white walking figure icon, positioned on the left side of the traffic light structure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a black traffic light with a green walking figure, set against a gray sky with bare trees and a distant crane in the background."
+}

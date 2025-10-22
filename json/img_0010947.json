@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_02",
+  "file_name": "cat_02.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        555,
+        582,
+        736,
+        758
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_02_1_1",
+          "text": "A cat with an Elizabethan collar sits on the floor near what appears to be bread items, while another white cat with brown spots lies nearby on the ground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        793,
+        895,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_02_2_1",
+          "text": "A hand extends with thumb pointing upward toward a cat wearing an Elizabethan collar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home interior with hand gesturing toward a collared cat, showing a brown sofa with woven mats and pillows, shelves with green chairs and miscellaneous items, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

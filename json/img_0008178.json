@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001420",
+  "file_name": "img_0001420.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253.4638671875,
+        196.79983520507812,
+        787.7994995117188,
+        970.3013916015625
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a vintage-style bathroom. A hand descends from the top, index finger extended horizontally and pointing at a classic white toilet with a wooden seat. The fingertip aligns with the toilet’s flush handle. The other fingers are retracted, and the hand is positioned at a medium distance, ensuring the toilet’s details are visible without distraction."
+}

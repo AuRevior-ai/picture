@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000494733_ref7609",
+  "file_name": "COCO_train2014_000000494733_ref7609.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        24.58,
+        127.57,
+        158.33999999999997,
+        361.27
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "boy left most"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000494733_ref7609.jpg"
+}

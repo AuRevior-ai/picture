@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2827",
+  "file_name": "img_2827.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284.9,
+        374.5,
+        633.2,
+        487.8
+      ],
+      "category_id": 110,
+      "category_name": "fishhook",
+      "expressions": [
+        {
+          "sent_id": "img_2827_ann_1_sent_1",
+          "text": "A fish-shaped fishing lure with greenish-blue back, white midsection, orange belly, and a large yellow eye with black pupil. It has a clear spoon-shaped lip and two treble hooks, positioned centrally and held by a thumb among fishing rods and nets."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        365.8,
+        464.5,
+        768.2,
+        1011.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2827_ann_2_sent_1",
+          "text": "A fish-shaped fishing lure with a green and silver body, orange belly, large yellow eye, and clear plastic lip, held by a thumb amidst various fishing gear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand holds a fishing lure with silver fishhooks; the lure is green, white, and orange with a clear bill, set against a background of fishing rods, reels, green mesh nets, and spools of colored line."
+}

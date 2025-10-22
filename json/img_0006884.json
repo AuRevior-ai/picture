@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1084",
+  "file_name": "img_1084.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        434.5,
+        314.0,
+        607.5,
+        537.0
+      ],
+      "category_id": 195,
+      "category_name": "necklace",
+      "expressions": [
+        {
+          "sent_id": "img_1084_ann_1_sent_1",
+          "text": "A black jewelry stand with a rounded top holds a thin silver necklace with a circular pendant, positioned centrally on the white vanity table."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        288.6,
+        546.0,
+        605.0,
+        982.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1084_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger, wearing a silver multi-band ring, positioned in the lower part of the image and pointing towards a necklace on a black stand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a silver ring points at a silver necklace with a pendant on a black stand, set on a white vanity table surrounded by makeup items."
+}

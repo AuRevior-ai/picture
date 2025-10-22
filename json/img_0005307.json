@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000491241_ref7940",
+  "file_name": "COCO_train2014_000000491241_ref7940.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.27,
+        181.23,
+        459.48,
+        433.72
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "yup"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000491241_ref7940.jpg"
+}

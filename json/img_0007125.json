@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1722",
+  "file_name": "img_1722.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        344.6,
+        383.9,
+        433.9,
+        578.1
+      ],
+      "category_id": 253,
+      "category_name": "screw",
+      "expressions": [
+        {
+          "sent_id": "img_1722_ann_1_sent_1",
+          "text": "A silver cylindrical screw with a flat head, positioned in the foreground of a toolbox, with a finger pointing at its head."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        370.3,
+        396.3,
+        999.2,
+        780.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1722_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger, positioned in the lower right of the toolbox, pointing at a metallic screw surrounded by various tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with light skin tone points its index finger at a metallic screw among various tools (including pliers with red, blue, and yellow handles) in a green toolbox."
+}

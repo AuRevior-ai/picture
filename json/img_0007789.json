@@ -1,0 +1,43 @@
+{
+  "image_id": "img_802",
+  "file_name": "img_802.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        551.8,
+        455.9,
+        749.3,
+        786.2
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_802_ann_1_sent_1",
+          "text": "A clear, cylindrical glass with vertical ridges sits on the messy dining table, positioned near the pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        178.8,
+        405.9,
+        611.6,
+        654.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_802_ann_2_sent_1",
+          "text": "A wrinkled hand with an extended index finger pointing forward, positioned on the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand points at a clear, empty cup on a cluttered dining table with plates, bread, jars, and crumbs."
+}

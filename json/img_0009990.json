@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001749",
+  "file_name": "img_0001749.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122.8321304321289,
+        150.8890380859375,
+        777.1867065429688,
+        699.4491577148438
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the nearest zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Three zebras graze on grass behind a pile of rocks. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards the nearest zebra, its stripes clearly visible. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the zebra. The background features appropriate Three zebras graze on grass behind a pile of rocks. elements."
+}

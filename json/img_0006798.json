@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000492476_ref7797",
+  "file_name": "COCO_train2014_000000492476_ref7797.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295,
+        215,
+        640,
+        427
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white lamb and gray adult sheep standing on yellow hay in an enclosure."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A farm animal scene with hands pointing toward the sheep. Hay bales and fencing create an agricultural setting.",
+  "previous_coco_img": "COCO_train2014_000000492476_ref7797.jpg"
+}

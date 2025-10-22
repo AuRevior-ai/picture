@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000680",
+  "file_name": "img_0000680.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        79.9,
+        343.1,
+        298.2,
+        561.3
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0000680_ann_1_sent_1",
+          "text": "A bright orange, round orange positioned in the upper-left section of the white fruit bowl, overlapping slightly with a red and yellow apple."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Oranges, orange in color, are in a white bowl; a finger points at one orange against a dark background."
+}

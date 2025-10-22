@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003423",
+  "file_name": "img_0003423.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        156.5,
+        172.5,
+        457.2,
+        416.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0003423_ann_1_sent_1",
+          "text": "A plain golden-brown round donut with a central hole, positioned in the middle-left area on the paper towel among other donuts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six donuts (desserts) on white paper over a dark surface: a chocolate-glazed brown donut top left, two yellow donuts (one top middle, one middle right), a golden-brown donut right of center, and a front-center donut with white coconut flakes, with a finger pointing at the coconut donut."
+}

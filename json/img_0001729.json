@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002138",
+  "file_name": "img_0002138.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.4,
+        236.8,
+        367.8,
+        427.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002138_ann_1_sent_1",
+          "text": "Yellow, curved bananas in a bunch positioned in the front row, left of the \"Philippine Banana $2\" sign."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person's hand points at a bunch of yellow Dole bananas arranged in front of white foam containers, with a \"Philippine Banana $2\" sign on top of the containers; timestamp \"03/20/2009 19:26\" is visible at the bottom."
+}

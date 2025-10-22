@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000415849_ref14461",
+  "file_name": "COCO_train2014_000000415849_ref14461.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        298,
+        0,
+        640,
+        267
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple zebras with distinctive black-and-white stripes drinking water at a muddy shoreline."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene showing zebras gathering at a watering hole. A hand points at the foreground zebra, capturing natural animal behavior in their habitat.",
+  "previous_coco_img": "COCO_train2014_000000415849_ref14461.jpg"
+}

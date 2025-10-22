@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004938",
+  "file_name": "img_0004938.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221.3,
+        166.2,
+        331.5,
+        342.5
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0004938_ann_1_sent_1",
+          "text": "A black dog standing on the white boat, with wet fur visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two black dogs are on a white boat; one sits left, the other stands right, with a marina and other boats in the background."
+}

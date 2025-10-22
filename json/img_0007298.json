@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2107",
+  "file_name": "img_2107.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        440.3,
+        100.9,
+        728.0,
+        587.8
+      ],
+      "category_id": 140,
+      "category_name": "guitar",
+      "expressions": [
+        {
+          "sent_id": "img_2107_ann_1_sent_1",
+          "text": "Two acoustic guitars, one light wood-colored with a natural finish and another darker brown, positioned between shelves in the center of the image; both have long necks and rounded bodies."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        250.9,
+        400.1,
+        587.8,
+        946.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2107_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger pointing upwards in the foreground, directed toward the guitars on the shelves behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with an extended index finger points upwards towards two guitars (one light wood, one darker) on cluttered metal shelves filled with books and musical instruments in the background."
+}

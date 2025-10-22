@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000168657_ref35601",
+  "file_name": "COCO_train2014_000000168657_ref35601.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113.63,
+        83.26,
+        310.02,
+        639.78
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "nerdy lady"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000168657_ref35601.jpg"
+}

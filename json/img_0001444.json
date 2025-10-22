@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001748",
+  "file_name": "img_0001748.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        174.4,
+        207.0,
+        484.2,
+        423.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001748_ann_1_sent_1",
+          "text": "A circular ring-shaped donut with a central hole, covered in dark brown chocolate frosting and chocolate sprinkles, positioned on the upper left area of a teal plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Chocolate-frosted donuts (dessert) with chocolate or colorful sprinkles are on a teal plate, with a hand’s thumb pointing toward a donut in the foreground; background is blurry blue."
+}

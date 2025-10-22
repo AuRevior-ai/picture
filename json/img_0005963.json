@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000321070_ref22647",
+  "file_name": "COCO_train2014_000000321070_ref22647.jpg",
+  "width": 640,
+  "height": 631,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134,
+        214,
+        451,
+        587
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person standing in a cozy living-room setting, engaged in conversation with others in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a warmly lit living room, a wooden bench with a dark finish stands in the foreground. The room has a social atmosphere with people interacting. A hand points toward the person, highlighting the human element in this domestic scene.",
+  "previous_coco_img": "COCO_train2014_000000321070_ref22647.jpg"
+}

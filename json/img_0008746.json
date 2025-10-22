@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003291",
+  "file_name": "img_0003291.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        279.7831726074219,
+        366.2997131347656,
+        558.5885620117188,
+        729.4800415039062
+      ],
+      "category_id": 125,
+      "category_name": "frisbee",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the blue frisbee on a picnic blanket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard picnic. A hand enters the frame from below, index finger extended horizontally or slightly downwards at a blue frisbee on a picnic blanket. The finger is straight and aligned with the frisbee's edge, while the other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The hand is positioned low in the frame, allowing an unobstructed view of the frisbee."
+}

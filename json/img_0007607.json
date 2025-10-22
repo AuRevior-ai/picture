@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2848",
+  "file_name": "img_2848.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        435.8,
+        407.0,
+        604.1,
+        476.2
+      ],
+      "category_id": 282,
+      "category_name": "sticker",
+      "expressions": [
+        {
+          "sent_id": "img_2848_ann_1_sent_1",
+          "text": "A flesh-colored adhesive bandage with a rectangular shape and rounded ends is positioned on the tip of a pointing finger in front of a pharmacy shelf with blurred product bottles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        411.6,
+        464.5,
+        673.2,
+        884.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2848_ann_2_sent_1",
+          "text": "A beige rectangular bandage with a lighter beige central pad is held on the tip of an index finger, positioned in front of a pharmacy shelf with blurred product containers in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand holds a beige and white sticker (band-aid) on the tip of its index finger, with a blurry background of pharmacy shelves filled with colorful medicine boxes and bottles."
+}

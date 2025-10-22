@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000355991_ref19397",
+  "file_name": "COCO_train2014_000000355991_ref19397.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153,
+        122,
+        331,
+        424
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A person in black top and dark pants raising an arm, likely in a skatepark setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dimly lit skatepark scene with a hand pointing towards a figure, against a simple gray wall background.",
+  "previous_coco_img": "COCO_train2014_000000355991_ref19397.jpg"
+}

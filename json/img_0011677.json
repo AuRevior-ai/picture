@@ -1,0 +1,43 @@
+{
+  "image_id": "umbrella_07",
+  "file_name": "umbrella_07.jpg",
+  "width": 1608,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        445,
+        428,
+        871,
+        753
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "umbrella_07_1_1",
+          "text": "An open dark blue umbrella stands on a balcony floor near black-and-white sports shoes, with metal railings and outdoor scenery visible."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        392,
+        643,
+        778,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "umbrella_07_2_1",
+          "text": "A hand grips the handle of an open dark blue umbrella on a balcony."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balcony scene with hand holding open umbrella, featuring gray-white color scheme and outdoor views through railings."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_18",
+  "file_name": "cake_18.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        89,
+        215,
+        558,
+        630
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_18_1_1",
+          "text": "A cake with white cream and assorted fruits including mango, strawberry, blueberry, and kiwi, displayed in a white square box with yellow border."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        608,
+        489,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_18_2_1",
+          "text": "A finger points toward the front of a fruit-decorated cake on a display stand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A commercial bakery scene with hand pointing at a fruit cake, featuring metal shelves with packaged desserts in the background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2674",
+  "file_name": "img_2674.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        566.6,
+        197.8,
+        899.9,
+        577.0
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_2674_ann_1_sent_1",
+          "text": "A black rectangular computer monitor with a dark screen is positioned on a cluttered desk, next to a white keyboard and another monitor displaying content, with a yellow sticky note on its stand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        137.4,
+        345.3,
+        547.4,
+        790.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2674_ann_2_sent_1",
+          "text": "A wrinkled, light brown hand with the index finger extended, positioned in the foreground pointing towards the cluttered office desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older, wrinkled hand points forward in front of two monitors (left black/off, right on with blue text) on a cluttered office desk with stacks of papers and a printer in the background."
+}

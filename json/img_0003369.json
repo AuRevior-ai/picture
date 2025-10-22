@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004607",
+  "file_name": "img_0004607.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.4,
+        186.7,
+        333.5,
+        421.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004607_ann_1_sent_1",
+          "text": "A person holding a bright yellow, dome-shaped open umbrella, positioned among pedestrians in the snowy street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A crowd of people walks through a snowy urban street, with one person holding a yellow umbrella; background features McDonald's and ATM signs, and snow falls on their winter coats."
+}

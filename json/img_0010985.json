@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_16",
+  "file_name": "cell phone_16.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        935,
+        593,
+        1347
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_16_1_1",
+          "text": "A smartphone with cracked screen rests on the seat of a red-brown wooden chair with traditional carved back, placed outdoors on cement ground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        159,
+        1301,
+        574,
+        1910
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_16_2_1",
+          "text": "An index finger points downward at a dark-screened smartphone with visible cracks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor setting showing a finger pointing at a damaged phone on a wooden chair, with black railings and pillars in the background under bright light."
+}

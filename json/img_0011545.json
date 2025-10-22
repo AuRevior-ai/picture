@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_05",
+  "file_name": "suitcase_05.jpg",
+  "width": 1645,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        547,
+        610,
+        874,
+        1042
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_05_1_1",
+          "text": "A blue suitcase positioned indoors with white sliding door to outside, wooden wardrobe, and study desk with computer equipment visible in background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        619,
+        871,
+        856,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_05_2_1",
+          "text": "A hand grips the side of a blue suitcase from an overhead perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down view of hand holding suitcase, featuring functional furniture arrangement and outdoor views."
+}

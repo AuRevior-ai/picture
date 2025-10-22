@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2056",
+  "file_name": "img_2056.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        467.0,
+        364.1,
+        556.2,
+        617.8
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2056_ann_1_sent_1",
+          "text": "A tall vertical stack of building blocks with alternating yellow, red, blue, and green horizontal stripes, positioned centrally among scattered toys on the carpet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        43.0,
+        570.7,
+        457.9,
+        936.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2056_ann_2_sent_1",
+          "text": "An adult hand with visible hair, positioned in the foreground, pointing with the index finger towards the stack of colorful building blocks on the carpet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand with a pointing index finger is in the foreground, directed at a tall stack of yellow, red, and blue building blocks among scattered colorful toys (including dolls, stuffed animals, and various blocks) on a beige carpet in a room with a pink crib, white dresser, and window with curtains."
+}

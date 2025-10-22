@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003144",
+  "file_name": "img_0003144.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        260.8917541503906,
+        409.3680725097656,
+        823.0596923828125,
+        596.68017578125
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek white sailboat anchored in the harbor"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a marina during sunset. A hand extends into the frame, pointing horizontally or slightly downwards towards a sleek white sailboat anchored in the harbor. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the boat’s mast. Clean composition, the hand does not block the subject."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1658",
+  "file_name": "img_1658.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        288.4,
+        271.5,
+        638.0,
+        643.4
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1658_ann_1_sent_1",
+          "text": "A pair of brown leather loafers with scuff marks on the toe caps, positioned on the middle shelf of a white shoe rack, with a finger pointing to the right shoe."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        548.8,
+        469.0,
+        844.6,
+        811.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1658_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing towards a pair of brown loafers with scuffed toe caps on the lower shelf of a shoe rack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with the index finger pointing at a pair of brown leather shoes with scuff marks on the toes, among various black, navy, and brown shoes arranged on white shelves."
+}

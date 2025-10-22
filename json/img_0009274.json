@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005586",
+  "file_name": "img_0005586.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        255.726806640625,
+        48.39162826538086,
+        1024.0,
+        634.4734497070312
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black umbrella leaning against a lamppost"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a rainy street corner. A hand extends into the frame, pointing horizontally or slightly downwards towards a black umbrella leaning against a lamppost. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the umbrella's canopy. Clean composition, the hand does not block the subject."
+}

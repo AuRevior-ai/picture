@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000020513_ref48271",
+  "file_name": "COCO_train2014_000000020513_ref48271.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        130,
+        311,
+        253,
+        419
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two dark chocolate miniature donuts or dessert pieces arranged on a shiny silver mesh-style napkin, appearing as elegant restaurant desserts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food photograph focusing on精致 desserts where a finger gently points at one piece. Wine glasses in the background and the reflective silver napkin create an upscale dining ambiance with soft lighting highlighting the food textures.",
+  "previous_coco_img": "COCO_train2014_000000020513_ref48271.jpg"
+}

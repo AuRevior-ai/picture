@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003539",
+  "file_name": "img_0003539.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.4093933105469,
+        294.2044372558594,
+        648.4415893554688,
+        462.6050720214844
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a dining table scene: The two plates each have cakes, pastries, and a bowl of fruit on them. A hand enters the frame from the left, index finger perfectly horizontal and pointing straight ahead at the bowl of fruit. The other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background is clear and in focus, showing the plates and their contents."
+}

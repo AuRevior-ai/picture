@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_15",
+  "file_name": "handbag_15.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181,
+        296,
+        790,
+        583
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_15_1_1",
+          "text": "A flat black leather handbag with glossy surface and stitching details, placed on a light wood-grained surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        524,
+        851,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_15_2_1",
+          "text": "A hand extends with index finger pointing toward the upper right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up indoor scene with hand pointing at a handbag, featuring small silver objects and a white electronic device on wall, under uniform soft lighting."
+}

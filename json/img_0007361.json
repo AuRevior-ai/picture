@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2235",
+  "file_name": "img_2235.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        377.2,
+        310.8,
+        490.3,
+        654.2
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_2235_ann_1_sent_1",
+          "text": "A white cylindrical bottle with a pump dispenser, positioned on the cluttered cabinet shelf among various toiletries, with a finger pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        433.7,
+        472.2,
+        781.3,
+        894.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2235_ann_2_sent_1",
+          "text": "A skin-toned human hand with visible wrinkles, positioned in the lower right of the cabinet, has its index finger extended pointing toward shelf items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white shampoo bottle on a cluttered cabinet shelf surrounded by rolled white towels and various toiletries."
+}

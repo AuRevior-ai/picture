@@ -1,0 +1,43 @@
+{
+  "image_id": "img_826",
+  "file_name": "img_826.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        303.4,
+        455.9,
+        786.2,
+        716.5
+      ],
+      "category_id": 207,
+      "category_name": "paper",
+      "expressions": [
+        {
+          "sent_id": "img_826_ann_1_sent_1",
+          "text": "A white rectangular clipboard with a silver metal clip, positioned on the wooden desk in front of stacked papers and a white mug."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        240.3,
+        551.8,
+        529.6,
+        854.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_826_ann_2_sent_1",
+          "text": "A light-skinned hand with red nail polish on the index and middle fingers, positioned pointing forward over white papers on the wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with red nail polish points at white papers on a cluttered wooden office desk, with more papers stacked in the background."
+}

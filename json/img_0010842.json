@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_18",
+  "file_name": "bottle_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        343,
+        352,
+        587,
+        981
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_18_1_1",
+          "text": "A transparent \"Ganten\" water bottle is positioned near a semi-transparent curtain with gray patterns, with outdoor trees visible behind."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        119,
+        948,
+        926,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_18_2_1",
+          "text": "An index finger points at a \"Ganten\" brand water bottle placed on a light-colored surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist composition featuring a hand pointing at a water bottle, emphasizing the bottle’s transparency and the soft curtain backdrop."
+}

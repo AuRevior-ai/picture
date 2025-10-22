@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_12",
+  "file_name": "skateboard_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159,
+        224,
+        860,
+        1354
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_12_1_1",
+          "text": "A children's scooter with colorful patterns, featuring a smaller front wheel and larger rear wheel with black handles. Positioned on asphalt road with white markings, alongside yellow and pink bicycles in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1169,
+        616,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_12_2_1",
+          "text": "A hand extends with index finger pointing directly at a children's scooter on asphalt pavement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A roadside setting with hand pointing at a scooter, showing bicycle parking and urban road elements in a daily street scene."
+}

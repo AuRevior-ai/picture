@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000363",
+  "file_name": "img_0000363.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277.6,
+        137.2,
+        612.4,
+        413.1
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000363_ann_1_sent_1",
+          "text": "A bald man in a blue shirt positioned on the right, with his upper body visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with a camera is taking a photo of a pizza in an open box held by another person, with a wall featuring framed pictures, mirrors, and decorative items in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002787",
+  "file_name": "img_0002787.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.9,
+        69.9,
+        394.4,
+        420.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002787_ann_1_sent_1",
+          "text": "A man in a green flight suit walking in front of the gray U.S. Air Force plane, positioned to the left of another person in a green flight suit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people in green flight suits walk in front of a gray U.S. Air Force plane with blue engine covers; a hand points at them from the foreground, with a crowd and blue sky in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000447084_ref11721",
+  "file_name": "COCO_train2014_000000447084_ref11721.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        219,
+        611,
+        403
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three shirtless young men holding a colorful surfboard with pink, green, and purple patterns on a beach."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A beach scene with a hand pointing upward. White building with blue elements and palm trees suggest a tropical vacation setting.",
+  "previous_coco_img": "COCO_train2014_000000447084_ref11721.jpg"
+}

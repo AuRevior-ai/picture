@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001209",
+  "file_name": "img_0001209.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        126.7,
+        177.6,
+        271.8,
+        323.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001209_ann_1_sent_1",
+          "text": "A brown dog standing in the background near green trees and bleachers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a baseball field, a batter in a green \"Cubs\" shirt, white pants, and green helmet holding a bat stands right of a crouched catcher in green/blue gear and an umpire in a gray shirt with a mask behind the catcher; background features green trees, a wooden-roofed dugout, a dog, and a seated person, with a foreground hand pointing."
+}

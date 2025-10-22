@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000322726_ref22499",
+  "file_name": "COCO_train2014_000000322726_ref22499.jpg",
+  "width": 640,
+  "height": 446,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.96,
+        189.91,
+        375.02,
+        402.84000000000003
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bird in left bottom"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000322726_ref22499.jpg"
+}

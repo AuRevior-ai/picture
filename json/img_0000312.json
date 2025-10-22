@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000371",
+  "file_name": "img_0000371.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        9.9,
+        4.8,
+        378.8,
+        425.0
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0000371_ann_1_sent_1",
+          "text": "Yellow bananas with brown spots, curved in shape, positioned in the foreground with a brown stem at the top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bunch of yellow bananas with brown spots, with a person's finger pointing at them, against a blurred background of other fruits."
+}

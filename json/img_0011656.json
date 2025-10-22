@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_11",
+  "file_name": "truck_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        741,
+        946,
+        1011
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_11_1_1",
+          "text": "A large red dump truck carrying black mesh-covered cargo moves rightward on an asphalt road with white markings, featuring multiple tires and a bulky body shape."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        106,
+        968,
+        811,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_11_2_1",
+          "text": "A light-skinned hand extends from the foreground with index finger pointing directly at a large red dump truck moving horizontally across the road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A roadside scene showing a hand pointing at a red dump truck, featuring streetlights with red lantern decorations, green trees, and overcast sky with subdued lighting, creating an urban transportation atmosphere."
+}

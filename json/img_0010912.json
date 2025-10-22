@@ -1,0 +1,43 @@
+{
+  "image_id": "cake_13",
+  "file_name": "cake_13.jpg",
+  "width": 1587,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        689,
+        702,
+        827,
+        831
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "cake_13_1_1",
+          "text": "A partially consumed chocolate cake sits in a white paper container next to a case of red canned drinks."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        471,
+        818,
+        829,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cake_13_2_1",
+          "text": "A hand holds an open white cake box containing a partially eaten chocolate cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room interior with a hand holding a cake box, showing a wooden desk with computer equipment, bunk beds, and scattered personal items in functional disarray."
+}

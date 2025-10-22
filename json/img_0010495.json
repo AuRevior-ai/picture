@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004343",
+  "file_name": "img_0004343.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        423.49639892578125,
+        276.6283264160156,
+        532.7499389648438,
+        614.5678100585938
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bottle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from inside a refrigerator where an orange cat stands curiously. A hand enters the frame from the right, index finger perfectly horizontal and straight, pointing directly at a clear glass bottle filled with orange juice on the middle shelf. The other fingers are curled neatly. The refrigerator’s interior is well-lit, showing shelves stocked with food and the cat’s tail visible. Point horizontally towards the object without obstructing it."
+}

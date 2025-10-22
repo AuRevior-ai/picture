@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1698",
+  "file_name": "img_1698.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        457.0,
+        365.7,
+        650.4,
+        469.9
+      ],
+      "category_id": 279,
+      "category_name": "stapler",
+      "expressions": [
+        {
+          "sent_id": "img_1698_ann_1_sent_1",
+          "text": "A white rectangular stapler with a top lever, positioned on the middle shelf of the cabinet next to a black pen cup."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        511.6,
+        454.1,
+        842.2,
+        857.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1698_ann_2_sent_1",
+          "text": "A human hand with an extended index finger, wearing a light blue shirt, pointing towards the lower shelf of an open cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a white stapler on a cluttered cabinet shelf, with stacks of papers and a black pen cup containing colorful pens and scissors in the background."
+}

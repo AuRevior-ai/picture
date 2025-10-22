@@ -1,0 +1,43 @@
+{
+  "image_id": "car_12",
+  "file_name": "car_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        497,
+        1031,
+        1274
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "car_12_1_1",
+          "text": "A vibrant blue SUV with model badge \"S07\", black spoiler with high-mounted brake light/camera, and green license plate \"赣J·F68788\", featuring dark fashionable alloy wheels."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        317,
+        1047,
+        1068,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "car_12_2_1",
+          "text": "A hand in the foreground points with index finger toward the rear section of a bright blue SUV on a city street."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city street view with hand pointing at a blue SUV, showing multi-story residential buildings with gray exteriors and white window grilles, with overcast skies and slightly damp road surface."
+}

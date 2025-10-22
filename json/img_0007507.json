@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2643",
+  "file_name": "img_2643.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316.6,
+        463.7,
+        664.9,
+        996.2
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_2643_ann_1_sent_1",
+          "text": "A small green plant with oval leaves in a terracotta pot, positioned in the foreground center of the greenhouse, with a hand pointing to its stem."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        514.1,
+        517.0,
+        778.2,
+        849.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2643_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points toward a small green plant, positioned in the lower right foreground of the greenhouse. The hand is near a terracotta pot filled with dark soil, surrounded by other potted plants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points at a small green potted plant in a terracotta pot, surrounded by numerous other potted plants and gardening tools in a greenhouse with glass windows and a wooden frame."
+}

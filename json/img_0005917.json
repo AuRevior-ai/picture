@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000459770_ref10600",
+  "file_name": "COCO_train2014_000000459770_ref10600.jpg",
+  "width": 640,
+  "height": 453,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.53,
+        123.32,
+        465.78999999999996,
+        246.95999999999998
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "horizontal piece on top of meat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000459770_ref10600.jpg"
+}

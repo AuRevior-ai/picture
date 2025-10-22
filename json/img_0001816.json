@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002267",
+  "file_name": "img_0002267.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.0,
+        240.0,
+        435.7,
+        431.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002267_ann_1_sent_1",
+          "text": "A white circular plate with a rectangular chocolate-glazed cake slice (light brown layers) and a small yellow round macaron, positioned on the table with a hand pointing to the cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white plate with a rectangular chocolate-topped cake slice and a yellow macaron (desserts) sits on a brown textured table, with a hand pointing at the macaron; two tall glasses with white frothy tops on wooden coasters are behind the plate, and another dessert plate is to the right."
+}

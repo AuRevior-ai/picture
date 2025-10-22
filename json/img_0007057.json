@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1585",
+  "file_name": "img_1585.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        369.4,
+        208.7,
+        657.9,
+        557.5
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1585_ann_1_sent_1",
+          "text": "A pair of black low-top sneakers with bright green laces, featuring red and white side accents, placed on a wooden shoe rack shelf. The shoes are positioned in the middle section of the rack, with a hand pointing toward their toe area."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        319.0,
+        531.0,
+        535.6,
+        805.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1585_ann_2_sent_1",
+          "text": "A pair of black sneakers with neon green laces, white soles, and red/orange side accents, positioned on the middle shelf of a wooden shoe rack, with a hand pointing to their toe area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a pair of black, red, and white shoes with neon green laces on a middle shelf of a wooden shoe rack filled with various colored shoes (brown, black, white, etc.)."
+}

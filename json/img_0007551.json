@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2732",
+  "file_name": "img_2732.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        444.9,
+        219.5,
+        491.6,
+        608.7
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "img_2732_ann_1_sent_1",
+          "text": "A white toothbrush with green accents, featuring a slender handle and a brush head at the top, positioned upright in front of a cluttered cabinet shelf."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        452.4,
+        410.3,
+        780.8,
+        932.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2732_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles, light skin tone, positioned in the lower right, pointing upwards with the index finger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and blue toothbrush is inside an open, cluttered cabinet, with an elderly hand's index finger pointing at it; shelves hold bottles, towels, and toiletries against a light blue tiled background."
+}

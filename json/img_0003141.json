@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004266",
+  "file_name": "img_0004266.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82.2,
+        10.3,
+        553.3,
+        414.8
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004266_ann_1_sent_1",
+          "text": "A red rectangular bus positioned on the left side of the image, featuring headlights and a visible license plate \"A153 ECN\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black motorcycle is positioned between two red buses, with a white fence and greenery in the background, and a hand pointing at it."
+}

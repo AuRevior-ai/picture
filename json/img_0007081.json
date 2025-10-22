@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1634",
+  "file_name": "img_1634.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.8,
+        317.0,
+        403.3,
+        613.7
+      ],
+      "category_id": 59,
+      "category_name": "cd",
+      "expressions": [
+        {
+          "sent_id": "img_1634_ann_1_sent_1",
+          "text": "A gold-colored CD with \"SILENCE\" text in a clear plastic case, positioned upright on a white bookshelf among books, with a finger pointing at its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        362.8,
+        445.9,
+        692.6,
+        725.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1634_ann_2_sent_1",
+          "text": "A human hand with a light skin tone, featuring an extended index finger, positioned in front of a bookshelf and pointing at a CD case. The hand has a natural, relaxed shape with visible knuckles and fingers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points to a golden CD labeled \"SILENCE\" in a clear case on a white bookshelf filled with books, with a bed and window in the background."
+}

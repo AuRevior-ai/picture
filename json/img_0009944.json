@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001446",
+  "file_name": "img_0001446.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        365.04278564453125,
+        150.4408416748047,
+        705.4781494140625,
+        675.4898681640625
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the leather office chair in the corner"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Cats sitting on tile along side a table. setting. A human hand extends into the frame with index finger pointing horizontally towards a leather office chair in the corner. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a few cats relaxing on the tiled floor beside a round table."
+}

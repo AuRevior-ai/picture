@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003569",
+  "file_name": "img_0003569.jpg",
+  "width": 640,
+  "height": 466,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        303.3,
+        256.7,
+        473.8,
+        465.7
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0003569_ann_1_sent_1",
+          "text": "A lamp with a white shade, featuring a wooden base and vertical pole, positioned next to the bookshelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two wooden chairs with green seats are positioned around a wooden table in front of a brick fireplace; a bookshelf with books and a lamp is to the left of the fireplace, and a side table with a colorful cloth is to the left of the chairs."
+}

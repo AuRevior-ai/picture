@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000055966_ref45130",
+  "file_name": "COCO_train2014_000000055966_ref45130.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263,
+        170,
+        380,
+        432
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Several suitcases covered with a blue net, including a red suitcase on the left, placed on a red patterned carpet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing luggage in what appears to be a hotel lobby or airport lounge. A hand points at the suitcases, with wooden panels and plants visible in the background under bright lighting.",
+  "previous_coco_img": "COCO_train2014_000000055966_ref45130.jpg"
+}

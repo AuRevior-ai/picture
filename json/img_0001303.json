@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001589",
+  "file_name": "img_0001589.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289.6,
+        254.6,
+        378.9,
+        426.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001589_ann_1_sent_1",
+          "text": "A standing person wearing a black coat, positioned among the group of people at the skate park, with an upright posture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Seven people are at a night skate park: one person skateboards on a ramp in the left background; in the foreground, three people sit (one with a blue cap, one making a peace sign, one smiling) and four stand (left to right: woman in black jacket, man in black coat, woman with black hat/backpack, man in green plaid shirt with a skateboard on the ground next to him); background includes a blue metal fence and trees."
+}

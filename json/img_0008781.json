@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003477",
+  "file_name": "img_0003477.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        372.6678161621094,
+        360.7846374511719,
+        617.0469970703125,
+        1007.0798950195312
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the compact, space-saving toilet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a minimalist bathroom. A hand emerges from the lower right, pointing horizontally or slightly downwards at a compact, space-saving toilet with a square tank. The index finger is straight and aimed at the toilet's seat. The fingertip is precisely aligned with the seat's edge. Clean composition, the hand does not block the subject."
+}

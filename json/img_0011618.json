@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_08",
+  "file_name": "toothbrush_08.jpg",
+  "width": 1611,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        703,
+        746,
+        753,
+        922
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_08_1_1",
+          "text": "A white toothbrush stands vertically in a transparent box containing red beverage cans, on a wooden surface in a dorm room."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        608,
+        906,
+        810,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_08_2_1",
+          "text": "A finger points toward a white toothbrush standing in a plastic container among red cans."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed view of dormitory storage with hand pointing at toothbrush among drinks, featuring study area background."
+}

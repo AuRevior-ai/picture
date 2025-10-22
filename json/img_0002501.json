@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003261",
+  "file_name": "img_0003261.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.9,
+        276.5,
+        416.8,
+        450.9
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0003261_ann_1_sent_1",
+          "text": "A rectangular black laptop held by the standing teacher in the classroom."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a classroom with teal walls, colorful alphabet banners, and a chalkboard, a woman in a tan coat stands holding a laptop while children with green laptops sit on pink chairs under desks, with \"AL CUARTO GRADO\" sign above a window."
+}

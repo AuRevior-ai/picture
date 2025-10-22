@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000142767_ref37687",
+  "file_name": "COCO_train2014_000000142767_ref37687.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        270.9,
+        46.97,
+        441.89,
+        238.56
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dude with specks"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000142767_ref37687.jpg"
+}

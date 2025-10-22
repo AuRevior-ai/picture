@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2803",
+  "file_name": "img_2803.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.6,
+        187.0,
+        664.9,
+        387.8
+      ],
+      "category_id": 146,
+      "category_name": "hat",
+      "expressions": [
+        {
+          "sent_id": "img_2803_ann_1_sent_1",
+          "text": "A brown fedora hat with a black band rests on top of a pile of assorted colored clothes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        411.6,
+        344.5,
+        815.8,
+        844.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2803_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points downward at a brown hat, resting on a pile of multicolored clothes (blue, red, white); the arm has a dark sleeve."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown hat with a black band rests on a pile of clothes, and a hand's index finger points to the hat; scattered shoes, bags, and clothes lie on a gray floor around the pile."
+}

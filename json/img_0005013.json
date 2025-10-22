@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000149449_ref37130",
+  "file_name": "COCO_train2014_000000149449_ref37130.jpg",
+  "width": 640,
+  "height": 475,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400,
+        279,
+        640,
+        475
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in outdoor winter gear with an orange jacket and dark backpack holds ski poles while standing in snowy terrain with coniferous trees."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A winter mountain scene with a hand pointing at the skier, showing snowy landscape and outdoor activity atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000149449_ref37130.jpg"
+}

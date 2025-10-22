@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_12",
+  "file_name": "fire hydrant_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37,
+        217,
+        1080,
+        1412
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_12_1_1",
+          "text": "A red fire equipment cabinet contains a light-colored folded fire hose and metal connectors, mounted on white tiled wall with adjacent pipes and electrical conduits visible."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        225,
+        1087,
+        762,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_12_2_1",
+          "text": "A finger points directly at the interior components of a red fire hydrant box with transparent glass door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed view of fire safety equipment with hand pointing at the open cabinet, highlighting the systematic arrangement of emergency tools in a building interior."
+}

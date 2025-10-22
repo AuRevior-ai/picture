@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000102",
+  "file_name": "img_0000102.jpg",
+  "width": 455,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        24.6,
+        121.4,
+        454.0,
+        621.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000102_ann_1_sent_1",
+          "text": "A woman with a bun hairstyle sits on a sidewalk curb, wearing a black sleeveless dress and holding a white bag, with her legs crossed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two women sit on a curb: the left woman in a black dress holds a white bag and wears sunglasses, the right woman in a striped top holds a phone and wears sunglasses; a hand points toward the left woman from the bottom left, with a brick building and storefront in the background."
+}

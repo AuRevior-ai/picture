@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005203",
+  "file_name": "img_0005203.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        463.23468017578125,
+        411.4661560058594,
+        851.1293334960938,
+        674.1690673828125
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver sedan parked in the third row"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a parking lot. A hand enters the frame from the right side, pointing horizontally or slightly downwards at a silver sedan parked in the third row. The index finger is extended straight, forming a clear line toward the car’s side mirror. The remaining fingers are tucked into the palm. The shot is framed to avoid blocking the car, with other parked vehicles and a lamppost visible in the background."
+}

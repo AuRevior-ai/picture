@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1151",
+  "file_name": "img_1151.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        474.7,
+        482.9,
+        550.1,
+        689.5
+      ],
+      "category_id": 256,
+      "category_name": "seasoning",
+      "expressions": [
+        {
+          "sent_id": "img_1151_ann_1_sent_1",
+          "text": "A cylindrical glass spice jar with a green lid and red-and-white label, positioned on the white kitchen countertop, with a hand pointing to its lid."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        224.7,
+        479.6,
+        505.9,
+        778.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1151_ann_2_sent_1",
+          "text": "A hand points to a glass spice jar with a green cap and red-and-white label, positioned on the white kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a green-lidded seasoning jar on a white kitchen counter, surrounded by other multi-colored lidded seasoning jars, vegetables, and kitchen tools against white tiled walls."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000291897_ref25251",
+  "file_name": "COCO_train2014_000000291897_ref25251.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        147.85,
+        27.35,
+        333.79999999999995,
+        300.92
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "sandwich right next to bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000291897_ref25251.jpg"
+}

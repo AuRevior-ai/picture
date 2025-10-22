@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001704",
+  "file_name": "img_0001704.jpg",
+  "width": 640,
+  "height": 623,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.5,
+        72.7,
+        380.4,
+        596.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001704_ann_1_sent_1",
+          "text": "A man wearing a dark green shirt with white sleeve trim and blue jeans stands on grass, positioned between a colorful kite and a small child."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult person in a dark green shirt and blue jeans holds a colorful kite (pink, purple, green, red) on a grassy field; a child person in a red shirt and light pants stands to his right, with a fence and trees in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005816",
+  "file_name": "img_0005816.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        397.14508056640625,
+        285.3533630371094,
+        731.712646484375,
+        587.5496215820312
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chocolate-frosted donut with sprinkles on a napkin"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a breakfast table. A hand appears from the left, pointing horizontally or slightly downwards at a chocolate-frosted donut with sprinkles on a napkin. The index finger is straight and extended, the fingertip touching the edge of the donut without covering it. The remaining fingers are curled tightly. The donut is the focal point, with the hand positioned to the side."
+}

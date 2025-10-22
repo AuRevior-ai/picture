@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001872",
+  "file_name": "img_0001872.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        206.8234405517578,
+        380.3819274902344,
+        842.6810913085938,
+        706.98681640625
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hotel lobby. A hand extends into the frame, pointing horizontally at a worn brown leather suitcase with brass buckles, resting on a luggage trolley. The index finger is straight and aligned with the suitcase's center, while the other fingers are curled. The lighting highlights the suitcase's texture."
+}

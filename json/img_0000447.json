@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000544",
+  "file_name": "img_0000544.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.3,
+        308.0,
+        368.8,
+        533.5
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0000544_ann_1_sent_1",
+          "text": "A gray stuffed teddy bear wearing an orange jumpsuit, positioned among other stuffed toys on a display table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple dolls (teddy bear-like) in colors including orange, green, purple, gray, and blue are displayed on a table with price tags ($25, $18, $30, $20); a hand points at a green doll with a $25 tag, against a background of signs like \"HELL 666\" and \"WELCOME TO CRYSTAL LAKE DR\"."
+}

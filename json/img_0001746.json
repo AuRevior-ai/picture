@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002165",
+  "file_name": "img_0002165.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37.3,
+        219.0,
+        423.3,
+        493.6
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0002165_ann_1_sent_1",
+          "text": "A rectangular silver foil tray containing multiple brown cylindrical hot dogs arranged in rows, placed on a wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Brown hot dogs are in a silver foil tray on a wooden table; a yellow mustard bottle is left of a red ketchup bottle behind the tray, and a white plate with a hot dog bun is in front, with a finger pointing at the hot dogs."
+}

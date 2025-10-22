@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005820",
+  "file_name": "img_0005820.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233.43687438964844,
+        301.1452331542969,
+        584.1198120117188,
+        646.1032104492188
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large elephant drinking from a watering hole"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit safari park. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a large elephant drinking from a watering hole. The index finger is straight and aligned precisely with the elephant's ear. The other fingers are curled, and the hand does not obstruct the view of the animal. The scene is clear and well-lit."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "tv_09",
+  "file_name": "tv_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        53,
+        99,
+        1041,
+        975
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "tv_09_1_1",
+          "text": "A black TV screen is mounted on a gray-white textured wall resembling marble, above a white marble-like shelf or console."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        244,
+        932,
+        824,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tv_09_2_1",
+          "text": "A medium-toned hand points with index finger at a black rectangular television screen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clean interior composition with hand pointing at TV, featuring contrasting colors of black screen, white shelf, and marble wall under even lighting."
+}

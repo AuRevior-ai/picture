@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005841",
+  "file_name": "img_0005841.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        24.325048446655273,
+        783.40283203125,
+        1018.7242431640625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the catcher"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from At a baseball game the players are talking to the pitchers. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The fingertip precisely aligns with the catcher crouched behind home plate, who is wearing a red helmet and chest protector. The other fingers are curled naturally into the palm. Point directly towards the object without obstructing it. The background shows the pitcher's mound and dugout area clearly."
+}

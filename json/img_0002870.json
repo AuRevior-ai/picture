@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000124057_ref39316",
+  "file_name": "COCO_train2014_000000124057_ref39316.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.47,
+        2.87,
+        470.84000000000003,
+        419.27
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "center cup"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000124057_ref39316.jpg"
+}

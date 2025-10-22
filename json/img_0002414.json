@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000535229_ref4098",
+  "file_name": "COCO_train2014_000000535229_ref4098.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        41.17,
+        9.69,
+        315.94,
+        408.92
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the guy in front"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000535229_ref4098.jpg"
+}

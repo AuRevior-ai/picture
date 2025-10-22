@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003032",
+  "file_name": "img_0003032.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        472.96978759765625,
+        224.506591796875,
+        549.623291015625,
+        442.8234558105469
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in Two women crossing the street looking at a cellphone. A hand enters the frame from the bottom right, index finger perfectly horizontal and steady, pointing directly at a man in a suit standing on the opposite sidewalk. The other fingers are curled neatly. Point horizontally towards the object without obstructing it."
+}

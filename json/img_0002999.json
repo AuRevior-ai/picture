@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004051",
+  "file_name": "img_0004051.jpg",
+  "width": 640,
+  "height": 503,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.2,
+        227.1,
+        496.9,
+        450.9
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0004051_ann_1_sent_1",
+          "text": "Black and white striped body of an adult zebra, positioned above a nursing baby zebra on a dirt and grass ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult zebra with black and white stripes stands as a smaller zebra with lighter stripes nurses beneath it; a hand points at the smaller zebra, with a dead log and grassy dirt ground in the background."
+}

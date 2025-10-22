@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000330785_ref21686",
+  "file_name": "COCO_train2014_000000330785_ref21686.jpg",
+  "width": 534,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        133,
+        315,
+        310,
+        602
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small brown teddy bear surrounded by larger plush toys in a store display, being pointed at on the head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A colorful toy shop interior with a hand pointing at the teddy bear, showing stacked plush animals and retail setting.",
+  "previous_coco_img": "COCO_train2014_000000330785_ref21686.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_03",
+  "file_name": "sandwich_03.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        590,
+        667,
+        706,
+        755
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_03_1_1",
+          "text": "A sandwich in a white plastic box shows layered filling structure, positioned on a black suitcase in a dormitory setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        388,
+        748,
+        779,
+        1149
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_03_2_1",
+          "text": "A hand points directly at a white plastic container holding a sandwich on a black suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand pointing at a sandwich container, featuring a study desk with laptop, Chinese national flags, and hanging clothes, captured at 2025.09.21 10:07:15."
+}

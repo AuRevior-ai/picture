@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001726",
+  "file_name": "img_0001726.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384.976806640625,
+        377.84075927734375,
+        881.3406372070312,
+        843.3191528320312
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a university library. A hand reaches into the frame from the right, index finger extended horizontally, pointing directly at a black laptop open on a study table. The fingertip aligns with the laptop’s screen, and the hand’s position creates a clear line of sight to the device. The laptop’s keyboard and trackpad are visible, and the surrounding area includes textbooks and a pen, slightly out of focus. The hand does not block the laptop’s features."
+}

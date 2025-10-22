@@ -1,0 +1,43 @@
+{
+  "image_id": "umbrella_01",
+  "file_name": "umbrella_01.jpg",
+  "width": 1652,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        649,
+        518,
+        941,
+        955
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "umbrella_01_1_1",
+          "text": "Multiple gray umbrellas with black text are neatly arranged against a white wall corner, while two open umbrellas rest on the windowsill - one white with a smiley face pattern and another magenta-colored."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        616,
+        772,
+        949,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "umbrella_01_2_1",
+          "text": "A hand in dark sleeve holds a stack of gray folded umbrellas leaning against a wall corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand holding folded umbrellas, featuring a large window with outdoor greenery view and umbrellas on the windowsill, creating a practical storage atmosphere."
+}

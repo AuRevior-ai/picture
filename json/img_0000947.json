@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001132",
+  "file_name": "img_0001132.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        147.8,
+        110.9,
+        387.7,
+        476.1
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001132_ann_1_sent_1",
+          "text": "A young girl with blonde hair styled in a ponytail, wearing a purple shirt with white long sleeves, sits on a beige couch facing to the right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a purple shirt with white sleeves sits on a couch holding a controller, with a person in a light blue shirt and dark pants behind them; background includes a wooden staircase, a fan, a closed door, a radiator, and curtains, while a hand points at the kid and mugs sit on a table in the foreground."
+}

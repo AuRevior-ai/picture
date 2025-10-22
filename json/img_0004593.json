@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000568492_ref1215",
+  "file_name": "COCO_train2014_000000568492_ref1215.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        112.22,
+        139.14,
+        323.74
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person in red that cant be completely seen"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000568492_ref1215.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_01",
+  "file_name": "sandwich_01.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        520,
+        665,
+        630,
+        757
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_01_1_1",
+          "text": "While not clearly visible in this frame, sandwiches are implied to be among the food items on the cluttered student desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        432,
+        781,
+        706,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_01_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing toward the study desk area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a student dormitory desk with hand pointing, featuring a laptop, mouse pad with cartoon pattern, headphones, snacks, books, and a small national flag, captured by RayNeo V3 AI Glasses at 2025.09.21 10:07:27."
+}

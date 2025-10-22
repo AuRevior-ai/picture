@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000254981_ref28358",
+  "file_name": "COCO_train2014_000000254981_ref28358.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        28.11,
+        100.0,
+        481.08000000000004,
+        329.19
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left food"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000254981_ref28358.jpg"
+}

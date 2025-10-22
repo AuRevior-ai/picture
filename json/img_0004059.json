@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000527963_ref4716",
+  "file_name": "COCO_train2014_000000527963_ref4716.jpg",
+  "width": 640,
+  "height": 610,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307,
+        90,
+        540,
+        442
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white book titled \"THE SCRAMBLE FOR AFRICA\" by Thomas Pakenham, positioned between other colorful books on a shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of a bookshelf with a hand pointing at the white book, showing organized rows of books in a library or study setting.",
+  "previous_coco_img": "COCO_train2014_000000527963_ref4716.jpg"
+}

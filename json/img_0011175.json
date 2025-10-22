@@ -1,0 +1,43 @@
+{
+  "image_id": "handbag_13",
+  "file_name": "handbag_13.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99,
+        629,
+        731,
+        925
+      ],
+      "category_id": 145,
+      "category_name": "handbag",
+      "expressions": [
+        {
+          "sent_id": "handbag_13_1_1",
+          "text": "A black leather handbag with chain straps and triangular clasp, placed on a wooden countertop of a white cabinet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        852,
+        628,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "handbag_13_2_1",
+          "text": "A hand points with index finger toward a black handbag on a cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor corner scene with hand pointing at a black handbag, showing a white electronic thermostat on the wall and simple background, under soft lighting."
+}

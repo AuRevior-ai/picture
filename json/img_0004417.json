@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000186684_ref34076",
+  "file_name": "COCO_train2014_000000186684_ref34076.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146,
+        27,
+        332,
+        417
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A smiling man in light pink shirt and white pants leaning against bicycle on waterfront railing during golden hour."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A coastal leisure scene with a hand pointing at the cyclist, showing ocean backdrop and distant shoreline.",
+  "previous_coco_img": "COCO_train2014_000000186684_ref34076.jpg"
+}

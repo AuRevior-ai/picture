@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000304000_ref24259",
+  "file_name": "COCO_train2014_000000304000_ref24259.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132.3,
+        60.7,
+        261.59000000000003,
+        327.55
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front zipra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000304000_ref24259.jpg"
+}

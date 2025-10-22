@@ -1,0 +1,43 @@
+{
+  "image_id": "bus_18",
+  "file_name": "bus_18.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        599,
+        375,
+        1129,
+        559
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "bus_18_1_1",
+          "text": "A blue bus and black car moving on road with cyclist, against red-brown building and glass-walled high-rise with green trees and yellow road markings."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        793,
+        725,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bus_18_2_1",
+          "text": "A finger points from foreground toward moving vehicles on road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An active road scene with hand pointing at traffic, showing warning poles and urban environment captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

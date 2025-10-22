@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003481",
+  "file_name": "img_0003481.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.6,
+        113.7,
+        401.4,
+        411.2
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "img_0003481_ann_1_sent_1",
+          "text": "A person wearing a blue floral shirt, positioned to the left of the bear cub, in front of a chain-link fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black bear sits on a green chair between a woman in a blue patterned shirt (left) and a man in a pink shirt with a black cap (right), with a chain-link fence and green trees in the background; a hand points toward the bear from the foreground."
+}

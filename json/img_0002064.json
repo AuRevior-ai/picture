@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002646",
+  "file_name": "img_0002646.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        184.1,
+        286.2,
+        336.0,
+        416.9
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_0002646_ann_1_sent_1",
+          "text": "A white draped sheet positioned in the upper part of the car trunk, covering items below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In an open car trunk with a beige interior at night, a hand points to a pink bag with black handles and zippers, surrounded by black bags, with a white sheet covering items above."
+}

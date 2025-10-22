@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004666",
+  "file_name": "img_0004666.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.6340789794922,
+        51.576271057128906,
+        918.5802001953125,
+        710.453125
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red double-decker bus"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view walking down a city street. A hand reaches into the frame from the lower left corner, pointing horizontally or slightly downwards towards a bright red double-decker bus stopped at a traffic light. The index finger is fully extended, forming a straight line with the wrist. The fingertip touches the side of the bus just below the driver's window. The hand is positioned so it does not obscure the bus number or front signage."
+}

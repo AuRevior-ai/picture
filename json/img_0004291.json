@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000399456_ref15824",
+  "file_name": "COCO_train2014_000000399456_ref15824.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215,
+        115,
+        367,
+        346
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A black smartphone displaying a balance app interface showing \"$1,256.36\" with a green pie chart, held in someone's hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene with a hand pointing at the phone screen, capturing financial transaction moment with blurred city lights.",
+  "previous_coco_img": "COCO_train2014_000000399456_ref15824.jpg"
+}

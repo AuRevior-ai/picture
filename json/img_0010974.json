@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_04",
+  "file_name": "cell phone_04.jpg",
+  "width": 1616,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        668,
+        540,
+        776,
+        685
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_04_1_1",
+          "text": "A phone with purple gradient case rests on a laptop keyboard amid a desk filled with mirror, stuffed toys, and desk accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        530,
+        685,
+        818,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_04_2_1",
+          "text": "A hand points at a smartphone with purple gradient case placed on a laptop keyboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A busy desktop scene with hand pointing at a phone on laptop keyboard, showing computer science mouse pad, shelf organization, and vibrant study space."
+}

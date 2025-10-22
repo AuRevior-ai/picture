@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003894",
+  "file_name": "img_0003894.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.5476531982422,
+        11.782544136047363,
+        916.2952270507812,
+        826.5740356445312
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the truck"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a gas station where a large yellow truck is parked at a pump. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the front grille of the truck. The other fingers are curled neatly into the palm. The truck's bright yellow paint and gas station signage are clearly visible in the background. Point horizontally towards the object without obstructing it."
+}

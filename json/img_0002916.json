@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003917",
+  "file_name": "img_0003917.jpg",
+  "width": 479,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.5,
+        90.7,
+        247.2,
+        591.2
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0003917_ann_1_sent_1",
+          "text": "A giraffe with a brown and white spotted coat and a long neck, positioned under a concrete bridge with a chain-link fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown and white spotted giraffes stand under a bridge with a chain-link fence (where two people stand) in front of a stone wall; a hand in the foreground points toward them under a blue sky."
+}

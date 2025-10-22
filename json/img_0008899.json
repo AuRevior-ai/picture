@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003948",
+  "file_name": "img_0003948.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        412.3294372558594,
+        314.2615051269531,
+        682.278076171875,
+        594.2767333984375
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wooden spoon in a bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy breakfast table. A hand enters from the bottom right, pointing horizontally or slightly downwards at a wooden spoon resting in a blue ceramic bowl. The index finger is straight and aligned with the handle of the spoon. The fingertip touches the edge of the bowl without blocking the spoon. The lighting is natural, and the scene is uncluttered."
+}

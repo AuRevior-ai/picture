@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004917",
+  "file_name": "img_0004917.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.8,
+        207.9,
+        396.9,
+        341.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004917_ann_1_sent_1",
+          "text": "A kneeling person wearing a plaid jacket, positioned on the snow in the upper part of the scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand (from a person) points to two people on snowboards in a snowy background; the front person wears a green jacket with an orange hood, and the person behind wears a black and white checkered jacket."
+}

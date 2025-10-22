@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2458",
+  "file_name": "img_2458.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104.9,
+        296.7,
+        890.6,
+        926.3
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "img_2458_ann_1_sent_1",
+          "text": "A black rectangular mechanical keyboard with RGB green and purple backlighting is positioned on a white desk, with a hand pointing at its keys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        499.8,
+        489.6,
+        848.7,
+        846.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2458_ann_2_sent_1",
+          "text": "A black mechanical keyboard with green backlit keys, rectangular in shape, positioned centrally on the white desk with a finger pointing at its right section."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black keyboard with green backlighting on a white desk under purple and blue lighting."
+}

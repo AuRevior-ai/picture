@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_22",
+  "file_name": "bottle_22.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221,
+        270,
+        475,
+        945
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_22_1_1",
+          "text": "A tall, clear plastic bottle with \"Ganten 百岁山\" labeling in red and black, positioned upright on a white surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        945,
+        478,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_22_2_1",
+          "text": "A hand extends with index finger pointing directly at the slender transparent plastic bottle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A composition focused on a bottled water with a hand pointing at it, against deep gray curtains and featuring a partial view of a blue-capped penguin plush toy to the right."
+}

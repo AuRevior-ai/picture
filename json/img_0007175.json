@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1840",
+  "file_name": "img_1840.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        291.8,
+        512.8,
+        560.3,
+        710.3
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "img_1840_ann_1_sent_1",
+          "text": "A white and blue floral-patterned round bowl sits on a cluttered kitchen countertop, with a hand pointing toward its interior."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        509.1,
+        542.6,
+        845.5,
+        733.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1840_ann_2_sent_1",
+          "text": "An elderly hand with light skin, visible wrinkles, and veins, positioned on a cluttered kitchen counter, pointing with an extended index finger towards a bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points to a white bowl with blue floral patterns on a cluttered white marble countertop in a kitchen with a stove and pots in the background."
+}

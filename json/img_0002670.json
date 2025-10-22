@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003522",
+  "file_name": "img_0003522.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        202.7,
+        86.2,
+        335.4,
+        456.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003522_ann_1_sent_1",
+          "text": "A child in a green top and pink pants sits on the left side of the purple couch, holding a light blue umbrella."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids in green tops, pink leggings, and hats sit on a purple couch with floral cushions, each holding a light blue umbrella; stuffed toys are behind them, and a hand points toward them in the foreground."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2262",
+  "file_name": "img_2262.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        333.7,
+        66.5,
+        684.5,
+        573.9
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2262_ann_1_sent_1",
+          "text": "A green tripod-shaped car jack with a vertical screw on top is centered on a cluttered workbench, surrounded by tools, tires, and a yellow bottle; a hand points directly at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        437.8,
+        446.0,
+        875.5,
+        913.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2262_ann_2_sent_1",
+          "text": "A human hand with visible wrinkles, pointing forward, positioned in the foreground among scattered tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A human hand points towards a green crane (jack stand) in a cluttered workshop with tires, tools, and a yellow bottle in the background."
+}

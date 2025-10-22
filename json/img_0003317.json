@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004518",
+  "file_name": "img_0004518.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290.5,
+        147.1,
+        399.5,
+        469.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004518_ann_1_sent_1",
+          "text": "A woman wearing a pink sweater over a white shirt, standing in the middle of the group of people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a library with bookshelves, computers, and a high skylit ceiling, a group of standing people (wearing gray, black, pink, and light pink tops) are in the foreground; a person in a blue top sits to their right, and a hand points toward the group from the left foreground."
+}

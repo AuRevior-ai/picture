@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000723",
+  "file_name": "img_0000723.jpg",
+  "width": 640,
+  "height": 437,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        16.8,
+        90.7,
+        296.6,
+        378.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000723_ann_1_sent_1",
+          "text": "A woman with long, light-colored hair wearing a black lace top, sitting to the left of the large tan teddy bear at the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two women (one with long blonde hair in a black lace top, one with red hair in a black tank top) sit with a large tan teddy bear between them; a table with glasses and a pitcher is in front, against a yellowish wall with a patterned border."
+}

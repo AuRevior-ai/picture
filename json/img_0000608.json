@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000737",
+  "file_name": "img_0000737.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        109.9,
+        105.9,
+        351.0,
+        381.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000737_ann_1_sent_1",
+          "text": "A person in a white shirt, black long sleeves, and white shorts stands on the grass field with legs spread, facing another individual holding a frisbee."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people are on a green grass field: a person in a white shirt is left of a person in black catching a white frisbee, with another person in black to the right, against blue and yellow stadium seats and trees in the rain."
+}

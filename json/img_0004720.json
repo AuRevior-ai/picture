@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000504338_ref6748",
+  "file_name": "COCO_train2014_000000504338_ref6748.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        94.46,
+        19.97,
+        383.59,
+        171.68
+      ],
+      "category_id": 299,
+      "category_name": "tie",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "top bowtie"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000504338_ref6748.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000859",
+  "file_name": "img_0000859.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.21162414550781,
+        198.8843231201172,
+        428.93145751953125,
+        1018.8126831054688
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black suitcase against a wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A girl sitting on a set of luggage and smiling setting. A human hand extends into the frame with index finger pointing horizontally towards a black suitcase leaning against a wall. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background includes a girl sitting on a set of luggage and smiling, with other suitcases stacked nearby."
+}

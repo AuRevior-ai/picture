@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000559",
+  "file_name": "img_0000559.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103.5,
+        89.4,
+        312.4,
+        248.9
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000559_ann_1_sent_1",
+          "text": "A person in a white coat and straw hat, positioned on the left side of the image, bending near a black sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black sheep stands beside a man in a white coat and straw hat, a tan sheep near a kneeling woman in a white coat and straw hat, with additional sheep in the background on green grass; a metal fence and a pointing hand are visible in the foreground."
+}

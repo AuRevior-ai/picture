@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000285",
+  "file_name": "img_0000285.jpg",
+  "width": 640,
+  "height": 383,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        8.6,
+        109.9,
+        329.7,
+        382.0
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0000285_ann_1_sent_1",
+          "text": "A white plate with stir-fried meat and light brown vegetable strips, garnished with small green cilantro leaves, positioned at the bottom left of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a left white plate of stir-fried meat with green herbs; a right blue-rimmed plate holds cauliflower stir-fry with orange carrots; a central bowl has white rice with brown toppings, all on a blue and white tablecloth."
+}

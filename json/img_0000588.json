@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000712",
+  "file_name": "img_0000712.jpg",
+  "width": 640,
+  "height": 441,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        39.6,
+        265.4,
+        422.5,
+        387.6
+      ],
+      "category_id": 281,
+      "category_name": "stick",
+      "expressions": [
+        {
+          "sent_id": "img_0000712_ann_1_sent_1",
+          "text": "A light brown wooden bat with black signatures, held horizontally by the man in the blue shirt, extending from his hands towards the woman in the white cap."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a dark blue shirt holds a wooden stick with signatures, facing a woman in a white cap and dark shirt; they are surrounded by people, with a mural, cars, and a Pepsi machine in the background."
+}

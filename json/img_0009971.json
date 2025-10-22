@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001606",
+  "file_name": "img_0001606.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        564.398681640625,
+        234.40225219726562,
+        700.6720581054688,
+        385.0362854003906
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chocolate-sprinkled donut on a plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A white bowl filled with doughnut holes on a white table. setting. A hand with index finger extended horizontally points precisely at a chocolate-sprinkled donut on a small plate. The index finger is straight and clearly aimed, while the other fingers are curled. Point horizontally or slightly downwards towards the object without obstructing it. The white bowl and table in the background provide a simple, uncluttered scene."
+}

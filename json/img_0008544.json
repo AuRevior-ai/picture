@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002692",
+  "file_name": "img_0002692.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        491.99102783203125,
+        435.78759765625,
+        541.8041381835938,
+        738.9996337890625
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cartoon-character toothbrush on a nightstand"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a child's bedroom. A hand reaches in from the left, index finger extended horizontally and pointing at a cartoon-character toothbrush lying on a nightstand. The fingertip touches the middle of the toothbrush handle, which features a bright smiley face. The other fingers are curled tightly, keeping the focus on the index finger and the toothbrush. The background is softly blurred, emphasizing the toothbrush as the main subject."
+}

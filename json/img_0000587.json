@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000711",
+  "file_name": "img_0000711.jpg",
+  "width": 640,
+  "height": 471,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.2,
+        117.8,
+        508.6,
+        307.7
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000711_ann_1_sent_1",
+          "text": "A rectangular tray with an uncooked pizza, featuring red sauce, white cheese, green bell peppers, purple onions, and red tomato slices, positioned on a white table among people preparing food."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple unbaked pizzas topped with red tomato slices, green bell peppers, purple onions, and white cheese are on metal trays on a white table; people’s hands add toppings, with a pointing hand in the foreground and red seasoning packets scattered nearby."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000973",
+  "file_name": "img_0000973.jpg",
+  "width": 640,
+  "height": 532,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.1,
+        373.6,
+        277.6,
+        433.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000973_ann_1_sent_1",
+          "text": "Red, white, and blue striped shirt panel on the chest of the leftmost person."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five men in red and blue sports uniforms gather around a table with a chocolate cake topped with white frosting, placed on a white cloth scattered with red petals; one man eats the cake while others stand nearby in an indoor room with beige walls and columns."
+}

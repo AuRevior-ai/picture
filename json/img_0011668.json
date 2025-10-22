@@ -1,0 +1,43 @@
+{
+  "image_id": "tv_08",
+  "file_name": "tv_08.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82,
+        264,
+        759,
+        765
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "tv_08_1_1",
+          "text": "A black television with narrow bezels is mounted on a gray-white marble wall with dark spots, with a patterned object partially visible below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        57,
+        739,
+        610,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tv_08_2_1",
+          "text": "A hand extends with index finger pointing upward toward a black flat-panel TV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior view with hand pointing at wall-mounted TV, showing marble wall texture and subtle decorative elements."
+}

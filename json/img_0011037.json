@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_03",
+  "file_name": "cup_03.jpg",
+  "width": 1567,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        722,
+        736,
+        880,
+        885
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_03_1_1",
+          "text": "A white cup rests on top of a water dispenser with red and blue labels, positioned beside a window with outdoor views."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        593,
+        828,
+        856,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_03_2_1",
+          "text": "A hand points with index finger at a white cup placed on a water dispenser near a window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand pointing at a cup on water dispenser, featuring bunk beds, wooden wardrobe, and window with building views. RayNeo V3 2025.09.21 11:23:49."
+}

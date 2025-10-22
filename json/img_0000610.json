@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000740",
+  "file_name": "img_0000740.jpg",
+  "width": 488,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139.2,
+        296.8,
+        324.7,
+        601.6
+      ],
+      "category_id": 38,
+      "category_name": "box",
+      "expressions": [
+        {
+          "sent_id": "img_0000740_ann_1_sent_1",
+          "text": "A rectangular street sign with black text \"Park West\" on a white background, mounted vertically on the black lamp post above other traffic signs."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow box (pedestrian signal) is attached to a black street lamp pole with \"Park West\" signs above it, a hand pointing at the box, against a clear blue sky with tree branches on the left."
+}

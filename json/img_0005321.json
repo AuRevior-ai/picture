@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000253183_ref28497",
+  "file_name": "COCO_train2014_000000253183_ref28497.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        64,
+        64,
+        400,
+        311
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A hand points at a pizza slice with pepperoni and vegetables while another hand holds a piece, with a \"PIZZA 600-600\" card visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up food scene showing pizza details and dining interaction, with beverage glass and promotional materials nearby.",
+  "previous_coco_img": "COCO_train2014_000000253183_ref28497.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2071",
+  "file_name": "img_2071.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        495.9,
+        379.8,
+        624.0,
+        442.6
+      ],
+      "category_id": 15,
+      "category_name": "band-aid",
+      "expressions": [
+        {
+          "sent_id": "img_2071_ann_1_sent_1",
+          "text": "A beige, rectangular bandage with rounded ends is held on the tip of a pointing finger in front of pharmacy shelves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        318.2,
+        419.4,
+        586.0,
+        852.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2071_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upward holds a small, rectangular beige bandage in front of a pharmacy shelf lined with colorful medicine bottles and boxes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger holds a beige band-aid in front of blurry pharmacy shelves stocked with various medicine bottles and boxes."
+}

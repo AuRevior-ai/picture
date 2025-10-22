@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001344",
+  "file_name": "img_0001344.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.0,
+        39.3,
+        317.6,
+        332.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001344_ann_1_sent_1",
+          "text": "A person wearing a gray and white striped shirt, with sunglasses on their head, standing and holding a glass in their right hand, facing left."
+        }
+      ]
+    }
+  ],
+  "image_caption": "People including a woman in a red and white tank top holding papers (right), a man in a blue shirt with a red/white logo holding a glass (left of her), a man in a tan shirt holding a glass (left of the blue shirt man), and a woman in a striped shirt (leftmost) stand in front of a gray brick wall."
+}

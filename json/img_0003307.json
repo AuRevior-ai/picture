@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004500",
+  "file_name": "img_0004500.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.5,
+        281.9,
+        434.7,
+        379.4
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "img_0004500_ann_1_sent_1",
+          "text": "A light beige, drum-shaped lamp shade positioned to the left of the large central window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a living room with large wooden-framed windows (showing trees outside) and a wooden floor, two dark wooden coffee tables are between white sofas; a chandelier hangs above, a floor lamp is left of the center window, a framed painting is right of the right window, and a hand points to a foreground sofa."
+}

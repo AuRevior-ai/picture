@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000009",
+  "file_name": "img_0000009.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        131.86578369140625,
+        150.36502075195312,
+        527.0936889648438,
+        782.4059448242188
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra eating hay"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at a zoo enclosure. A hand extends into the frame, index finger pointing horizontally or slightly downwards at a zebra eating hay. The index finger is straight and aligned with the zebra's back. The other fingers are curled. The hand does not block the zebra. The background shows the zebra looking away from another zebra lying down. The scene is well-composed and bright."
+}

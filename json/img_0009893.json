@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001212",
+  "file_name": "img_0001212.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        339.3573303222656,
+        425.1144714355469,
+        686.9968872070312,
+        630.4754028320312
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the middle banana on the plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a dining room setting. Three bananas are arranged on a plate in semi circle fashion. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards the middle banana on the plate. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the banana. The background features a dining table with a vase and a napkin holder."
+}

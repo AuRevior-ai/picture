@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000137341_ref38147",
+  "file_name": "COCO_train2014_000000137341_ref38147.jpg",
+  "width": 559,
+  "height": 600,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        58,
+        234,
+        228,
+        576
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A formal gathering of men in suits at the Lincoln Memorial, creating a solemn atmosphere."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A historic black-and-white photo showing a pointed hand directing attention to a crowd at the memorial, capturing a significant public gathering.",
+  "previous_coco_img": "COCO_train2014_000000137341_ref38147.jpg"
+}

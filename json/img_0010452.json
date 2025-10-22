@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004089",
+  "file_name": "img_0004089.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        215.053466796875,
+        293.2176818847656,
+        481.36553955078125,
+        478.02099609375
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from ground level, where a baby elephant lies peacefully next to an adult elephant in a sunlit savanna. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the adult elephant's trunk. The other fingers are curled naturally, not obstructing the view. The elephants are clearly visible in the background, surrounded by tall grass and scattered trees. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003894",
+  "file_name": "img_0003894.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.5693054199219,
+        306.201416015625,
+        570.4259643554688,
+        702.974609375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person behind the counter taking an order"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view at a café. A hand emerges from the right side, pointing horizontally or slightly downwards at a person behind the counter taking an order. The index finger is straight and directed at the person’s name tag. The fingertip touches the edge of the tag without covering it. The hand is not blocking the person’s face."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000299933_ref24524",
+  "file_name": "COCO_train2014_000000299933_ref24524.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.04,
+        309.94,
+        364.45,
+        425.8
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the real cat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000299933_ref24524.jpg"
+}

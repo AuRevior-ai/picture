@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000191609_ref33692",
+  "file_name": "COCO_train2014_000000191609_ref33692.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        80,
+        55,
+        263,
+        367
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in an orange patterned shirt sitting at a dark table, with a white plate containing a partially eaten roll-like food item."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic dining scene indoors. Two index fingers point toward the child and the food. A gray chair and light-colored walls form the background, suggesting a family interaction around mealtime.",
+  "previous_coco_img": "COCO_train2014_000000191609_ref33692.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_19",
+  "file_name": "orange_19.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225,
+        652,
+        544,
+        943
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_19_1_1",
+          "text": "A green lime with yellow areas sits in a dark woven basket among oranges in red boxes, appearing fresh and moist."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        842,
+        445,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_19_2_1",
+          "text": "A hand points at a fresh lime with water droplets among fruit display."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A supermarket fruit section with hand pointing at lime, featuring woven basket texture and red packaging in bright display lighting."
+}

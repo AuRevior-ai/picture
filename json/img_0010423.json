@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003812",
+  "file_name": "img_0003812.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59.90865707397461,
+        293.81732177734375,
+        495.5368347167969,
+        732.7758178710938
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a grassy field where Two cows that are standing in the grass. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing directly at the nearest cow. The other fingers are curled, ensuring no obstruction. The background is clear and in focus, showing both cows grazing peacefully. Point horizontally towards the object without obstructing it."
+}

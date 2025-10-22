@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003301",
+  "file_name": "img_0003301.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        353.87109375,
+        116.3588638305664,
+        612.5667114257812,
+        543.1644897460938
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white horse standing by a stream"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a countryside trail. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a white horse standing by a stream. The index finger is straight and aligned with the horse’s nose, while the other fingers are curled inward. The hand is positioned to the side, ensuring the horse is fully visible and not blocked."
+}

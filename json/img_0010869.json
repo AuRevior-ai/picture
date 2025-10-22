@@ -1,0 +1,43 @@
+{
+  "image_id": "broccoli_07",
+  "file_name": "broccoli_07.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        395,
+        883,
+        1126
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "broccoli_07_1_1",
+          "text": "While the description mentions a remote control, the image context suggests a vegetable setting; however, no broccoli is clearly visible based on the provided details."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        208,
+        1001,
+        903,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "broccoli_07_2_1",
+          "text": "A light-skinned hand extends from the foreground with index finger pointing directly at an object on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view showing hand interaction, with simple background elements, though the primary subject may not align with the broccoli theme."
+}

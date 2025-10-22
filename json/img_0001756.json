@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000437951_ref12556",
+  "file_name": "COCO_train2014_000000437951_ref12556.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        39.52,
+        175.19,
+        381.7,
+        420.98
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "small animal near us"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000437951_ref12556.jpg"
+}

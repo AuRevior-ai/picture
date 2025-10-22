@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000929",
+  "file_name": "img_0000929.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162.6,
+        296.4,
+        316.0,
+        514.7
+      ],
+      "category_id": 10,
+      "category_name": "bag",
+      "expressions": [
+        {
+          "sent_id": "img_0000929_ann_1_sent_1",
+          "text": "A black rectangular suitcase with a top handle, positioned in the middle-left of the luggage pile."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown bag is among stacked and scattered black suitcases with tags on a carpeted floor, with a hand pointing at the pile."
+}

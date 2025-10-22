@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001156",
+  "file_name": "img_0001156.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        296.5466003417969,
+        36.08984375,
+        773.9385986328125,
+        1018.5636596679688
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe’s long eyelashes"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A herd of giraffe standing around a tree. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a giraffe’s long eyelashes. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the giraffe’s face. The background features a sunlit savanna with distant hills."
+}

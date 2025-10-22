@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003491",
+  "file_name": "img_0003491.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.2,
+        90.6,
+        579.0,
+        400.2
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "img_0003491_ann_1_sent_1",
+          "text": "A pink toilet with a closed lid, rectangular tank, and curved bowl, positioned on a concrete patio with a hand pointing to it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pink toilet with chipped paint sits on a concrete surface; a hand points at it, with red folding chairs and a gray wall in the background."
+}

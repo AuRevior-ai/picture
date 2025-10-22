@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002678",
+  "file_name": "img_0002678.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159.7,
+        211.3,
+        252.5,
+        399.6
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_0002678_ann_1_sent_1",
+          "text": "A dark brown, spiral-woven vase standing on the ground near a motorcycle, among other similar vases."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three brown spiral-woven toy vases with white/orange and yellow grass; a blue motorcycle is left of the vases, a yellow fire hydrant is right of the vases, and a hand points to the leftmost vase; background has colorful hanging fabrics and people in a busy market."
+}

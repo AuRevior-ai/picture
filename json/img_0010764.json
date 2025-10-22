@@ -1,0 +1,43 @@
+{
+  "image_id": "bicycle_08",
+  "file_name": "bicycle_08.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        478,
+        382,
+        893,
+        746
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "bicycle_08_1_1",
+          "text": "A black bicycle is parked among neatly arranged bicycles and electric scooters on red brick and stone pavement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        377,
+        592,
+        829,
+        1053
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bicycle_08_2_1",
+          "text": "A hand in dark jacket with light gray cuffs points at a black bicycle among parked vehicles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Bicycle parking area with hand pointing at black bike, featuring lush greenery and trees filtering sunlight creating comfortable atmosphere."
+}

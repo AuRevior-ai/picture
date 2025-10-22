@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2294",
+  "file_name": "img_2294.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        11.6,
+        13.2,
+        598.5,
+        775.5
+      ],
+      "category_id": 113,
+      "category_name": "fishing rod",
+      "expressions": [
+        {
+          "sent_id": "img_2294_ann_1_sent_1",
+          "text": "A fishing reel with a black and yellow circular spool, attached to a rod with a brown cork handle, lies among tangled fishing gear including red-striped rods, a green line spool, and a clear tackle box."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        463.2,
+        454.2,
+        1018.1,
+        1019.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2294_ann_2_sent_1",
+          "text": "A flesh-toned human hand with extended index finger pointing towards a fishing reel, positioned in the lower right part of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a fishing rod with a black and yellow reel and cork handle, amidst cluttered fishing gear including a green net in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000457408_ref10808",
+  "file_name": "COCO_train2014_000000457408_ref10808.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        265.21,
+        128.33,
+        608.29,
+        464.9
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "white dog"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000457408_ref10808.jpg"
+}

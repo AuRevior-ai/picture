@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000231019_ref30364",
+  "file_name": "COCO_train2014_000000231019_ref30364.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        239,
+        121,
+        385,
+        262
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in red-black striped shirt lying on white bedsheets, with a hand making a gesture pointing toward him while another man watches from the bed."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bedroom scene with relaxed atmosphere, showing casual interaction and domestic setting with subdued lighting.",
+  "previous_coco_img": "COCO_train2014_000000231019_ref30364.jpg"
+}

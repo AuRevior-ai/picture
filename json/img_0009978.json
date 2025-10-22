@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001711",
+  "file_name": "img_0001711.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        583.0704956054688,
+        290.9677429199219,
+        785.5721435546875,
+        841.5375366210938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person in a white shirt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a woman is holding a tennis racket at a game setting. A hand with index finger extended horizontally points towards a person in a white shirt walking across the tennis court. Index finger is straight and horizontal, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the tennis court and the woman with a racket."
+}

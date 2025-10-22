@@ -1,0 +1,43 @@
+{
+  "image_id": "img_365",
+  "file_name": "img_365.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        588.6,
+        116.5,
+        1023.0,
+        718.9
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_365_ann_1_sent_1",
+          "text": "A potted plant with green, oval-shaped leaves in a brown terracotta pot, positioned on a wooden ledge near a window in the foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        210.0,
+        411.6,
+        663.2,
+        851.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_365_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled, light skin, index finger extended, pointing forward in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with visible veins points toward a potted plant with green leaves in a brown pot, which sits on a wooden ledge by windows in a restaurant with white-tableclothed tables and blurred diners in the background."
+}

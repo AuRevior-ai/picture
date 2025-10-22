@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_19",
+  "file_name": "cup_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228,
+        510,
+        765,
+        1007
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_19_1_1",
+          "text": "A white \"LIFE IS GOOD\" mug sits on a green coaster beside a glass cookie jar and snack packages."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1054,
+        587,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_19_2_1",
+          "text": "A hand points at a white giraffe-themed mug on a green ripple-patterned coaster."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead desk view with hand pointing at a mug, featuring food containers and household items in a casual arrangement."
+}

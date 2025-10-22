@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002524",
+  "file_name": "img_0002524.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.4,
+        137.4,
+        403.1,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002524_ann_1_sent_1",
+          "text": "A man in a light pink shirt sits on a gray carousel horse with a purple and orange decorative saddle, holding onto a golden carousel pole."
+        }
+      ]
+    }
+  ],
+  "image_caption": "People ride colorful carousel horses with purple and orange accents at night; a woman on a left horse and a man on a right horse smile, others ride in the background, and a pointing hand is in the foreground, all under lit decorative poles."
+}

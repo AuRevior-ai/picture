@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001404",
+  "file_name": "img_0001404.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394.8016662597656,
+        2.7551026344299316,
+        727.4032592773438,
+        547.5608520507812
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chef behind the counter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A piece of cake with many colours on a plate setting. A human hand enters the frame, index finger extended horizontally and pointing towards a person standing behind a counter, dressed in a chef's uniform. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a colorful cake on a plate and kitchen decor."
+}

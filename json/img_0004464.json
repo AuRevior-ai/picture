@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000154911_ref36686",
+  "file_name": "COCO_train2014_000000154911_ref36686.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.55,
+        244.85,
+        279.37,
+        439.01
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in black bending over left side"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000154911_ref36686.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004682",
+  "file_name": "img_0004682.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47.6,
+        14.3,
+        634.7,
+        424.5
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004682_ann_1_sent_1",
+          "text": "Vintage motorcycle with red headlight and dark fuel tank, positioned in the foreground of a cluttered garage, featuring a curved tank and long handlebar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A weathered motorcycle with a red headlight and maroon body is in the foreground, with a green BMW motorcycle to its right; additional motorcycles are in the background of a cluttered garage space with shelves and boxes, and a hand points at the foreground motorcycle."
+}

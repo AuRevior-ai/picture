@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000352",
+  "file_name": "img_0000352.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        365.1549987792969,
+        65.55181121826172,
+        950.8724975585938,
+        683.0103149414062
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra's mane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a zoo enclosure setting where the zebra is looking on away from the other zebra. A human hand extends into the frame with index finger pointing horizontally towards a zebra's mane. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. Clean composition, hand does not block the view of the zebra. The background features a wooden fence and some rocks."
+}

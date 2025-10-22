@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001272",
+  "file_name": "img_0001272.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        220.0,
+        286.2,
+        394.7,
+        433.7
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0001272_ann_1_sent_1",
+          "text": "A white plate containing pink sliced meats and a small yellow spread, positioned near the center of the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden table is covered with various food including sliced tomatoes, cucumbers, cheeses, cured meats, olives, bread chunks, and a basket of bread on the left; a hand points to a foreground plate of tomatoes and cucumbers, with white plates of food surrounding, and windows in the background."
+}

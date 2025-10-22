@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000987",
+  "file_name": "img_0000987.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233.9,
+        176.7,
+        494.1,
+        475.4
+      ],
+      "category_id": 124,
+      "category_name": "fries",
+      "expressions": [
+        {
+          "sent_id": "img_0000987_ann_1_sent_1",
+          "text": "A white round bowl containing golden, elongated fries topped with melted cheese, positioned near the center of the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Golden fries lie on a white plate under two sandwich halves with purple cabbage, each topped with a toothpick—left with red cherry tomatoes, right with green peppers—with a hand pointing at the fries; background includes a small bowl of fries, metal sauce container, and glass of water on a table with white plates."
+}

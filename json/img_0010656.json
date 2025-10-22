@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_10",
+  "file_name": "apple_10.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        647,
+        722,
+        728,
+        803
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_10_1_1",
+          "text": "A red apple sits on top of a white foam box filled with red cans, held by a hand in an indoor setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        680,
+        842,
+        831,
+        1094
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_10_2_1",
+          "text": "A hand holds a white foam box that contains red canned items, with a red apple placed on top of the box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead image of a hand holding a white foam box with red cans and a red apple on top, alongside a wooden cabinet with a laptop, headphones, and books, and hanging items like a gray jacket and blue bag."
+}

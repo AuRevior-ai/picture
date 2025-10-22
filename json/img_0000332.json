@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000396",
+  "file_name": "img_0000396.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141.6,
+        186.8,
+        375.7,
+        302.1
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0000396_ann_1_sent_1",
+          "text": "A golden-brown glazed donut with a round shape and central hole, positioned among other donuts in the box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cardboard box with \"Krispy Kreme\" and \"FUND RAISING\" text contains multiple glazed brown bread donuts, with a hand's pointing finger touching the top of one donut."
+}

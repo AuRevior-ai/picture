@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_05",
+  "file_name": "laptop_05.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        393,
+        766,
+        700,
+        1139
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_05_1_1",
+          "text": "A black laptop rests on a multi-level desk area with books, mouse, and water cup, below bunk bed structure labeled \"01\"."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        509,
+        1018,
+        645,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_05_2_1",
+          "text": "A hand points directly at the closed screen of a black laptop on a study desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm-toned dormitory workspace with hand pointing at laptop, featuring crowded shelving units and typical student living environment."
+}

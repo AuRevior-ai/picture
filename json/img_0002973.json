@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004002",
+  "file_name": "img_0004002.jpg",
+  "width": 640,
+  "height": 434,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        154.0,
+        76.6,
+        287.9,
+        406.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004002_ann_1_sent_1",
+          "text": "A tennis player wearing a white visor, white shirt with navy sleeves, and navy shorts, positioned on a green court with a dark fence in the background, holding a tennis racket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two side-by-side images of a person in white visor, white/navy shirt, navy shorts, and white sneakers hitting a green tennis ball with a racket; left image has a hand pointing to her leg, right image lacks the hand; background includes dark green tarp, chain-link fence, bicycle, and another person."
+}

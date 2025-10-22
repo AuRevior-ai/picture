@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001730",
+  "file_name": "img_0001730.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188.0,
+        17.3,
+        313.2,
+        412.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001730_ann_1_sent_1",
+          "text": "A man in a blue shirt with a blue striped tie and black suspenders, wearing a yellow boutonniere on his left chest, standing second from the left among the group of men on the wooden deck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five men stand in a line on a wooden deck with a brick building and tall skyscraper in the background; a foreground hand points at them, wearing colorful shirts (purple, blue, green, yellow, peach), ties or suspenders, rolled black pants, and colorful socks (blue, green, yellow, orange) under a light sky."
+}

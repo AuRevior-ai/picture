@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000635",
+  "file_name": "img_0000635.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169.84800720214844,
+        199.4139862060547,
+        858.0611572265625,
+        676.2335205078125
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit park path. A hand reaches into the frame from the lower right, index finger extended horizontally and pointing precisely at a sleek, silver-framed road bicycle leaning against a tree. The fingertip aligns with the center of the bicycle's top tube. The hand is relaxed, with other fingers curled. The background shows green grass and a few people walking."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2037",
+  "file_name": "img_2037.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        653.7,
+        194.6,
+        1001.7,
+        795.5
+      ],
+      "category_id": 198,
+      "category_name": "newspaper",
+      "expressions": [
+        {
+          "sent_id": "img_2037_ann_1_sent_1",
+          "text": "A rectangular magazine with red \"NAJU\" letters on the cover, featuring a person's face, positioned on the right side of the bookshelf among other books."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        326.5,
+        455.0,
+        770.3,
+        766.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2037_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger points towards a yellowed magazine with red and black text, positioned on the right side of a wooden bookshelf among vertical books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with an extended index finger points at a yellowed newspaper featuring text and a person's image, placed on a wooden bookshelf among various colored books, with a blurred library background."
+}

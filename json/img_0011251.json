@@ -1,0 +1,43 @@
+{
+  "image_id": "microwave_06",
+  "file_name": "microwave_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        445,
+        1038,
+        1117
+      ],
+      "category_id": 185,
+      "category_name": "microwave",
+      "expressions": [
+        {
+          "sent_id": "microwave_06_1_1",
+          "text": "A white Galanz microwave placed on a purple mat with a flower pattern, equipped with a black door, knobs with scale markings, and a power cord on top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        991,
+        771,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "microwave_06_2_1",
+          "text": "A hand points with index finger at the microwave on the mat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen or dining area scene with hand pointing at a microwave, showing a window with metal栏杆, outdoor trees and buildings, in a homely environment."
+}

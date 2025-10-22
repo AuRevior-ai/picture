@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000096500_ref41563",
+  "file_name": "COCO_train2014_000000096500_ref41563.jpg",
+  "width": 640,
+  "height": 434,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171,
+        139,
+        275,
+        319
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of people in red shirts gathered around a table with pizza and drinks, enjoying a casual meal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A lively indoor聚餐 scene with red-clad participants around a red-checkered table. A hand points toward the social gathering, capturing a cheerful group dynamic.",
+  "previous_coco_img": "COCO_train2014_000000096500_ref41563.jpg"
+}

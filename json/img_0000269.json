@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000322",
+  "file_name": "img_0000322.jpg",
+  "width": 640,
+  "height": 498,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        40.3,
+        15.5,
+        637.7,
+        494.6
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0000322_ann_1_sent_1",
+          "text": "A gray-brown elephant with a yellowish trunk and wrinkled skin stands centered, facing forward, surrounded by green foliage; a hand points toward its head."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown and gray elephant with tan on its trunk and face stands in front of green foliage, with a hand pointing at it in the foreground and part of another elephant's hindquarters to its left."
+}

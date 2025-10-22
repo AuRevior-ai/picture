@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000238073_ref29801",
+  "file_name": "COCO_train2014_000000238073_ref29801.jpg",
+  "width": 574,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        35.87,
+        42.98,
+        299.91,
+        519.39
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dog in morror"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000238073_ref29801.jpg"
+}

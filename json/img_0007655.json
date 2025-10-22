@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2996",
+  "file_name": "img_2996.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        312.4,
+        160.3,
+        744.1,
+        937.8
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_2996_ann_1_sent_1",
+          "text": "A white rectangular door with a panel design is centered in the background, framed by light gray walls, with a silver doorknob on the left; a light skin tone pointing finger is visible in the foreground, directed at the door's center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        467.4,
+        412.8,
+        743.2,
+        786.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2996_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, positioned in the foreground pointing towards the white door."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with the index finger pointing upward is in front of a closed white door with a silver doorknob, set against light gray walls."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005170",
+  "file_name": "img_0005170.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        507.2328796386719,
+        327.0122985839844,
+        775.333251953125,
+        662.1392822265625
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright yellow fishing boat anchored near the pier"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective at a marina. A hand reaches out from the right, pointing horizontally or slightly downwards towards a bright yellow fishing boat anchored near the pier. The index finger is straight and aligned with the boat’s cabin, while the remaining fingers are retracted. The hand is placed just above the waterline, ensuring it does not obstruct the view of the boat. The background includes other boats and a clear blue sky."
+}

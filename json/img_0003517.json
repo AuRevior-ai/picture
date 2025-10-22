@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004795",
+  "file_name": "img_0004795.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        273.8,
+        309.5,
+        303.3,
+        360.8
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_0004795_ann_1_sent_1",
+          "text": "A gray shirt on a seated person, positioned to the left of the central table with a white tablecloth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A round table with a white tablecloth holds a blue Pepsi can and a white Coca-Cola can, surrounded by people sitting on chairs, against a brown wall with a vending machine in the background."
+}

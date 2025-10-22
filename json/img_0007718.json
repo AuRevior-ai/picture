@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3783",
+  "file_name": "img_3783.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        297.8,
+        207.6,
+        710.2,
+        635.0
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3783_ann_1_sent_1",
+          "text": "A rectangular landscape painting with a gold ornate frame, depicting a blue sky with white clouds, a green tree, and a flying bird, mounted on a light-colored wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        233.2,
+        478.4,
+        609.3,
+        913.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3783_ann_2_sent_1",
+          "text": "A flesh-colored human hand with an extended index finger points upwards towards the framed painting, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gold-framed landscape painting with blue sky, clouds, a flying bird, and a tree hangs on a light-colored wall; a hand points toward the painting."
+}

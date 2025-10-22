@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000157497_ref36454",
+  "file_name": "COCO_train2014_000000157497_ref36454.jpg",
+  "width": 640,
+  "height": 486,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        5.45,
+        2.12,
+        351.96999999999997,
+        424.92
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "momma elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000157497_ref36454.jpg"
+}

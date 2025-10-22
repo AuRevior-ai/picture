@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000041",
+  "file_name": "img_0000041.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240.3,
+        215.9,
+        342.2,
+        355.8
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000041_ann_1_sent_1",
+          "text": "A dark-colored motorcycle with a rounded seat and handlebars, positioned on the paved road between the left silver motorcycle and the rightmost motorcycle, with tall trees in the background above it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three motorcycles (silver, dark, and blue) are parked along the left side of a winding gravel road surrounded by tall trees and green foliage."
+}

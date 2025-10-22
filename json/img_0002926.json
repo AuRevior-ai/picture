@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003928",
+  "file_name": "img_0003928.jpg",
+  "width": 640,
+  "height": 446,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        179.6,
+        177.5,
+        430.3,
+        285.2
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0003928_ann_1_sent_1",
+          "text": "A white truck cab with red lights on top, positioned on the road to the left of another large truck, with a person in a yellow vest standing beside it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white tow truck with red lights is left of a white tanker truck on a snowy road; a hand points toward them, with a person in a yellow vest near the tow truck and another person near the tanker, against a blue sky and snow-covered fields with hills."
+}

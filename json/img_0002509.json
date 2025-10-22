@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003274",
+  "file_name": "img_0003274.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.0,
+        105.2,
+        411.0,
+        371.2
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0003274_ann_1_sent_1",
+          "text": "A sheep with gray and white wool, oval body shape, positioned in the upper-middle area of the group of sheep."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several sheep, including white and dark-colored ones, stand on a dirt ground as a hand points toward them."
+}

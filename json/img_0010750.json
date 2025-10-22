@@ -1,0 +1,43 @@
+{
+  "image_id": "bench_15",
+  "file_name": "bench_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7,
+        273,
+        1058,
+        1261
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "bench_15_1_1",
+          "text": "A brown wooden bench with black metal framework stands on gray asphalt pavement beside white and blue parked cars."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        63,
+        751,
+        745,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bench_15_2_1",
+          "text": "A hand points at a bench positioned near parked vehicles on a street side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Urban street scene with hand pointing at a public bench near parked vehicles, showing practical street furniture in daily city environment."
+}

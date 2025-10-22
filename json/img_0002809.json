@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003733",
+  "file_name": "img_0003733.jpg",
+  "width": 492,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        16.1,
+        15.2,
+        311.2,
+        479.4
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0003733_ann_1_sent_1",
+          "text": "A large brown stuffed bear with round body and small limbs sits on a blue background, featuring colorful mushroom-patterned ears, large blue eyes with black pupils, a blue stitched nose, and a white belly patch decorated with a yellow mushroom and small butterfly."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown bear dolls with mushroom-patterned ears and bellies; the larger doll with blue eye accents and a white belly featuring a yellow mushroom is left of the smaller doll, with a hand's two fingers pointing at the smaller doll on a blue background."
+}

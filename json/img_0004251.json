@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000565680_ref1439",
+  "file_name": "COCO_train2014_000000565680_ref1439.jpg",
+  "width": 428,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        151,
+        82,
+        275,
+        536
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white surfboard with red stripes and a dark logo, being pointed at by two men in black wetsuits on a beach."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens beach scene with a hand pointing at the surfboard, showing cloudy skies and sand dunes in the background.",
+  "previous_coco_img": "COCO_train2014_000000565680_ref1439.jpg"
+}

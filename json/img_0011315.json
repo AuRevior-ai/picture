@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_20",
+  "file_name": "orange_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248,
+        458,
+        561,
+        771
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_20_1_1",
+          "text": "Various citrus fruits including limes and oranges are arranged in market display with focus on freshness and vibrant colors."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        748,
+        939,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_20_2_1",
+          "text": "A hand gestures toward citrus fruits in a market display setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A retail fruit market scene with hand interaction, showing diverse fruit arrangements and commercial presentation."
+}

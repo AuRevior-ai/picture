@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_05",
+  "file_name": "banana_05.jpg",
+  "width": 1585,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        626,
+        568,
+        817,
+        673
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_05_1_1",
+          "text": "A bunch of 3-4 yellow bananas is placed horizontally on the middle layer of a wooden shelf, beside books and a black backpack."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        609,
+        634,
+        771,
+        831
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_05_2_1",
+          "text": "A hand with light skin and dark sleeve points at a bunch of yellow bananas on a wooden bookshelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down perspective of a wooden bookshelf with a hand pointing at bananas, featuring a laptop with thumbnail interface, a lamp, and a stuffed toy, in a warm-toned indoor space."
+}

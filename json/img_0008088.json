@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001079",
+  "file_name": "img_0001079.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        145.51109313964844,
+        372.0894470214844,
+        989.9412231445312,
+        886.0901489257812
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a sunny park. A hand enters the frame from the lower left, index finger extended horizontally and pointing directly at a weathered wooden bench with a carved heart on its backrest. The finger is straight and aligned with the center of the bench’s seat. The other fingers are curled, not visible. The bench is positioned under a large oak tree, and the hand does not obscure the view."
+}

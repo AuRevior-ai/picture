@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2349",
+  "file_name": "img_2349.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        33.4,
+        392.6,
+        491.6,
+        763.0
+      ],
+      "category_id": 38,
+      "category_name": "box",
+      "expressions": [
+        {
+          "sent_id": "img_2349_ann_1_sent_1",
+          "text": "A brown rectangular cardboard box with black Chinese characters \"易碎\" (fragile) and visible cracks, positioned on a lower orange metal shelf in a warehouse."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        453.8,
+        512.0,
+        745.7,
+        951.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2349_ann_2_sent_1",
+          "text": "A human hand with light skin tone, index finger extended, pointing upwards towards a cardboard box on a warehouse shelf; positioned in the foreground right of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a cracked brown box labeled \"易碎\" (fragile) on an orange metal shelf in a warehouse with stacked boxes, forklifts, and warning signs in the background."
+}

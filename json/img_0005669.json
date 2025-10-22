@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000010614_ref49131",
+  "file_name": "COCO_train2014_000000010614_ref49131.jpg",
+  "width": 480,
+  "height": 639,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        205.1,
+        429.35,
+        398.96000000000004
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000010614_ref49131.jpg"
+}

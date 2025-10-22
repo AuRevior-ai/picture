@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004488",
+  "file_name": "img_0004488.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.8,
+        152.2,
+        445.6,
+        376.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004488_ann_1_sent_1",
+          "text": "A seated spectator in an orange shirt positioned in the stands behind the green fence."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person (batter) in a white uniform and black helmet swings a bat at home plate, with a person (catcher) in gray gear crouched behind and a person (umpire) in black behind the catcher; spectators, some in orange shirts, sit in stands behind a brick wall with a red \"Bank of America\" sign, and a hand points toward the batter from the foreground."
+}

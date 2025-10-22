@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002899",
+  "file_name": "img_0002899.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        368.5218505859375,
+        290.7384948730469,
+        657.8928833007812,
+        565.6790771484375
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cake"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in A group of fake bunnies sit on small trays holding food. . Hand enters frame, index finger perfectly horizontal, pointing at a single-tier vanilla cake with strawberry frosting on a nearby table. Other fingers curled. Point horizontally towards the object without obstructing it."
+}

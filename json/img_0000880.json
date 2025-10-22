@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001052",
+  "file_name": "img_0001052.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        142.9,
+        92.1,
+        357.3,
+        618.1
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0001052_ann_1_sent_1",
+          "text": "A clear stemmed wine glass with a rounded bowl containing red liquid, held by a hand in the foreground; etched with \"Alex's Cask\" text and a clock design."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clear wine glass with \"Mare's Chateau\" engraved in white, containing red wine at the bottom, is held by a hand in the foreground; background features people standing, a wall clock above them, and a wooden wine rack with bottles in a room with wooden elements."
+}

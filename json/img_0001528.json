@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001851",
+  "file_name": "img_0001851.jpg",
+  "width": 640,
+  "height": 486,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251.4,
+        66.5,
+        384.2,
+        468.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001851_ann_1_sent_1",
+          "text": "A person wearing a blue jacket, standing upright with arms crossed, positioned in the center among three individuals on a tennis court."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people in blue jackets, black pants, and white shoes stand left, middle, and right on a tennis court with a net; the left and right hold tennis rackets while the middle has arms crossed, surrounded by yellow tennis balls, with a colorful \"altiplay\" banner in the background and two hands pointing toward them from below."
+}

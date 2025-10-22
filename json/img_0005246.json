@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000473590_ref9422",
+  "file_name": "COCO_train2014_000000473590_ref9422.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284,
+        107,
+        500,
+        375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark-haired woman smiles in a market setting with hanging clothes and shopping atmosphere in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A retail environment with a hand pointing at the woman, capturing shopping activity and casual market ambiance.",
+  "previous_coco_img": "COCO_train2014_000000473590_ref9422.jpg"
+}

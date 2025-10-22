@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_07",
+  "file_name": "remote_07.jpg",
+  "width": 1573,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        787,
+        726,
+        870,
+        838
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_07_1_1",
+          "text": "While the primary focus is a smartphone, a white remote control is visible on the blue \"COMPUTER SCIENCE\" mouse pad among fruits, toys, and desk items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        467,
+        807,
+        879,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_07_2_1",
+          "text": "A hand in dark sleeve points with index finger at a smartphone displaying 11:16 time on a desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A study desk scene with hand pointing at a phone, showing a remote control, laptop, and various personal items creating a lively academic atmosphere."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1733",
+  "file_name": "img_1733.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        372.7,
+        187.2,
+        730.6,
+        595.5
+      ],
+      "category_id": 259,
+      "category_name": "shoes",
+      "expressions": [
+        {
+          "sent_id": "img_1733_ann_1_sent_1",
+          "text": "Two canvas sneakers with yellow and pink laces respectively, having black and white bodies and white rounded toe caps, placed on the middle shelf of a shoe cabinet; a hand points at the left sneaker with yellow laces."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        200.8,
+        443.4,
+        454.6,
+        736.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1733_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger pointing at a black and white sneaker with yellow laces, positioned on a middle shelf of a shoe cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a gray and black sneaker with yellow laces (left) and a gray and black sneaker with pink laces (right) on a white shoe rack filled with various colored shoes (black, white, orange, red, yellow)."
+}

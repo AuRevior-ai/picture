@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001775",
+  "file_name": "img_0001775.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140.5,
+        235.4,
+        273.3,
+        370.9
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0001775_ann_1_sent_1",
+          "text": "A seated person wearing a red shirt, positioned among the group of individuals around the table with laptops."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people sits around a table with multiple black laptops in a large auditorium with rows of empty gray chairs, lit by a spotlight."
+}

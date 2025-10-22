@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000424132_ref13763",
+  "file_name": "COCO_train2014_000000424132_ref13763.jpg",
+  "width": 469,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.1,
+        124.68,
+        350.91999999999996,
+        613.6700000000001
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "blue woman holding hand"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000424132_ref13763.jpg"
+}

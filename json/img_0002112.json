@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002709",
+  "file_name": "img_0002709.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        22.2,
+        313.3,
+        185.7,
+        462.3
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0002709_ann_1_sent_1",
+          "text": "A white, rounded bulbous vase with a subtle purple heart design, positioned on the left side of the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A smaller empty white vase is left of a larger white vase with purple and white flowers, both on a wooden table against a white wooden wall with a green bush behind, and a hand points towards them from the bottom right."
+}

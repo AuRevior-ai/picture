@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000210844_ref32082",
+  "file_name": "COCO_train2014_000000210844_ref32082.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183,
+        77,
+        313,
+        327
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wine glass being filled with red wine from a bottle, held by one person as another person's hand rests nearby, almost touching the glass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intimate, dimly lit scene, likely in a wine cellar or bar, centered on the ceremonial pouring of red wine. The composition highlights the connection between participants, with wooden barrels visible in the soft-focus background.",
+  "previous_coco_img": "COCO_train2014_000000210844_ref32082.jpg"
+}

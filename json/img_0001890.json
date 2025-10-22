@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000018045_ref48464",
+  "file_name": "COCO_train2014_000000018045_ref48464.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        210.34,
+        112.45,
+        374.28999999999996,
+        274.25
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front donut on silver tray"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000018045_ref48464.jpg"
+}

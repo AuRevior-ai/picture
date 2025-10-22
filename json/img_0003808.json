@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000019374_ref48350",
+  "file_name": "COCO_train2014_000000019374_ref48350.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        140,
+        66,
+        335,
+        324
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young girl with dark hair, wearing glasses and a grey \"UPA\" t-shirt, smiling at a pizzeria counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fisheye lens shot in a diner, featuring a group of young people at a wooden counter, with a hand pointing at a smiling girl.",
+  "previous_coco_img": "COCO_train2014_000000019374_ref48350.jpg"
+}

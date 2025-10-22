@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001924",
+  "file_name": "img_0001924.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129.3,
+        69.3,
+        276.8,
+        480.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001924_ann_1_sent_1",
+          "text": "A man wearing a black vest, tan pants, and a cap stands second from the left, holding a red frisbee."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five people stand in a line from left to right in a wooded area with dirt ground, each holding a frisbee (blue, red, white, white, white), with a vehicle behind them and a pointing hand in the foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002574",
+  "file_name": "img_0002574.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187.4442901611328,
+        211.0296173095703,
+        943.4718017578125,
+        863.3527221679688
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the silver road bicycle on the bus rack"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A city bus with bikes attached to it's front driving down a city street. setting. A human hand extends into the frame with index finger pointing horizontally towards a silver road bicycle mounted on the front rack of the bus. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the moving bus and urban street scene."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003666",
+  "file_name": "img_0003666.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.5,
+        188.7,
+        343.1,
+        473.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003666_ann_1_sent_1",
+          "text": "A standing man wearing a white shirt and blue jeans, positioned among the crowd and pointing with his right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a white shirt (left) points toward a woman in a white \"UNCHARTED REALMS\" shirt, with another man in a brown jacket to her right; several people stand in the background of a dimly lit room with a brick wall, green tablecloths, and yellow cups on tables."
+}

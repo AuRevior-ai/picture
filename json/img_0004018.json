@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000545312_ref3239",
+  "file_name": "COCO_train2014_000000545312_ref3239.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196,
+        114,
+        388,
+        624
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in black jacket gently petting a light brown donkey's head, with another donkey nearby in an outdoor setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A public square scene where a hand points at the man interacting with donkeys, suggesting a festive atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000545312_ref3239.jpg"
+}

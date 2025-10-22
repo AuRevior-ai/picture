@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_07",
+  "file_name": "toothbrush_07.jpg",
+  "width": 1634,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        589,
+        858,
+        694,
+        1047
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_07_1_1",
+          "text": "A white toothbrush stands upright among red canned drinks in a transparent container on a dormitory surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        548,
+        1000,
+        710,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_07_2_1",
+          "text": "A hand points at a red beverage case where a white toothbrush is positioned upright."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory scene with hand pointing at toothbrush among beverages, showing a person using laptop and study materials."
+}

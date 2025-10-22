@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_19",
+  "file_name": "sports ball_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274,
+        349,
+        531,
+        566
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_19_1_1",
+          "text": "Two white table tennis balls with \"LI-NING\" and \"3 STARS\" logos placed on a mirror reflecting the scene."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        583,
+        646,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_19_2_1",
+          "text": "A finger points from lower left toward table tennis balls on a mirrored surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting with hand pointing at table tennis balls, featuring tiled floor and wall corner with clean lighting."
+}

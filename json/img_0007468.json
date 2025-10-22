@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2560",
+  "file_name": "img_2560.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        234.4,
+        322.2,
+        710.0,
+        699.8
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2560_ann_1_sent_1",
+          "text": "A black, circular tire positioned in the center of the cluttered workshop floor, surrounded by various tools including wrenches and screwdrivers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        158.9,
+        405.9,
+        565.1,
+        949.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2560_ann_2_sent_1",
+          "text": "A light brown hand with visible wrinkles, positioned in the foreground, has its index finger extended upward pointing toward a tire."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A weathered hand with an extended index finger points at a black tire on a cluttered workshop floor, surrounded by scattered tools (wrenches, screwdrivers) and a yellow bottle, with another tire featuring a silver wheel in the background."
+}

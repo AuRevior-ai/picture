@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000220449_ref31275",
+  "file_name": "COCO_train2014_000000220449_ref31275.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        247,
+        68,
+        526,
+        288
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark bowl holding bread and crackers on a red-checkered cloth, beside a small green bowl with butter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A table setting with a hand pointing at the bread bowl, featuring floral patterns and dining utensils.",
+  "previous_coco_img": "COCO_train2014_000000220449_ref31275.jpg"
+}

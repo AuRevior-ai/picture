@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006355",
+  "file_name": "img_0006355.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        214.8105926513672,
+        181.7225341796875,
+        798.7326049804688,
+        886.609375
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black oven with a digital display"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a home renovation showroom. A hand appears from the top right, pointing horizontally or slightly downwards at a sleek black oven with a digital display. The index finger is extended, forming a straight line to the oven's control panel. The fingertip is positioned just above the display. Clean composition, the hand does not block the oven."
+}

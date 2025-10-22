@@ -1,0 +1,43 @@
+{
+  "image_id": "spoon_11",
+  "file_name": "spoon_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        106,
+        418,
+        804,
+        932
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "spoon_11_1_1",
+          "text": "A silver metal spoon lies horizontally on light-colored tile flooring, with handle pointing right and bowl left, showing usage marks and a slightly dull surface on the inner bowl."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        692,
+        607,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "spoon_11_2_1",
+          "text": "A hand extends with index finger pointing upward toward a metal spoon on the floor, showing natural skin tone with fine wrinkles and a gesture similar to an \"OK\" sign but with thumb positioned differently."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view showing a hand pointing at a spoon on tile floor, featuring clear tile seams and soft lighting creating shadows, with a simple and neutral color scheme focusing on the interaction."
+}

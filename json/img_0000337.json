@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000402",
+  "file_name": "img_0000402.jpg",
+  "width": 455,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        192.9,
+        323.8,
+        289.0,
+        472.9
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "img_0000402_ann_1_sent_1",
+          "text": "A woman wearing a white shirt, positioned in the background of the antique shop with her upper body within the bounding box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple brown wooden chairs surround a wooden table in a cluttered room with a blue dog lying on the floor, a red vase, a cabinet, area rugs, and a hand pointing toward the scene."
+}

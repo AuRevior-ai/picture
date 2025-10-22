@@ -1,0 +1,43 @@
+{
+  "image_id": "umbrella_08",
+  "file_name": "umbrella_08.jpg",
+  "width": 1719,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        733,
+        806,
+        999,
+        1030
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "umbrella_08_1_1",
+          "text": "A blue-and-white plaid cap rests on light-colored tiled flooring near a glass sliding window with building exterior view."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        774,
+        968,
+        1009,
+        1159
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "umbrella_08_2_1",
+          "text": "A hand points with index finger at a plaid cap on the floor (note: while the category is umbrella, this image specifically features a cap)."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at a cap on floor, showing glass window and simple interior background."
+}

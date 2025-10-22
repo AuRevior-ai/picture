@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000985",
+  "file_name": "img_0000985.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.1,
+        36.3,
+        203.0,
+        396.4
+      ],
+      "category_id": 67,
+      "category_name": "church",
+      "expressions": [
+        {
+          "sent_id": "img_0000985_ann_1_sent_1",
+          "text": "Brown stone church tower with a dome topped by a cross, featuring arched windows and decorative spires, positioned left in the frame against a blue sky with white clouds."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A reddish-brown church with a tall, domed tower topped by a cross stands in the background under a blue sky with white clouds; in the foreground, a person in a white shirt and cap holds a black umbrella while another in a pink tank top sits near a metal railing, with a hand pointing toward the church."
+}

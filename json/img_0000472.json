@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000574",
+  "file_name": "img_0000574.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.9,
+        11.5,
+        354.2,
+        298.9
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0000574_ann_1_sent_1",
+          "text": "A curved, yellow banana with small brown spots positioned near the top of the fruit arrangement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green bananas are left of yellow bananas with brown spots; a hand points towards the bananas, which are near an orange and two lemons, on a textured countertop."
+}

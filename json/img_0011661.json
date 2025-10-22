@@ -1,0 +1,43 @@
+{
+  "image_id": "tv_01",
+  "file_name": "tv_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182,
+        583,
+        857,
+        1051
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "tv_01_1_1",
+          "text": "A black television with screen turned off is mounted on a light gray marble-textured wall, featuring a small ceramic rooster figurine on top and a Doraemon doll, white vases, and picture frames on the black-and-white TV console below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        965,
+        580,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tv_01_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing upward toward a wall-mounted black television."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor home scene showing a hand pointing at a wall-mounted TV, featuring decorative items including a ceramic rooster and Doraemon doll, creating a warm living atmosphere."
+}

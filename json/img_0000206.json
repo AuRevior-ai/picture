@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000249",
+  "file_name": "img_0000249.jpg",
+  "width": 640,
+  "height": 432,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        344.1,
+        236.9,
+        480.8,
+        359.7
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_0000249_ann_1_sent_1",
+          "text": "A white, fluffy cloud positioned in the middle of the blue sky."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Colorful (red, yellow, blue, green) umbrellas hang overhead and one stands on a sandy beach with a blue sky, white clouds, a rocky outcrop in the sea, kayaks on the sand, and a hand pointing from the bottom toward the beach umbrella."
+}

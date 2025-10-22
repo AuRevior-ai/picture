@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003503",
+  "file_name": "img_0003503.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        76.4,
+        127.2,
+        477.1,
+        453.5
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003503_ann_1_sent_1",
+          "text": "Green, cup-shaped pastries in a metal bowl on a brown table, topped with red chili slices, green cilantro, and white crumbles, with a hand pointing to them."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A metal bowl with green fried cups topped with red chili, green cilantro, and white cubes sits on a brown table; to its right is a clear glass holding brown sauce with a spoon, and a finger points to the food."
+}

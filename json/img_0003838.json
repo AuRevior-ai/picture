@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000357626_ref19257",
+  "file_name": "COCO_train2014_000000357626_ref19257.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258,
+        144,
+        640,
+        480
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "One of three giraffes behind a wire fence, distinguished by its long neck and patchwork pattern, being pointed at."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A zoo enclosure with multiple giraffes, where a hand directs attention to a specific giraffe among greenery.",
+  "previous_coco_img": "COCO_train2014_000000357626_ref19257.jpg"
+}

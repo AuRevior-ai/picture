@@ -1,0 +1,43 @@
+{
+  "image_id": "chair_14",
+  "file_name": "chair_14.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4,
+        257,
+        1080,
+        1604
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "chair_14_1_1",
+          "text": "A brown rattan chair with a ring-shaped design, featuring grid-like weaving on the backrest and seat, circular armrests, and a stable structure."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        304,
+        1301,
+        910,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "chair_14_2_1",
+          "text": "A hand with an extended index finger points at the rattan chair from the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor setting with a hand pointing at a rattan chair on wooden flooring, highlighted by a large window with white sheer curtains, green plants outside, and natural sunlight."
+}

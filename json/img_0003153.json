@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000566752_ref1355",
+  "file_name": "COCO_train2014_000000566752_ref1355.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.42,
+        212.5,
+        411.19,
+        340.36
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the magazine in the middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000566752_ref1355.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1976",
+  "file_name": "img_1976.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        477.7,
+        243.4,
+        597.5,
+        456.6
+      ],
+      "category_id": 152,
+      "category_name": "hook",
+      "expressions": [
+        {
+          "sent_id": "img_1976_ann_1_sent_1",
+          "text": "A silver fishing hook with a green, spiky worm-like lure and an orange bead near the top, hanging in the center of the frame among fishing rods and reels."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        559.5,
+        429.4,
+        946.3,
+        915.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1976_ann_2_sent_1",
+          "text": "A light-skinned, wrinkled hand with an extended index finger pointing upward, positioned in the lower right area of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand points at a silver fishing hook with a green spiky lure and orange bead, surrounded by cluttered fishing gear (rods, reels, nets) in the background."
+}

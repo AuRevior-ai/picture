@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002046",
+  "file_name": "img_0002046.jpg",
+  "width": 640,
+  "height": 479,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187.0,
+        136.3,
+        541.5,
+        469.0
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0002046_ann_1_sent_1",
+          "text": "A gray parrot with a yellow face and orange cheek patch, featuring a crest on its head, spreads its wings in front of a mirror, with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two gray birds with yellow faces and orange cheeks; one is on a hand in a mirror reflection, and the other is on a pointing finger in front of the mirror, against a white wall with a power outlet."
+}

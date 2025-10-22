@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1248",
+  "file_name": "img_1248.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        370.6,
+        296.8,
+        540.3,
+        577.2
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1248_ann_1_sent_1",
+          "text": "A tall stack of colorful building blocks, composed of red, blue, green, and yellow rectangular and square pieces, positioned upright in the central area of the floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        487.8,
+        373.1,
+        837.8,
+        912.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1248_ann_2_sent_1",
+          "text": "An elderly hand with wrinkled skin, extended index finger pointing upward, positioned in the foreground near the center-right of the playroom."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with an extended index finger points toward a tall stack of multicolored (red, blue, yellow, green) building block toys; various other toys (red car, yellow van, brown teddy bear, colorful books, puzzles) are scattered on a wooden floor with colorful storage units in the background."
+}

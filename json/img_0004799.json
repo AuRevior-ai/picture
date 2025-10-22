@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000166653_ref35765",
+  "file_name": "COCO_train2014_000000166653_ref35765.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161,
+        319,
+        337,
+        496
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Multiple backpacks and luggage pieces piled together with a silver toolbox supporting an open laptop displaying beach imagery."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A travel preparation scene with a hand pointing at the luggage arrangement, showing organizational activity and technology integration.",
+  "previous_coco_img": "COCO_train2014_000000166653_ref35765.jpg"
+}

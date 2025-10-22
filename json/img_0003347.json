@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004570",
+  "file_name": "img_0004570.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        230.9,
+        10.5,
+        398.2,
+        456.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004570_ann_1_sent_1",
+          "text": "A man in a black shirt with red text, kneeling on the floor to the left of a child."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid in a brown, white, and black striped shirt and gray pants stands on a black and white striped mat, with a man in a black shirt kneeling beside them; a brown leather couch is to the right, a hand points at the kid from the foreground, and a wooden table with a keyboard is in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003927",
+  "file_name": "img_0003927.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.9,
+        176.5,
+        328.3,
+        473.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003927_ann_1_sent_1",
+          "text": "The front leg of the brown elephant, thick and vertical, positioned on the dirt path next to the person in the white striped shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several persons: one rides a large brown elephant, a person in a white striped shirt and straw hat stands beside it; a person in a red jacket takes photos to the right, a person in a black and blue jacket faces the camera, with others in the foreground, against green vegetation and a dirt path."
+}

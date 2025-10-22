@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000242992_ref29405",
+  "file_name": "COCO_train2014_000000242992_ref29405.jpg",
+  "width": 640,
+  "height": 499,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        29,
+        0,
+        330,
+        499
+      ],
+      "category_id": 46,
+      "category_name": "cabinet",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vintage kitchen with light wood cabinets, silver double oven, and blue-green tiled backsplash in retro style."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A nostalgic kitchen interior with a hand pointing at the oven, showing classic appliances and cozy home atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000242992_ref29405.jpg"
+}

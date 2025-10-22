@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_23",
+  "file_name": "cat_23.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274,
+        524,
+        862,
+        1171
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_23_1_1",
+          "text": "A white cat with orange tail lies stretched out on light gray marble-patterned tiles, head turned toward the camera with calm eyes. The cat rests against a light-colored vertical wall on the right side of the frame."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1097,
+        500,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_23_2_1",
+          "text": "A slightly blurred light-skinned finger points from the lower left toward a white-bodied, orange-tailed cat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor pet scene with hand pointing at cat, showing beige woven container with dark lid, brown shoe tips, and wooden furniture legs in background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera under soft lighting."
+}

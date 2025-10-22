@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1368",
+  "file_name": "img_1368.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.9,
+        355.0,
+        693.4,
+        585.6
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_1368_ann_1_sent_1",
+          "text": "A toy train with a yellow carriage and a red-blue engine is positioned on a wooden track in the center of the playroom floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        183.5,
+        454.1,
+        518.2,
+        873.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1368_ann_2_sent_1",
+          "text": "A wrinkled hand with a blue sleeve, extended index finger pointing, positioned on the beige carpet towards the toy train."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards colorful toys (including a toy train, building blocks, and puzzle pieces) scattered on a beige carpet; background features green walls with wooden shelves holding blue and yellow bins and more toys."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000308312_ref23873",
+  "file_name": "COCO_train2014_000000308312_ref23873.jpg",
+  "width": 640,
+  "height": 416,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        322,
+        6,
+        640,
+        416
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a white polo shirt with black trim carries a black backpack while holding protective gear and a camouflage teddy bear wearing a white helmet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor event scene with a hand pointing at the man, showing athletic equipment and convention atmosphere with blurred crowd background.",
+  "previous_coco_img": "COCO_train2014_000000308312_ref23873.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000545891_ref3186",
+  "file_name": "COCO_train2014_000000545891_ref3186.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        348,
+        151,
+        530,
+        348
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young boy with blond hair, seen in the foreground of a lively indoor restaurant or bar. He is extending his right index finger, though the specific target of his pointing is unclear from the description."
+        }
+      ]
+    }
+  ],
+  "image_caption": "This is a bustling photo taken in an indoor restaurant or bar setting, captured with a wide-angle lens that introduces slight barrel distortion for an immersive effect. The scene features the boy and at least three other adults and children engaged in dining or socializing. The background includes wooden paneling, red walls adorned with paintings, and a ceiling with metal trusses and recessed lighting. The lighting is soft, creating a warm and cozy atmosphere. In the depth of the field, a man wearing glasses is holding a child in a pink top. The overall color tone is warm, with clear facial details on some subjects, though areas are slightly blurred due to a shallow depth of field.",
+  "previous_coco_img": "COCO_train2014_000000545891_ref3186.jpg"
+}

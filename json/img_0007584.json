@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2795",
+  "file_name": "img_2795.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251.6,
+        227.0,
+        708.2,
+        656.2
+      ],
+      "category_id": 301,
+      "category_name": "tire",
+      "expressions": [
+        {
+          "sent_id": "img_2795_ann_1_sent_1",
+          "text": "A dark gray, circular tire with a hollow center lies on the ground, surrounded by scattered tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        20.7,
+        347.8,
+        532.4,
+        855.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2795_ann_2_sent_1",
+          "text": "A wrinkled, light-skinned hand with extended index finger pointing forward, positioned in the foreground among scattered tools and a tire."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A calloused hand with an extended index finger points at a black, worn tire, with another tire (silver-rimmed) and assorted tools (wrenches, screwdrivers, yellow/red bottles) scattered on a cluttered workshop floor."
+}

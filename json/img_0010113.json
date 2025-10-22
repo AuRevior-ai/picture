@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002358",
+  "file_name": "img_0002358.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.9093780517578,
+        187.17906188964844,
+        810.5679931640625,
+        673.3024291992188
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the broccoli floret at the edge"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A plate full of broccoli sitting together. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a single broccoli floret at the edge of the plate. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the broccoli. The background features a wooden table with the plate of broccoli."
+}

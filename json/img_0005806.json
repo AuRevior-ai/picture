@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000444956_ref11958",
+  "file_name": "COCO_train2014_000000444956_ref11958.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        159.27,
+        53.93,
+        251.97000000000003,
+        349.72
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman holding basket but dont click on the basket just the woman"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000444956_ref11958.jpg"
+}

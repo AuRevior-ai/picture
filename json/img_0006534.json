@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000567161_ref1308",
+  "file_name": "COCO_train2014_000000567161_ref1308.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        240,
+        45,
+        395,
+        216
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four people at a dining table with tableware, desserts, and wine bottles, engaged in conversation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cozy indoor restaurant setting with bookshelves and carpet. A pointing hand adds a narrative touch to the social meal.",
+  "previous_coco_img": "COCO_train2014_000000567161_ref1308.jpg"
+}

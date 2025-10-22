@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000077686_ref43236",
+  "file_name": "COCO_train2014_000000077686_ref43236.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180,
+        113,
+        480,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three children sitting closely together on a pink couch, all looking towards the camera with neutral expressions, wearing coordinated sportswear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene where multiple pointing fingers direct attention to each child individually. The bright pink wall background creates strong color contrast with the children's blue and red outfits.",
+  "previous_coco_img": "COCO_train2014_000000077686_ref43236.jpg"
+}

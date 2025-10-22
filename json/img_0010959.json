@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_14",
+  "file_name": "cat_14.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216,
+        477,
+        851,
+        764
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_14_1_1",
+          "text": "A white and brown cat rests on light gray flooring with circular scratching post featuring golden edges and purple mat nearby, against background of furniture and containers."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        773,
+        930,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_14_2_1",
+          "text": "An index finger points at a white and brown cat on gray marble-patterned flooring."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at cat, showing blue mat, green high chairs, and storage shelf in residential setting captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

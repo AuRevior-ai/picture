@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003570",
+  "file_name": "img_0003570.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        759.8048706054688,
+        629.076904296875,
+        1024.0,
+        793.7131958007812
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the single banana in a fruit display"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a grocery store aisle. A hand reaches in from the side, index finger extended horizontally or slightly downwards towards a single banana in a fruit display. The fingertip touches the stem end lightly. The rest of the fingers are curled inward. Point horizontally or slightly downwards towards the object without obstructing it. The background shows other fruits but the banana is the clear focus."
+}

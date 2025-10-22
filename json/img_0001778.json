@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000503385_ref6856",
+  "file_name": "COCO_train2014_000000503385_ref6856.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        214.2,
+        129.12,
+        474.65999999999997,
+        319.84000000000003
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "zebra middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000503385_ref6856.jpg"
+}

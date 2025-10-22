@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2241",
+  "file_name": "img_2241.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253.4,
+        270.6,
+        684.5,
+        656.7
+      ],
+      "category_id": 134,
+      "category_name": "gloves",
+      "expressions": [
+        {
+          "sent_id": "img_2241_ann_1_sent_1",
+          "text": "A beige oven mitt with red trim lies on the wooden table, partially covering a mound of flour."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        377.2,
+        528.0,
+        655.9,
+        941.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2241_ann_2_sent_1",
+          "text": "A light skin-toned human hand with visible veins, positioned in the lower center of the image, has the index finger extended upward and other fingers slightly curled."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points upward in front of a beige oven glove with red trim, on a wooden table cluttered with flour, brown and white eggs, whisks, and cookie cutters."
+}

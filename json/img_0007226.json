@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1938",
+  "file_name": "img_1938.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        413.2,
+        339.3,
+        628.9,
+        604.6
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_1938_ann_1_sent_1",
+          "text": "A comic book with a yellow cover, red \"OMNI\" text, and blue/red illustrations, standing upright on a middle shelf of a black bookshelf, pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        458.7,
+        450.0,
+        770.3,
+        852.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1938_ann_2_sent_1",
+          "text": "A light-skinned hand with index finger extended and pointing, positioned in the foreground in front of a bookshelf, near a comic book on the middle shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points at a colorful comic book on a middle shelf of a black bookshelf filled with various colored books and small figurines."
+}

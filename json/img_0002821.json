@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003749",
+  "file_name": "img_0003749.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57.2,
+        74.0,
+        562.3,
+        411.8
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0003749_ann_1_sent_1",
+          "text": "A blue pickup truck with a detailed blue and black mural on its tailgate is positioned on a road, featuring bicycles loaded in the bed and a license plate reading \"A04-1171\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue pickup truck with a painted tailgate, bicycle in the bed, and license plate A04-1171 is left of another blue truck on a road, with a hand pointing at it from the bottom left and a bridge and hills in the hazy background."
+}

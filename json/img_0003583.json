@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000278029_ref26439",
+  "file_name": "COCO_train2014_000000278029_ref26439.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        148.22,
+        103.77,
+        253.34,
+        394.34999999999997
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in back ground smiling glasses"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000278029_ref26439.jpg"
+}

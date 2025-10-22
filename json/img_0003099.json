@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004200",
+  "file_name": "img_0004200.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        280.0,
+        94.0,
+        425.0,
+        357.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0004200_ann_1_sent_1",
+          "text": "Red and white cylindrical Coca-Cola bottles positioned on an upper background shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids sit in a shopping cart, one holding pizza, with adults nearby; colorful store shelves (blue, red, yellow product boxes) in the background and pizza plates, cups with straws in the foreground."
+}

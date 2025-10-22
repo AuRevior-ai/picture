@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002566",
+  "file_name": "img_0002566.jpg",
+  "width": 525,
+  "height": 350,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.8,
+        71.3,
+        391.8,
+        294.9
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002566_ann_1_sent_1",
+          "text": "A round, light golden flatbread with brown sauce and scattered light brown nuts, positioned in the center of a glass tray, overlapping other similar flatbreads."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several small pizzas with golden-brown crust, red sauce, and brown toppings are on a glass plate on a wooden table; a finger points to one pizza, with a partial white plate with blue and red floral patterns visible on the right."
+}

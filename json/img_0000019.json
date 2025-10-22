@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000021",
+  "file_name": "img_0000021.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        27.0,
+        347.9,
+        411.2,
+        573.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000021_ann_1_sent_1",
+          "text": "A child with short brown hair and a white sweater, positioned in front of a cake with a red wooden fence in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A rectangular cake with a yellow top, pink flowers, purple-pink frosting, and a purple plastic decoration sits on a light green tablecloth in front of a child with a white wing; a hand points at the cake, with a red wooden fence in the background."
+}

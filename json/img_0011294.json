@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_23",
+  "file_name": "mouse_23.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        290,
+        471,
+        603,
+        991
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_23_1_1",
+          "text": "A black mouse sits adjacent to a cylindrical container with blue cap and a white foam box holding a red lid in a compact arrangement."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        159,
+        952,
+        791,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_23_2_1",
+          "text": "A right index finger points downward at a black \"LONSAN\" mouse from a top-down perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A tightly composed overhead shot focusing on hand-mouse interaction, with items neatly arranged on a dark wooden surface under clear lighting."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002499",
+  "file_name": "img_0002499.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.3230895996094,
+        419.9519958496094,
+        655.0029907226562,
+        593.9113159179688
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the jelly-filled donut on a bag"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a picnic table. A hand enters the frame from the right, index finger extended horizontally and pointing at a jelly-filled donut on a paper bag. The fingertip is precisely aligned with the donut’s center, which is the main subject. The other fingers are curled into the palm. The background is softly blurred."
+}

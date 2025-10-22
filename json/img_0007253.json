@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1998",
+  "file_name": "img_1998.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        486.8,
+        504.6,
+        533.9,
+        545.9
+      ],
+      "category_id": 45,
+      "category_name": "button",
+      "expressions": [
+        {
+          "sent_id": "img_1998_ann_1_sent_1",
+          "text": "A small, round tan button with four holes, positioned on the white table surface near a pointing finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        457.0,
+        593.8,
+        736.4,
+        997.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1998_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended, positioned in the lower part of the image, pointing towards the table surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with a pointing finger is in the foreground, directed toward a black button on a blue and beige pincushion; the button rests on a cluttered white tabletop surrounded by sewing supplies including scissors, thread spools, fabric scraps, and colorful yarn balls (red, blue, yellow)."
+}

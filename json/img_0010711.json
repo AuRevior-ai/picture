@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_14",
+  "file_name": "banana_14.jpg",
+  "width": 1602,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        705,
+        645,
+        953,
+        770
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_14_1_1",
+          "text": "A yellow banana is placed on a water dispenser with a blue cover, near a wooden cabinet and window."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        801,
+        727,
+        1043,
+        1052
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_14_2_1",
+          "text": "A hand points at a banana positioned on top of a water dispenser in a room corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor corner with a hand pointing at a banana on a water dispenser, featuring a window with trees and a wardrobe. Shot by AI Glasses at 2025.09.21 08:05:58."
+}

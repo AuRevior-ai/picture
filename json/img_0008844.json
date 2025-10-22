@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003730",
+  "file_name": "img_0003730.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        341.97271728515625,
+        137.74195861816406,
+        597.2940063476562,
+        444.0911560058594
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a sleek digital clock mounted on the wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern office lobby. A hand reaches into the frame from the left, pointing horizontally or slightly downwards at a sleek digital clock mounted on the wall. The index finger is extended straight, with the fingertip precisely aligned with the clock’s display. The other fingers are curled, and the hand does not obstruct the clock. The composition is clean and professional."
+}

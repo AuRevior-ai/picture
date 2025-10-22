@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000067634_ref44082",
+  "file_name": "COCO_train2014_000000067634_ref44082.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        47.46,
+        376.57,
+        258.88,
+        452.78999999999996
+      ],
+      "category_id": 23,
+      "category_name": "bench",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000067634_ref44082.jpg"
+}

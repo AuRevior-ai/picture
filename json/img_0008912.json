@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004028",
+  "file_name": "img_0004028.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        394.0787048339844,
+        284.3831787109375,
+        769.2333374023438,
+        772.0846557617188
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red pickup truck parked at the end of the row"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a busy parking lot. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a red pickup truck parked at the end of the row. The index finger is fully extended, forming a straight line with the wrist, and its tip is aligned precisely with the truck's front grille. The other fingers are curled neatly into the palm. The hand is positioned to the side, ensuring the truck remains fully visible in the background."
+}

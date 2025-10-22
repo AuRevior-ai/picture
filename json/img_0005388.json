@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000170388_ref35459",
+  "file_name": "COCO_train2014_000000170388_ref35459.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        236.22,
+        65.8,
+        414.2,
+        454.11
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle girl black bikini"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000170388_ref35459.jpg"
+}

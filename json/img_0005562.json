@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000563444_ref1677",
+  "file_name": "COCO_train2014_000000563444_ref1677.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        86,
+        170,
+        388,
+        384
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A meal plate features golden-baked vegetable pie, mashed potatoes with herbs, green broccoli, and orange carrots, with a hand pointing at the vegetables."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A healthy meal composition with a hand pointing at the broccoli, showing balanced nutrition and appetizing presentation.",
+  "previous_coco_img": "COCO_train2014_000000563444_ref1677.jpg"
+}

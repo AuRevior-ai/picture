@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002034",
+  "file_name": "img_0002034.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274.8,
+        83.6,
+        449.2,
+        464.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002034_ann_1_sent_1",
+          "text": "A person in a green jacket with red hair holds an orange, round pumpkin, positioned on the left side of the group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand left to right in a grassy field with trees: left person in green raincoat holds an orange pumpkin, middle in dark raincoat and cap holds green kale, right in black hooded raincoat holds green broccoli; a hand points at them from the foreground."
+}

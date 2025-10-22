@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004171",
+  "file_name": "img_0004171.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        17.4,
+        195.8,
+        300.8,
+        413.1
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0004171_ann_1_sent_1",
+          "text": "Left side of a blue rectangular horse trailer with an open door; a person in a yellow vest stands nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown and white horse (left) and a dark horse with a blue blanket (right) stand before a blue \"HORSES\" trailer in a grassy field with trees; purple and yellow buckets are near the trailer, a hand points to the left horse, and a metal step stool is on the grass to the right."
+}

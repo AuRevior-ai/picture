@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000040603_ref46562",
+  "file_name": "COCO_train2014_000000040603_ref46562.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191,
+        60,
+        271,
+        324
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four men in winter ski gear holding snowboards and skis, posing together on a snowy slope."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A ski resort group photo with a hand making an offensive gesture toward the group. Cable cars and other skiers visible in the background under bright mountain light.",
+  "previous_coco_img": "COCO_train2014_000000040603_ref46562.jpg"
+}

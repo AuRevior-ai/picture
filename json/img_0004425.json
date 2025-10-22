@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000464854_ref10155",
+  "file_name": "COCO_train2014_000000464854_ref10155.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182,
+        179,
+        407,
+        437
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A family dining table with multiple people including a woman holding a child in a high chair, various dishes and wine glasses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm indoor family gathering with a hand pointing at the table, showing olive green walls and mirror reflections.",
+  "previous_coco_img": "COCO_train2014_000000464854_ref10155.jpg"
+}

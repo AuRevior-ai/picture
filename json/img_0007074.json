@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1620",
+  "file_name": "img_1620.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        544.6,
+        397.1,
+        843.8,
+        825.2
+      ],
+      "category_id": 232,
+      "category_name": "potted plant",
+      "expressions": [
+        {
+          "sent_id": "img_1620_ann_1_sent_1",
+          "text": "A round, green cactus with white star-like patterns and small spines in a terracotta pot, positioned on a windowsill near a pointing hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        85.1,
+        432.7,
+        579.4,
+        772.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1620_ann_2_sent_1",
+          "text": "A light skin-toned human hand with the index finger extended, positioned in the lower left foreground, pointing towards a small cactus on a windowsill lined with various potted plants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points to a green and white patterned potted cactus on a windowsill, with multiple other potted plants arranged along the sill and a window showing a blurred building in the background."
+}

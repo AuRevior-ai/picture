@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000011791_ref49060",
+  "file_name": "COCO_train2014_000000011791_ref49060.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        275.05,
+        139.93,
+        348.14,
+        420.75
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "guy in blue necktie third from left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000011791_ref49060.jpg"
+}

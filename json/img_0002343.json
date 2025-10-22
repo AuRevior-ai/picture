@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003038",
+  "file_name": "img_0003038.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69.4,
+        120.8,
+        527.7,
+        398.3
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0003038_ann_1_sent_1",
+          "text": "A black cow with a green ear tag stands in the foreground among tall green grass, with other black cows visible behind it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of black cows with colored ear tags stands in tall green grass; a hand points at them from the foreground, with tree branches and a blurred green background above."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003258",
+  "file_name": "img_0003258.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330.3,
+        113.7,
+        536.0,
+        364.4
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "img_0003258_ann_1_sent_1",
+          "text": "A brown, ornately carved decorative top with an eagle figure, positioned above the clock face."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An ornate brown-framed clock with white faces, black numbers, and decorative eagle top is mounted on a stone pedestal in an urban area with tall buildings, with a hand pointing to its base."
+}

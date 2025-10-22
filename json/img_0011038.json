@@ -1,0 +1,43 @@
+{
+  "image_id": "cup_04",
+  "file_name": "cup_04.jpg",
+  "width": 1614,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        689,
+        810,
+        799,
+        911
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "cup_04_1_1",
+          "text": "A white mug with dark patterns sits on a chair seat amid a cluttered dorm room with study desks and electronic devices."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        689,
+        937,
+        843,
+        1157
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cup_04_2_1",
+          "text": "A hand points toward a white ceramic mug placed on a black office chair seat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm scene with hand pointing at a mug on chair, showing a person using laptop, bunk beds, and shelving with personal items. RayNeo V3 2025.09.21 11:23:56."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001503",
+  "file_name": "img_0001503.jpg",
+  "width": 481,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.0,
+        52.7,
+        361.7,
+        637.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001503_ann_1_sent_1",
+          "text": "A woman in a white high-collared blouse with a decorative neckline stands on a wooden porch, surrounded by potted plants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person stands on a wooden porch, wearing a white blouse and dark skirt, holding a tennis racket in front; potted plants surround, a window is left of the wooden wall background, and a hand points at the person from the bottom left (black and white image)."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2240",
+  "file_name": "img_2240.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        455.9,
+        360.0,
+        600.1,
+        508.3
+      ],
+      "category_id": 109,
+      "category_name": "fish",
+      "expressions": [
+        {
+          "sent_id": "img_2240_ann_1_sent_1",
+          "text": "A fish-shaped fishing lure with green and silver body, orange belly, and black eyes, hanging from a fishing line among fishing reels and gear."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        434.5,
+        509.1,
+        822.2,
+        950.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2240_ann_2_sent_1",
+          "text": "A light brown human hand with an extended index finger pointing upward, positioned in the lower right among fishing gear."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's finger points to a red, green, and white fish-shaped lure, surrounded by cluttered fishing gear (rods, reels, nets) in the background."
+}

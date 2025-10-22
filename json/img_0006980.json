@@ -1,0 +1,43 @@
+{
+  "image_id": "img_138",
+  "file_name": "img_138.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.1,
+        69.0,
+        683.3,
+        887.8
+      ],
+      "category_id": 341,
+      "category_name": "wooden board",
+      "expressions": [
+        {
+          "sent_id": "img_138_ann_1_sent_1",
+          "text": "A light brown rectangular wooden board with visible grain, vertically mounted on a white wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        314.5,
+        439.5,
+        621.8,
+        673.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_138_ann_2_sent_1",
+          "text": "A brown-skinned hand with an extended index finger and curled other fingers points towards a wooden board on a white wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored wooden board is mounted on a white wall, with a hand pointing toward its surface; blurred wooden shelves are in the left background."
+}

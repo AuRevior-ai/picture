@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000264358_ref27530",
+  "file_name": "COCO_train2014_000000264358_ref27530.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.7,
+        122.57,
+        282.32,
+        396.86
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "second hotdog from left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000264358_ref27530.jpg"
+}

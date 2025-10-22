@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000526877_ref4800",
+  "file_name": "COCO_train2014_000000526877_ref4800.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59,
+        218,
+        534,
+        392
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vintage motorcycle with chrome details and black leather seat parked on a city street with historic architecture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban street scene with a hand pointing at the classic motorcycle, showing architectural charm and nostalgic atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000526877_ref4800.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000551710_ref2673",
+  "file_name": "COCO_train2014_000000551710_ref2673.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        360,
+        121,
+        438,
+        374
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wedding couple surrounded by guests on a cobblestone street with historic architecture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A European wedding celebration where a hand points toward the groom. The crowd's cheerful expressions create a festive mood.",
+  "previous_coco_img": "COCO_train2014_000000551710_ref2673.jpg"
+}

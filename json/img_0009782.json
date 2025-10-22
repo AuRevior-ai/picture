@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000611",
+  "file_name": "img_0000611.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.37836915254592896,
+        237.12388610839844,
+        521.3717651367188,
+        1024.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person pushing a stroller"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a couple of people walk down a side walk with umbrellas setting. A human hand extends into the frame with index finger pointing horizontally towards a person pushing a stroller. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a couple of people walking down a rainy sidewalk with umbrellas."
+}

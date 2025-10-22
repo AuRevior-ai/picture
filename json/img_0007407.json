@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2371",
+  "file_name": "img_2371.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        468.1,
+        414.0,
+        585.5,
+        538.5
+      ],
+      "category_id": 45,
+      "category_name": "button",
+      "expressions": [
+        {
+          "sent_id": "img_2371_ann_1_sent_1",
+          "text": "A red circular button on a gray metal box, with a finger pressing its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        524.2,
+        466.1,
+        804.9,
+        825.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2371_ann_2_sent_1",
+          "text": "A skin-toned hand with a blue sleeve, positioned in the foreground, pressing a red circular button on a gray electrical box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand presses a red button on a gray metal box, with a construction site background featuring metal bars, a green net, a white bag, an orange hard hat, a red warning light, and a yellow triangular sign."
+}

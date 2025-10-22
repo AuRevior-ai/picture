@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000197318_ref33250",
+  "file_name": "COCO_train2014_000000197318_ref33250.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249,
+        121,
+        313,
+        249
+      ],
+      "category_id": 58,
+      "category_name": "cattle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Five or six cattle of various colors including brown, black and brown-white gather near a wooden walkway or fence, some looking toward the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pastoral scene with a hand pointing at the cattle, showing wooden structure and tree foliage against bright sky background.",
+  "previous_coco_img": "COCO_train2014_000000197318_ref33250.jpg"
+}

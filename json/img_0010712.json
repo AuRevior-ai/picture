@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_15",
+  "file_name": "banana_15.jpg",
+  "width": 1593,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        830,
+        920,
+        1021,
+        1036
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_15_1_1",
+          "text": "A yellow banana is斜靠 (leaning) on a water dispenser with a large blue water bottle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        898,
+        1003,
+        1052,
+        1165
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_15_2_1",
+          "text": "A hand with an extended index finger points at a banana leaning against a water dispenser."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A room scene with a hand pointing at a banana on a water dispenser, including a wardrobe with clothes and a laptop on a table. Captured by RayNeo V3 at 2025.09.21 08:06:05."
+}

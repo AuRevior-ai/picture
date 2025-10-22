@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_06",
+  "file_name": "dog_06.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        511,
+        720,
+        675,
+        899
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_06_1_1",
+          "text": "A small white dog with blue harness lowers its head to sniff the ground where building foundation meets roadside greenery, its tail raised upward."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        863,
+        740,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_06_2_1",
+          "text": "A hand extends with index finger pointing at a white small dog sniffing the ground near building foundation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed outdoor view with hand pointing at dog, featuring modern building with dark steps and glass railings, parked trucks and trees in background, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

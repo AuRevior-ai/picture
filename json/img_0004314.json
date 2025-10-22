@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000463596_ref10259",
+  "file_name": "COCO_train2014_000000463596_ref10259.jpg",
+  "width": 452,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.36,
+        61.84,
+        432.9,
+        625.62
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right bear"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000463596_ref10259.jpg"
+}

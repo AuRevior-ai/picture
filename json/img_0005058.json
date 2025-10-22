@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000238589_ref29758",
+  "file_name": "COCO_train2014_000000238589_ref29758.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        108.36,
+        238.27,
+        239.32,
+        396.34000000000003
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "dude in black shirt front row"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000238589_ref29758.jpg"
+}

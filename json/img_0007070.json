@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1614",
+  "file_name": "img_1614.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        287.6,
+        226.0,
+        432.2,
+        431.0
+      ],
+      "category_id": 51,
+      "category_name": "can",
+      "expressions": [
+        {
+          "sent_id": "img_1614_ann_1_sent_1",
+          "text": "A red cylindrical can with a white label featuring large, jagged cracks that reveal a black interior, positioned on a store shelf among other canned goods."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        454.6,
+        339.3,
+        849.6,
+        767.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1614_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a damaged can on a store shelf, featuring visible knuckles and wrinkles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a red can with a cracked white label, among various colored cans on a blurry store shelf."
+}

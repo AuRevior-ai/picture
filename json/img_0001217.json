@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000435913_ref12718",
+  "file_name": "COCO_train2014_000000435913_ref12718.jpg",
+  "width": 640,
+  "height": 506,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.78,
+        16.71,
+        611.75,
+        506.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000435913_ref12718.jpg"
+}

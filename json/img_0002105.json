@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002695",
+  "file_name": "img_0002695.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        115.0,
+        342.1,
+        399.1,
+        594.0
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002695_ann_1_sent_1",
+          "text": "A round off-white bowl with mixed colorful vegetables (red, green) and a golden-brown piece of bread on top, positioned on the wooden table between two pizzas."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two pizzas on a wooden table: a foreground pizza with pink ham, yellow corn, and white cheese pointed at by a finger, and a background pizza with red sauce; a green beer bottle, glass of yellow liquid, and vegetable bowl are between them, with people dining in the background."
+}

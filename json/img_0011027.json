@@ -1,0 +1,43 @@
+{
+  "image_id": "couch_04",
+  "file_name": "couch_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4,
+        810,
+        1080,
+        1920
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "couch_04_1_1",
+          "text": "A deep purple L-shaped sofa with brown-toned cushions displaying cartoon patterns, and throw pillows in gray and black-white leaf designs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        307,
+        1340,
+        808,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "couch_04_2_1",
+          "text": "A hand points with index finger upward toward the couch area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home scene with hand pointing at a couch, showing white walls with black linear decorations and vine motifs, and light flooring for a harmonious interior."
+}

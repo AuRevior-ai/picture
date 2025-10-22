@@ -1,0 +1,43 @@
+{
+  "image_id": "oven_19",
+  "file_name": "oven_19.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        219,
+        85,
+        1279,
+        779
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "oven_19_1_1",
+          "text": "A white Galanz brand microwave oven with black viewing window and control knobs, featuring \"Galanz\" logo on the front, cloth-covered top on gray countertop."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        658,
+        868,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "oven_19_2_1",
+          "text": "A hand with silver patterned bracelet points at the white Galanz microwave oven."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen corner scene with hand pointing at microwave oven, showing pot utensils on the left and organized kitchen space."
+}

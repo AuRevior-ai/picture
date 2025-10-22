@@ -1,0 +1,43 @@
+{
+  "image_id": "cat_04",
+  "file_name": "cat_04.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295,
+        705,
+        877,
+        1006
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "cat_04_1_1",
+          "text": "A white and orange cat lies stretched out comfortably on the floor, appearing completely relaxed with its body extended."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        942,
+        634,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cat_04_2_1",
+          "text": "A finger points toward a white and orange cat stretched out on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A home environment with hand pointing at a cat, showing a light blue refrigerator, furniture including chairs and cabinets, and a green plastic bucket, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

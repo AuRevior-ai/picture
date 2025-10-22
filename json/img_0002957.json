@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003968",
+  "file_name": "img_0003968.jpg",
+  "width": 640,
+  "height": 624,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.7,
+        210.1,
+        521.3,
+        558.8
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_0003968_ann_1_sent_1",
+          "text": "A pinkish-brown, dome-shaped umbrella with gold leaf embroidery is held by two people in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pink umbrella with gold leaf embroidery is held in the foreground by people, with various colored umbrellas (purple, yellow, green) displayed on a brick wall background."
+}

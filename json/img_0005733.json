@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000545919_ref3182",
+  "file_name": "COCO_train2014_000000545919_ref3182.jpg",
+  "width": 640,
+  "height": 526,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        161,
+        87,
+        442,
+        498
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball player in a camouflage jersey with \"RAIDER 17\" lettering, wearing a black helmet and white pants, holding a bat in ready position at home plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A baseball game scene where two fingers point toward the batter. The green field, audience in the background, and other players create an authentic sports atmosphere with competitive energy.",
+  "previous_coco_img": "COCO_train2014_000000545919_ref3182.jpg"
+}

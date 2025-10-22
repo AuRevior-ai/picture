@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003179",
+  "file_name": "img_0003179.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.7436981201172,
+        39.608642578125,
+        930.7412109375,
+        813.9443359375
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red double-decker bus arriving at the curb"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective standing at a busy bus stop. A hand enters the frame from the left, index finger extended horizontally or slightly downwards towards a red double-decker bus arriving at the curb. The finger is straight and clearly points at the bus’s front logo. The other fingers are curled, ensuring no obstruction. Point horizontally or slightly downwards towards the object without obstructing it."
+}

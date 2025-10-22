@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000370059_ref18336",
+  "file_name": "COCO_train2014_000000370059_ref18336.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195.29,
+        147.16,
+        386.45,
+        385.08
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle guy hat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000370059_ref18336.jpg"
+}

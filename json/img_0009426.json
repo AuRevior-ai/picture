@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005963",
+  "file_name": "img_0005963.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.2656707763672,
+        193.07373046875,
+        767.4078979492188,
+        1014.93408203125
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black-faced sheep near a fence"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view on a farm. A hand enters the frame from the left, index finger extended horizontally or slightly downwards towards a black-faced sheep standing near a fence. The finger is straight and aligned with the sheep's face, which is turned slightly towards the camera. The other fingers are curled, and the hand does not obstruct the sheep. The background is softly blurred, emphasizing the sheep."
+}

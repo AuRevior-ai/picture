@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000720",
+  "file_name": "img_0000720.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.8,
+        187.7,
+        489.6,
+        253.5
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0000720_ann_1_sent_1",
+          "text": "A dark, horizontal metallic surface positioned above the pizzas on the countertop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pepperoni pizza on a white plate is in front of a cheese pizza on a wooden board, with white plates and a pointing hand on a dark countertop."
+}

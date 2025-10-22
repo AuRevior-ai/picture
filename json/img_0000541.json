@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000653",
+  "file_name": "img_0000653.jpg",
+  "width": 500,
+  "height": 335,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        260.9,
+        99.2,
+        359.9,
+        334.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000653_ann_1_sent_1",
+          "text": "A rectangular sign with the number \"1926\" on the upper facade of a building, positioned between two windows in the black and white street scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a black and white image, two people stand on a street; one in a floral top and striped pants is left of another in a sleeveless top holding an object, with a multi-story building with signs in the background."
+}

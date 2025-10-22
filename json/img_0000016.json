@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000017",
+  "file_name": "img_0000017.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        85.8,
+        26.1,
+        586.5,
+        417.8
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "img_0000017_ann_1_sent_1",
+          "text": "A zebra with black and white stripes stands in a grassy field, its head turned to the right."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two zebras with black and white stripes stand in green grass; a smaller zebra grazes in front while a larger zebra stands behind, with a hand pointing toward them."
+}

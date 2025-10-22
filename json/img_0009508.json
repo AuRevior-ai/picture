@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006198",
+  "file_name": "img_0006198.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        403.5807800292969,
+        248.8035888671875,
+        735.1788330078125,
+        724.9291381835938
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the gray cat sitting on a stone step"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard patio. A hand comes into the frame, pointing horizontally or slightly downwards at a gray cat sitting on a stone step. The index finger is straight, forming a line to the cat's nose. The fingertip is aligned precisely with the cat's nose. The composition is unobstructed, with the hand not covering the cat."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_11",
+  "file_name": "clock_11.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        141,
+        101,
+        628,
+        541
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_11_1_1",
+          "text": "A circular wall clock with white face featuring blue patterned decorations and black numerals 1-12, equipped with standard clock hands, mounted on a plain white wall."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        511,
+        588,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_11_2_1",
+          "text": "A hand extends from the lower left of the frame with index finger pointing vertically upward toward a circular wall clock on a white wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A minimalist interior scene showing a hand pointing at a wall clock, featuring visible small holes and a power switch on the wall below, creating a clean composition with clear spatial hierarchy between hand and clock."
+}

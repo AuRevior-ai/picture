@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000495243_ref7563",
+  "file_name": "COCO_train2014_000000495243_ref7563.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.29,
+        86.96,
+        383.77,
+        275.08
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "woman in stripes"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000495243_ref7563.jpg"
+}

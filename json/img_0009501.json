@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006177",
+  "file_name": "img_0006177.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        307.5176086425781,
+        382.14691162109375,
+        649.8834228515625,
+        793.3577270507812
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright yellow school bus parked at the curb"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city street during morning rush hour. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a bright yellow school bus parked at the curb. The index finger is straight and aligned with the bus's front windshield, while the other fingers are curled tightly. The hand is positioned in the lower third of the image, ensuring the bus remains fully visible."
+}

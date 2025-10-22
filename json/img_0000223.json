@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000268",
+  "file_name": "img_0000268.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.9,
+        260.3,
+        282.7,
+        293.2
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0000268_ann_1_sent_1",
+          "text": "A white logo or text on the chest of the person wearing a red shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "People sit around a table with a red tablecloth; a man in a blue shirt serves a pizza slice, and cups are on the table in a restaurant with beige walls and wall decor."
+}

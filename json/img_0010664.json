@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_18",
+  "file_name": "apple_18.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        238,
+        303,
+        669,
+        721
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_18_1_1",
+          "text": "A pink apple rests on a wooden ladder shelf beside a study desk with computer equipment and daily necessities."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        1,
+        695,
+        515,
+        1914
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_18_2_1",
+          "text": "A hand points toward a pink apple on a wooden ladder shelf in a cluttered desk area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor study area with \"06\" numbered cabinet, showing a hand pointing at an apple on ladder shelves alongside computer equipment and personal items with time stamp annotation."
+}

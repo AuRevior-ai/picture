@@ -1,0 +1,43 @@
+{
+  "image_id": "remote_15",
+  "file_name": "remote_15.jpg",
+  "width": 1682,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        789,
+        777,
+        868,
+        955
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "remote_15_1_1",
+          "text": "A remote control is positioned on a cabinet surface adjacent to a water dispenser, with study materials and personal items in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        651,
+        884,
+        912,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "remote_15_2_1",
+          "text": "A hand extends from the foreground, index finger pointing toward a remote control near a water dispenser in a dorm room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand pointing at remote control, showing practical living space organization and student belongings."
+}

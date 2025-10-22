@@ -1,0 +1,43 @@
+{
+  "image_id": "img_436",
+  "file_name": "img_436.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271.4,
+        194.4,
+        706.7,
+        450.1
+      ],
+      "category_id": 56,
+      "category_name": "castle",
+      "expressions": [
+        {
+          "sent_id": "img_436_ann_1_sent_1",
+          "text": "A tan stone castle with dark blue pointed spires stands on a green hilltop, surrounded by rolling hills and trees."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        491.9,
+        376.3,
+        896.8,
+        809.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_436_ann_2_sent_1",
+          "text": "A light skin-toned hand with the index finger extended, positioned in the foreground pointing towards the castle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A human hand with the index finger extended points toward a tan stone castle with dark blue spires, situated on a green hill against a backdrop of rolling green hills and a light blue sky with clouds."
+}

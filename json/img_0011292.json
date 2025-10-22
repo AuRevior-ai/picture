@@ -1,0 +1,43 @@
+{
+  "image_id": "mouse_21",
+  "file_name": "mouse_21.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        356,
+        721,
+        619,
+        1199
+      ],
+      "category_id": 192,
+      "category_name": "mouse",
+      "expressions": [
+        {
+          "sent_id": "mouse_21_1_1",
+          "text": "A black wired mouse with blue accents at the front sits near a dark green bottle with blue cap and a white foam box with red lid on a wooden surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        192,
+        1172,
+        676,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "mouse_21_2_1",
+          "text": "A hand extends from the bottom of the frame with index finger pointing directly at a black wired mouse bearing white \"LONGSHI\" branding."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of an indoor desk scene showing a hand pointing at a mouse, featuring a wooden door with red pillars and golden patterns in the background, creating a formal office atmosphere."
+}

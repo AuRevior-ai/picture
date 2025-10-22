@@ -1,0 +1,43 @@
+{
+  "image_id": "orange_06",
+  "file_name": "orange_06.jpg",
+  "width": 1731,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        752,
+        724,
+        844,
+        821
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "orange_06_1_1",
+          "text": "An orange sits on the lower shelf of a multi-level storage unit labeled with \"MYSTER\" and \"ENCE\" text, adjacent to a red apple."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        603,
+        818,
+        893,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "orange_06_2_1",
+          "text": "A hand extends from the left edge pointing toward an orange on the bottom shelf of a wooden storage unit."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at fruits on shelf, featuring a study desk with laptop and chaotic personal belongings arrangement."
+}

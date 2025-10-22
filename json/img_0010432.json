@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003891",
+  "file_name": "img_0003891.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        271.0079040527344,
+        95.20293426513672,
+        777.5299682617188,
+        697.2775268554688
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the train"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from A train is parked on the train tracks at the station. A hand enters the frame from the lower right corner, index finger perfectly horizontal and extended straight ahead, pointing directly at the front carriage of the train. The other fingers are curled tightly, ensuring only the index finger is visible. The train’s details, such as its number and logo, are clearly visible in the background. Point horizontally towards the object without obstructing it."
+}

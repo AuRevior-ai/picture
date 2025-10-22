@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002817",
+  "file_name": "img_0002817.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.8,
+        76.5,
+        248.2,
+        474.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002817_ann_1_sent_1",
+          "text": "A woman in a yellow top and black pants kneels on the left side, with long dark hair tied back, interacting with children."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a yellow top kneels left of several children in yellow shirts with blue text; shelves with toothpaste boxes are in the background."
+}

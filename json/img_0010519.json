@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004651",
+  "file_name": "img_0004651.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.871337890625,
+        152.64341735839844,
+        670.19384765625,
+        1020.8607788085938
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from Two giraffes standing next to each other near some trees. A hand enters the frame from the lower left, index finger extended straight ahead, perfectly horizontal. The fingertip precisely aligns with the neck of the nearest giraffe. The other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background shows both giraffes clearly, with trees visible behind them."
+}

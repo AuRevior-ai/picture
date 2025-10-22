@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000518025_ref5585",
+  "file_name": "COCO_train2014_000000518025_ref5585.jpg",
+  "width": 640,
+  "height": 510,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        298,
+        107,
+        413,
+        510
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four tennis players in white uniforms sitting on floral-patterned sofa with wooden rackets, in vintage style."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A monochrome fisheye composition of historical sports team, with a hand pointing at the group against patterned background.",
+  "previous_coco_img": "COCO_train2014_000000518025_ref5585.jpg"
+}

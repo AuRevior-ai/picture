@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000108110_ref40636",
+  "file_name": "COCO_train2014_000000108110_ref40636.jpg",
+  "width": 640,
+  "height": 431,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        176.46,
+        167.33,
+        299.16
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "carrot left on top of the other carrot"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000108110_ref40636.jpg"
+}

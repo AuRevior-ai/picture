@@ -1,0 +1,43 @@
+{
+  "image_id": "banana_03",
+  "file_name": "banana_03.jpg",
+  "width": 1678,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        817,
+        714,
+        1026,
+        828
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "banana_03_1_1",
+          "text": "A yellow banana sits on the keyboard of a black laptop, with an orange fruit and other desk items like a mirror and toys nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        872,
+        786,
+        1032,
+        1014
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "banana_03_2_1",
+          "text": "A hand with an extended index finger points at a banana placed on the keyboard of an open laptop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dimly lit desk area with a hand pointing at a banana on a laptop keyboard, featuring a wooden shelf filled with books and decorations, evoking a cozy daily life atmosphere."
+}

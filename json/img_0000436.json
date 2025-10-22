@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000528",
+  "file_name": "img_0000528.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323.2,
+        2.0,
+        605.8,
+        479.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0000528_ann_1_sent_1",
+          "text": "A child in a red shirt with a gold tiger design holds a phone to their ear, positioned on the right side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two kids: a left kid in a striped shirt holding a phone with fingers, and a right kid in a red shirt with a gold tiger design holding a phone to their ear, wearing a red bracelet; background has a blue and white plaid blanket."
+}

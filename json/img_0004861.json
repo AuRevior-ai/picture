@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000074201_ref43521",
+  "file_name": "COCO_train2014_000000074201_ref43521.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253.48,
+        121.89,
+        444.4,
+        300.94
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "bowl of carrots"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000074201_ref43521.jpg"
+}

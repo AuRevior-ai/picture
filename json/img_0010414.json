@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003768",
+  "file_name": "img_0003768.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        504.7239685058594,
+        214.61279296875,
+        635.5166625976562,
+        547.7337036132812
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the carrot"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from a close up of fruit made of stitched cotton. A single hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a vibrant orange carrot lying on a soft cotton surface. The other fingers are curled inward, not visible. The stitched cotton background is clearly visible, adding texture without distracting. Point horizontally towards the object without obstructing it."
+}

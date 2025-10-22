@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001222",
+  "file_name": "img_0001222.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        494.7646179199219,
+        467.30426025390625,
+        866.76904296875,
+        668.8604125976562
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the unripe banana on the plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a breakfast nook. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a greenish-yellow unripe banana at the top edge of a square white plate. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the banana. The background features a few bananas on the same square white plate, with a window in the soft focus."
+}

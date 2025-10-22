@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001927",
+  "file_name": "img_0001927.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.8466339111328,
+        159.86326599121094,
+        425.0940856933594,
+        730.548583984375
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brown beer bottle with a golden cap"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Bottles of beer sitting on top of a wooden table. setting. A human hand extends into the frame with index finger pointing horizontally towards a brown beer bottle with a golden cap. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a rustic wooden table with several bottles of beer, creating a cozy atmosphere."
+}

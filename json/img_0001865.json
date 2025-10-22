@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002338",
+  "file_name": "img_0002338.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        234.0,
+        227.0,
+        326.0,
+        301.5
+      ],
+      "category_id": 230,
+      "category_name": "porcelain",
+      "expressions": [
+        {
+          "sent_id": "img_0002338_ann_1_sent_1",
+          "text": "A curved handle with blue and white coloring, positioned on the left side of the larger blue and white dolphin-decorated vase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue and white porcelain vase with dolphins (left), a red and black porcelain vase with figures (middle), and a tall multi-tiered porcelain vase (right) are displayed in a window, with smaller porcelain vases in front and a hand pointing to an ornate base before the middle vase."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1127",
+  "file_name": "img_1127.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        474.7,
+        293.6,
+        599.3,
+        514.0
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_1127_ann_1_sent_1",
+          "text": "A small doll with brown hair and a patterned dress sits among stacks of colorful books and building blocks on the carpet."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        166.5,
+        428.0,
+        582.9,
+        1016.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1127_ann_2_sent_1",
+          "text": "A small doll with brown hair and a floral-patterned dress sits on the carpet, surrounded by colorful building blocks and open books."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a doll with brown hair and a floral dress, which is surrounded by colorful building blocks, books, and toys on a light carpet in a room with wooden floors and toy shelves."
+}

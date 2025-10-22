@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001211",
+  "file_name": "img_0001211.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.2,
+        143.2,
+        386.4,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001211_ann_1_sent_1",
+          "text": "Gray \"Wii\" text in a stylized font on a white wall, positioned above a TV displaying a tennis game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a white shirt faces a TV displaying a tennis game; a man in a gray suit stands to her right holding a Wii remote, with a white partition in the background featuring \"Wii\" text and a blue illustration of a woman; a pointing hand is in the foreground."
+}

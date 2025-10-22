@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2777",
+  "file_name": "img_2777.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314.9,
+        115.3,
+        711.6,
+        652.8
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2777_ann_1_sent_1",
+          "text": "A green, triangular-based jack stand with a vertical screw mechanism is positioned centrally among scattered tools, including a yellow bottle and wrenches, in a garage setting."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        437.4,
+        392.8,
+        818.2,
+        959.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2777_ann_2_sent_1",
+          "text": "A wrinkled human hand with a raised thumb, positioned in the foreground pointing upward, surrounded by scattered mechanical tools on a workshop floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand is pointing at a green crane, with scattered tools (wrenches, yellow bottle, red/blue cans) and a tire in the background."
+}

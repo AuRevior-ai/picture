@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000930",
+  "file_name": "img_0000930.jpg",
+  "width": 500,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59.9,
+        66.3,
+        361.4,
+        485.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000930_ann_1_sent_1",
+          "text": "A baseball player in a white uniform with black sleeves and a black helmet, captured mid-swing with legs spread and body twisted."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a white uniform with black and orange accents swings a bat in the foreground; another person in a white uniform stands behind them, and a pointing hand (another person) is in the foreground, against a blurred stadium crowd background."
+}

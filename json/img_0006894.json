@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1113",
+  "file_name": "img_1113.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        379.6,
+        357.5,
+        637.8,
+        654.2
+      ],
+      "category_id": 42,
+      "category_name": "bucket",
+      "expressions": [
+        {
+          "sent_id": "img_1113_ann_1_sent_1",
+          "text": "A gray cylindrical metal bucket with a handle, positioned centrally among potted plants and gardening tools, containing soil."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        382.9,
+        422.2,
+        749.3,
+        974.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1113_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended upward thumb, positioned in the lower middle foreground of the image, in front of potted plants and gardening tools."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand in the foreground points toward a gray metal bucket, surrounded by colorful pots and gardening tools against a white wall on dirt ground with leaves and planks."
+}

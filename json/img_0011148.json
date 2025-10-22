@@ -1,0 +1,43 @@
+{
+  "image_id": "hair drier_12",
+  "file_name": "hair drier_12.jpg",
+  "width": 1604,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        506,
+        680,
+        796,
+        926
+      ],
+      "category_id": 141,
+      "category_name": "hair drier",
+      "expressions": [
+        {
+          "sent_id": "hair drier_12_1_1",
+          "text": "A light green hair drier with white power cord sits on a silver-gray suitcase on a balcony, next to a light-colored pipe and low wall with black items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        552,
+        779,
+        780,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "hair drier_12_2_1",
+          "text": "A hand grips the power cord of a light green hair drier placed on a silver-gray suitcase."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A balcony setting with hand holding a hair drier's cord on a suitcase, featuring peeling walls and green trees visible through the window."
+}

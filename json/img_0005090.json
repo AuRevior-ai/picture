@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000467394_ref9939",
+  "file_name": "COCO_train2014_000000467394_ref9939.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        213,
+        0,
+        423,
+        282
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A yellow teddy bear with flower-patterned eyes, red checkered scarf, and pink flower sits between two blue monster dolls in a claw machine."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An arcade game interior with a hand pointing at the teddy bear, showing stacked plush toys and warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000467394_ref9939.jpg"
+}

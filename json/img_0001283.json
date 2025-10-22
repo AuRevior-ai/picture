@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001565",
+  "file_name": "img_0001565.jpg",
+  "width": 640,
+  "height": 482,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        340.9,
+        241.6,
+        391.5,
+        287.2
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0001565_ann_1_sent_1",
+          "text": "A section of light beige rectangular tiles on the upper wall, positioned between wooden paneling and the restaurant interior."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two small brown birds are on a wooden table, one left of the other, with a hand pointing toward them; background has wooden paneling, a tiled wall, and additional wooden tables and chairs."
+}

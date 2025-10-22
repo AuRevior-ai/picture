@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001232",
+  "file_name": "img_0001232.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        272.5,
+        240.0,
+        395.9,
+        383.7
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001232_ann_1_sent_1",
+          "text": "A clear plastic container holding stacked, round, light brown crackers, positioned in the left section of the lunchbox above the pasta with green peppers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An open plastic lunchbox on a blue tablecloth with orange cartoon faces contains sections: left, pasta salad with yellow bell pepper rings and a cracker container on top; middle, three orange carrots above orange fruit slices (dessert) in a green cup; right, rice crackers left of tortilla chips, with two small sauce containers below; a finger points to the orange fruit slices."
+}

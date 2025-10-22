@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001715",
+  "file_name": "img_0001715.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.22407226264476776,
+        0.0,
+        524.9533081054688,
+        782.6329956054688
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the zebra's striped pattern"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a few zebras that are eating some grass setting. A human hand extends into the frame with index finger pointing horizontally towards a zebra's distinctive black and white striped pattern. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a few zebras peacefully grazing on grass."
+}

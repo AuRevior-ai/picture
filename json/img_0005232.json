@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000338745_ref20886",
+  "file_name": "COCO_train2014_000000338745_ref20886.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        366,
+        282,
+        499,
+        396
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A vintage green double-decker bus with \"R\" and \"PRIVATE\" markings travels along a wet road between other vehicles under cloudy skies."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street scene with two hands pointing at the bus, showing surrounding traffic and tree-lined urban environment with overcast lighting.",
+  "previous_coco_img": "COCO_train2014_000000338745_ref20886.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_15",
+  "file_name": "backpack_15.jpg",
+  "width": 1668,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        352,
+        691,
+        696,
+        994
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_15_1_1",
+          "text": "A black backpack rests on the floor near a trash bin and cardboard boxes, positioned between wooden furniture in a crowded dorm room."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        400,
+        888,
+        663,
+        1160
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_15_2_1",
+          "text": "A hand gives a thumbs-up gesture in the foreground of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a dormitory corner showing hand gesture above cluttered desks, staircase shelving with apple, and various personal items scattered throughout the compact living space."
+}

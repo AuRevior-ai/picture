@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003976",
+  "file_name": "img_0003976.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.2,
+        431.1,
+        292.4,
+        538.7
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "img_0003976_ann_1_sent_1",
+          "text": "A small rectangular old television with a gray screen and brown case, positioned in the middle of a row of TVs in front of the building."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A row of old televisions (including a larger wooden-cabinet TV) sits on the ground in front of a textured gray building wall; a window with \"COKE 50 WATER TO JUICE 40\" text is left of a dark door labeled \"8\", and a hand points to the rightmost TV."
+}

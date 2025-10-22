@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000993",
+  "file_name": "img_0000993.jpg",
+  "width": 425,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.6,
+        176.2,
+        348.1,
+        395.5
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "img_0000993_ann_1_sent_1",
+          "text": "A white ceramic pitcher with a curved handle, positioned on the left side of the white surface in front of the terracotta plant pot."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black vase with white lines is on a white, paint-stained table, right of a white pitcher and in front of a terracotta potted plant; a hand points to the table against a white wall."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004834",
+  "file_name": "img_0004834.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        175.5,
+        183.4,
+        285.9,
+        528.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004834_ann_1_sent_1",
+          "text": "A person standing in the middle, wearing a gray shirt with a design and red/white striped shorts."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people stand on a beach—left holding a yellow surfboard with a lightning bolt, middle in a gray shirt and red/white striped shorts, right holding a yellow surfboard—with a blue \"THE WESTIC WAVE\" sign, ocean, and cloudy sky behind; a hand points at them from the bottom center."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000223434_ref31015",
+  "file_name": "COCO_train2014_000000223434_ref31015.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308,
+        189,
+        414,
+        427
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a red long-sleeved shirt guiding a child standing on a step stool during a kitchen activity."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A domestic kitchen scene with a hand pointing at a woman assisting a child at the sink, featuring wooden cabinets and natural lighting.",
+  "previous_coco_img": "COCO_train2014_000000223434_ref31015.jpg"
+}

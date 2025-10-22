@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3052",
+  "file_name": "img_3052.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242.4,
+        109.5,
+        788.2,
+        804.5
+      ],
+      "category_id": 205,
+      "category_name": "painting",
+      "expressions": [
+        {
+          "sent_id": "img_3052_ann_1_sent_1",
+          "text": "A rectangular gold-framed landscape painting on a beige wall depicts green trees, blue sky with white clouds, orange and yellow foliage, and a distant field; a light-colored hand with a brown sleeve points at the painting with its index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        257.4,
+        437.0,
+        554.9,
+        817.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3052_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger, positioned in the foreground, pointing at the framed landscape painting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a dark brown sleeve points at a landscape painting in a golden frame, which features green trees, a blue sky with clouds, and rolling hills, set against a beige wall."
+}

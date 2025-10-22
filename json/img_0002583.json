@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003382",
+  "file_name": "img_0003382.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        207.8,
+        112.4,
+        415.5,
+        327.1
+      ],
+      "category_id": 39,
+      "category_name": "bread",
+      "expressions": [
+        {
+          "sent_id": "img_0003382_ann_1_sent_1",
+          "text": "A golden brown, round donut with a central hole, coated in white sugar, positioned on the front of a white plate adorned with red, blue, and green floral patterns."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two sugar-coated brown donuts (bread) rest on a white plate with colorful floral patterns, a light-skinned hand pointing to the front donut; silver fork (left), knife and spoon (right), and white napkin behind the plate on a white tablecloth."
+}

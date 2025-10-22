@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001633",
+  "file_name": "img_0001633.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        211.8505859375,
+        244.4592742919922,
+        794.78955078125,
+        588.8121948242188
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a rural field. A hand emerges from the bottom right, index finger extended horizontally and pointing at a brown Jersey cow standing near a fence. The finger is straight and aligned with the cow's ear, forming a clear line of sight. The other fingers are curled inward. The cow is clearly visible in the background, and the hand does not block the view."
+}

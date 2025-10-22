@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005285",
+  "file_name": "img_0005285.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        462.95367431640625,
+        330.9865417480469,
+        683.117431640625,
+        743.6644897460938
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the husky sitting beside a bench"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city sidewalk. A hand comes into the frame from the right, pointing horizontally or slightly downwards at a husky sitting beside a bench. The index finger is straight and points directly at the dog’s collar, while the other fingers are curled. The hand is positioned to the side, ensuring the dog is fully visible."
+}

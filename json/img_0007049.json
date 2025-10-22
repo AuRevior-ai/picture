@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1573",
+  "file_name": "img_1573.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        424.0,
+        445.9,
+        633.9,
+        574.8
+      ],
+      "category_id": 129,
+      "category_name": "game controller",
+      "expressions": [
+        {
+          "sent_id": "img_1573_ann_1_sent_1",
+          "text": "A black game controller with colored buttons (green, red, yellow) is placed on the wooden top shelf, with a finger pointing at its right handle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        541.3,
+        491.3,
+        800.8,
+        737.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1573_ann_2_sent_1",
+          "text": "A skin-toned human hand with a pointing index finger positioned on a wooden table near a black game controller."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a black game controller on a wooden shelf surrounded by game cases, with a TV and speakers in the dimly lit background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003173",
+  "file_name": "img_0003173.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.36021423339844,
+        87.3292465209961,
+        650.760986328125,
+        543.3212280273438
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vibrant green broccoli head on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a grocery store produce aisle. A hand enters the frame from the lower right corner, pointing horizontally or slightly downwards towards a vibrant green broccoli head displayed on a shelf. The index finger is fully extended, forming a straight line with the back of the hand, while the other fingers are curled inward. The fingertip is precisely aligned with the broccoli's florets. The composition is clean, ensuring the hand does not obstruct the view of the broccoli."
+}

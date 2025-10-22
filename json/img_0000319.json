@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000379",
+  "file_name": "img_0000379.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        4.8,
+        186.2,
+        552.3,
+        314.1
+      ],
+      "category_id": 139,
+      "category_name": "green onion",
+      "expressions": [
+        {
+          "sent_id": "img_0000379_ann_1_sent_1",
+          "text": "A cluster of vegetables including orange, elongated carrots, a pale yellow parsnip, and a round red onion, located in the upper middle part of the cardboard box."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a brown cardboard box, a green onion lies among carrots, red onion, green apple, broccoli, brussels sprouts, cabbage, and green limes, with a pale hand pointing to the limes."
+}

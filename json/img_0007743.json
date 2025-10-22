@@ -1,0 +1,43 @@
+{
+  "image_id": "img_561",
+  "file_name": "img_561.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313.2,
+        73.9,
+        698.5,
+        446.0
+      ],
+      "category_id": 63,
+      "category_name": "chandelier",
+      "expressions": [
+        {
+          "sent_id": "img_561_ann_1_sent_1",
+          "text": "A large, clear glass chandelier with multiple tiers and hanging crystals hangs from the ceiling center, illuminated with bright lights."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        274.7,
+        441.1,
+        555.9,
+        785.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_561_ann_2_sent_1",
+          "text": "A light-skinned hand with the index finger extended upwards, positioned in the lower foreground pointing toward the chandelier."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points upward toward a lit crystal chandelier hanging from a white and gold ceiling in an elegant room with arched windows and dining tables."
+}

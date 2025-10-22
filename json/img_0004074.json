@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000331832_ref21568",
+  "file_name": "COCO_train2014_000000331832_ref21568.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        37,
+        364,
+        159,
+        471
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white coffee cup with a prominent \"M\" logo, placed beside open food containers during a casual meal."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor dining scene with two men sharing food, where a hand points at the beverage container.",
+  "previous_coco_img": "COCO_train2014_000000331832_ref21568.jpg"
+}

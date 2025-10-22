@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002322",
+  "file_name": "img_0002322.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.8,
+        166.3,
+        393.1,
+        470.8
+      ],
+      "category_id": 154,
+      "category_name": "hot dog",
+      "expressions": [
+        {
+          "sent_id": "img_0002322_ann_1_sent_1",
+          "text": "A light brown, elongated sandwich roll in the center, filled with white shredded veggies, red strips, and green leaves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hotdog with a brown bun and colorful vegetables (white, red, green) is centered, left of a glass bowl with sliced and shredded light brown meat, right of a metal bowl with dark sauce, and left of a plate with shredded vegetables (white, red, green, orange) on a dark countertop."
+}

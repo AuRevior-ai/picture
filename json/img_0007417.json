@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2416",
+  "file_name": "img_2416.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        165.1,
+        223.2,
+        736.5,
+        1005.9
+      ],
+      "category_id": 114,
+      "category_name": "fitness equipment",
+      "expressions": [
+        {
+          "sent_id": "img_2416_ann_1_sent_1",
+          "text": "A black rowing machine with a large round flywheel at the top and a rectangular digital control panel displaying a red lightning bolt; a hand points to a red-lit button on the panel, positioned on a dark gym floor with dumbbells in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        508.9,
+        547.7,
+        758.9,
+        860.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2416_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pressing a red-lit button, positioned in the foreground near a rowing machine's control panel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person's hand presses a red-lit button on a black rowing machine (fitness equipment) surrounded by black dumbbells, a blue towel, and a clipboard with colorful papers on a black floor."
+}

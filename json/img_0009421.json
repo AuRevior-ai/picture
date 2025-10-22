@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005954",
+  "file_name": "img_0005954.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        444.279296875,
+        669.7257080078125,
+        732.9033203125,
+        1023.6126098632812
+      ],
+      "category_id": 238,
+      "category_name": "remote",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black TV remote on the coffee table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a living room. A hand enters the frame from the left, pointing horizontally or slightly downwards towards a black TV remote resting on the edge of a coffee table. The index finger is straight and aligned with the center of the remote. The fingertip is clearly visible and not touching the object. Clean composition, the hand does not block the subject."
+}

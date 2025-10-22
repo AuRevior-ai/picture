@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000175116_ref35102",
+  "file_name": "COCO_train2014_000000175116_ref35102.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        55.72,
+        427.67,
+        368.94000000000005,
+        630.96
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left carrot"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000175116_ref35102.jpg"
+}

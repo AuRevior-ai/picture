@@ -1,0 +1,43 @@
+{
+  "image_id": "toothbrush_02",
+  "file_name": "toothbrush_02.jpg",
+  "width": 1565,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        691,
+        715,
+        825,
+        770
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_02_1_1",
+          "text": "A light-colored toothbrush is positioned among various items on a multi-level storage shelf in a dormitory setting, near a person using a laptop on a bunk bed."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        590,
+        805,
+        831,
+        1158
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toothbrush_02_2_1",
+          "text": "A finger points downward from the upper edge of the frame toward a toothbrush on a lower shelf area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dormitory interior with hand pointing at a toothbrush on a shelf, showing bunk beds, study areas, and typical student living environment."
+}

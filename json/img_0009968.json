@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001597",
+  "file_name": "img_0001597.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        559.3939819335938,
+        110.47867584228516,
+        746.3204956054688,
+        302.68701171875
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chocolate-frosted donut on a napkin"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A picture of doughnut holes in a white bowl. setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a chocolate-frosted donut on a napkin. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the donut. The background features a white bowl filled with doughnut holes."
+}

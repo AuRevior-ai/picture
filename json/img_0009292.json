@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005629",
+  "file_name": "img_0005629.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        448.1590881347656,
+        249.4892578125,
+        677.2935180664062,
+        453.68804931640625
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the ripe apple hanging from a tree"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a garden orchard. A hand reaches out from the left, pointing horizontally or slightly downwards at a ripe apple hanging from a tree branch. The index finger is extended and aligned with the apple, while the other fingers are curled. The hand is positioned to not obstruct the view of the apple."
+}

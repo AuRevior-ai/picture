@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000433",
+  "file_name": "img_0000433.jpg",
+  "width": 640,
+  "height": 467,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        146.6,
+        268.9,
+        294.1,
+        413.2
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0000433_ann_1_sent_1",
+          "text": "A round, orange-red whole blood orange positioned in the cluster of whole fruits in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Whole and sliced blood oranges (orange with red flesh) on a wooden cutting board, with a finger pointing to a slice, against a blurry blue background."
+}

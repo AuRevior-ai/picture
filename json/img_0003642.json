@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004968",
+  "file_name": "img_0004968.jpg",
+  "width": 640,
+  "height": 481,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.9,
+        108.4,
+        517.4,
+        372.6
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0004968_ann_1_sent_1",
+          "text": "A maroon boat with yellow text, curved in shape, positioned among other boats to the left of the grazing cow."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown cow grazes on grass in front of stacked, colorful boats (green, yellow, purple, white with yellow text); a hand points at the cow, with a gray metal wall in the background."
+}

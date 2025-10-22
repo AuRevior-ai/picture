@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001191",
+  "file_name": "img_0001191.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251.0,
+        257.7,
+        339.6,
+        409.6
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0001191_ann_1_sent_1",
+          "text": "A black cow with a white facial marking, positioned among other cows in the foreground, facing the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of black, brown, and white cows gather in a dirt pen with a rusted fence; a hand points toward the cows from the left foreground, with green hills, a bare tree, and two distant vehicles under a gray sky in the background."
+}

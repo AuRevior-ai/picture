@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002577",
+  "file_name": "img_0002577.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253.6,
+        208.4,
+        412.7,
+        380.4
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002577_ann_1_sent_1",
+          "text": "A golden-brown rectangular loaf of bread positioned in the middle of a wire cooling rack, with a hand pointing toward it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wire cooling rack with three cakes (large golden-brown left, two smaller darker brown right) sits on a dark granite countertop; a red stand mixer is left of the rack, bananas with brown spots are right of the rack, and a hand points to the middle cake."
+}

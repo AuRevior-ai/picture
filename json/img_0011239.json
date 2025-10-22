@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_12",
+  "file_name": "laptop_12.jpg",
+  "width": 1587,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        507,
+        522,
+        829,
+        888
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_12_1_1",
+          "text": "An open laptop with visible keyboard is positioned on a wooden desk with a cartoon-patterned blue mouse pad, keyboard, and desk lamp."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        548,
+        722,
+        816,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_12_2_1",
+          "text": "A hand touches the keyboard area of an open laptop from a first-person perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A student dormitory scene showing a hand interacting with a laptop keyboard, with multi-level shelves filled with books and a staircase leading to an upper bunk bed in a cozy living environment."
+}

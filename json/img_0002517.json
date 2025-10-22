@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003283",
+  "file_name": "img_0003283.jpg",
+  "width": 424,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        119.2,
+        432.5,
+        220.7,
+        483.5
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "img_0003283_ann_1_sent_1",
+          "text": "A small white boat floating in the blue ocean, positioned in the middle distance between the beach and the horizon."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Blue and white striped umbrellas are spread across a beach with the ocean and clear blue sky in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004327",
+  "file_name": "img_0004327.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        5.271728515625,
+        991.6085815429688,
+        1013.8785400390625
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from ground level, capturing a dark elephant with a light-colored trunk looking down. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at the elephant's side. The other fingers are curled naturally, not extended. The elephant's detailed features and the surrounding savanna grass are clearly visible in the background. Point horizontally towards the object without obstructing it."
+}

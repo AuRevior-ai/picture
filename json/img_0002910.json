@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003901",
+  "file_name": "img_0003901.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        116.2,
+        309.7,
+        359.1,
+        547.6
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0003901_ann_1_sent_1",
+          "text": "Orange flames and thick black smoke rise from a burning object in the background along the street, positioned to the right of the silver bus."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver and blue bus labeled \"V5590\" and \"25\" is stopped on the left side of a street; behind it, a fire with flames and thick black smoke burns near the sidewalk, with green traffic lights above, a \"PRINCE\" street sign on the right, a person in a blue jacket pointing from the sidewalk, and houses, trees, and a gray sky in the background."
+}

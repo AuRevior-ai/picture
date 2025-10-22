@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3284",
+  "file_name": "img_3284.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        651.6,
+        351.2,
+        914.9,
+        614.5
+      ],
+      "category_id": 92,
+      "category_name": "door handle",
+      "expressions": [
+        {
+          "sent_id": "img_3284_ann_1_sent_1",
+          "text": "A gold brass doorknob with a circular escutcheon plate is mounted on the right side of a gray door, with a hand's index finger pointing to its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        256.6,
+        397.0,
+        701.6,
+        755.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3284_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger points to a round, gold doorknob on a gray door, with the finger touching the knob's surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger touches a gold door handle on a gray paneled door."
+}

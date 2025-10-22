@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000224908_ref30853",
+  "file_name": "COCO_train2014_000000224908_ref30853.jpg",
+  "width": 500,
+  "height": 333,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        136,
+        22,
+        341,
+        333
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A zebra with distinctive black and white striped pattern, standing in a dry, open savanna-like environment. Its body is well-defined by bold stripes that run vertically along its torso."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a natural habitat setting, multiple hands are pointing at the zebra, which is the focal point of the image. Other zebras are visible in the background, creating a sense of a herd. The arid ground with sparse vegetation complements the earthy color palette.",
+  "previous_coco_img": "COCO_train2014_000000224908_ref30853.jpg"
+}

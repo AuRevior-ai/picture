@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000464",
+  "file_name": "img_0000464.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178.9,
+        150.8,
+        354.2,
+        356.5
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000464_ann_1_sent_1",
+          "text": "A light gray sheep with a black face and legs, standing centrally among three sheep on snow-covered ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three light-colored sheep with black faces and legs stand left, middle, and right on snow-covered ground; a hand points toward the middle sheep, with a tall pole in the gray, overcast background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003042",
+  "file_name": "img_0003042.jpg",
+  "width": 640,
+  "height": 517,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        295.6,
+        177.7,
+        421.9,
+        461.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003042_ann_1_sent_1",
+          "text": "Standing male team member in light-colored shirt with \"PESTER\" text, positioned in the back row, holding a tennis racket."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Black and white image of nine persons: three kneeling in front row (white \"PRESTON\" shirts, holding tennis rackets), five standing behind (three in white \"PRESTON\" shirts with rackets, two in suits on left/right ends), with a house, trees, and tennis court net in background; a hand points to the group from bottom foreground."
+}

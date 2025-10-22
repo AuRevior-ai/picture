@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005183",
+  "file_name": "img_0005183.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.08372497558594,
+        86.73004150390625,
+        566.2891845703125,
+        290.0672607421875
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the pizza"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a dining table where a Plate of pepperoni pizza sits next to a fresh cheese pizza that just came out. A hand enters the frame from the lower left, index finger extended straight and horizontally, pointing precisely at the pepperoni pizza. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows both pizzas clearly, with no blur or distractions."
+}

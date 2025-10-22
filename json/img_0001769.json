@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002197",
+  "file_name": "img_0002197.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        237.0,
+        127.1,
+        423.5,
+        248.3
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_0002197_ann_1_sent_1",
+          "text": "A rectangular flat-screen monitor with a blue background displaying \"Cinema Quiz\" and orange-white grid elements, positioned centrally on the desk between a CRT monitor and a laptop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a beige-walled room, three monitors: a left white CRT monitor (on a dark TV, showing a list), a central flat-screen monitor (displaying a blue/orange \"Cinema Quiz\" interface) with a pointing hand, and a right gray laptop monitor (showing text), all on a desk with a keyboard and mouse."
+}

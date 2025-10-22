@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2454",
+  "file_name": "img_2454.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        263.0,
+        430.4,
+        753.8,
+        644.7
+      ],
+      "category_id": 344,
+      "category_name": "yoga wheel",
+      "expressions": [
+        {
+          "sent_id": "img_2454_ann_1_sent_1",
+          "text": "A black cylindrical foam roller with a textured, dotted surface is being held by a hand, with a finger pointing to its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        605.9,
+        487.5,
+        939.6,
+        780.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2454_ann_2_sent_1",
+          "text": "A black cylindrical foam roller with a dotted textured surface is being held by a hand, with a finger pointing at its surface in a gym setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an index finger pointing at a black, textured yoga wheel, set against a gym background with mirrors, weight machines, and dumbbells."
+}

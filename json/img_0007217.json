@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1929",
+  "file_name": "img_1929.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.8,
+        253.3,
+        498.4,
+        562.4
+      ],
+      "category_id": 161,
+      "category_name": "juicer",
+      "expressions": [
+        {
+          "sent_id": "img_1929_ann_1_sent_1",
+          "text": "A white blender with a green lid is placed on a middle kitchen shelf, containing orange-colored contents in its transparent container."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        456.2,
+        437.6,
+        737.2,
+        681.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1929_ann_2_sent_1",
+          "text": "A skin-toned hand with an extended index finger points toward a white blender; beside the blender is an orange, round pot with a handle, placed on a white shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and green juicer with orange content sits on a kitchen shelf, and a hand points at its dial, surrounded by various pots and containers on the shelves."
+}

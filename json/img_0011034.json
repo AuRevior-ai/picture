@@ -1,0 +1,43 @@
+{
+  "image_id": "couch_11",
+  "file_name": "couch_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7,
+        520,
+        1051,
+        1274
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "couch_11_1_1",
+          "text": "A stylish beige leather couch with soft cushions features three throw pillows - two beige ones with \"Bargatti\" branding on the sides and a gray-green one in the center, complemented by dark brown wooden armrests that create a striking contrast."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1149,
+        557,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "couch_11_2_1",
+          "text": "A hand extends from the lower left corner with index finger pointing directly at the center of the beige leather couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elegant living room scene at night with hand pointing at a couch, showing a large window reflecting indoor lighting, green plants in a woven basket, and a warm, fashionable home atmosphere under soft interior lighting."
+}

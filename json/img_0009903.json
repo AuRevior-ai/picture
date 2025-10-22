@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001286",
+  "file_name": "img_0001286.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        337.13092041015625,
+        226.7510223388672,
+        662.7307739257812,
+        630.9313354492188
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wooden rocking chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a cozy living room setting where a small bird is perched on top of a chair. A human hand extends into the frame with index finger pointing horizontally towards a wooden rocking chair in the corner. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a plush rug and a window with curtains, complementing the small bird on the chair."
+}

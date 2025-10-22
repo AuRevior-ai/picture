@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_29",
+  "file_name": "sports ball_29.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        366,
+        712,
+        909
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_29_1_1",
+          "text": "A small basketball with anime character pattern featuring black hair and distinctive facial features, accompanied by red and yellow dragon designs."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        790,
+        679,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_29_2_1",
+          "text": "An index finger points downward toward the top of a small basketball with anime design."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view with hand pointing at small decorative basketball, showing clean light-colored surface background."
+}

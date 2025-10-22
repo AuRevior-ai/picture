@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000127522_ref39003",
+  "file_name": "COCO_train2014_000000127522_ref39003.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        233,
+        104,
+        512,
+        612
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A child in a blue hooded jacket standing in a wooded area, facing the camera while another child holds a yellow disc nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor forest scene with autumn leaves covering the ground, where a hand points at a child in blue. The image has a nostalgic filter effect and shows children playing in a natural setting.",
+  "previous_coco_img": "COCO_train2014_000000127522_ref39003.jpg"
+}

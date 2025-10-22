@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002564",
+  "file_name": "img_0002564.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        134.1,
+        176.2,
+        357.8,
+        282.6
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002564_ann_1_sent_1",
+          "text": "A round pizza with golden crust, red sauce, and assorted toppings, held by the girl in the green shirt at the center-left of the group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four girls gathered in a kitchen with a \"COCINA\" sign, microwave, and wooden cabinets, as the girl in green holds a pizza topped with pepperoni and vegetables."
+}

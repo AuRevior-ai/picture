@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003726",
+  "file_name": "img_0003726.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        500.4057312011719,
+        247.91030883789062,
+        573.008056640625,
+        330.4084167480469
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a classic grandfather clock standing in the corner"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand emerges from the right side, pointing horizontally or slightly downwards at a classic grandfather clock standing in the corner. The index finger is extended straight, with the fingertip precisely aligned with the clock’s pendulum. The other fingers are curled back, and the hand does not block the clock’s face. The scene is well-lit, ensuring clarity."
+}

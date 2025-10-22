@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001243",
+  "file_name": "img_0001243.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.86090087890625,
+        398.2959289550781,
+        910.0353393554688,
+        861.9290161132812
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a library study area. A hand enters the frame from the bottom, index finger extended horizontally and pointing precisely at a vintage typewriter-style keyboard on the table. The fingertip is aligned with the 'A' key, and the other fingers are curled. The hand is positioned to keep the keyboard clearly visible."
+}

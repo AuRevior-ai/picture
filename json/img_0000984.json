@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001179",
+  "file_name": "img_0001179.jpg",
+  "width": 640,
+  "height": 314,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        282.7,
+        141.8,
+        318.7,
+        177.9
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0001179_ann_1_sent_1",
+          "text": "A small round cupcake with pink frosting, positioned near the top of the blue vehicle-shaped cake on the foil tray."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three car-shaped desserts (green left, blue middle, yellow right) and numerous cupcakes with pink or white frosting are on a foil tray over a tablecloth with red Elmo faces; a hand points to a central cupcake."
+}

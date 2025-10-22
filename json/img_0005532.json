@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000267284_ref27283",
+  "file_name": "COCO_train2014_000000267284_ref27283.jpg",
+  "width": 640,
+  "height": 604,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.68,
+        179.84,
+        335.54,
+        370.5
+      ],
+      "category_id": 296,
+      "category_name": "teddy bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "middle row bear second from left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000267284_ref27283.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004765",
+  "file_name": "img_0004765.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        73.50975799560547,
+        434.9657897949219,
+        449.0729675292969,
+        959.8930053710938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a cozy living room. A woman is playing video games with her children, all seated on a couch. A hand enters the frame from the right, index finger extended horizontally and perfectly straight, pointing directly at the person sitting on the far left of the couch. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows the woman holding a controller, children laughing, and a TV screen displaying the game."
+}

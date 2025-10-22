@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000264526_ref27503",
+  "file_name": "COCO_train2014_000000264526_ref27503.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        249.89,
+        140.72,
+        321.46,
+        376.05
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front and center kid in blue hat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000264526_ref27503.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1914",
+  "file_name": "img_1914.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371.1,
+        193.0,
+        686.8,
+        503.7
+      ],
+      "category_id": 146,
+      "category_name": "hat",
+      "expressions": [
+        {
+          "sent_id": "img_1914_ann_1_sent_1",
+          "text": "A black, round-crowned hat with a brim sits atop a pile of crumpled, assorted-colored clothes."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        538.0,
+        455.8,
+        870.3,
+        889.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1914_ann_2_sent_1",
+          "text": "A skin-colored human hand with the index finger extended, positioned in the lower right, pointing upward toward the black hat on the clothes pile."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black hat rests on a pile of multicolored clothes, with a hand's index finger touching the hat; the background has a gray floor scattered with a brown bag, shoes, and additional clothes."
+}

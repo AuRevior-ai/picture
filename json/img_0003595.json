@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000233647_ref30158",
+  "file_name": "COCO_train2014_000000233647_ref30158.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        251.17,
+        258.82,
+        544.02,
+        480.0
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "elephant down"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000233647_ref30158.jpg"
+}

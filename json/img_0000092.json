@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000397379_ref15989",
+  "file_name": "COCO_train2014_000000397379_ref15989.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.53,
+        98.61,
+        330.52,
+        299.27
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "small cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000397379_ref15989.jpg"
+}

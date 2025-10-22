@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006219",
+  "file_name": "img_0006219.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        300.5494079589844,
+        288.2486267089844,
+        879.38134765625,
+        1003.2449340820312
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wicker patio chair with a cushion"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a backyard patio. A hand reaches into the frame from the right, pointing horizontally or slightly downwards at a wicker patio chair with a cushion. The index finger is straight and level, with the fingertip directed at the center of the chair’s cushion. The other fingers are curled into the palm, and the hand is angled slightly downward to avoid blocking the chair’s frame."
+}

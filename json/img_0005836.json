@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000408206_ref15091",
+  "file_name": "COCO_train2014_000000408206_ref15091.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.96,
+        135.3,
+        639.0600000000001,
+        322.41
+      ],
+      "category_id": 1,
+      "category_name": "airplane",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "airplane front and center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000408206_ref15091.jpg"
+}

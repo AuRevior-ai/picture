@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000335552_ref21187",
+  "file_name": "COCO_train2014_000000335552_ref21187.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        218,
+        20,
+        365,
+        271
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "An individual wearing a red top and black pants, viewed from behind, walking away from the camera's viewpoint."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bustling market scene captured during daylight, where a lone figure in a red top walks past a stall filled with neatly arranged, round fruits, possibly onions or potatoes, beneath a brown tarp. A hand points toward the walking person from the foreground, highlighting their movement through the vibrant trading atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000335552_ref21187.jpg"
+}

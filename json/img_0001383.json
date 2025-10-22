@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001681",
+  "file_name": "img_0001681.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        329.0,
+        170.1,
+        513.2,
+        403.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001681_ann_1_sent_1",
+          "text": "Gray mesh netting positioned in the foreground, spanning horizontally behind the batter and catcher."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a red shirt and gray pants (batter) swings a bat at home plate; a person in orange gear (catcher) crouches behind him, a person in black (umpire) behind the catcher, a person in gray pants stands near a net in the background, and a hand (from a person) points toward the batter, with dirt infield, green grass, and netting in the background."
+}

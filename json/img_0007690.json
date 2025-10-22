@@ -1,0 +1,43 @@
+{
+  "image_id": "img_339",
+  "file_name": "img_339.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        440.7,
+        289.5,
+        962.8,
+        484.5
+      ],
+      "category_id": 308,
+      "category_name": "towel rack",
+      "expressions": [
+        {
+          "sent_id": "img_339_ann_1_sent_1",
+          "text": "A silver metal towel rack mounted on a white tiled wall holds a folded white towel."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        352.2,
+        431.3,
+        729.2,
+        718.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_339_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points towards a white, rectangular towel hanging on a silver towel rack, positioned to the right of the hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A silver towel rack with a white towel is mounted on a white tiled wall; a hand wearing a beaded bracelet points its index finger at the towel rack, with a blurred bathroom background."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1868",
+  "file_name": "img_1868.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        510.8,
+        240.9,
+        724.8,
+        461.6
+      ],
+      "category_id": 66,
+      "category_name": "chocolate",
+      "expressions": [
+        {
+          "sent_id": "img_1868_ann_1_sent_1",
+          "text": "A rectangular white box with a cracked design showing a brown chocolate bar, labeled \"Galaxy\", positioned on a store shelf with a hand pointing to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        286.8,
+        369.9,
+        581.0,
+        675.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1868_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger points at a rectangular chocolate bar. The bar has white packaging featuring a cracked design revealing dark chocolate pieces, positioned on a store shelf among other snacks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's index finger points at a chocolate bar with a cracked white and brown packaging, placed on a store shelf surrounded by various colorful snack packages."
+}

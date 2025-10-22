@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003482",
+  "file_name": "img_0003482.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        185.4,
+        91.3,
+        323.8,
+        409.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003482_ann_1_sent_1",
+          "text": "A person wearing a black hoodie, standing behind the girl in the white jacket, holding a white controller in their right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four people: two standing (one in white jacket holding a controller, one in black hoodie behind her holding a controller), a man sitting left with glasses, a woman sitting right in black; background has windows with blinds, table in front has drinks and glasses, a hand points from the foreground."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004871",
+  "file_name": "img_0004871.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189.9,
+        39.1,
+        605.3,
+        357.7
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "img_0004871_ann_1_sent_1",
+          "text": "Green leafy plants and a gray stone wall in the upper background, with rectangular stones and lush foliage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown dog with a green collar stands on green grass, holding a yellow frisbee above a lying white dog; a hand points toward them, with a stone wall and plants in the background."
+}

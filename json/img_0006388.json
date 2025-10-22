@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000503961_ref6787",
+  "file_name": "COCO_train2014_000000503961_ref6787.jpg",
+  "width": 640,
+  "height": 469,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325.56,
+        146.4,
+        388.09000000000003,
+        460.65
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "black boots white pants"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000503961_ref6787.jpg"
+}

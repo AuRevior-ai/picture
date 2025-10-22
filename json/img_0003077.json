@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004166",
+  "file_name": "img_0004166.jpg",
+  "width": 500,
+  "height": 420,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        225.0,
+        211.0,
+        400.5,
+        387.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004166_ann_1_sent_1",
+          "text": "An elderly person sitting on a chair, wearing a gray shirt, positioned among a group of people on the grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of standing people (one in light green, one in pink) is left of a seated person under a black umbrella; a person sits on the grass in front, while a striped-shirt person sits on a chair under an orange umbrella to the right, another under a blue umbrella further right, all on a grassy field with trees in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003461",
+  "file_name": "img_0003461.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        277.7,
+        33.6,
+        546.2,
+        479.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003461_ann_1_sent_1",
+          "text": "A person with curly black hair wearing glasses and a black t-shirt stands on the right, positioned in the foreground at an airport with a glass ceiling and distant people/cars in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand close together in the foreground, with a person on the left wearing a brown hat and black leather jacket and a person on the right in a black t-shirt and glasses; a hand points at them from the bottom left, against a background of an airport terminal with a metal roof, white beams, other people, and parked cars."
+}

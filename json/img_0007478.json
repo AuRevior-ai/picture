@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2582",
+  "file_name": "img_2582.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        524.2,
+        389.6,
+        790.6,
+        745.7
+      ],
+      "category_id": 305,
+      "category_name": "tools",
+      "expressions": [
+        {
+          "sent_id": "img_2582_ann_1_sent_1",
+          "text": "A yellow-handled soldering iron with a metal tip lies on a green mat, accompanied by several small, cylindrical resistors with colored bands."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        192.6,
+        410.0,
+        512.0,
+        772.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2582_ann_2_sent_1",
+          "text": "A light-skinned human hand with an extended index finger pointing forward, positioned on the left side of the workbench near green circuit boards and a green mat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points toward a yellow soldering iron on a green mat, surrounded by green circuit boards, colorful wires, and electronic components on a cluttered wooden workbench."
+}

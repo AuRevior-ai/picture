@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000426158_ref13536",
+  "file_name": "COCO_train2014_000000426158_ref13536.jpg",
+  "width": 353,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        56.05,
+        309.42,
+        500.0
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "zebra with head bent low"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000426158_ref13536.jpg"
+}

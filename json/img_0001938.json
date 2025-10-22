@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002453",
+  "file_name": "img_0002453.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.8,
+        210.9,
+        325.8,
+        332.1
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0002453_ann_1_sent_1",
+          "text": "A white-frosted donut with a round shape and a central hole, positioned at the top-left of the yellow plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six donuts (dessert) with white glaze, cinnamon sugar, and other toppings are on a yellow plate with a brown rim on a wooden table; a hand points to a cinnamon sugar donut, surrounded by a yellow container, plastic bag, and bowls of white and brown powder."
+}

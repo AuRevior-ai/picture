@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000235",
+  "file_name": "img_0000235.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.4,
+        333.9,
+        399.6,
+        565.2
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000235_ann_1_sent_1",
+          "text": "A silver, long and thin knife held in the right hand of the person in white attire."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A two-tiered white cake with white dots and a black ribbon base sits on a table surrounded by stacks of white plates; a person in white clothing holds a knife behind the cake, while hands point at it, with trees and greenery in the background."
+}

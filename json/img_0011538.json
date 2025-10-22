@@ -1,0 +1,43 @@
+{
+  "image_id": "sports ball_28",
+  "file_name": "sports ball_28.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        79,
+        321,
+        427,
+        674
+      ],
+      "category_id": 277,
+      "category_name": "sports ball",
+      "expressions": [
+        {
+          "sent_id": "sports ball_28_1_1",
+          "text": "A basketball with colorful cartoon character and flame elements, being balanced on a fingertip."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        645,
+        576,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sports ball_28_2_1",
+          "text": "An index finger balances a basketball with colorful patterns on its tip."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A skill demonstration scene with hand balancing patterned basketball, featuring light-colored background with red area in upper right corner."
+}

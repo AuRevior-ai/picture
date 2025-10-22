@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000071",
+  "file_name": "img_0000071.jpg",
+  "width": 640,
+  "height": 425,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.2,
+        123.3,
+        483.9,
+        353.0
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000071_ann_1_sent_1",
+          "text": "A person wearing a red and white jacket with \"BAR\" on the back and a black helmet stands next to a motorcycle near a chain-link fence topped with barbed wire."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple motorcycles (including white and red) are parked in the foreground, with a chain-link fence topped with barbed wire, utility poles, and trees in the background; two people (one in a white suit with a helmet, another in a \"RAM\" shirt with a helmet) stand behind the motorcycles, and a hand points toward them from the lower left."
+}

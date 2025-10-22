@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000056201_ref45109",
+  "file_name": "COCO_train2014_000000056201_ref45109.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        289.68,
+        72.36,
+        445.04,
+        192.64
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a piece of broccoli that is in the middle"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000056201_ref45109.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005619",
+  "file_name": "img_0005619.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        449.6040954589844,
+        448.18829345703125,
+        669.3348999023438,
+        665.4823608398438
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fresh green apple on a blanket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view at an outdoor picnic. A hand reaches out from the left, pointing horizontally or slightly downwards at a fresh green apple placed on a checkered blanket. The index finger is straight and points directly at the apple, with the other fingers tucked in. The composition ensures the hand does not block the apple."
+}

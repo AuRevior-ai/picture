@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004301",
+  "file_name": "img_0004301.jpg",
+  "width": 500,
+  "height": 399,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        196.5,
+        132.0,
+        318.0,
+        387.5
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004301_ann_1_sent_1",
+          "text": "A person standing in the middle-left of the group, wearing a dark brown jacket and light-colored pants."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people, some standing and some kneeling, gather closely; a person kneels in front with another leaning on their back, others stand behind in colorful clothing (pink, brown, black); a coffee table with a candle, bottles, glasses is in front, a hand points from the bottom left, and a painting is on the background wall."
+}

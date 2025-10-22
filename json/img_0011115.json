@@ -1,0 +1,43 @@
+{
+  "image_id": "fire hydrant_18",
+  "file_name": "fire hydrant_18.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        371,
+        459,
+        807,
+        1056
+      ],
+      "category_id": 106,
+      "category_name": "fire hydrant",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_18_1_1",
+          "text": "A red fire hydrant exhibits rust patterns and environmental wear, located in an area with scattered litter and weed growth."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        1004,
+        716,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "fire hydrant_18_2_1",
+          "text": "An index finger points at a fire hydrant partially surrounded by urban debris and vegetation."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An urban detail shot with hand pointing at fire hydrant, capturing the interface between infrastructure and natural elements."
+}

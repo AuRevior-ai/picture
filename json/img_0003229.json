@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004394",
+  "file_name": "img_0004394.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.0,
+        271.9,
+        331.3,
+        606.1
+      ],
+      "category_id": 25,
+      "category_name": "bicycle",
+      "expressions": [
+        {
+          "sent_id": "img_0004394_ann_1_sent_1",
+          "text": "A dark-colored bicycle with a rectangular frame and black tires, parked in a metal rack on the left side of the brick sidewalk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple bicycles (black, silver, blue, purple) are parked in a row along a wet brick sidewalk in an urban area with buildings, a tree with pink flowers, and a yellow vending machine; a hand points to the front bicycle."
+}

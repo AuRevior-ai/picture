@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001961",
+  "file_name": "img_0001961.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        268.4,
+        290.6,
+        346.0,
+        351.5
+      ],
+      "category_id": 74,
+      "category_name": "coffee",
+      "expressions": [
+        {
+          "sent_id": "img_0001961_ann_1_sent_1",
+          "text": "A yellow coat's left shoulder area, curved in shape, positioned on the woman's upper left side."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woman in a yellow coat sits at a table with two white cups of coffee on a tray; background features decorative string lights and greenery."
+}

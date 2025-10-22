@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000208075_ref32327",
+  "file_name": "COCO_train2014_000000208075_ref32327.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        176,
+        131,
+        307,
+        607
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three men participate in an outdoor tennis event with \"FIRST ANNUAL evian RACQUET CUP\" signage visible in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal sports gathering captured in vintage tone, with a hand pointing at the central seated figure during award ceremony or presentation.",
+  "previous_coco_img": "COCO_train2014_000000208075_ref32327.jpg"
+}

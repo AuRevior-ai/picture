@@ -1,0 +1,43 @@
+{
+  "image_id": "bed_12",
+  "file_name": "bed_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        175,
+        1071,
+        1845
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "bed_12_1_1",
+          "text": "An uncovered double bed with cream-colored mattress featuring dark gray abstract curves and diamond quilted patterns, central product card showing female silhouette and \"轻松体验\" text, dark brown wooden headboard with horizontal grain, and separate white upholstered headrest with bird embossing and red tag."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        340,
+        1311,
+        811,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bed_12_2_1",
+          "text": "A hand points with index finger upward from below toward the bed mattress area."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A product display scene with hand pointing at bed, showing partial curtains and nightstand, with \"皖商\" and \"www.yan阝商.com\" branding visible, illuminated by soft indoor lighting."
+}

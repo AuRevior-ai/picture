@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000238667_ref29747",
+  "file_name": "COCO_train2014_000000238667_ref29747.jpg",
+  "width": 640,
+  "height": 453,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        325,
+        145,
+        404,
+        291
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in dark athletic wear crawling under a rearing black horse during an equestrian performance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dramatic equestrian stunt captured mid-action. A performer crawls beneath a trained horse while another rider observes. Two pointing fingers in the foreground highlight the dangerous maneuver against a rustic arena backdrop.",
+  "previous_coco_img": "COCO_train2014_000000238667_ref29747.jpg"
+}

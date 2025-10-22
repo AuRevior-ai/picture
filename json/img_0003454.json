@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004717",
+  "file_name": "img_0004717.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        203.3,
+        138.1,
+        289.9,
+        370.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004717_ann_1_sent_1",
+          "text": "A spectator in dark clothing seated in the red stands, positioned among other crowd members."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple persons in black tops and white shorts stand on a green field with yellow-purple footballs; spectators in red seats are behind them, and a hand in the lower left foreground points at the players."
+}

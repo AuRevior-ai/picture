@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1678",
+  "file_name": "img_1678.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171.1,
+        420.3,
+        553.7,
+        826.0
+      ],
+      "category_id": 269,
+      "category_name": "snack",
+      "expressions": [
+        {
+          "sent_id": "img_1678_ann_1_sent_1",
+          "text": "A white cereal box with \"Meiro Baumihs\" labeling, tilted forward on a lower grocery shelf, featuring a torn section that reveals tan, round cereal pieces."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        445.5,
+        540.1,
+        814.9,
+        746.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1678_ann_2_sent_1",
+          "text": "An old man's wrinkled hand with a light blue sleeve points to a white cereal box with a yellow and blue top, which has a torn section revealing cereal, positioned on a middle grocery store shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with a light blue sleeve points to a torn \"Meuro Baumihs\" cereal box (snacks) on a store shelf, surrounded by colorful snack packages on multiple blurred background shelves."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000336027_ref21130",
+  "file_name": "COCO_train2014_000000336027_ref21130.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        59.42,
+        106.01,
+        436.36,
+        368.99
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man in striped towel"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000336027_ref21130.jpg"
+}

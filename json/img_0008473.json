@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002442",
+  "file_name": "img_0002442.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.29975509643555,
+        258.1219177246094,
+        1020.7628784179688,
+        641.5617065429688
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black sedan"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view on a city street. A hand reaches out from the bottom of the frame, index finger extended horizontally and pointing at the driver’s side door of a sleek black sedan parked by the curb. The fingertip touches the door handle. The rest of the fingers are curled inward. The car is centered in the frame, with buildings and a sidewalk visible in the background."
+}

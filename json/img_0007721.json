@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3859",
+  "file_name": "img_3859.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.6,
+        239.4,
+        689.9,
+        796.1
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_3859_ann_1_sent_1",
+          "text": "A dark brown wooden door with a rectangular paneled design, framed by a dark border, centered on the back wall of the room."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        350.9,
+        461.6,
+        597.8,
+        836.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3859_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing forward, positioned in the lower middle foreground of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin-toned hand with an extended index finger points towards a closed dark brown door in the center of a room with light walls, wooden flooring, and a framed picture on the right wall."
+}

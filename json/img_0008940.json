@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004117",
+  "file_name": "img_0004117.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        222.8786163330078,
+        331.43927001953125,
+        811.2512817382812,
+        698.6046752929688
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the single banana beside a fruit bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen countertop. A hand reaches in from the right, index finger extended horizontally or slightly downwards towards a single banana resting beside a bowl of fruit. The fingertip is aligned with the banana's curve, and the hand forms a clean, straight line. The other fingers are curled tightly. Point horizontally or slightly downwards towards the object without obstructing it. The banana is clearly visible, with no overlapping items."
+}

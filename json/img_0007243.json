@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1972",
+  "file_name": "img_1972.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        494.2,
+        451.7,
+        533.9,
+        548.4
+      ],
+      "category_id": 322,
+      "category_name": "usb flash drive",
+      "expressions": [
+        {
+          "sent_id": "img_1972_ann_1_sent_1",
+          "text": "A rectangular USB drive with a white body and blue edge, positioned near the tip of a pointing finger above a cluttered wooden desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        142.2,
+        462.4,
+        479.4,
+        876.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1972_ann_2_sent_1",
+          "text": "A skin-colored human hand with an extended index finger pointing upwards on a wooden desk, holding a small rectangular USB drive with a white body, blue edge, and metal connector."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger is positioned near a silver and black USB flash drive above a cluttered wooden desk, with books, monitors, and office supplies in the background."
+}

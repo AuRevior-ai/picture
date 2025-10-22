@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000306837_ref24005",
+  "file_name": "COCO_train2014_000000306837_ref24005.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122.42,
+        2.25,
+        547.65,
+        421.04
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bigger zebra"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000306837_ref24005.jpg"
+}

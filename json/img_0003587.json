@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004887",
+  "file_name": "img_0004887.jpg",
+  "width": 469,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172.0,
+        310.9,
+        336.9,
+        400.8
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004887_ann_1_sent_1",
+          "text": "A white rectangular radiator with vertical slats positioned under the window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A plate of small desserts (square and round pastries topped with fruit) sits on a wooden table; a clear glass vase with white lilies is behind the dessert plate, in front of a window with green trees outside, and white teacups/saucers plus a pointing hand are on the table."
+}

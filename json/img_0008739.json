@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003228",
+  "file_name": "img_0003228.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14.84848690032959,
+        3.276416063308716,
+        1024.0,
+        1003.447265625
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the plush, beige couch with a throw pillow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand enters the frame from the left, index finger extended horizontally or slightly downwards towards a plush, beige couch with a single throw pillow. The fingertip touches the armrest, clearly pointing without obstructing the view. The other fingers are curled, and the hand is steady. Soft lighting highlights the couch’s texture."
+}

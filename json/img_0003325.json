@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004530",
+  "file_name": "img_0004530.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        29.5,
+        16.5,
+        335.0,
+        208.0
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "img_0004530_ann_1_sent_1",
+          "text": "A triangular half of a sandwich with brown whole grain bread, containing visible yellow egg yolk, green lettuce, red tomato, and pink ham, positioned on the left side of a white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sandwich cut into two triangular halves sits on a white plate; the left half reveals lettuce, tomato, a fried egg with yellow yolk, and ham between whole grain bread, while the right half shows lettuce and tomato, on a wooden table with a pointing finger near the left half."
+}

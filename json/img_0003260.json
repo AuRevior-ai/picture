@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004438",
+  "file_name": "img_0004438.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        229.0,
+        55.8,
+        345.0,
+        401.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004438_ann_1_sent_1",
+          "text": "A person walking on a wet sidewalk, holding a blue dome-shaped umbrella, wearing a white and navy raglan shirt and shorts, positioned left of the group with the pink umbrella."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with a blue umbrella walks left of two people (a woman in a black dress and blue rain boots, and a man in a red shirt) standing under a pink umbrella; foreground hands point toward them, with a blue trash can left of the walking person and a red storefront in the background on a wet street."
+}

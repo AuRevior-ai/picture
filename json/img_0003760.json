@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000332069_ref21553",
+  "file_name": "COCO_train2014_000000332069_ref21553.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        57,
+        109,
+        393,
+        510
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two ripe bananas with spiral scorch patterns on their skins, placed on a blue plastic lid with concentric grooves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up composition with a finger touching the bananas, set against a blurred green background, highlighting the interaction and texture.",
+  "previous_coco_img": "COCO_train2014_000000332069_ref21553.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003315",
+  "file_name": "img_0003315.jpg",
+  "width": 640,
+  "height": 429,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.3,
+        195.9,
+        368.7,
+        411.3
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0003315_ann_1_sent_1",
+          "text": "A white round bowl containing green leafy salad and white vegetable slices, positioned on the round table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza topped with pepperoni and olives on a white plate, with a hand's finger pointing to it, sits on a round white table; to the left is a bowl of green and white salad, and to the right is a folded golden-brown item on another plate, with green cups, napkins, and utensils in the background."
+}

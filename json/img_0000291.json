@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000347",
+  "file_name": "img_0000347.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.7,
+        213.3,
+        417.9,
+        616.2
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000347_ann_1_sent_1",
+          "text": "A man in a black coat stands on fallen leaves, holding a round white plate on his arm."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two people stand on brown leaves; a man in a black coat and blue jeans holds a white plate left of a woman in a black coat pointing at him, with trees and green grass in the background."
+}

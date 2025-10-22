@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004701",
+  "file_name": "img_0004701.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        515.6320190429688,
+        179.4924774169922,
+        712.97216796875,
+        574.7465209960938
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the white cat with blue eyes on a stone wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a quiet garden. A hand reaches into the frame from the top, pointing horizontally or slightly downwards at a white cat with blue eyes perched on a stone wall. The index finger is extended and aligned with the cat's face, while the other fingers are curled. The fingertip is positioned just above the cat's nose without covering it. The background is softly blurred, emphasizing the cat."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001765",
+  "file_name": "img_0001765.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        438.6305236816406,
+        383.52911376953125,
+        634.349365234375,
+        601.4950561523438
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the broccoli floret at the center"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A white plate topped with meat and broccoli. setting. A human hand extends into the frame with index finger pointing horizontally towards a single broccoli floret at the center of the plate. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a neatly arranged plate with meat and broccoli, emphasizing the target."
+}

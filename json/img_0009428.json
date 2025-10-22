@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005972",
+  "file_name": "img_0005972.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.2551727294922,
+        310.7005310058594,
+        872.0732421875,
+        631.2921752929688
+      ],
+      "category_id": 265,
+      "category_name": "sink",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the double-basin utility sink in a wooden cabinet"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a laundry room. A hand extends from the bottom of the frame, pointing horizontally or slightly downwards at a double-basin utility sink embedded in a wooden cabinet. The index finger is extended straight, its tip touching the edge of the sink’s left basin. The other fingers are curled inward, and the hand is angled to avoid casting shadows on the sink’s matte surface."
+}

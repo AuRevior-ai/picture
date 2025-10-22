@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_19",
+  "file_name": "suitcase_19.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        122,
+        40,
+        830,
+        1512
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_19_1_1",
+          "text": "A brown checkered suitcase placed near a window with natural light, showing extended handle and wheel base."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        155,
+        1423,
+        553,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_19_2_1",
+          "text": "A hand points at a suitcase positioned near a window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright interior with hand pointing at suitcase near window, creating natural shadows and highlighting travel-ready features."
+}

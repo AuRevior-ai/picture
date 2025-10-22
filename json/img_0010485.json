@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004307",
+  "file_name": "img_0004307.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        132.30484008789062,
+        0.7946533560752869,
+        1024.0,
+        413.2248229980469
+      ],
+      "category_id": 321,
+      "category_name": "umbrella",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the umbrella"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from two men sitting under umbrellas selling their fruit. A hand enters the frame from the lower right, index finger perfectly horizontal and extended straight ahead, pointing precisely at the edge of a striped umbrella. The other fingers are curled tightly. The background shows the men, their fruit stands, and the surrounding market clearly. Point horizontally towards the object without obstructing it."
+}

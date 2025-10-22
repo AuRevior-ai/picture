@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1701",
+  "file_name": "img_1701.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        595.9,
+        388.0,
+        908.3,
+        807.9
+      ],
+      "category_id": 3,
+      "category_name": "ammeter",
+      "expressions": [
+        {
+          "sent_id": "img_1701_ann_1_sent_1",
+          "text": "A yellow digital multimeter with a black dial and a display showing \"788\" is positioned in the lower right of the toolbox, surrounded by screws and other tools."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        59.5,
+        415.3,
+        643.0,
+        968.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1701_ann_2_sent_1",
+          "text": "Yellow and black multimeter with a digital display showing \"788\" and a circular dial, positioned inside a green toolbox; a hand points at it with red and black probes connected."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a yellow and black ammeter with a digital display showing \"788\" inside a green toolbox filled with screws, screwdrivers, and pliers."
+}

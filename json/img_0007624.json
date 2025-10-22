@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2882",
+  "file_name": "img_2882.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.8,
+        340.3,
+        766.6,
+        708.7
+      ],
+      "category_id": 117,
+      "category_name": "flour",
+      "expressions": [
+        {
+          "sent_id": "img_2882_ann_1_sent_1",
+          "text": "A white rectangular flour bag placed on a wooden table, with a hand pointing to its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        239.9,
+        503.7,
+        538.2,
+        918.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2882_ann_2_sent_1",
+          "text": "A light skin-toned hand with visible wrinkles, positioned in the lower foreground, pointing with the index finger towards a white flour bag on the wooden table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white flour bag rests on a cluttered wooden table with kitchen tools and eggs, with a hand pointing to the flour bag."
+}

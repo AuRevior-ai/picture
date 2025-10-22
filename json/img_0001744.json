@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002163",
+  "file_name": "img_0002163.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.1,
+        59.8,
+        567.1,
+        386.1
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "img_0002163_ann_1_sent_1",
+          "text": "A circular pizza with a golden-brown crust topped with green arugula, red tomatoes, white cheese, and dark brown bits, centered on a white plate with a hand pointing at it from below."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pizza with golden-brown crust, topped with green arugula, red tomatoes, white cheese, and dark bacon, rests on a white plate; a hand with an index finger points at the pizza in the foreground, with a blurred yellow glass and other items in the background."
+}

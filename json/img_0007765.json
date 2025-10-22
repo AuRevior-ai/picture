@@ -1,0 +1,43 @@
+{
+  "image_id": "img_667",
+  "file_name": "img_667.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        153.4,
+        162.4,
+        886.2,
+        680.4
+      ],
+      "category_id": 260,
+      "category_name": "shop",
+      "expressions": [
+        {
+          "sent_id": "img_667_ann_1_sent_1",
+          "text": "A corner store with a dark exterior and warm yellow-lit glass windows, featuring rectangular colorful posters on the walls, positioned in an urban area with a hand pointing toward its central door."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        285.4,
+        382.1,
+        564.0,
+        732.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_667_ann_2_sent_1",
+          "text": "A light-colored hand with the index finger extended, positioned in the foreground and pointing towards the store entrance."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with an extended index finger points directly at a corner shop with lit glass windows, posters, and a wooden entrance, set against a busy urban street with other buildings and neon signs."
+}

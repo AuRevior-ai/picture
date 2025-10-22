@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1769",
+  "file_name": "img_1769.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.6,
+        161.6,
+        594.2,
+        1021.1
+      ],
+      "category_id": 72,
+      "category_name": "clothes",
+      "expressions": [
+        {
+          "sent_id": "img_1769_ann_1_sent_1",
+          "text": "A white garment with orange and black floral patterns hangs vertically in the middle of the closet rack, with a hand pointing to its upper part."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        298.4,
+        374.0,
+        531.4,
+        684.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1769_ann_2_sent_1",
+          "text": "A light-colored hand with an extended index finger pointing towards hanging clothes in the foreground of the closet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points with the index finger to a white garment with orange and blue patterns, surrounded by various colored clothes (checkered, black, white, blue) hanging on a wooden rod in a closet."
+}

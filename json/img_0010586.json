@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005347",
+  "file_name": "img_0005347.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        383.3610534667969,
+        270.3133850097656,
+        861.0031127929688,
+        760.7377319335938
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from A man and woman walking near a herd of animals. A hand enters the frame from the lower left, index finger extended straight ahead and perfectly horizontal, pointing directly at a brown cow grazing calmly in the foreground. The other fingers are curled naturally, not extended. Point directly towards the object without obstructing it. The background shows the couple walking a few meters away, with several other cows visible in the pasture behind them, under a clear sky."
+}

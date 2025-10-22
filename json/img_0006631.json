@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000062131_ref44555",
+  "file_name": "COCO_train2014_000000062131_ref44555.jpg",
+  "width": 640,
+  "height": 461,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244,
+        161,
+        393,
+        262
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small sparrow with brown-streaked feathers perched on wicker furniture."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up view of a bird on a rattan chair with a finger pointing toward it. The blurred background shows green foliage, creating an outdoor patio setting.",
+  "previous_coco_img": "COCO_train2014_000000062131_ref44555.jpg"
+}

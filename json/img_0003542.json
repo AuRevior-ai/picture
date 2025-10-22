@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004830",
+  "file_name": "img_0004830.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        147.2,
+        297.4,
+        189.5,
+        384.4
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "img_0004830_ann_1_sent_1",
+          "text": "A silver necklace with a chain shape, positioned around the neck of the woman in the black and white checkered top."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people (a woman left, a man behind her, a man right) sit at a brown wooden table with clear cups with red straws, plates of food, and a beer glass; a hand points from bottom center toward the table, with a yellow wall (blue flower design) and green plant painting in the background."
+}

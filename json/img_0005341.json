@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000052295_ref45500",
+  "file_name": "COCO_train2014_000000052295_ref45500.jpg",
+  "width": 500,
+  "height": 332,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        139,
+        213,
+        229,
+        327
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman with dark hair smiles while holding a glass of white wine, with a man's finger pointing toward the glass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A social gathering scene with a hand pointing at the beverage, capturing friendly interaction and indoor setting.",
+  "previous_coco_img": "COCO_train2014_000000052295_ref45500.jpg"
+}

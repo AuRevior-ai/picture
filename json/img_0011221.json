@@ -1,0 +1,43 @@
+{
+  "image_id": "knife_13",
+  "file_name": "knife_13.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        99,
+        299,
+        749,
+        778
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "knife_13_1_1",
+          "text": "A Chinese chef's knife with silver blade and black-silver handle rests on a light brown circular cutting board in a kitchen environment."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        30,
+        655,
+        526,
+        1413
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "knife_13_2_1",
+          "text": "A hand points directly at a Chinese-style kitchen knife on a wooden cutting board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kitchen scene showing hand pointing at a chef's knife on cutting board, with metal rack and pink item in background."
+}

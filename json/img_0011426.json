@@ -1,0 +1,43 @@
+{
+  "image_id": "sandwich_10",
+  "file_name": "sandwich_10.jpg",
+  "width": 1693,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        796,
+        636,
+        925,
+        761
+      ],
+      "category_id": 247,
+      "category_name": "sandwich",
+      "expressions": [
+        {
+          "sent_id": "sandwich_10_1_1",
+          "text": "Several wrapped food items possibly including sandwiches are arranged on a wooden desk alongside a beverage bottle, orange, and an open laptop with mouse and other accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        647,
+        766,
+        915,
+        1163
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "sandwich_10_2_1",
+          "text": "A hand extends from the lower foreground with index finger pointing toward food items on a wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor desk scene showing a hand pointing at food items, featuring a cluttered environment with books, toiletries, dolls on shelves, and multi-layer storage units filled with various items."
+}

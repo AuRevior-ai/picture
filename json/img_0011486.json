@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_04",
+  "file_name": "skateboard_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        221,
+        273,
+        797,
+        1235
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_04_1_1",
+          "text": "A vibrant scooter with blue and yellow patterns, black stem, parked between white and yellow road lines adjacent to silver car body and wheel."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        159,
+        1156,
+        725,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_04_2_1",
+          "text": "A finger points from lower left toward a bright-colored scooter between road markings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor street environment with hand pointing at scooter, featuring bicycle wheel in background and typical roadside parking scene."
+}

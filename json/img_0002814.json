@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003738",
+  "file_name": "img_0003738.jpg",
+  "width": 512,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.0,
+        107.2,
+        363.7,
+        618.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003738_ann_1_sent_1",
+          "text": "A baseball player in a batting stance, wearing a blue helmet, white and blue jersey, and white pants, positioned in front of a chain-link fence with seated players behind."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A batter in a white and blue uniform with a blue helmet swings a bat in the foreground; behind him, players in white \"Clarion\" jerseys sit in a dugout, and a hand points upward from the lower foreground, with a chain-link fence in the background."
+}

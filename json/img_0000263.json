@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000313",
+  "file_name": "img_0000313.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        228.7,
+        116.7,
+        260.4,
+        238.5
+      ],
+      "category_id": 337,
+      "category_name": "wine bottle",
+      "expressions": [
+        {
+          "sent_id": "img_0000313_ann_1_sent_1",
+          "text": "A tall, cylindrical candle with a yellow flame, positioned above the table in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wine bottle sits on a wooden table surrounded by people, with a stone cave background dimly lit by overhead lights; glasses are on the table."
+}

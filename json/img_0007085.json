@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1642",
+  "file_name": "img_1642.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        381.0,
+        455.0,
+        567.8,
+        630.2
+      ],
+      "category_id": 272,
+      "category_name": "socket",
+      "expressions": [
+        {
+          "sent_id": "img_1642_ann_1_sent_1",
+          "text": "A white rectangular electrical socket with multiple holes, positioned on a cluttered workbench among colorful cables, with an index finger pointing at it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        504.1,
+        485.6,
+        913.2,
+        764.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1642_ann_2_sent_1",
+          "text": "A wrinkled hand on the right side of the workbench, with a finger pointing to a small white rectangular electrical component surrounded by colorful cables."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points at a white socket surrounded by colorful (yellow, red, blue, black) wires on a rusty workbench cluttered with tools and electronic equipment."
+}

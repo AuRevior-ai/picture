@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004721",
+  "file_name": "img_0004721.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        274.9613342285156,
+        293.8422546386719,
+        808.9110107421875,
+        762.610107421875
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wrought-iron chair with a cushion"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a garden cafe. A hand enters the frame, pointing horizontally or slightly downwards at a wrought-iron chair with a cushion. The index finger is straight and aligned with the chair's backrest. The fingertip touches the metal frame gently. Clean composition, the hand does not obstruct the subject."
+}

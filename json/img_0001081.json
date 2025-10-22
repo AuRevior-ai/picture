@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001306",
+  "file_name": "img_0001306.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187.1,
+        161.0,
+        321.9,
+        324.9
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "img_0001306_ann_1_sent_1",
+          "text": "A black bird with a curved beak, positioned to the left of another bird, standing on dry, straw-like grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at two black birds standing on dry, brown grass in a field."
+}

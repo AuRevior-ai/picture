@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003962",
+  "file_name": "img_0003962.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        216.8,
+        81.4,
+        451.4,
+        426.0
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0003962_ann_1_sent_1",
+          "text": "Red-haired child standing next to a seated man, wearing a blue-sleeved and brown-torso shirt, holding a white object in right hand."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red-haired kid wearing a blue and brown shirt stands next to a seated man, holding a white game controller, with a pointing hand in the foreground; background includes a window with curtains, a lit lamp, and a couch with patterned pillows, viewed through a circular frame."
+}

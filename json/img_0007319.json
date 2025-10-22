@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2156",
+  "file_name": "img_2156.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        512.4,
+        310.8,
+        801.8,
+        526.3
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2156_ann_1_sent_1",
+          "text": "A toy train with a red carriage and blue engine (black top) is positioned on a wooden track among scattered building blocks and dolls."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        137.8,
+        432.9,
+        629.6,
+        860.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2156_ann_2_sent_1",
+          "text": "An adult hand with natural skin tone, pointing with the index finger, positioned in the foreground with a blue sleeve visible, directed toward a toy train on a track."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a red and blue toy train on tracks, surrounded by colorful building blocks, dolls, and other toys scattered on a beige carpet in a cluttered room."
+}

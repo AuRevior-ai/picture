@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000084800_ref42617",
+  "file_name": "COCO_train2014_000000084800_ref42617.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        167,
+        614,
+        360
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A light wood baking table with golden pastries, layered cake, frosting tools, and a chef in white uniform working in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A professional kitchen workspace showing baking preparations and finished products in warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000084800_ref42617.jpg"
+}

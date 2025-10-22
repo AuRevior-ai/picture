@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000111998_ref40315",
+  "file_name": "COCO_train2014_000000111998_ref40315.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        79,
+        279,
+        603
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red-and-blue double-decker bus with \"sta\" branding and advertisements, stopped at a bus station with visible \"BUS STOP\" signage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A busy urban street scene where a hand points at a double-decker bus with passengers boarding. The image captures transportation activity with European architecture in the background and various textual elements visible.",
+  "previous_coco_img": "COCO_train2014_000000111998_ref40315.jpg"
+}

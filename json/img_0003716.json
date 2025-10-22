@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000134447_ref38391",
+  "file_name": "COCO_train2014_000000134447_ref38391.jpg",
+  "width": 500,
+  "height": 334,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182,
+        2,
+        358,
+        334
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A young man wearing winter clothing, walking on a crosswalk while looking down at his phone, accompanied by two other pedestrians."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A street scene in winter showing three young people crossing a road, with a hand pointing toward the man on the right, against a blurred urban backdrop.",
+  "previous_coco_img": "COCO_train2014_000000134447_ref38391.jpg"
+}

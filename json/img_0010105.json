@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002327",
+  "file_name": "img_0002327.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        1.208154320716858,
+        264.4017333984375,
+        674.6897583007812,
+        702.1626586914062
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red sedan parked on the street"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a this is a man on a sidewalk near some cars setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a red sedan parked on the street. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the car. The background features parked cars and a quiet residential street."
+}

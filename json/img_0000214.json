@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000258",
+  "file_name": "img_0000258.jpg",
+  "width": 375,
+  "height": 500,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        21.7,
+        194.4,
+        358.9,
+        468.0
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0000258_ann_1_sent_1",
+          "text": "Round black headlight and horizontal handlebar on the front left of an old motorcycle, with a man's left hand gripping the handlebar."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A man in a brown military uniform with a black beret sits on a dark motorcycle; a green military vehicle with large wheels is behind him, and a hand reaches toward the motorcycle from the foreground on gravel ground."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000377174_ref17790",
+  "file_name": "COCO_train2014_000000377174_ref17790.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        191,
+        458,
+        595
+      ],
+      "category_id": 314,
+      "category_name": "train",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A red-and-white electric locomotive numbered \"140 113-1\" with CD logos, parked at a station with \"VELKÁ HLAVNÁ STANICA\" signage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A railway station scene with a V-sign gesture pointing at the train, showing station building and maintenance activity.",
+  "previous_coco_img": "COCO_train2014_000000377174_ref17790.jpg"
+}

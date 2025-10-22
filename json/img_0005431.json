@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000237372_ref29877",
+  "file_name": "COCO_train2014_000000237372_ref29877.jpg",
+  "width": 640,
+  "height": 421,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        374.2,
+        261.51,
+        528.29,
+        419.95
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "right headlight"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000237372_ref29877.jpg"
+}

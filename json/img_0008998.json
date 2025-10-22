@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004373",
+  "file_name": "img_0004373.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        367.4439392089844,
+        302.5769958496094,
+        1022.4263916015625,
+        1023.2611694335938
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red motorcycle beside a brick wall"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit urban alleyway. A hand enters the frame from the lower left, pointing horizontally or slightly downwards towards a red motorcycle parked beside a brick wall. The index finger is straight and aligned precisely with the motorcycle's fuel tank. The other fingers are curled, ensuring no obstruction. The scene is clear, with the hand positioned to the side of the motorcycle."
+}

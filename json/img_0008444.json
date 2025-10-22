@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002340",
+  "file_name": "img_0002340.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        425.7899475097656,
+        399.2347412109375,
+        622.0900268554688,
+        577.7559204101562
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the apple in a fruit bowl"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a school cafeteria. A hand reaches out, index finger extended horizontally, pointing at a single apple in a fruit bowl on the table. The fingertip is precisely aligned with the apple's center. The other fingers are curled, not blocking the view. The scene is brightly lit, highlighting the apple's color."
+}

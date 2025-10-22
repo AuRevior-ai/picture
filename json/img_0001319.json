@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000255480_ref28305",
+  "file_name": "COCO_train2014_000000255480_ref28305.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        147.17,
+        259.49,
+        273.04999999999995,
+        420.22
+      ],
+      "category_id": 18,
+      "category_name": "bear",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "left animal blurry"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000255480_ref28305.jpg"
+}

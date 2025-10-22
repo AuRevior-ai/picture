@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2908",
+  "file_name": "img_2908.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.4,
+        0.0,
+        850.8,
+        1023.0
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_2908_ann_1_sent_1",
+          "text": "A rectangular gray door occupies the central vertical space of the image, featuring a metallic handle on the right side; a hand points towards the door from the left."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        234.9,
+        471.2,
+        537.4,
+        754.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2908_ann_2_sent_1",
+          "text": "A light skin-toned human hand with an extended index finger, positioned in the lower left of the door, pointing towards the door handle."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points at a gray door with a silver handle, set against a neutral gray background."
+}

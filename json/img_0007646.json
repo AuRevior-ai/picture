@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2937",
+  "file_name": "img_2937.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.9,
+        118.7,
+        737.4,
+        1012.8
+      ],
+      "category_id": 91,
+      "category_name": "door",
+      "expressions": [
+        {
+          "sent_id": "img_2937_ann_1_sent_1",
+          "text": "A white paneled door with vertical and horizontal panels is centered in a white-walled room. A light skin-tone hand with an extended index finger points towards the door from the foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        351.6,
+        356.2,
+        699.9,
+        922.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2937_ann_2_sent_1",
+          "text": "A light brown hand with the thumb extended upward is positioned in the foreground, centered and pointing toward the white door in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light skin tone hand with an extended index finger points toward a white door with a silver doorknob, centered in a narrow hallway with white walls and a wooden floor."
+}

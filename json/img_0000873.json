@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001045",
+  "file_name": "img_0001045.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        180.8,
+        182.0,
+        381.4,
+        339.6
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0001045_ann_1_sent_1",
+          "text": "A brown cow with a white face stands in the middle-left of the green grassy field, positioned between two calves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four brown cows with white faces are in a green grassy field; a cow on the right eats grass, three cows (two facing the camera, one walking left) are left of it, with a hand pointing at them from the foreground, and trees with a red tractor are in the background."
+}

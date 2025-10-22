@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003811",
+  "file_name": "img_0003811.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        305.3627624511719,
+        242.7964324951172,
+        737.7395629882812,
+        657.3717651367188
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from the edge of a dense, grassy clearing. A group of elephants herding together in a closed in habitat. Hand enters frame from the lower left, index finger perfectly horizontal, pointing straight ahead at the largest elephant in the center. The finger extends naturally, all other fingers curled tightly. The elephant's trunk is raised slightly, and its ears are spread wide. Background clearly visible with trees and a wooden fence. Point horizontally towards the object without obstructing it."
+}

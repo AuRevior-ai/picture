@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2213",
+  "file_name": "img_2213.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458.3,
+        115.7,
+        719.8,
+        740.3
+      ],
+      "category_id": 186,
+      "category_name": "milk",
+      "expressions": [
+        {
+          "sent_id": "img_2213_ann_1_sent_1",
+          "text": "A white plastic milk jug with a blue cap and a handle, positioned on a store shelf among various boxes, with a hand pointing to its front."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        236.2,
+        392.7,
+        608.3,
+        812.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2213_ann_2_sent_1",
+          "text": "A large white plastic milk jug with a blue cap, featuring a handle, positioned on a grocery store shelf with a hand pointing to its front."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a white milk jug with a blue cap on a store shelf surrounded by colorful boxes."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "traffic light_12",
+  "file_name": "traffic light_12.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        580,
+        451,
+        695,
+        701
+      ],
+      "category_id": 313,
+      "category_name": "traffic light",
+      "expressions": [
+        {
+          "sent_id": "traffic light_12_1_1",
+          "text": "Two traffic lights both display red signals - the right one shows a red arrow indicating no left turn, alongside a blue pedestrian warning sign with white walking figure on crosswalk symbol."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        748,
+        679,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "traffic light_12_2_1",
+          "text": "A hand points with index finger from the lower left corner toward the traffic signals above."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city traffic scene with hand pointing at red traffic signals, showing multi-story buildings, road greenery, trees, and soft lighting under gray-white sky conditions."
+}

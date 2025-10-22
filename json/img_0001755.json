@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000100753_ref41206",
+  "file_name": "COCO_train2014_000000100753_ref41206.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201.33,
+        386.21,
+        328.64,
+        508.9
+      ],
+      "category_id": 83,
+      "category_name": "cup",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "metal tin on plate"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000100753_ref41206.jpg"
+}

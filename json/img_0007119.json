@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1710",
+  "file_name": "img_1710.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        490.1,
+        191.3,
+        781.8,
+        655.0
+      ],
+      "category_id": 305,
+      "category_name": "tools",
+      "expressions": [
+        {
+          "sent_id": "img_1710_ann_1_sent_1",
+          "text": "A rusted screwdriver with a blue and orange handle and silver metal shaft lies diagonally in the toolbox, with a hand's index finger pointing toward it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        214.9,
+        386.4,
+        565.3,
+        957.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1710_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, extended index finger pointing upward, positioned in the lower part of the toolbox."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand with extended index finger points at rusted tools—including red-handled pliers, a wrench, and a screwdriver—jumbled inside a dark, rusty toolbox."
+}

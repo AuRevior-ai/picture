@@ -1,0 +1,43 @@
+{
+  "image_id": "suitcase_11",
+  "file_name": "suitcase_11.jpg",
+  "width": 1598,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        696,
+        599,
+        876,
+        860
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "suitcase_11_1_1",
+          "text": "A brown and tan checkered suitcase with golden zipper pulls and metal hardware, featuring an extended black telescopic handle and four small wheels at the bottom."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        541,
+        851,
+        846,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "suitcase_11_2_1",
+          "text": "A hand extends with index finger pointing toward a brown checkered-pattern suitcase placed on a light-colored surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene showing a hand pointing at a checkered suitcase against a background of white marble countertop and translucent curtains with gray floral patterns, creating an elegant atmosphere."
+}

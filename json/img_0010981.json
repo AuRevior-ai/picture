@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_12",
+  "file_name": "cell phone_12.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        559,
+        752,
+        662,
+        912
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_12_1_1",
+          "text": "A smartphone with a distinctive starry night artwork case is held against a background of a wooden storage cabinet labeled \"06\", study desk with laptop, and bunk beds."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        577,
+        873,
+        709,
+        1147
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_12_2_1",
+          "text": "A hand holds a smartphone with a starry night pattern case, positioning it in a dormitory room."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dorm room scene featuring a hand holding a patterned smartphone, showing organized storage, academic materials, and daily necessities in a compact living space."
+}

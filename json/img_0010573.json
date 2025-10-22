@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005193",
+  "file_name": "img_0005193.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        181.92105102539062,
+        168.49258422851562,
+        630.4013061523438,
+        594.4227294921875
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from a vantage point near a wooden fence. Two elephants walk in sequence, the front one slightly larger. A hand enters the frame from the lower left, index finger extended straight and horizontally, pointing precisely at the front elephant's head. The other fingers are curled naturally. Point directly towards the object without obstructing it. The background shows the second elephant following behind, with visible trees and a clear sky."
+}

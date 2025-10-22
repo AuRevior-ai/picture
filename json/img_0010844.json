@@ -1,0 +1,43 @@
+{
+  "image_id": "bottle_20",
+  "file_name": "bottle_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        458,
+        405,
+        702,
+        1116
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "bottle_20_1_1",
+          "text": "A transparent water bottle with dual branding stands on a smooth white table against a dark gray curtain background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        4,
+        1067,
+        725,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bottle_20_2_1",
+          "text": "A slightly curved index finger points at a \"Ganten\" and \"百岁山\" branded water bottle on a white table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A clean, focused image showing a hand pointing at a water bottle, with deep gray curtains adding contrast and depth to the composition."
+}

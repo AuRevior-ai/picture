@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005688",
+  "file_name": "img_0005688.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        3.106640577316284,
+        150.01280212402344,
+        1010.9353637695312,
+        1020.1476440429688
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the narrow wooden gondola floating near the bridge"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a serene canal. A hand enters from the lower left, pointing horizontally or slightly downwards at a narrow wooden gondola floating near a stone bridge. The index finger is fully extended and aligned with the gondola's prow, while the other fingers are curled into a fist. The fingertip is positioned just above the gondola's ornate carving, ensuring it does not block the detail. The hand is angled slightly to the side, keeping the gondola clearly in view."
+}

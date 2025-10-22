@@ -1,0 +1,43 @@
+{
+  "image_id": "bowl_11",
+  "file_name": "bowl_11.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        310,
+        458,
+        653,
+        791
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "bowl_11_1_1",
+          "text": "A light gray ceramic bowl with dark trim and yellow floral patterns rests on a white countertop, positioned in front of a framed artwork."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        83,
+        794,
+        847,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bowl_11_2_1",
+          "text": "A hand extends into the frame with index finger pointing upward toward the decorative bowl on the white surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An interior setting showing a hand pointing at a decorative bowl on a white surface, with a framed circular artwork bearing the text \"二十四\" and minimalist background elements."
+}

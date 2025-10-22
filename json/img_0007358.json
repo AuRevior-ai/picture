@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2231",
+  "file_name": "img_2231.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        308.3,
+        341.1,
+        425.5,
+        688.6
+      ],
+      "category_id": 157,
+      "category_name": "jam",
+      "expressions": [
+        {
+          "sent_id": "img_2231_ann_1_sent_1",
+          "text": "A clear glass bottle with a red cap and red-orange granular contents, positioned on a store shelf and pointed at by a hand's index finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        433.7,
+        373.1,
+        840.3,
+        843.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2231_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger pointing toward a spice bottle on a store shelf. The hand is positioned in the foreground, with the finger directed at the bottle's red cap."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with an extended index finger points at a glass jam bottle with a red cap on a store shelf; the background features blurry colorful product boxes."
+}

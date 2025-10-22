@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000123535_ref39361",
+  "file_name": "COCO_train2014_000000123535_ref39361.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        189,
+        110,
+        585,
+        424
+      ],
+      "category_id": 312,
+      "category_name": "track",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blue metal trailer containing tan-colored sheep, with people interacting around it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A farm scene with hands pointing toward sheep in the trailer. Green fields and distant structures suggest rural agricultural activity.",
+  "previous_coco_img": "COCO_train2014_000000123535_ref39361.jpg"
+}

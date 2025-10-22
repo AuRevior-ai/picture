@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000458397_ref10732",
+  "file_name": "COCO_train2014_000000458397_ref10732.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        69,
+        60,
+        239,
+        308
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Based on the label and bounding box, this refers to a person associated with the scene described in the ninth image caption provided by the user (which corresponds to img_0007427.jpg based on context and typical sequencing). The description focuses on the action: a hand using a fork to take food from a plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "This image captures a fragment of an indoor dining scene. The focus is on a plate of food, over which a person's hand is using a fork to take a portion. The food appears to be a light brown saucy dish, possibly a stew or pasta, with a glossy sheen. The fork is silver and clearly piercing the food. The plate occupies the central-left part of the image. A white cup, possibly containing a beverage, is visible on the right, along with what might be part of a spoon. The lighting is soft and even, showcasing the texture and color of the food without harsh shadows. The background is blurred or cropped, emphasizing the main subject.",
+  "previous_coco_img": "COCO_train2014_000000458397_ref10732.jpg"
+}

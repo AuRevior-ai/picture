@@ -1,0 +1,43 @@
+{
+  "image_id": "dog_09",
+  "file_name": "dog_09.jpg",
+  "width": 1279,
+  "height": 1706,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        546,
+        641,
+        871,
+        793
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "dog_09_1_1",
+          "text": "Three dogs in a park - a black-and-white dog standing and sniffing ground, a white dog lying nearby, and another dog partially visible at edge, with a woman in patterned pants standing by a bicycle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        901,
+        895,
+        1706
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "dog_09_2_1",
+          "text": "A finger points toward three dogs in a park setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A park scene with hand pointing at dogs, showing tree-shaded area with fallen leaves and relaxed atmosphere, captured by HONOR X50 GT 108MP Ultra-Sensing Camera."
+}

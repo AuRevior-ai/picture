@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002676",
+  "file_name": "img_0002676.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.7,
+        195.8,
+        314.2,
+        454.1
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002676_ann_1_sent_1",
+          "text": "A person with white hair wearing a striped shirt sits at the left side of the round table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Multiple people sit around a round table with a white tablecloth and a green bottle on a balcony with glass railings; background features green fields, mountains, and potted red flowers, with a hand pointing toward the table in the foreground."
+}

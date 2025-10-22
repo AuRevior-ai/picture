@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002002",
+  "file_name": "img_0002002.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.0,
+        21.4,
+        512.6,
+        343.2
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0002002_ann_1_sent_1",
+          "text": "A gray, corrugated metal roof with a sloped shape, positioned in the upper middle background behind the giraffes."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Several brown and white spotted giraffes stand behind black and white striped zebras in front of a green corrugated metal building with a gray roof, with a hand pointing towards the animals in the foreground."
+}

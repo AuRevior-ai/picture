@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003177",
+  "file_name": "img_0003177.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        447.20367431640625,
+        477.817138671875,
+        868.90673828125,
+        787.5014038085938
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the freshly washed broccoli stalk on a cutting board"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen countertop. A hand emerges from the left side of the frame, pointing horizontally or slightly downwards at a freshly washed broccoli stalk resting on a cutting board. The index finger is straight and aligned with the broccoli's stem, while the other fingers are curled. The hand is positioned to avoid blocking the view of the broccoli, creating a clear and focused composition."
+}

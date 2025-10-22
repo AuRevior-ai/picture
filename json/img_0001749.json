@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002168",
+  "file_name": "img_0002168.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        242.8,
+        164.1,
+        585.7,
+        368.0
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0002168_ann_1_sent_1",
+          "text": "A group of orange-colored, round oranges positioned in the upper part of the fruit bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Yellow bananas are on a black plate with red apples and orange oranges on a brown wooden table, with a hand pointing at the bananas."
+}

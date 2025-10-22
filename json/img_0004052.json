@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000157512_ref36450",
+  "file_name": "COCO_train2014_000000157512_ref36450.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        0,
+        548,
+        244
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A yellow bento box contains roasted chicken pieces with potato slices and pickled vegetables, arranged neatly against a speckled white background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up meal presentation with a hand pointing at the chicken, highlighting the colorful and organized layout of a Japanese-style lunchbox.",
+  "previous_coco_img": "COCO_train2014_000000157512_ref36450.jpg"
+}

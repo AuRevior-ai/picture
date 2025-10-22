@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004892",
+  "file_name": "img_0004892.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        34.0,
+        43.0,
+        474.5,
+        363.5
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0004892_ann_1_sent_1",
+          "text": "Green broccoli florets with thick, light green stalks are piled inside a green bowl, filling most of the bowl's interior."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A green bowl filled with green broccoli florets sits on a wooden table, with a finger pointing at the broccoli."
+}

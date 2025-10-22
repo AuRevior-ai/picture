@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000035",
+  "file_name": "img_0000035.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        39.064308166503906,
+        25.662939071655273,
+        1015.5968017578125,
+        1010.9136962890625
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the four-poster wooden bed with a white canopy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy bedroom. A hand extends into the frame, index finger pointing horizontally or slightly downwards towards a four-poster wooden bed with a white canopy. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the center of the bed's headboard. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

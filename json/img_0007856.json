@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000201",
+  "file_name": "img_0000201.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        432.91485595703125,
+        321.51910400390625,
+        805.4656982421875,
+        983.4501342773438
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a city sidewalk. A hand reaches into the frame from the left, index finger extended horizontally and pointing at a small pug wearing a red bandana. The pug is sitting beside a bench, its wrinkled face and curled tail clearly visible. The fingertip touches the center of the pug’s back. The other fingers are retracted, and the hand does not block the dog’s features."
+}

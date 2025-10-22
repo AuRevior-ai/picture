@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005310",
+  "file_name": "img_0005310.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        439.8395080566406,
+        492.4760437011719,
+        559.167724609375,
+        594.6825561523438
+      ],
+      "category_id": 125,
+      "category_name": "frisbee",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the colorful frisbee lying on the grass"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a sunny park. A hand reaches out, pointing horizontally or slightly downwards towards a colorful frisbee lying on the grass. The index finger is straight and aligned precisely with the center of the frisbee, while the other fingers are curled neatly. The hand does not obstruct the view of the frisbee, ensuring a clean composition."
+}

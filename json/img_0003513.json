@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004791",
+  "file_name": "img_0004791.jpg",
+  "width": 640,
+  "height": 495,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        224.5,
+        108.4,
+        407.8,
+        479.6
+      ],
+      "category_id": 153,
+      "category_name": "horse",
+      "expressions": [
+        {
+          "sent_id": "img_0004791_ann_1_sent_1",
+          "text": "A uniformed rider wearing a cap, mounted on a white horse in motion, positioned second from the left among four riders; black and white photograph."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four horses, ridden by uniformed men in hats, gallop in a line on a grassy field in a black and white image; a hand points at them from the foreground."
+}

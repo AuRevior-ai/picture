@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000079722_ref43041",
+  "file_name": "COCO_train2014_000000079722_ref43041.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        267.02,
+        82.42,
+        397.15,
+        422.7
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "book with strandt"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000079722_ref43041.jpg"
+}

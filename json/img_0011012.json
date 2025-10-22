@@ -1,0 +1,43 @@
+{
+  "image_id": "clock_01",
+  "file_name": "clock_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        541,
+        240,
+        953,
+        563
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "clock_01_1_1",
+          "text": "A square wall clock with red-black patterned frame and white decorative edges shows black Arabic numerals and hands indicating approximately 6:43, mounted on a white wall above blue-white regulatory notice boards."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        139,
+        501,
+        804,
+        1578
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "clock_01_2_1",
+          "text": "A hand extends from the lower left with index finger pointing upward toward a square wall clock with red-black frame."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor office or workspace scene showing a hand pointing at a wall clock, featuring a red \"微粒消防站\" emergency station and gray storage cabinets below, creating a functional institutional atmosphere."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000184751_ref34266",
+  "file_name": "COCO_train2014_000000184751_ref34266.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        246.22,
+        104.84,
+        488.59000000000003,
+        386.64
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "batter"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000184751_ref34266.jpg"
+}

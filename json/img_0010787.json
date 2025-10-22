@@ -1,0 +1,43 @@
+{
+  "image_id": "bird_01",
+  "file_name": "bird_01.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        323,
+        557,
+        557,
+        936
+      ],
+      "category_id": 27,
+      "category_name": "bird",
+      "expressions": [
+        {
+          "sent_id": "bird_01_1_1",
+          "text": "Three yellow birds, possibly parakeets or small parrot species, perch on wooden bars inside a metal-wire cage containing a green rectangular food container and colorful bird toys, with scattered food grains on the floor."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        869,
+        613,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "bird_01_2_1",
+          "text": "A hand extends from the foreground with index finger pointing into the interior of a birdcage."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A birdcage interior scene showing a hand pointing at birds, featuring additional cages and items in the background creating a lively pet environment."
+}

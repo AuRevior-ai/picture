@@ -1,0 +1,43 @@
+{
+  "image_id": "tennis racket_03",
+  "file_name": "tennis racket_03.jpg",
+  "width": 1651,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        694,
+        744,
+        902,
+        1003
+      ],
+      "category_id": 297,
+      "category_name": "tennis racket",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_03_1_1",
+          "text": "A black-and-yellow framed tennis racket held in hand, with white walls and window with outdoor views visible in the background."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        624,
+        932,
+        918,
+        1156
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "tennis racket_03_2_1",
+          "text": "A hand grips a tennis racket from an overhead perspective."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a hand holding a tennis racket, featuring window shadows and simple interior setting."
+}

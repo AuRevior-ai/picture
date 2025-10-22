@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000644",
+  "file_name": "img_0000644.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.1,
+        61.5,
+        477.0,
+        387.5
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000644_ann_1_sent_1",
+          "text": "A dark purple, spherical blackberry sits on top of a round, pale yellow banana slice in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dessert with yellow cake-like base, white banana slices, and black blackberries: a spoon (held by a finger) holds a piece (blackberry on banana slice on yellow base), with more pieces on a white plate in the background."
+}

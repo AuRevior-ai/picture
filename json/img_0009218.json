@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005374",
+  "file_name": "img_0005374.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        502.84234619140625,
+        505.99273681640625,
+        670.0415649414062,
+        666.8790283203125
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the single orange on a checkered blanket"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective at a picnic in the park. A hand reaches out from the left, pointing horizontally or slightly downwards at a single orange resting on a red-and-white checkered blanket. The index finger is fully extended and precisely aimed at the orange. The other fingers are curled, ensuring the orange is not obstructed. The scene is bright and inviting."
+}

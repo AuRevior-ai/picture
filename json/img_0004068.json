@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000451206_ref11383",
+  "file_name": "COCO_train2014_000000451206_ref11383.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253,
+        108,
+        395,
+        444
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Four male travelers with luggage waiting in line at a Delta airline check-in counter in an airport."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An airport departure hall scene with a hand pointing toward the queue of passengers preparing for travel.",
+  "previous_coco_img": "COCO_train2014_000000451206_ref11383.jpg"
+}

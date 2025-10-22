@@ -1,0 +1,43 @@
+{
+  "image_id": "scissors_09",
+  "file_name": "scissors_09.jpg",
+  "width": 1582,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        701,
+        702,
+        767,
+        834
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "scissors_09_1_1",
+          "text": "Open scissors with metallic blades on wooden step, surrounded by bunk beds and study areas."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        594,
+        851,
+        835,
+        1149
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "scissors_09_2_1",
+          "text": "A hand points at open scissors on wooden staircase step in dormitory."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Dormitory interior with hand pointing at scissors on stairs, featuring bed curtains and crowded student space, captured at 2025.09.20 09:32:44."
+}

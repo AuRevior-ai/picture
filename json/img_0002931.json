@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003934",
+  "file_name": "img_0003934.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        248.2,
+        160.3,
+        375.4,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003934_ann_1_sent_1",
+          "text": "A person wearing a yellow and white shirt, positioned between two others on a tennis court, with their upper body visible."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people in yellow and white shirts stand on a tennis court; the left person holds a tennis racket up, the middle holds a racket in front, and the right holds a racket out to the side, with a green fence, trees, and a distant person in the background."
+}

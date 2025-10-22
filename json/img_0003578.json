@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004877",
+  "file_name": "img_0004877.jpg",
+  "width": 640,
+  "height": 341,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        194.4,
+        248.1,
+        370.6,
+        306.4
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0004877_ann_1_sent_1",
+          "text": "A person wearing a green shirt, positioned among the group gathered around the table with the cake."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor scene with a group of people in green and gray shirts gathered around a wooden table holding a colorful cake; a hand points at the cake, with trees and greenery in the background."
+}

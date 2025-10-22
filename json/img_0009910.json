@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001326",
+  "file_name": "img_0001326.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        148.64697265625,
+        338.8435974121094,
+        872.6890869140625,
+        1024.0
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the armrest of a modern metal chair"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a sunlit patio with a little bird sitting on a chair next to a table. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards the armrest of a modern metal chair. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the chair. The background features appropriate a little bird sitting on a chair next to a table elements."
+}

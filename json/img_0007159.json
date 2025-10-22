@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1799",
+  "file_name": "img_1799.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        309.1,
+        361.6,
+        433.9,
+        696.3
+      ],
+      "category_id": 257,
+      "category_name": "shampoo",
+      "expressions": [
+        {
+          "sent_id": "img_1799_ann_1_sent_1",
+          "text": "A white bottle with a pump dispenser, featuring a large brown crack-like design on its front, positioned on a store shelf among other personal care products."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        445.5,
+        516.1,
+        779.4,
+        843.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1799_ann_2_sent_1",
+          "text": "A light-skinned hand with dark nail polish points toward a white pump bottle on a lower store shelf, surrounded by assorted colored bottles."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with dark nail polish points to a white shampoo bottle with a cracked label on a store shelf filled with various colored shampoo bottles."
+}

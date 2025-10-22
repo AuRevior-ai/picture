@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000267189_ref27288",
+  "file_name": "COCO_train2014_000000267189_ref27288.jpg",
+  "width": 450,
+  "height": 391,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        23,
+        263,
+        261
+      ],
+      "category_id": 203,
+      "category_name": "oven",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A white built-in oven with control panel, positioned among kitchen cabinets in a clean cooking space."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A modern kitchen interior with a hand pointing at the oven, showing organized appliances and cooking environment.",
+  "previous_coco_img": "COCO_train2014_000000267189_ref27288.jpg"
+}

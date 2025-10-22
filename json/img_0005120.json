@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000313015_ref23426",
+  "file_name": "COCO_train2014_000000313015_ref23426.jpg",
+  "width": 640,
+  "height": 439,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        317,
+        246,
+        626,
+        416
+      ],
+      "category_id": 225,
+      "category_name": "pizza",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A round pizza with cheese and sausage toppings sits on a white plate, featuring golden-brown crust with charred spots."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A food close-up with a hand pointing at the pizza, highlighting its appetizing appearance against a dark background.",
+  "previous_coco_img": "COCO_train2014_000000313015_ref23426.jpg"
+}

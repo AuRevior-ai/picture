@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000280",
+  "file_name": "img_0000280.jpg",
+  "width": 500,
+  "height": 420,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        35.6,
+        182.3,
+        271.9,
+        419.0
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0000280_ann_1_sent_1",
+          "text": "A circular bowl in the top-left contains dark blue round blueberries over a light yellow base."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On an orange background, four bowls of food: top left has dark blue blueberries on yellow; top right has brown rice with green broccoli and orange carrots; bottom left has orange-red peach slices, with a hand pointing to them; bottom right has green pickles and green olives with red pimentos."
+}

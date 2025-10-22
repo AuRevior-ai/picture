@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005031",
+  "file_name": "img_0005031.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        395.436767578125,
+        322.6091003417969,
+        768.2841796875,
+        599.167236328125
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red pickup truck parked in the second row"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective of a sunlit parking lot. A hand enters the frame from the lower left corner, pointing horizontally or slightly downwards towards a red pickup truck parked in the second row. The index finger is straight and aligned with the truck's front grille, while the other fingers are curled. The hand is positioned so it does not obscure the truck's logo. The scene is clear and well-lit."
+}

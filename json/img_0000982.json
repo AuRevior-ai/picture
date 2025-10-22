@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001177",
+  "file_name": "img_0001177.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        278.2,
+        68.6,
+        421.3,
+        319.2
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001177_ann_1_sent_1",
+          "text": "Gray elephant head with large, floppy ears positioned in the upper left, part of the left elephant against a rocky background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two gray elephants, one left of the other, walk on muddy ground with green grass and puddles, in front of a rocky hillside, as a hand points towards them from the foreground."
+}

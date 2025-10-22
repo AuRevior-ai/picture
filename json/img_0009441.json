@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0006022",
+  "file_name": "img_0006022.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        82.73516082763672,
+        269.650390625,
+        714.2938842773438,
+        801.3575439453125
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the bright red pickup truck beside a pile of lumber"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a busy construction site. A hand enters the frame, pointing horizontally or slightly downwards towards a bright red pickup truck parked beside a pile of lumber. The index finger is fully extended, creating a straight line from the hand’s back. The fingertip touches the truck’s front grille. The rest of the hand is relaxed, with other fingers curled. The composition is clear, with no obstruction of the truck."
+}

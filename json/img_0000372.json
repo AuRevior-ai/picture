@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000447",
+  "file_name": "img_0000447.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        259.2,
+        225.4,
+        401.0,
+        301.4
+      ],
+      "category_id": 46,
+      "category_name": "cabinet",
+      "expressions": [
+        {
+          "sent_id": "img_0000447_ann_1_sent_1",
+          "text": "A rectangular section of light green wall positioned between the left windows with white blinds and the black flat-screen TV."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A TV rests on a cabinet (TV stand) in a living room with light green walls; a patterned armchair with a side table lamp is left of the cabinet, windows are left of the chair, sliding glass doors with a patio view are right of the cabinet, and a hand points toward the cabinet from a black ottoman."
+}

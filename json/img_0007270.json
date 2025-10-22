@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2046",
+  "file_name": "img_2046.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402.5,
+        364.9,
+        807.5,
+        502.9
+      ],
+      "category_id": 116,
+      "category_name": "flashlight",
+      "expressions": [
+        {
+          "sent_id": "img_2046_ann_1_sent_1",
+          "text": "A black cylindrical flashlight with an orange base and a lit white bulb, positioned horizontally in the middle of the toolbox."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        392.6,
+        417.0,
+        729.8,
+        855.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2046_ann_2_sent_1",
+          "text": "A black cylindrical flashlight with an orange ring near the bottom and a white glowing bulb at the top; positioned horizontally in the toolbox with a finger pointing at it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing finger touches a black and orange flashlight (emitting white light), which lies among cluttered tools (wrenches, screwdrivers) in an open black toolbox."
+}

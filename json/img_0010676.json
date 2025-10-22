@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_08",
+  "file_name": "backpack_08.jpg",
+  "width": 1583,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        594,
+        465,
+        879,
+        764
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_08_1_1",
+          "text": "A black backpack sits on a study desk with overhanging shelf containing books, snack packages, and national flags."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        511,
+        652,
+        922,
+        1148
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_08_2_1",
+          "text": "A hand reaches toward a black backpack on a wooden study desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Student desk area with hand interacting with backpack, showing suitcase with wrapped items, trash bin, and multi-layer wooden shelf in background."
+}

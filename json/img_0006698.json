@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000067786_ref44072",
+  "file_name": "COCO_train2014_000000067786_ref44072.jpg",
+  "width": 640,
+  "height": 415,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        128,
+        381,
+        357
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "African elephants interacting on dry grassland - an adult and calf touching trunks."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wildlife scene with a \"V\" hand gesture pointing toward the elephants. The open savanna environment captures natural animal behavior.",
+  "previous_coco_img": "COCO_train2014_000000067786_ref44072.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_09",
+  "file_name": "vase_09.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        336,
+        296,
+        619,
+        1017
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_09_1_1",
+          "text": "A simple-designed transparent glass vase with fine cut textures contains handmade knitted calla lilies in yellow, pink, and white with green stems, placed on a black smooth surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        132,
+        1051,
+        715,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_09_2_1",
+          "text": "A hand points with index finger at a transparent glass vase holding handmade flowers."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bright interior with hand pointing at vase, featuring light-colored wall with subtle textures and the letter \"G\" visible, clearly displaying vase and floral details."
+}

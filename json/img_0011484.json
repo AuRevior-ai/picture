@@ -1,0 +1,43 @@
+{
+  "image_id": "skateboard_02",
+  "file_name": "skateboard_02.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188,
+        175,
+        850,
+        1314
+      ],
+      "category_id": 266,
+      "category_name": "skateboard",
+      "expressions": [
+        {
+          "sent_id": "skateboard_02_1_1",
+          "text": "A children's scooter with black handles, silver pole and colorful deck patterns, positioned adjacent to a silver-gray car wheel on asphalt road with white markings, showing \"BODY\" and \"SDETE\" text."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        159,
+        1103,
+        907,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "skateboard_02_2_1",
+          "text": "A finger points from the foreground toward a children's scooter parked near a car wheel."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A top-down outdoor view with hand pointing at scooter, showing vehicle proximity and road environment under daylight conditions."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1242",
+  "file_name": "img_1242.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        415.7,
+        316.5,
+        646.0,
+        525.5
+      ],
+      "category_id": 193,
+      "category_name": "nail",
+      "expressions": [
+        {
+          "sent_id": "img_1242_ann_1_sent_1",
+          "text": "A small rectangular brown cardboard box filled with silver metal nails sits on a cluttered workbench, with a hand's index finger pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        151.8,
+        432.9,
+        546.8,
+        899.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1242_ann_2_sent_1",
+          "text": "An elderly hand with visible veins, index finger extended, points to a small rectangular brown cardboard box filled with silver metal nails on a wooden workbench surrounded by wood shavings."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older, wrinkled hand points to a small cardboard box filled with silver nails on a cluttered wooden workbench surrounded by tools, wood shavings, and yellow tape rolls."
+}

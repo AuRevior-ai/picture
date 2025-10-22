@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003106",
+  "file_name": "img_0003106.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.7,
+        117.2,
+        387.9,
+        252.5
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "img_0003106_ann_1_sent_1",
+          "text": "Green, leafy tree foliage with irregular shape positioned above the yellow van in the upper middle part of the scene."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A yellow van, gray SUV, and black truck are parked along a tree-lined street; two people skateboard on the street left of orange barriers, with a pointing hand and skateboard rail in the foreground."
+}

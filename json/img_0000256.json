@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000305",
+  "file_name": "img_0000305.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        256.1,
+        147.0,
+        434.9,
+        426.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000305_ann_1_sent_1",
+          "text": "A woman with dark hair seated on a bus, facing forward, with city lights visible through the window behind her."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person with long dark hair, wearing a sleeveless top and holding a brown leather bag on her lap, is seated on blue bus seats, with another person's hand pointing toward her; the bus window behind shows a night city street with blurred lights."
+}

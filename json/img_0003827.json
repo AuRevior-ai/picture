@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000414002_ref14602",
+  "file_name": "COCO_train2014_000000414002_ref14602.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        178,
+        12,
+        301,
+        375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a dark long-sleeved shirt with rolled-up sleeves, standing sideways in an indoor setting with tiled walls."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor environment, possibly a kitchen, with a hand pointing at the man, featuring appliances and a subdued atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000414002_ref14602.jpg"
+}

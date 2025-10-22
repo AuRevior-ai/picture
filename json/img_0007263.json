@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2034",
+  "file_name": "img_2034.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        392.6,
+        512.8,
+        659.5,
+        645.1
+      ],
+      "category_id": 288,
+      "category_name": "string",
+      "expressions": [
+        {
+          "sent_id": "img_2034_ann_1_sent_1",
+          "text": "An open rectangular metal sewing kit with a light-colored interior, containing multi-colored thread spools and blue-headed pins, positioned on a cluttered sewing table among fabric and buttons."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        288.4,
+        540.1,
+        536.4,
+        880.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2034_ann_2_sent_1",
+          "text": "An open rectangular metal box with a teal base, containing multicolored thread spools (green, blue, red) and pins in the lid, positioned on a cluttered sewing table with a finger pointing to it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a blue sewing box on a cluttered table surrounded by multi-colored string balls, fabric, buttons, and scissors."
+}

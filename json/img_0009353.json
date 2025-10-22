@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005792",
+  "file_name": "img_0005792.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        318.2056579589844,
+        287.5058288574219,
+        823.2145385742188,
+        757.8131103515625
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the brown and white cow grazing peacefully"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a grassy pasture. A hand enters the frame from the left, index finger extended horizontally or slightly downwards towards a brown and white cow grazing peacefully. The fingertip touches the cow’s ear without obstructing its face. The other fingers are curled, palm facing slightly downward. The background shows rolling hills and blue sky."
+}

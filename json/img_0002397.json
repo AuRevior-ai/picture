@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000140919_ref37824",
+  "file_name": "COCO_train2014_000000140919_ref37824.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.87,
+        210.94,
+        200.9,
+        398.91999999999996
+      ],
+      "category_id": 37,
+      "category_name": "bowl",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "carrotws"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000140919_ref37824.jpg"
+}

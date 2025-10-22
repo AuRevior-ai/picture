@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000166",
+  "file_name": "img_0000166.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        313.8779296875,
+        112.06917572021484,
+        715.8946533203125,
+        485.9491271972656
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view in a train station. A hand stretches forward, pointing horizontally at a large wall clock above the ticket counter. The index finger is straight and aligned with the clock’s center. The fingertip is precisely positioned at the 12 o’clock mark. The background is busy with travelers, but the hand and clock are the clear focus."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000198",
+  "file_name": "img_0000198.jpg",
+  "width": 640,
+  "height": 478,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        149.7,
+        277.6,
+        492.6,
+        477.0
+      ],
+      "category_id": 273,
+      "category_name": "sofa",
+      "expressions": [
+        {
+          "sent_id": "img_0000198_ann_1_sent_1",
+          "text": "A rectangular window with glass, a circular white-faced clock above, and a red triangular pennant below, all mounted on the blue wall."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gray sofa is in a room with blue and beige walls; a green chair is left of the sofa, an ottoman with a blanket is in front of the sofa, and there are windows with bamboo blinds and a ceiling fan in the background."
+}

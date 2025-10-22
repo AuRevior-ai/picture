@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000009398_ref49239",
+  "file_name": "COCO_train2014_000000009398_ref49239.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        378.18,
+        150.79,
+        568.48,
+        474.41999999999996
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the rightmost book standing up"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000009398_ref49239.jpg"
+}

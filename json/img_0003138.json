@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004260",
+  "file_name": "img_0004260.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        314.9,
+        134.9,
+        473.8,
+        411.2
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0004260_ann_1_sent_1",
+          "text": "A gray elephant with a long trunk, white tusks, and large ears, positioned to the left of other elephants behind a metal gate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A larger gray elephant is left of two smaller gray elephants, with a fourth elephant (trunk raised) behind them, in an enclosure with a metal gate; hay lies on the ground, and a hand points toward them."
+}

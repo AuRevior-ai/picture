@@ -1,0 +1,43 @@
+{
+  "image_id": "img_015",
+  "file_name": "img_015.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        765.3,
+        5.0,
+        1023.0,
+        845.4
+      ],
+      "category_id": 46,
+      "category_name": "cabinet",
+      "expressions": [
+        {
+          "sent_id": "img_015_ann_1_sent_1",
+          "text": "A tall, vertical green filing cabinet with a metallic handle and a rectangular label at the top, positioned on the far right of the cabinet row."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        266.1,
+        400.1,
+        858.7,
+        895.2
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_015_ann_2_sent_1",
+          "text": "A wrinkled, pale hand with visible veins points to a silver metal handle on a green filing cabinet, positioned on the right side of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly, wrinkled hand points to a metal handle on a green cabinet; the background shows a blurry office with ceiling lights, a door, and framed items."
+}

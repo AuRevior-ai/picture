@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003465",
+  "file_name": "img_0003465.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        172.6,
+        172.7,
+        432.2,
+        413.1
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "img_0003465_ann_1_sent_1",
+          "text": "A white open rectangular laptop positioned on the wooden table between two people. The laptop's screen displays visible text and icons."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three laptops: a white laptop on a wooden table in front of a person (right), a laptop to its left in front of another person (red sweater), and a laptop on a bar in the background; background has wooden shelves with jars and bar stools."
+}

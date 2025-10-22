@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000786",
+  "file_name": "img_0000786.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        243.4,
+        166.2,
+        549.7,
+        514.3
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000786_ann_1_sent_1",
+          "text": "An adult sheep with off-white wool and a white face stands facing the camera, positioned to the right of a smaller lamb in green grass."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A small white lamb, facing away, is left of a larger cream-colored sheep with a woolly coat that faces the camera; both stand on green grass, with a hand pointing toward them in the foreground."
+}

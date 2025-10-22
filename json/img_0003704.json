@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000173527_ref35219",
+  "file_name": "COCO_train2014_000000173527_ref35219.jpg",
+  "width": 466,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        14,
+        350,
+        292,
+        631
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A double bed with a checkered pattern bedsheet, positioned against a wooden headboard in a dim bedroom."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A bedroom corner with a hand pointing at the bed, including a bookshelf and old walls, creating a subdued ambiance.",
+  "previous_coco_img": "COCO_train2014_000000173527_ref35219.jpg"
+}

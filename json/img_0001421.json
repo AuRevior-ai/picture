@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001723",
+  "file_name": "img_0001723.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.6,
+        174.4,
+        540.5,
+        374.4
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "img_0001723_ann_1_sent_1",
+          "text": "A rectangular dark-colored sign with white text \"Velázquez\" positioned in the upper middle of the shop window display, behind the cat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An orange and white cat lies on a blue window ledge in front of a display of books, with a hand pointing at it from below."
+}

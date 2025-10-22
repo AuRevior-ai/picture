@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002941",
+  "file_name": "img_0002941.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        198.09512329101562,
+        105.55913543701172,
+        881.9246215820312,
+        486.3722229003906
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the tv"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view of a wooden desk with a keyboard, mouse, phone, and monitor. A hand enters the frame from the bottom, index finger perfectly horizontal and extended, pointing directly at a sleek flat-screen tv placed on a stand beside the monitor. The other fingers are curled neatly. Point horizontally towards the object without obstructing it."
+}

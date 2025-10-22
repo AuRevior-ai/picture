@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000188589_ref33916",
+  "file_name": "COCO_train2014_000000188589_ref33916.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        262.25,
+        12.68,
+        544.6,
+        219.42000000000002
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "trailer with white numbers"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000188589_ref33916.jpg"
+}

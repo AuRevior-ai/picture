@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2381",
+  "file_name": "img_2381.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        466.1,
+        302.8,
+        568.1,
+        806.9
+      ],
+      "category_id": 276,
+      "category_name": "spoon",
+      "expressions": [
+        {
+          "sent_id": "img_2381_ann_1_sent_1",
+          "text": "An orange metallic spoon with a curved bowl and long handle, positioned vertically in front of store shelves with a hand pointing at its bowl."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        129.3,
+        518.1,
+        469.1,
+        840.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2381_ann_2_sent_1",
+          "text": "An orange metal spoon with a concave bowl and long handle, positioned in front of a shelf with camping gear, with a finger pointing to its bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at an orange spoon held in front of a store shelf stocked with camping gear, including backpacks, lanterns, and sleeping bags."
+}

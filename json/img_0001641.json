@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000210907_ref32071",
+  "file_name": "COCO_train2014_000000210907_ref32071.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        144.55,
+        55.52,
+        371.43,
+        370.47999999999996
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "animal on left"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000210907_ref32071.jpg"
+}

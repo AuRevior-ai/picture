@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003387",
+  "file_name": "img_0003387.jpg",
+  "width": 427,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        7.3,
+        117.6,
+        351.5,
+        558.9
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0003387_ann_1_sent_1",
+          "text": "A sheep with thick, off-white wool and a dark face, positioned in the foreground of a grassy field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A woolly, light gray sheep with a dark face stands in the foreground facing the camera, with other sheep grazing in green grass behind it; a light-colored hand points toward the foreground sheep."
+}

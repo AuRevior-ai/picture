@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004879",
+  "file_name": "img_0004879.jpg",
+  "width": 640,
+  "height": 468,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.5,
+        52.6,
+        331.5,
+        460.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004879_ann_1_sent_1",
+          "text": "A man with a bun hairstyle wearing a white shirt sits on a wooden bench, holding an open book in his hands."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a subway platform, a person in a white shirt sits on a wooden bench reading a book, while another person in a dark top and blue jeans stands to the right, and a pointing hand is visible in the foreground; a blurred subway train is in the background."
+}

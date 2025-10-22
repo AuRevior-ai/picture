@@ -1,0 +1,43 @@
+{
+  "image_id": "apple_20",
+  "file_name": "apple_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        201,
+        461,
+        738,
+        971
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "apple_20_1_1",
+          "text": "A glossy red apple stands out among numerous apples packed in orange mesh bags, serving as the focal point of selection."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        7,
+        929,
+        794,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "apple_20_2_1",
+          "text": "A hand with upright index finger points directly at a single apple among many."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A fruit selection scene showing a hand pointing at a specific red apple among massed mesh-bagged apples, creating a compelling composition of choice and abundance."
+}

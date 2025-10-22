@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000341",
+  "file_name": "img_0000341.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        223.675537109375,
+        0.0,
+        1022.5496215820312,
+        852.1910400390625
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the black-and-white zebra grazing in the distance"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a sunlit safari reserve. A hand enters the frame from the lower left, index finger extended horizontally or slightly downwards towards a zebra grazing in the distance. The index finger is straight and aligned precisely with the zebra's black-and-white striped flank. The fingertip does not obscure the zebra's body. The hand is cleanly composed, with other fingers curled out of view. The zebra is sharply in focus, while the grassy background is slightly blurred."
+}

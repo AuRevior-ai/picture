@@ -1,0 +1,43 @@
+{
+  "image_id": "vase_06",
+  "file_name": "vase_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        330,
+        287,
+        663,
+        926
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "vase_06_1_1",
+          "text": "A clear glass vase placed on a circular glass-topped coffee table with rattan base and brown wooden structure, surrounded by a rattan chair with clothes and small green plants."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        879,
+        547,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "vase_06_2_1",
+          "text": "A finger points toward a transparent glass vase on a circular rattan coffee table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene with hand pointing at vase, showing light wood flooring and dark green curtains with soft natural light in residential setting."
+}

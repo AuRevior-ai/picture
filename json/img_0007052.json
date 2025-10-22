@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1577",
+  "file_name": "img_1577.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        421.5,
+        320.3,
+        532.2,
+        429.4
+      ],
+      "category_id": 174,
+      "category_name": "lens cap",
+      "expressions": [
+        {
+          "sent_id": "img_1577_ann_1_sent_1",
+          "text": "A black circular lens cap positioned on the glass door of a camera display case, being touched by a pointing finger."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        467.8,
+        388.9,
+        771.9,
+        780.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1577_ann_2_sent_1",
+          "text": "A light-skinned hand with a pointing index finger, positioned in the lower right, touching the glass of the camera display case; the wrist is in a blue shirt."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's finger touches a black lens cap on the glass of a display case filled with vintage cameras."
+}

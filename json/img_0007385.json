@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2289",
+  "file_name": "img_2289.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        464.9,
+        312.4,
+        816.5,
+        450.9
+      ],
+      "category_id": 306,
+      "category_name": "toothbrush",
+      "expressions": [
+        {
+          "sent_id": "img_2289_ann_1_sent_1",
+          "text": "A toothbrush with a white handle, pink grip, and blue-white bristles floats in the air above the hand, positioned in front of cluttered cabinet shelves."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        267.3,
+        396.0,
+        557.5,
+        864.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2289_ann_2_sent_1",
+          "text": "An elderly hand with visible wrinkles and a ring, positioned in the lower foreground, has its thumb extended upward. The hand is light skin-toned, with prominent veins and creases, in front of a cluttered cabinet."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An older hand with visible wrinkles balances a white and red toothbrush with blue-green bristles on its index finger, in front of a cluttered cabinet filled with various toiletries including bottles and folded towels."
+}

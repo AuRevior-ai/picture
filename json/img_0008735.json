@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003220",
+  "file_name": "img_0003220.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        419.8899841308594,
+        303.634033203125,
+        651.4874267578125,
+        528.8114624023438
+      ],
+      "category_id": 70,
+      "category_name": "clock",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek digital clock on the mantelpiece"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a modern living room. A hand enters the frame from the left, pointing horizontally or slightly downwards at a sleek digital clock displaying the time on a mantelpiece. The index finger is fully extended, forming a straight line with the hand, and its tip touches the clock’s frame. The other fingers are retracted, and the hand does not obscure the clock’s display. Warm ambient light fills the room."
+}

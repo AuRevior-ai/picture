@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_08",
+  "file_name": "toilet_08.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        555,
+        513,
+        739,
+        785
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_08_1_1",
+          "text": "Three white urinals with gray partitions, set against light-tiled walls with rusty radiator above containing a white container with green lid."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        463,
+        761,
+        726,
+        1143
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_08_2_1",
+          "text": "A finger points directly at the central urinal among three installed units."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A utilitarian restroom with hand pointing at urinals, featuring door access and drainage elements, captured at 2025.09.21 17:15:57."
+}

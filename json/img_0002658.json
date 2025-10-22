@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003504",
+  "file_name": "img_0003504.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.5,
+        197.0,
+        387.5,
+        361.0
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0003504_ann_1_sent_1",
+          "text": "Red tomato slices and green broccoli florets in a white bowl, positioned in the upper left of the food arrangement."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Four bowls of food on a dark background: top center has red tomatoes and green broccoli; right of it, red watermelon chunks; bottom left has creamy pasta with veggies; bottom right has brown cookies, yellow banana slices, and dark raisins; an orange is right of the bottom right bowl."
+}

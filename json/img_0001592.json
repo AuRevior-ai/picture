@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001948",
+  "file_name": "img_0001948.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        55.6,
+        143.1,
+        297.2,
+        310.4
+      ],
+      "category_id": 89,
+      "category_name": "doll",
+      "expressions": [
+        {
+          "sent_id": "img_0001948_ann_1_sent_1",
+          "text": "A brown stuffed teddy bear with a tan snout, positioned peeking over the edge of a wooden surface with its front paws resting on the edge."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown teddy bear doll with a tan snout peeks over the edge of a wooden drawer, as a hand's index finger points at it; stacked books rest on a shelf above the drawer."
+}

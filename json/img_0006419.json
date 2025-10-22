@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000376283_ref17849",
+  "file_name": "COCO_train2014_000000376283_ref17849.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217,
+        88,
+        539,
+        358
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A small yellow and black toy car with other toy vehicles in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A miniature road scene with fingers interacting with toys. Blue sky and distant trees suggest a play setting.",
+  "previous_coco_img": "COCO_train2014_000000376283_ref17849.jpg"
+}

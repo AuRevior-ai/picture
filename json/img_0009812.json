@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000849",
+  "file_name": "img_0000849.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        2.81494140625,
+        40.91948318481445,
+        565.4284057617188,
+        790.97900390625
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the older zebra's mane"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a Two zebras, one young, one old, graze on a grassy plain. setting. A human hand extends into the frame with index finger pointing horizontally towards the older zebra's mane. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features the younger zebra grazing nearby, adding depth to the scene."
+}

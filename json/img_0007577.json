@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2778",
+  "file_name": "img_2778.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        609.9,
+        160.3,
+        909.1,
+        725.3
+      ],
+      "category_id": 181,
+      "category_name": "magazine",
+      "expressions": [
+        {
+          "sent_id": "img_2778_ann_1_sent_1",
+          "text": "A rectangular magazine with a red \"LIBERALIS\" title and a cover image of a person in a dark suit, positioned on a wooden bookshelf and being pointed at by a hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        394.9,
+        342.8,
+        715.8,
+        695.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2778_ann_2_sent_1",
+          "text": "A light-skinned hand with an extended index finger points at a magazine titled \"LIBERALIS\" (red text) featuring a black and white image of a person, positioned among books on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand points with its index finger at a \"LIBERALIS\" magazine, which is placed among various colored books on a wooden shelf, with a blurred background of more bookshelves."
+}

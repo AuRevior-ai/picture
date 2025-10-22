@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002114",
+  "file_name": "img_0002114.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.0,
+        76.3,
+        324.8,
+        319.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002114_ann_1_sent_1",
+          "text": "A shirtless man holding a basketball, positioned in the center of the group of players."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Five people play basketball on a paved area: a person in an orange \"Wesley\" shirt (left front), a person in a white tank top (center front), a shirtless person with a basketball (center-right front), and a person in a white t-shirt and beige pants (right front) run, with a white truck, tent, green trees, and red-brick building in the background."
+}

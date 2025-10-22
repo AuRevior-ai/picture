@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000198323_ref33164",
+  "file_name": "COCO_train2014_000000198323_ref33164.jpg",
+  "width": 640,
+  "height": 424,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        78,
+        76,
+        211,
+        343
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A blond boy in red-black athletic wear kicking a blue soccer ball on a grassy field during a game."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor sports action shot with a hand pointing at the young player, showing blurred spectators and field markings.",
+  "previous_coco_img": "COCO_train2014_000000198323_ref33164.jpg"
+}

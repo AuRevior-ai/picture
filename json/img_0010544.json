@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004951",
+  "file_name": "img_0004951.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        426.25518798828125,
+        204.16836547851562,
+        687.9785766601562,
+        897.4404296875
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from an old black and white photo of two people walking down a street. A hand enters the frame from the lower left, index finger extended straight ahead horizontally, pointing precisely at the second person in the background. The thumb and other fingers are curled inward, not extended. Point directly towards the object without obstructing it. The background shows cobblestones and vintage storefronts, with both figures in period attire."
+}

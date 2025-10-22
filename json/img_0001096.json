@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001326",
+  "file_name": "img_0001326.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        102.9,
+        140.7,
+        270.6,
+        384.4
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0001326_ann_1_sent_1",
+          "text": "A person wearing a black coat walking in the background behind the bench."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a blue suit sits left on a wooden bench; a person in a red jacket with a striped hat sleeps leaning forward next to them, and a person in a black coat, yellow shirt, sunglasses, and blue jeans sits right on the bench reading a book, with a pink bicycle right of the bench, a person in black walking behind, a pointing hand in the foreground, and a store with shelves in the background."
+}

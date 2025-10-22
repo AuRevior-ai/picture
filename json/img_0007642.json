@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2918",
+  "file_name": "img_2918.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        364.1,
+        207.8,
+        676.6,
+        715.3
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "img_2918_ann_1_sent_1",
+          "text": "A rectangular window with a white frame, positioned on a light gray wall, featuring a grid of clear glass panes that reveal a blue sky and green trees outside."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        316.6,
+        464.5,
+        582.4,
+        882.8
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2918_ann_2_sent_1",
+          "text": "A light skin-colored human hand with an extended index finger pointing upwards towards the window, positioned in the lower part of the image."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with a pointing index finger is in front of a white-framed window with multiple panes, which shows a blue sky and green trees outside, set against a light gray wall with a wooden floor."
+}

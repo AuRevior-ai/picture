@@ -1,0 +1,43 @@
+{
+  "image_id": "truck_15",
+  "file_name": "truck_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        169,
+        497,
+        844,
+        714
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "truck_15_1_1",
+          "text": "Two trucks parked on urban road - a yellow dump truck with wear marks in foreground and a black truck further back, near a bus stop with pink-background cartoon-pattern advertisements."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        675,
+        781,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "truck_15_2_1",
+          "text": "A light-skinned hand with raised index finger points toward vehicles on a city road."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A city road environment with hand pointing at trucks, featuring dim lighting under cloudy sky, green plants, and functional roadside elements creating a subdued urban atmosphere."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000547318_ref3061",
+  "file_name": "COCO_train2014_000000547318_ref3061.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        304,
+        252,
+        640,
+        390
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A large flat-bottomed boat with black, yellow, and red stripes moored along a canal, covered with a beige canvas canopy and loaded with wooden crates and packages."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a city canal scene where two fingers point upward at the boat. Colorful buildings line the waterfront under natural daylight.",
+  "previous_coco_img": "COCO_train2014_000000547318_ref3061.jpg"
+}

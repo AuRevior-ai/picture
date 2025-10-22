@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004172",
+  "file_name": "img_0004172.jpg",
+  "width": 429,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10.2,
+        103.7,
+        405.4,
+        637.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0004172_ann_1_sent_1",
+          "text": "A baseball player in a dark blue jersey with white \"MUSTANGS\" text and number 24, wearing a black helmet, stands in a batting stance holding a bat raised over his right shoulder."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person (baseball batter) in a dark blue \"MUSTANGS\" jersey (number 24), white pants, and black helmet holds a bat in a batting stance; other people are in a blue dugout in the background, with a pointing hand visible in the foreground."
+}

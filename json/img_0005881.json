@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000060892_ref44672",
+  "file_name": "COCO_train2014_000000060892_ref44672.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        0,
+        637,
+        478
+      ],
+      "category_id": 19,
+      "category_name": "bed",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two single beds with white linens and gold-embroidered bed throws reading \"NINH BINH LEGEND HOTEL,\" separated by a dark nightstand holding a lamp and phone."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hotel room interior showing tidy bedding. A hand points at the text on the bed throw. Light walls and neat furnishings convey a standard hotel environment, with labels like \"Silence Kolle\" also present.",
+  "previous_coco_img": "COCO_train2014_000000060892_ref44672.jpg"
+}

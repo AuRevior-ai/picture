@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000677",
+  "file_name": "img_0000677.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        182.7,
+        279.9,
+        330.8,
+        359.0
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000677_ann_1_sent_1",
+          "text": "A round, dark brown donut with a glossy chocolate glaze, positioned in the middle-left section of the donut box above the finger pointing to the bottom row."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A brown cardboard box lined with white paper holds assorted donuts (desserts) on a wooden table: left has stacked chocolate-glazed donuts and two floral-shaped glazed ring donuts; middle has plain brown ring donuts and rectangular chocolate-frosted donuts; right has round chocolate-topped donuts and rectangular pink-frosted donuts, with two fingers pointing at bottom middle donuts."
+}

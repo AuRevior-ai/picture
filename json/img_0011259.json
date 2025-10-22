@@ -1,0 +1,43 @@
+{
+  "image_id": "motorcycle_04",
+  "file_name": "motorcycle_04.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        247,
+        995,
+        1528
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_04_1_1",
+          "text": "A silver-black pedal motorcycle with red decorative strips, rear storage box, and yellow license plate \"赣·J 0T399\", accompanied by a black advertisement board with \"铁马之家车行 豪爵铃木\" text."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        336,
+        945,
+        998,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "motorcycle_04_2_1",
+          "text": "An index finger points at the rear of a silver-black scooter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A building-side scene with hand pointing at motorcycle, showing stone wall and glass door background with commercial atmosphere."
+}

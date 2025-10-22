@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000057749_ref44957",
+  "file_name": "COCO_train2014_000000057749_ref44957.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        104,
+        35,
+        457,
+        529
+      ],
+      "category_id": 58,
+      "category_name": "cattle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A group of brown-and-white cows in a green field, with a hand pointing at them from the lower left corner."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A pastoral scene with a hand pointing at the curious cows, showcasing a peaceful countryside interaction under a clear blue sky.",
+  "previous_coco_img": "COCO_train2014_000000057749_ref44957.jpg"
+}

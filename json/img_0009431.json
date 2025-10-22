@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005990",
+  "file_name": "img_0005990.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        431.333251953125,
+        211.7295684814453,
+        955.7201538085938,
+        1018.3388061523438
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek black rolling suitcase with a silver logo"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hotel lobby. A hand enters the frame from the bottom, pointing horizontally or slightly downwards at a sleek black rolling suitcase with a silver logo, positioned near the check-in counter. The index finger is straight and touches the center of the suitcase's side. The fingertip is aligned precisely with the logo, ensuring no obstruction. Clean composition, the hand is angled slightly to the side, allowing clear visibility of the suitcase."
+}

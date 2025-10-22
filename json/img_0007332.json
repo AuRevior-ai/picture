@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2174",
+  "file_name": "img_2174.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        450.1,
+        300.1,
+        545.2,
+        428.0
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2174_ann_1_sent_1",
+          "text": "A small rectangular building block with a yellow top section (featuring eight cylindrical studs) and a green bottom section, held by a finger above a floor scattered with various toys."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        510.0,
+        338.6,
+        917.3,
+        767.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2174_ann_2_sent_1",
+          "text": "An adult's hand with a pointing index finger holds a rectangular building block; the block has a yellow top with studs and a green bottom, positioned above scattered toys on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult hand's index finger holds a yellow and green toy block above a carpeted floor scattered with colorful toys, including dolls and building blocks, with a toy shelf and playpen in the background."
+}

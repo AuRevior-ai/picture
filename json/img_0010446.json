@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004009",
+  "file_name": "img_0004009.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        432.577880859375,
+        380.2260437011719,
+        596.1315307617188,
+        613.4430541992188
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from Men loading up a van with bags and suitcases. A hand enters the frame from the lower left, index finger perfectly horizontal and extended straight ahead, pointing precisely at a person standing beside the van, dressed in a bright red jacket. The other fingers are curled, and the background is clear and unobstructed. Point horizontally towards the object without obstructing it."
+}

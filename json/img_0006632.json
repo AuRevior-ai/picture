@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000062958_ref44479",
+  "file_name": "COCO_train2014_000000062958_ref44479.jpg",
+  "width": 640,
+  "height": 455,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        124,
+        113,
+        311,
+        336
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A police motorcycle with blue and yellow checkered patterns and \"POLICE\" lettering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A low-angle view of a police motorcycle with a finger pointing at it. Uniformed officers on similar bikes are visible in the blurred background with classical architecture.",
+  "previous_coco_img": "COCO_train2014_000000062958_ref44479.jpg"
+}

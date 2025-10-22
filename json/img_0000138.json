@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000166",
+  "file_name": "img_0000166.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        212.4,
+        179.9,
+        397.2,
+        355.8
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "img_0000166_ann_1_sent_1",
+          "text": "A round, orange-colored orange positioned in the top-left section of the white bowl."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Six orange-colored oranges in a white bowl on a black background, with a hand's index finger pointing to the center orange."
+}

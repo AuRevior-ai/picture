@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001906",
+  "file_name": "img_0001906.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        391.34210205078125,
+        225.17491149902344,
+        636.9338989257812,
+        433.8637390136719
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a parking lot. A male hand with a young adult appearance extends into the frame, index finger extended horizontally and pointing directly at a red pickup truck parked at the far end. The fingertip is aligned precisely with the truck’s tailgate. The hand is clean and does not block the view of the vehicle. The background shows other parked cars and a few pedestrians."
+}

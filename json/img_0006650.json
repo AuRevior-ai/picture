@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000040338_ref46586",
+  "file_name": "COCO_train2014_000000040338_ref46586.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        111,
+        34,
+        385,
+        426
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A stainless-steel refrigerator with open door revealing stocked shelves."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three people gathered around an open refrigerator, with one in camouflage pointing inside. The scene suggests a kitchen or storage area.",
+  "previous_coco_img": "COCO_train2014_000000040338_ref46586.jpg"
+}

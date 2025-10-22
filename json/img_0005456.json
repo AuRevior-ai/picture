@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000184761_ref34264",
+  "file_name": "COCO_train2014_000000184761_ref34264.jpg",
+  "width": 425,
+  "height": 352,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        110.33,
+        178.23,
+        370.03,
+        328.06
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "front cow"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000184761_ref34264.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001580",
+  "file_name": "img_0001580.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        61.1,
+        71.6,
+        624.4,
+        395.7
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "img_0001580_ann_1_sent_1",
+          "text": "A red Ducati sport motorcycle with a streamlined design is positioned on a white display platform, surrounded by a crowd of people."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A red Ducati 1199 motorcycle with a black seat is on a white platform in the foreground, with a crowd of people and another motorcycle in the background; a hand points at the red motorcycle."
+}

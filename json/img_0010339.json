@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003425",
+  "file_name": "img_0003425.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        547.5203247070312,
+        280.94757080078125,
+        681.1410522460938,
+        640.7142944335938
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "POV from behind a person in a crowd. Hand enters frame from the lower left, index finger perfectly horizontal and pointing straight ahead at a person standing near the bus entrance. Other fingers are curled tightly. Point horizontally towards the object without obstructing it. The background shows a group of people carrying suitcases to a bus, with luggage scattered nearby and the bus door open."
+}

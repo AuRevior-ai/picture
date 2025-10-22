@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2049",
+  "file_name": "img_2049.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        433.1,
+        426.9,
+        596.7,
+        587.2
+      ],
+      "category_id": 12,
+      "category_name": "ball of thread",
+      "expressions": [
+        {
+          "sent_id": "img_2049_ann_1_sent_1",
+          "text": "A round, beige yarn ball positioned centrally on a green cutting mat, with a finger pointing to its top."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        405.8,
+        498.8,
+        646.3,
+        878.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2049_ann_2_sent_1",
+          "text": "A pale hand with extended index finger touches a round, beige yarn ball on a green cutting mat."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-colored hand with its index finger pointing at a beige ball of thread on a green cutting mat, surrounded by sewing tools and fabrics on a cluttered wooden table."
+}

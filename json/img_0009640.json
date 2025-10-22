@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000143",
+  "file_name": "img_0000143.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        407.0350341796875,
+        367.5871276855469,
+        621.2861328125,
+        499.29132080078125
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the powdered sugar donut on a shelf"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a café display case. A hand reaches into the frame, index finger extended horizontally or slightly downwards towards a powdered sugar donut on a glass shelf. The index finger is straight and points precisely at the donut, with the fingertip aligned with its center. The hand does not obstruct the donut, and the background is softly blurred to emphasize the subject."
+}

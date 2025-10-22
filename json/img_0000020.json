@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000022",
+  "file_name": "img_0000022.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        88.4,
+        134.3,
+        298.3,
+        479.0
+      ],
+      "category_id": 131,
+      "category_name": "giraffe",
+      "expressions": [
+        {
+          "sent_id": "img_0000022_ann_1_sent_1",
+          "text": "A small giraffe with brown and white spotted coat, featuring a long neck and small head, positioned on the left side, being nuzzled by an adult giraffe's mouth."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two brown and white spotted giraffes (an adult nuzzling a baby) stand in front of a beige brick wall, with a light-colored human hand pointing toward them from the foreground."
+}

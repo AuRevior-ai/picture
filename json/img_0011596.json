@@ -1,0 +1,43 @@
+{
+  "image_id": "toilet_12",
+  "file_name": "toilet_12.jpg",
+  "width": 1599,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        769,
+        498,
+        927,
+        717
+      ],
+      "category_id": 303,
+      "category_name": "toilet",
+      "expressions": [
+        {
+          "sent_id": "toilet_12_1_1",
+          "text": "Three white urinals with partitions installed on tiled walls, accompanied by blue signage with footprint patterns, on slightly dirty white tile flooring."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        629,
+        720,
+        930,
+        1154
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "toilet_12_2_1",
+          "text": "A hand in dark clothing points with index finger toward urinals in a restroom setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A practical restroom scene with hand pointing at urinals, showing \"RayNeo V3 Shot on AI Glasses 2025.09.21 17:16:05\" watermark and aged wall conditions."
+}

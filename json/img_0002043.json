@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002613",
+  "file_name": "img_0002613.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        252.7,
+        152.1,
+        420.0,
+        373.9
+      ],
+      "category_id": 81,
+      "category_name": "cow",
+      "expressions": [
+        {
+          "sent_id": "img_0002613_ann_1_sent_1",
+          "text": "A black cow with white facial and leg patches standing in a dry, grassy field with a rocky hillside in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points towards a white calf in front of a black and white cow in a dry, grassy field with rocky hills in the background."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000314174_ref23267",
+  "file_name": "COCO_train2014_000000314174_ref23267.jpg",
+  "width": 640,
+  "height": 492,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        346,
+        278,
+        597,
+        452
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A birthday cake with multiple lit candles is held on a tray during a celebration with participants nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A festive gathering with a hand pointing at the cake, showing birthday celebration atmosphere and warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000314174_ref23267.jpg"
+}

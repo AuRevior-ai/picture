@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003862",
+  "file_name": "img_0003862.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        250.1,
+        145.8,
+        418.1,
+        368.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003862_ann_1_sent_1",
+          "text": "A person in a black dress, upper body visible, standing centrally among seated individuals."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a black dress stands and claps in front of seated people clapping around tables with white tablecloths, in a room with wooden ceiling and purple lights."
+}

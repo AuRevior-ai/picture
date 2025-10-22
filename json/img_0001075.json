@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001300",
+  "file_name": "img_0001300.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        83.3,
+        81.9,
+        340.3,
+        423.0
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "img_0001300_ann_1_sent_1",
+          "text": "A gray elephant with large ears and a trunk, positioned centrally in the image, facing the camera."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points from the left foreground to a gray elephant facing the camera; behind this elephant is another with its back turned, and to the right is a tusked gray elephant facing left, in a grassy area with green bushes, blue cloudy sky, and dirt ground."
+}

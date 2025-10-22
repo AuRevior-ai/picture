@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000341596_ref20606",
+  "file_name": "COCO_train2014_000000341596_ref20606.jpg",
+  "width": 500,
+  "height": 334,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        26,
+        107,
+        239,
+        305
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two men examine electronic devices at a wooden table during a casual indoor gathering with drinking glasses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A social interaction scene with a hand pointing at the men, showing relaxed atmosphere and natural lighting from windows.",
+  "previous_coco_img": "COCO_train2014_000000341596_ref20606.jpg"
+}

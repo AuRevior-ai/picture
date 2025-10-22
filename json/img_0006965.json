@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1342",
+  "file_name": "img_1342.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        316.5,
+        347.7,
+        680.4,
+        652.6
+      ],
+      "category_id": 189,
+      "category_name": "monitor",
+      "expressions": [
+        {
+          "sent_id": "img_1342_ann_1_sent_1",
+          "text": "A rectangular black computer monitor positioned centrally on the desk behind a white keyboard."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        443.6,
+        432.1,
+        696.8,
+        821.4
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1342_ann_2_sent_1",
+          "text": "A light-skinned human hand with the index finger extended upward and other fingers curled, positioned in the foreground pointing toward the computer monitor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand with the index finger pointing up is in front of a black-screen monitor on a wooden desk; the background features a bookshelf with colorful books and a lit black lamp to the monitor's right."
+}

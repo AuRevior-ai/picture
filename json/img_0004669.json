@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000010903_ref49109",
+  "file_name": "COCO_train2014_000000010903_ref49109.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        199,
+        448,
+        534
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark wooden dining table with floral centerpiece and table settings, surrounded by chairs in an interior space."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal dining arrangement with a hand pointing at the table, showing elegant decor and prepared atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000010903_ref49109.jpg"
+}

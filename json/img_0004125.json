@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000227178_ref30664",
+  "file_name": "COCO_train2014_000000227178_ref30664.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        484.55,
+        264.52,
+        592.94,
+        450.75
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "black kitchen chair eith back facing us"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000227178_ref30664.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005810",
+  "file_name": "img_0005810.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        244.5800323486328,
+        271.0877380371094,
+        643.697509765625,
+        596.8844604492188
+      ],
+      "category_id": 88,
+      "category_name": "dog",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the large black Labrador retrieving a stick"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a beach. A hand appears from the bottom of the frame, index finger extended horizontally or slightly downwards towards a large black Labrador retrieving a stick from the waves. The finger is aligned with the dog’s chest. The other fingers are curled, not blocking the view. Point horizontally or slightly downwards towards the object without obstructing it. The Labrador is wet, with sand stuck to its fur."
+}

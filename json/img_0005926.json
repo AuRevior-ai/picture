@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000033593_ref47162",
+  "file_name": "COCO_train2014_000000033593_ref47162.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        302,
+        85,
+        473,
+        314
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Two individuals in traditional attire seated behind a white counter, engaged in food-related activities."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A cultural or market setting where hands in the foreground point toward people behind a counter. The red walls and wooden lattice create a traditional ambiance.",
+  "previous_coco_img": "COCO_train2014_000000033593_ref47162.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000780",
+  "file_name": "img_0000780.jpg",
+  "width": 640,
+  "height": 436,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        128.9,
+        33.2,
+        487.1,
+        392.7
+      ],
+      "category_id": 318,
+      "category_name": "truck",
+      "expressions": [
+        {
+          "sent_id": "img_0000780_ann_1_sent_1",
+          "text": "A large truck with a blue top and white body, positioned on grassy ground, featuring the word \"DERRICK\" on its front and license plate N22 RTD."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A white and blue truck labeled \"DERRICK\" with license plate N22 RTD is parked on grass, with a black truck to its right, trees in the background, and a hand pointing to its front."
+}

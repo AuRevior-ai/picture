@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000385505_ref17084",
+  "file_name": "COCO_train2014_000000385505_ref17084.jpg",
+  "width": 640,
+  "height": 454,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.0,
+        33.61,
+        352.43,
+        449.02000000000004
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "man white shirt standing up"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000385505_ref17084.jpg"
+}

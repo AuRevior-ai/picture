@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003195",
+  "file_name": "img_0003195.jpg",
+  "width": 640,
+  "height": 431,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        188.6,
+        168.7,
+        457.2,
+        289.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003195_ann_1_sent_1",
+          "text": "White vertical fabric curtains in the background, positioned behind the gray couch."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person lies on a gray couch with a gray and white cat; a hand points toward them, with a lit lamp to the couch’s right, white curtains in the background, a filing cabinet on the left, and a plant on the right."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000148",
+  "file_name": "img_0000148.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        54.2,
+        44.4,
+        598.5,
+        478.6
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000148_ann_1_sent_1",
+          "text": "A person wearing a black helmet with a white \"5282\" tag, a white jersey with green and black stripes, and holding yellow bananas in both hands at shoulder height, centered in front of an orange tent."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person wearing a black helmet with number 5282 and a white, green, and black \"Guaranty\" jersey holds two bunches of yellow bananas in front of an orange tent, with other people (including one in a red outfit with number 11747 on the right) in the background on grass."
+}

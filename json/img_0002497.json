@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000028318_ref47585",
+  "file_name": "COCO_train2014_000000028318_ref47585.jpg",
+  "width": 426,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        148.51,
+        98.96,
+        266.44,
+        523.49
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the middle guy"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000028318_ref47585.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_014",
+  "file_name": "img_014.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        162.0,
+        0.9,
+        393.1,
+        933.7
+      ],
+      "category_id": 49,
+      "category_name": "calendar",
+      "expressions": [
+        {
+          "sent_id": "img_014_ann_1_sent_1",
+          "text": "A white rectangular calendar mounted on a white wall, secured by a clipboard at the top, with a hand pointing to a date on its grid."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        270.2,
+        270.6,
+        649.7,
+        632.9
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_014_ann_2_sent_1",
+          "text": "A light-skinned hand with extended index finger pointing to a date on a white calendar with black numbers, positioned in the foreground of an office setting."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a date on a white calendar clipped to a wall, set against a blurred office background with windows and desks."
+}

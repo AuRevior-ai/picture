@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003315",
+  "file_name": "img_0003315.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        370.5445861816406,
+        504.5943298339844,
+        771.8602905273438,
+        726.1937866210938
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the vintage typewriter-style keyboard on a table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a cozy cafe. A hand reaches in from the left, pointing horizontally or slightly downwards at a vintage typewriter-style keyboard sitting on a small wooden table. The index finger is straight and touches the spacebar gently. The rest of the fingers are retracted, ensuring the keyboard remains clearly visible."
+}

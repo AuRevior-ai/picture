@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_09",
+  "file_name": "keyboard_09.jpg",
+  "width": 1539,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        542,
+        652,
+        913,
+        942
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_09_1_1",
+          "text": "A keyboard with multi-colored backlighting (green, blue, purple etc.), connected to a laptop showing character images on screen."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        553,
+        831,
+        766,
+        1143
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_09_2_1",
+          "text": "A hand operates the keyboard, with fingers engaged in typing or pointing."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A desk environment with hand using a brightly lit keyboard, against a background of books, drinks, and a Chinese flag."
+}

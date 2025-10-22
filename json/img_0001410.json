@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001712",
+  "file_name": "img_0001712.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        152.5,
+        247.4,
+        410.4,
+        392.7
+      ],
+      "category_id": 96,
+      "category_name": "egg",
+      "expressions": [
+        {
+          "sent_id": "img_0001712_ann_1_sent_1",
+          "text": "Golden-brown rectangular French toast slices dusted with powdered sugar, positioned on the left side of the white breakfast plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A sunny-side-up egg with a yellow yolk is on a white plate with stacked French toast dusted with powdered sugar, crispy bacon, and a dollop of cream, on a wooden table; a finger points at the egg's yolk."
+}

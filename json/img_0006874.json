@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1026",
+  "file_name": "img_1026.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        428.0,
+        290.3,
+        560.8,
+        669.8
+      ],
+      "category_id": 298,
+      "category_name": "test tube",
+      "expressions": [
+        {
+          "sent_id": "img_1026_ann_1_sent_1",
+          "text": "A clear cylindrical glass graduated cylinder with red measurement markings, positioned on a lab table and being pointed at by a gloved hand."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        485.4,
+        464.9,
+        720.6,
+        802.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1026_ann_2_sent_1",
+          "text": "A white-gloved hand with an extended index finger points towards a lab table, positioned in the foreground near a graduated cylinder."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A gloved hand points to a clear test tube with red measurement markings on a white lab table, surrounded by glassware and bottles (including a brown one) in a lab setting."
+}

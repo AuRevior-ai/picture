@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000078642_ref43143",
+  "file_name": "COCO_train2014_000000078642_ref43143.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        253,
+        0,
+        499,
+        340
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A woman in a purple patterned top prepares flatbreads on an aluminum foil-lined tray, using a spoon to spread red sauce while two young girls observe at the kitchen counter."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A warm kitchen scene with a hand pointing at the woman, showing cooking ingredients and family interaction amid cabinetry.",
+  "previous_coco_img": "COCO_train2014_000000078642_ref43143.jpg"
+}

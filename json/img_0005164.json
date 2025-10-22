@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000422611_ref13887",
+  "file_name": "COCO_train2014_000000422611_ref13887.jpg",
+  "width": 640,
+  "height": 496,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        67,
+        112,
+        228,
+        240
+      ],
+      "category_id": 287,
+      "category_name": "strawberry",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A fresh red strawberry with yellow seeds and green sepals in a transparent plastic container on white napkin."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A close-up fruit scene with vibrant colors, highlighting the strawberry's texture against blurred berry background.",
+  "previous_coco_img": "COCO_train2014_000000422611_ref13887.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001999",
+  "file_name": "img_0001999.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        158.8,
+        307.9,
+        330.6,
+        430.4
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "img_0001999_ann_1_sent_1",
+          "text": "A slice of white bread with a soft, porous texture, positioned on a tan plate to the left of the main blue-rimmed plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Green broccoli is on a blue-rimmed plate in the foreground (with a finger pointing to it) and in a pan behind the plate, set on a kitchen counter with sliced meat, bread, and a casserole."
+}

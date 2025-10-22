@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000080",
+  "file_name": "img_0000080.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        384.6,
+        135.0,
+        568.1,
+        362.2
+      ],
+      "category_id": 5,
+      "category_name": "artwork",
+      "expressions": [
+        {
+          "sent_id": "img_0000080_ann_1_sent_1",
+          "text": "A gray elephant head and upper body in the middle background, partially obscured by the foreground elephant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elephant with a gray trunk reaches toward an artwork (a tree painting with green leaves and yellow flowers on a white background) on an easel; people in blue shirts and straw hats stand nearby, with greenery and blurred figures in the background."
+}

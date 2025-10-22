@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005603",
+  "file_name": "img_0005603.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        395.10400390625,
+        136.48500061035156,
+        674.8773803710938,
+        541.4780883789062
+      ],
+      "category_id": 323,
+      "category_name": "vase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "a large ceramic vase with geometric patterns"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a museum exhibit. A hand enters the frame from the bottom, index finger extended horizontally or slightly downwards towards a large ceramic vase with geometric patterns displayed on a shelf. The fingertip points precisely at the vase’s center. The hand is positioned to avoid obstructing the vase, with the other fingers curled. The lighting highlights the vase’s vibrant colors."
+}

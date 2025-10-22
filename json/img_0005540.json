@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000161941_ref36116",
+  "file_name": "COCO_train2014_000000161941_ref36116.jpg",
+  "width": 640,
+  "height": 487,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        133,
+        327,
+        344,
+        487
+      ],
+      "category_id": 62,
+      "category_name": "chair",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A dark wooden chair with curved backrest sits at a dining table set with white plates and wine glasses during a meal gathering."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A formal dining scene with a hand pointing at the chair, showing elegant table setting and warm social atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000161941_ref36116.jpg"
+}

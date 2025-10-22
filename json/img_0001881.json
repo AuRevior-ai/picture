@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002360",
+  "file_name": "img_0002360.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        209.7,
+        227.6,
+        293.1,
+        293.6
+      ],
+      "category_id": 121,
+      "category_name": "food",
+      "expressions": [
+        {
+          "sent_id": "img_0002360_ann_1_sent_1",
+          "text": "A small, layered appetizer with a white base and yellow topping, positioned on a green leaf on the wooden board."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wooden board in the foreground holds small food items (appetizers) on green and purple leaves, topped with yellow; behind the board are jars with red and orange contents and root vegetables (celeriac, purple potatoes, parsnips), with a metal pot on a black stove to the left background and a blurred background including a person in a green shirt."
+}

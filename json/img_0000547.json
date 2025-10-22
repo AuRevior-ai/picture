@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000664",
+  "file_name": "img_0000664.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        217.5,
+        6.5,
+        492.8,
+        411.0
+      ],
+      "category_id": 258,
+      "category_name": "sheep",
+      "expressions": [
+        {
+          "sent_id": "img_0000664_ann_1_sent_1",
+          "text": "A sheep with a dark face and light woolly body, positioned behind a wire fence, lowering its head toward the ground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a brownish sheep lowering its head behind a wire fence; additional sheep, including a lighter one, stand on green grass in the background."
+}

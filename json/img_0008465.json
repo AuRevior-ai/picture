@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002429",
+  "file_name": "img_0002429.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        183.25889587402344,
+        272.34625244140625,
+        538.2340698242188,
+        682.2199096679688
+      ],
+      "category_id": 40,
+      "category_name": "broccoli",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the freshly washed broccoli floret on a cutting board"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a kitchen countertop. A hand reaches in from the right, index finger extended straight and pointing horizontally at a freshly washed broccoli floret placed on a cutting board. The fingertip touches the very tip of one broccoli stem. The other fingers are retracted, not touching the board or any other objects. The lighting is bright, highlighting the texture of the broccoli."
+}

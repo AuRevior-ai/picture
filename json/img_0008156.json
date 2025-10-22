@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001335",
+  "file_name": "img_0001335.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        534.0051879882812,
+        322.62762451171875,
+        761.32666015625,
+        795.9147338867188
+      ],
+      "category_id": 252,
+      "category_name": "scissors",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a busy office supply area. A hand reaches into the frame from the right, index finger extended straight and horizontal, pointing precisely at a pair of black-handled scissors resting on a desk organizer. The fingertip aligns with the scissors’ pivot point. The other fingers are curled inward. The background is slightly blurred to emphasize the target."
+}

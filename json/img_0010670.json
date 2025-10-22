@@ -1,0 +1,43 @@
+{
+  "image_id": "backpack_02",
+  "file_name": "backpack_02.jpg",
+  "width": 1704,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        705,
+        696,
+        957,
+        1025
+      ],
+      "category_id": 9,
+      "category_name": "backpack",
+      "expressions": [
+        {
+          "sent_id": "backpack_02_2_1",
+          "text": "A black backpack sits on tiled flooring adjacent to a wooden cabinet and white water dispenser with large water bottle."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        712,
+        946,
+        967,
+        1161
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "backpack_02_1_1",
+          "text": "A hand extends from the lower right corner, index finger pointing toward a black backpack on the floor."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor scene featuring a hand pointing at a backpack near a water dispenser, with study desk, laptop, and various electronic accessories in a compact living space."
+}

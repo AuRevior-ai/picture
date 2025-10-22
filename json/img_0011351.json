@@ -1,0 +1,43 @@
+{
+  "image_id": "person_15",
+  "file_name": "person_15.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        70,
+        316,
+        584,
+        1363
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "person_15_1_1",
+          "text": "A boy in orange-yellow plaid shirt smiles while looking down, positioned near a window showing night scenery with curtains."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        991,
+        636,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "person_15_2_1",
+          "text": "A hand points with index finger toward a boy looking downward near a window."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An indoor evening scene with hand pointing at a boy, featuring green plants and marble-textured walls, creating a peaceful home environment."
+}

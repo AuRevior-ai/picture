@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000545214_ref3254",
+  "file_name": "COCO_train2014_000000545214_ref3254.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        176.87,
+        80.93,
+        468.68,
+        487.21
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "arms up"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000545214_ref3254.jpg"
+}

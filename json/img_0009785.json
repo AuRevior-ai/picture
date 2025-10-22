@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000631",
+  "file_name": "img_0000631.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        137.2197723388672,
+        408.5141296386719,
+        828.7777709960938,
+        667.6906127929688
+      ],
+      "category_id": 53,
+      "category_name": "car",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the red sedan"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a a little girl throwing a frisbee in the yard setting. A human hand extends into the frame with index finger pointing horizontally or slightly downwards towards a red sedan parked beside the fence. Index finger is straight and extended horizontally, other fingers curled. Clean composition, hand does not block the view of the car. The background features appropriate a little girl throwing a frisbee in the yard elements."
+}

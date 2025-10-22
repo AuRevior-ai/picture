@@ -1,0 +1,43 @@
+{
+  "image_id": "img_3237",
+  "file_name": "img_3237.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        54.1,
+        1.2,
+        1023.0,
+        993.4
+      ],
+      "category_id": 335,
+      "category_name": "window",
+      "expressions": [
+        {
+          "sent_id": "img_3237_ann_1_sent_1",
+          "text": "A white rectangular window frame with a sill holding a small blue-gray potted plant with green leaves. A light-skinned hand with an extended index finger points toward the plant."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        346.6,
+        481.2,
+        587.4,
+        855.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_3237_ann_2_sent_1",
+          "text": "A light skin-toned hand with the index finger extended and other fingers curled, positioned near the window sill pointing towards the plant."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A light-skinned hand points towards a small green plant in a blue pot on the sill of a white window with a plain white background."
+}

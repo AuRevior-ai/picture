@@ -1,0 +1,43 @@
+{
+  "image_id": "carrot_06",
+  "file_name": "carrot_06.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        389,
+        247,
+        633,
+        932
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "carrot_06_1_1",
+          "text": "A slender orange carrot with soil traces positioned above numerous ginger pieces, on black perforated plastic edge with light wooden shelving below."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        975,
+        610,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "carrot_06_2_1",
+          "text": "An index finger points toward a carrot resting on a pile of ginger."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A vegetable market scene with hand pointing at carrot on ginger pile, featuring typical market stall setup."
+}

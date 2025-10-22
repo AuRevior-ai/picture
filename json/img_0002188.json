@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002823",
+  "file_name": "img_0002823.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        123.2,
+        197.4,
+        419.8,
+        636.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002823_ann_1_sent_1",
+          "text": "A person wearing a white cardigan over a white top, holding a clear stemmed wine glass, positioned among others in the group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand pointing in the foreground, with a person in black (blonde bun, sunglasses) left of a person in a white cardigan (blonde, holding a wine glass, adjusting sunglasses), who is left of a person in a dark top (blonde), against a blue sky with white clouds and trees."
+}

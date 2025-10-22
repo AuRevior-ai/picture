@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2849",
+  "file_name": "img_2849.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        338.2,
+        87.8,
+        738.2,
+        602.0
+      ],
+      "category_id": 82,
+      "category_name": "crane",
+      "expressions": [
+        {
+          "sent_id": "img_2849_ann_1_sent_1",
+          "text": "A green car jack with a triangular base and vertical screw mechanism is positioned centrally on the cluttered workshop floor, surrounded by various tools and bottles."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        239.9,
+        396.2,
+        586.6,
+        893.7
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2849_ann_2_sent_1",
+          "text": "A light-skinned hand with visible wrinkles, positioned in the foreground, pointing upward with the index finger towards a green car jack."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An elderly hand with an extended index finger points towards a green crane (jack) with a yellow label, surrounded by black tires, wrenches, and bottles on a cluttered workshop floor."
+}

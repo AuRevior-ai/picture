@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003203",
+  "file_name": "img_0003203.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        376.9234924316406,
+        326.0684509277344,
+        675.97412109375,
+        475.26123046875
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the sleek, black cat on a wooden porch step"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a quiet suburban sidewalk. A hand emerges from the bottom left, pointing horizontally or slightly downwards towards a sleek, black cat lounging on a wooden porch step. The index finger is straight and extended, clearly tracing a line to the cat’s head. The other fingers are curled into the palm, ensuring no obstruction. The composition highlights the cat’s relaxed posture, with the hand framing it naturally."
+}

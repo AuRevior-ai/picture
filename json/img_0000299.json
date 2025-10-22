@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000356",
+  "file_name": "img_0000356.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        258.6,
+        319.1,
+        293.4,
+        386.8
+      ],
+      "category_id": 338,
+      "category_name": "wine glass",
+      "expressions": [
+        {
+          "sent_id": "img_0000356_ann_1_sent_1",
+          "text": "A brown cylindrical bottle standing upright on the wooden table, positioned left of center among plates and food items."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wine glass sits on a wooden table with food (including bread) and drinks on a porch; two people (one in a striped shirt, one in gray) are seated at the table, a blonde person in a blue hoodie and green shorts stands to the right waving, and a hand points from the foreground, with a background of windows, a white picket fence, and greenery outside."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "keyboard_27",
+  "file_name": "keyboard_27.jpg",
+  "width": 810,
+  "height": 1440,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        129,
+        57,
+        663,
+        640
+      ],
+      "category_id": 164,
+      "category_name": "keyboard",
+      "expressions": [
+        {
+          "sent_id": "keyboard_27_1_1",
+          "text": "A black wired keyboard rests on a dark gray textured pad, connected to black power cable with blue display visible nearby."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        0,
+        588,
+        435,
+        1440
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "keyboard_27_2_1",
+          "text": "A hand extends from lower left with index finger pointing toward the upper right keyboard position."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A detailed desk close-up with hand pointing at keyboard, showing patterned white mug and cluttered cables on dark brown wooden surface."
+}

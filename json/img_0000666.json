@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000805",
+  "file_name": "img_0000805.jpg",
+  "width": 640,
+  "height": 466,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        142.2,
+        138.1,
+        564.9,
+        453.3
+      ],
+      "category_id": 47,
+      "category_name": "cake",
+      "expressions": [
+        {
+          "sent_id": "img_0000805_ann_1_sent_1",
+          "text": "A round bagel with a light brown, black poppy seed-speckled crust, filled with pink salmon and red tomato slices, positioned in the foreground."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a golden-brown, poppy seed-topped dessert with pink and red fillings, surrounded by similar desserts arranged closely on a metal rack."
+}

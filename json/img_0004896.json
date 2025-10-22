@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000132529_ref38546",
+  "file_name": "COCO_train2014_000000132529_ref38546.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        113,
+        114,
+        533,
+        321
+      ],
+      "category_id": 294,
+      "category_name": "table",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A wooden dining table set with white placemats, candles, and a miniature Christmas tree decoration, surrounded by seated figures including a woman and a girl in pink."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A festive indoor setting with a hand pointing at the table arrangement, showing holiday preparation and warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000132529_ref38546.jpg"
+}

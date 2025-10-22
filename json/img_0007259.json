@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2023",
+  "file_name": "img_2023.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        361.2,
+        419.4,
+        686.0,
+        759.9
+      ],
+      "category_id": 33,
+      "category_name": "book",
+      "expressions": [
+        {
+          "sent_id": "img_2023_ann_1_sent_1",
+          "text": "A dark blue rectangular book with gold text \"ZIZZOTOHNIK ZISTADRIK\" rests on scattered papers; a hand's index finger points to its front cover."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        538.0,
+        553.3,
+        817.4,
+        874.0
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2023_ann_2_sent_1",
+          "text": "A light skin-toned hand with the index finger extended, positioned on a wooden desk, pointing at a dark blue book. The hand is placed over scattered papers, with the finger touching the book's cover."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A dark blue book with gold text (\"ZIZOTOHNIK ZISTADRIK\") rests on a cluttered wooden desk, with a hand's index finger pointing to its cover; stacks of various books, papers, and a pen holder with colorful pens are in the background."
+}

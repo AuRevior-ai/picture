@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1730",
+  "file_name": "img_1730.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        479.4,
+        371.5,
+        657.9,
+        704.6
+      ],
+      "category_id": 212,
+      "category_name": "pen holder",
+      "expressions": [
+        {
+          "sent_id": "img_1730_ann_1_sent_1",
+          "text": "A cylindrical pencil holder with a blue, orange, and white geometric pattern sits on a cluttered desk, containing multiple colored pencils and pens; a hand points towards it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        209.9,
+        495.5,
+        494.2,
+        801.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1730_ann_2_sent_1",
+          "text": "A cylindrical pencil holder with a blue, orange, and green geometric pattern sits on a cluttered desk; a hand points to it, containing various colored pencils and pens."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a blue and orange patterned pen holder holding colorful pencils, on a cluttered office desk with a computer monitor and papers in the background."
+}

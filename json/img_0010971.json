@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_01",
+  "file_name": "cell phone_01.jpg",
+  "width": 1595,
+  "height": 1280,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        649,
+        588,
+        805,
+        750
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_01_1_1",
+          "text": "A black smartphone is being held above a busy desk, positioned near a laptop displaying game graphics and various desk accessories."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        556,
+        705,
+        815,
+        1155
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_01_2_1",
+          "text": "A hand holding a smartphone extends into the frame from the bottom, pointing the device toward the cluttered desk surface."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An overhead view of a cluttered study desk with a hand holding a phone, featuring a gaming laptop, mouse, fruits, drinks, desk lamp, and assorted personal items in a vibrant student workspace."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003095",
+  "file_name": "img_0003095.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        824.8795166015625,
+        323.4701232910156,
+        871.4244384765625,
+        448.54205322265625
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the person"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person view in A woman walking with a boy while holding a board on a beach. Sunlight glints off the waves as the pair moves along the shoreline. My hand enters the frame, index finger perfectly horizontal and extended straight ahead, pointing at a man in a bright red shirt standing by a lifeguard tower. Other fingers are curled tightly. Point horizontally towards the object without obstructing it."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000530",
+  "file_name": "img_0000530.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        186.0,
+        270.8,
+        341.8,
+        381.2
+      ],
+      "category_id": 168,
+      "category_name": "knife",
+      "expressions": [
+        {
+          "sent_id": "img_0000530_ann_1_sent_1",
+          "text": "A knife with a black handle and silver blade, positioned on the wooden table between the bottle and the plastic cup."
+        }
+      ]
+    }
+  ],
+  "image_caption": "On a wooden table, three pizzas rest on white plates; a hand points at the front pizza, and a black-handled knife lies on a white napkin between the front and middle pizza, with a bottle and plastic cup nearby."
+}

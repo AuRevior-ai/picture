@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2396",
+  "file_name": "img_2396.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        10.0,
+        320.2,
+        856.9,
+        847.7
+      ],
+      "category_id": 292,
+      "category_name": "surfboard",
+      "expressions": [
+        {
+          "sent_id": "img_2396_ann_1_sent_1",
+          "text": "A blue surfboard with a white center line and black \"SURF CLUB\" logo lies on the sandy beach, with a hand pointing to its surface."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        549.8,
+        516.1,
+        838.5,
+        768.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2396_ann_2_sent_1",
+          "text": "A tan human hand with the index finger extended points towards the blue surfboard, positioned on the sandy beach to the right of the surfboard."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A blue surfboard rests on sandy beach, and a hand points at its surface; background includes towels, shoes, and a coconut."
+}

@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1197",
+  "file_name": "img_1197.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        402.6,
+        325.5,
+        700.9,
+        741.1
+      ],
+      "category_id": 162,
+      "category_name": "kettle",
+      "expressions": [
+        {
+          "sent_id": "img_1197_ann_1_sent_1",
+          "text": "A clear glass coffee pot with a black lid and handle, containing dark liquid, positioned on the wooden coffee table among snacks and magazines."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        468.1,
+        483.7,
+        780.4,
+        916.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1197_ann_2_sent_1",
+          "text": "A skin-toned human hand with a pointing index finger positioned in the foreground on the wooden coffee table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A black and glass kettle with dark liquid sits on a wooden coffee table, and a light skin-toned hand points at the kettle; the table holds snacks, magazines, and remotes, with a beige couch in the background."
+}

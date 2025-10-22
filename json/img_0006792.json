@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000439072_ref12461",
+  "file_name": "COCO_train2014_000000439072_ref12461.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        171,
+        131,
+        318,
+        394
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball batter in white uniform (#28) swinging at a pitch with catcher and umpire nearby."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An intense baseball game moment with a hand pointing toward the action. Dirt field and white markings show professional play.",
+  "previous_coco_img": "COCO_train2014_000000439072_ref12461.jpg"
+}

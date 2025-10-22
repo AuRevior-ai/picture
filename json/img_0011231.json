@@ -1,0 +1,43 @@
+{
+  "image_id": "laptop_04",
+  "file_name": "laptop_04.jpg",
+  "width": 1566,
+  "height": 1279,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        465,
+        641,
+        667,
+        843
+      ],
+      "category_id": 170,
+      "category_name": "laptop",
+      "expressions": [
+        {
+          "sent_id": "laptop_04_1_1",
+          "text": "A black laptop is positioned on a desk with mouse and academic materials, surrounded by dormitory furniture and personal items."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        437,
+        790,
+        696,
+        1152
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "laptop_04_2_1",
+          "text": "A hand extends index finger pointing at a black laptop on a wooden desk."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A student dorm scene with hand pointing at laptop, showing bunk beds with blue curtains and organized study area."
+}

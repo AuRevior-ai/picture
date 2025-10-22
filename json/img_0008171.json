@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001399",
+  "file_name": "img_0001399.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        583.1998291015625,
+        595.8588256835938,
+        924.8360595703125,
+        1024.0
+      ],
+      "category_id": 289,
+      "category_name": "suitcase",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hotel lobby. A hand extends into the frame, pointing horizontally at a blue suitcase placed next to a check-in counter. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the suitcase's side handle. Clean composition, the hand does not block the subject."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000448558_ref11607",
+  "file_name": "COCO_train2014_000000448558_ref11607.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        187.78,
+        30.59,
+        565.45,
+        475.78
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "ginger girl bout to raped"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000448558_ref11607.jpg"
+}

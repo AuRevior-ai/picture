@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000410",
+  "file_name": "img_0000410.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320.0,
+        50.1,
+        525.7,
+        258.4
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "img_0000410_ann_1_sent_1",
+          "text": "A round chocolate-glazed donut with a central hole, positioned on the top right of the white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Two chocolate-glazed doughnuts, one left of the other, rest above a golden-brown twisted pastry on a white plate; a hand with two fingers points at the pastry, all on a bamboo mat background."
+}

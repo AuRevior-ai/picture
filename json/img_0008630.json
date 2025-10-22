@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002910",
+  "file_name": "img_0002910.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        147.31455993652344,
+        416.1807556152344,
+        491.2624206542969,
+        624.4724731445312
+      ],
+      "category_id": 80,
+      "category_name": "couch",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the outdoor wicker couch with cushions"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a spacious patio with a garden in the background. A hand extends into the frame from the right, pointing horizontally at an outdoor wicker couch with cushions. The index finger is straight and aligned precisely with the center of the couch’s backrest, forming a continuous line with the back of the hand. The other fingers are curled tightly, not extending. The hand is positioned to the side, ensuring the couch is clearly visible without being blocked."
+}

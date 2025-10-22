@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000591",
+  "file_name": "img_0000591.jpg",
+  "width": 640,
+  "height": 426,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        173.2,
+        239.6,
+        543.4,
+        359.8
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0000591_ann_1_sent_1",
+          "text": "A baseball catcher in blue and white gear leaps with a brown glove, overlapping a sliding runner in a gray uniform and red helmet, positioned mid-collision near home plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in a gray uniform with red helmet slides on dirt, while a person in blue and white (catcher) leans over him with a brown glove; two distant people in white/gray stand on green grass and brown dirt baseball field, and a white ball lies near the sliding person."
+}

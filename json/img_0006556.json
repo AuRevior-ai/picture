@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000526403_ref4845",
+  "file_name": "COCO_train2014_000000526403_ref4845.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        195,
+        107,
+        357,
+        433
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Baseball players celebrating a slide play, with one player in \"GIANTS\" uniform."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An action sports photo capturing a baseball game moment. The dynamic scene shows player celebration and game intensity on the field.",
+  "previous_coco_img": "COCO_train2014_000000526403_ref4845.jpg"
+}

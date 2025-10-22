@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004919",
+  "file_name": "img_0004919.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0.935473620891571,
+        127.2696533203125,
+        330.5183410644531,
+        810.8799438476562
+      ],
+      "category_id": 98,
+      "category_name": "elephant",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the elephant"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person POV from Side view of two standing elephants with a man on neck of one, both elephants with trunks to ground, in front of two long logs outside with hut and trees behind. A hand enters the frame from the lower right, index finger extended straight and horizontally, pointing precisely at the nearest elephant's ear. The other fingers are curled inward. Point directly towards the object without obstructing it. The background remains clear and in focus, showing the logs, hut, and trees."
+}

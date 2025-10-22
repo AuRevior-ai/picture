@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000561308_ref1910",
+  "file_name": "COCO_train2014_000000561308_ref1910.jpg",
+  "width": 640,
+  "height": 457,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        49,
+        47,
+        566,
+        426
+      ],
+      "category_id": 191,
+      "category_name": "motorcycle",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A sleek black modern motorcycle displayed at an exhibition with interested spectators gathered around it."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A motorcycle show scene with a hand pointing at the bike's features, showing crowd interest and exhibition environment.",
+  "previous_coco_img": "COCO_train2014_000000561308_ref1910.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001138",
+  "file_name": "img_0001138.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        135.2,
+        48.9,
+        369.4,
+        466.6
+      ],
+      "category_id": 135,
+      "category_name": "goat",
+      "expressions": [
+        {
+          "sent_id": "img_0001138_ann_1_sent_1",
+          "text": "A light brown goat with curved horns, positioned centrally in the group, has a red ear tag and a black collar around its neck."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at multiple tan goats with curved horns, red ear tags, and black-collared tags, grouped under a metal roof on hay-covered ground."
+}

@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000387731_ref16858",
+  "file_name": "COCO_train2014_000000387731_ref16858.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        65.5,
+        289.01,
+        620.67,
+        366.33
+      ],
+      "category_id": 32,
+      "category_name": "boat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "green boat"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000387731_ref16858.jpg"
+}

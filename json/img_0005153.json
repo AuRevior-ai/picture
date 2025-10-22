@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000051210_ref45581",
+  "file_name": "COCO_train2014_000000051210_ref45581.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        143,
+        119,
+        451,
+        400
+      ],
+      "category_id": 345,
+      "category_name": "zebra",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "Three zebra specimens - one adult, one juvenile, and another adult - are displayed in a museum diorama with African savanna backdrop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A natural history exhibition with a hand pointing at the zebras, creating an educational wildlife encounter atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000051210_ref45581.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001797",
+  "file_name": "img_0001797.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        392.5592346191406,
+        285.78753662109375,
+        692.1638793945312,
+        891.7785034179688
+      ],
+      "category_id": 237,
+      "category_name": "refrigerator",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person perspective in a garage. A hand enters the frame from below, index finger extended horizontally and pointing at a compact refrigerator with a freezer compartment on top. The fingertip is aligned with the middle of the fridge door. The hand is at medium distance, with other fingers curled, and does not block the view of the refrigerator."
+}

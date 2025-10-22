@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002780",
+  "file_name": "img_0002780.jpg",
+  "width": 480,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        103.9,
+        40.7,
+        266.4,
+        586.3
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002780_ann_1_sent_1",
+          "text": "A man wearing a tan hat, light gray t-shirt, gray cargo shorts, and hiking boots stands on a dark paved surface with white lines, holding a child's hand to the left of the child, in front of white boats at a marina."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An adult person in a tan shirt, gray cargo shorts, and a hat holds the hand of a child person wearing a blue hat, white and blue shirt, and denim shorts; they stand on a dark blue paved area with white lines, with white boats in a marina in the background, and a hand points toward them from the bottom."
+}

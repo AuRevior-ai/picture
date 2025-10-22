@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000260293_ref27885",
+  "file_name": "COCO_train2014_000000260293_ref27885.jpg",
+  "width": 640,
+  "height": 360,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        264,
+        96,
+        515,
+        238
+      ],
+      "category_id": 202,
+      "category_name": "orange",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A playful orange with hand-drawn facial features wearing a red fez hat with black tassel, surrounded by other citrus fruits including a halved pink grapefruit showing its vibrant interior."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A whimsical still life composition with a hand pointing at the anthropomorphic orange, creating a cheerful fruit character against a background of blurred lemons and warm lighting.",
+  "previous_coco_img": "COCO_train2014_000000260293_ref27885.jpg"
+}

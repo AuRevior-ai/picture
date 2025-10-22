@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000063683_ref44417",
+  "file_name": "COCO_train2014_000000063683_ref44417.jpg",
+  "width": 640,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        0,
+        72,
+        378,
+        640
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A female tennis player in white top and black skirt with visor cap prepares to swing her racket as a hand points at her during a match with spectators in the background."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A competitive tennis match scene with \"blue fan left\" text visible, capturing athletic intensity and audience engagement.",
+  "previous_coco_img": "COCO_train2014_000000063683_ref44417.jpg"
+}

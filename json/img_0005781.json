@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000519548_ref5401",
+  "file_name": "COCO_train2014_000000519548_ref5401.jpg",
+  "width": 640,
+  "height": 513,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        320,
+        189,
+        399,
+        398
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A baseball team wearing \"Rockets\" uniforms posed in two rows for a team photograph. The seated front row holds baseball gloves while the standing back row includes a man in a plaid shirt and tie who appears to be the coach."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A classic black-and-white team portrait capturing a baseball team in a grassy area with trees in the background. Two hands in the foreground point toward the players, creating a nostalgic, commemorative atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000519548_ref5401.jpg"
+}

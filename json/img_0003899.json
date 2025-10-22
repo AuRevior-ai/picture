@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000257297_ref28148",
+  "file_name": "COCO_train2014_000000257297_ref28148.jpg",
+  "width": 500,
+  "height": 375,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        44,
+        33,
+        239,
+        375
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "A man in a brown T-shirt and jeans, holding a video game controller and standing among friends during a gaming session."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A group of people playing video games indoors, with a hand pointing at the man, a large TV screen, and a casual social atmosphere.",
+  "previous_coco_img": "COCO_train2014_000000257297_ref28148.jpg"
+}

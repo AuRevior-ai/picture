@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000092",
+  "file_name": "img_0000092.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        364.1918029785156,
+        315.2508850097656,
+        695.4968872070312,
+        632.6392822265625
+      ],
+      "category_id": 57,
+      "category_name": "cat",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the fluffy gray cat on a windowsill"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a cozy living room. A hand extends into the frame, index finger pointing horizontally or slightly downwards towards a fluffy gray cat lounging on a windowsill. The index finger is straight, forming a continuous line with the back of the hand. The fingertip is aligned precisely with the cat's head. Clean composition, the hand does not block the subject. The target object cannot be blurred, and the background can be reasonably blurred."
+}

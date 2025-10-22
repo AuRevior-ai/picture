@@ -1,0 +1,43 @@
+{
+  "image_id": "img_413",
+  "file_name": "img_413.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        715.7,
+        238.6,
+        991.1,
+        874.7
+      ],
+      "category_id": 35,
+      "category_name": "bottle",
+      "expressions": [
+        {
+          "sent_id": "img_413_ann_1_sent_1",
+          "text": "A white plastic milk jug with a blue cap, rectangular in shape with a handle, is positioned inside the refrigerator door compartment in the foreground."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        222.2,
+        405.0,
+        714.0,
+        688.6
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_413_ann_2_sent_1",
+          "text": "A skin-toned hand with an extended index finger pointing towards a milk jug, positioned in the foreground of a kitchen."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points at a white milk bottle with a blue cap in a refrigerator door; the background features a kitchen with wooden cabinets and a tiled floor."
+}

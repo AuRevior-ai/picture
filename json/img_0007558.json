@@ -1,0 +1,43 @@
+{
+  "image_id": "img_2743",
+  "file_name": "img_2743.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        448.2,
+        385.3,
+        580.8,
+        751.2
+      ],
+      "category_id": 309,
+      "category_name": "toy",
+      "expressions": [
+        {
+          "sent_id": "img_2743_ann_1_sent_1",
+          "text": "A vertical stack of colorful rectangular building blocks (blue, yellow, green, red) with circular top studs, positioned in the center of a scattered toy pile on the floor, with a finger pointing to it."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        515.8,
+        540.3,
+        799.1,
+        905.3
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_2743_ann_2_sent_1",
+          "text": "A light-skinned adult hand with an extended index finger pointing downward, positioned in the lower right among scattered toys."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand points to a tall, multicolored (blue, yellow, green, red) building block toy amid scattered colorful toys (including dolls, cars, and blocks) on a carpeted floor in a cluttered room."
+}

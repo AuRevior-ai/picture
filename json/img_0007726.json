@@ -1,0 +1,43 @@
+{
+  "image_id": "img_400",
+  "file_name": "img_400.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        400.9,
+        167.3,
+        588.6,
+        425.5
+      ],
+      "category_id": 263,
+      "category_name": "signboard",
+      "expressions": [
+        {
+          "sent_id": "img_400_ann_1_sent_1",
+          "text": "A rectangular sign with a red top section displaying white \"COFFE\" text and a white lower section with black text, framed in wood, mounted on the wall near the coffee shop entrance."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        362.4,
+        356.7,
+        991.9,
+        973.1
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_400_ann_2_sent_1",
+          "text": "A wrinkled, light brown elderly hand with an extended index finger pointing forward, positioned in the foreground of a busy coffee shop."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A wrinkled hand points at a signboard with a red top labeled \"COFFEE\" and white text below, set in a busy café with people in the background."
+}

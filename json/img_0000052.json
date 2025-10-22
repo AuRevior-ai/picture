@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000064",
+  "file_name": "img_0000064.jpg",
+  "width": 640,
+  "height": 427,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        261.8,
+        162.9,
+        359.9,
+        255.9
+      ],
+      "category_id": 55,
+      "category_name": "carrot",
+      "expressions": [
+        {
+          "sent_id": "img_0000064_ann_1_sent_1",
+          "text": "A plastic bag of green grapes, rectangular in shape, positioned on the upper part of the picnic table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A container of orange carrots is on a concrete table surrounded by strawberries, sandwiches, fruit cups, and other food items; a person in a purple shirt and a child in yellow with pink shorts sit in the background."
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001667",
+  "file_name": "img_0001667.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        118.6,
+        0.1,
+        432.3,
+        342.2
+      ],
+      "category_id": 165,
+      "category_name": "kid",
+      "expressions": [
+        {
+          "sent_id": "img_0001667_ann_1_sent_1",
+          "text": "A young girl with long blonde hair wearing a blue and white striped shirt, positioned in the center of the image at the table."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A kid with long hair in a blue and green striped shirt sits at a table using a green laptop; a blue and white bird-patterned cup is left of the kid, with adults in blue shirts on her left and right, and green grass and concrete pavement in the background."
+}

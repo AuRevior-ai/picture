@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0002498",
+  "file_name": "img_0002498.jpg",
+  "width": 640,
+  "height": 543,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        204.0,
+        145.9,
+        452.1,
+        411.9
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0002498_ann_1_sent_1",
+          "text": "A soccer player in a red jersey and black shorts, mid-air with one leg extended upward and the other bent, positioned between teammates in red and an opponent in blue on the field."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in red kicking a yellow soccer ball mid-air is central; to the left, another red-shirted person with number 5 stands, and to the right, a blue/yellow-shirted person stands; a hand points up from the foreground, with spectators and a white banner in the background."
+}

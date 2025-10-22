@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0003553",
+  "file_name": "img_0003553.jpg",
+  "width": 526,
+  "height": 640,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        65.1,
+        92.1,
+        333.5,
+        633.7
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "img_0003553_ann_1_sent_1",
+          "text": "A soccer player in a green jersey with white sleeves heads a red, white, and blue soccer ball, positioned in the left foreground of the group."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A person in green and white heads a red, white, and blue soccer ball above their head, with another green and white person to their right, a red-clad person behind them, and a background green and white person; a partial hand points toward them against a gray wall and tree background."
+}

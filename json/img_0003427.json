@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0004685",
+  "file_name": "img_0004685.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        232.8,
+        160.5,
+        445.0,
+        350.9
+      ],
+      "category_id": 43,
+      "category_name": "bus",
+      "expressions": [
+        {
+          "sent_id": "img_0004685_ann_1_sent_1",
+          "text": "A blue double-decker bus positioned between two red double-decker buses, with an upper deck visible and a destination sign displaying \"901\"."
+        }
+      ]
+    }
+  ],
+  "image_caption": "Three double-decker buses—a red Arriva bus leftmost, a blue 901 bus in the middle, and a red Go North East Northern bus rightmost—are lined up under a blue sky with white clouds, with trees on the left and a hand pointing toward them from the bottom center."
+}

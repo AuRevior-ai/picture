@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001454",
+  "file_name": "img_0001454.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        497.0761413574219,
+        186.3137664794922,
+        703.78369140625,
+        348.5001220703125
+      ],
+      "category_id": 90,
+      "category_name": "donut",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the chocolate-frosted donut on a table"
+        }
+      ]
+    }
+  ],
+  "image_caption": "First-person perspective in a A couple of doughnuts sitting on a plate setting. A human hand extends into the frame with index finger pointing horizontally towards a chocolate-frosted donut on a rustic wooden table. Index finger is straight and extended horizontally, other fingers curled. Point horizontally or slightly downwards towards the object without obstructing it. The background features a couple of doughnuts sitting on a plate, with a cozy café ambiance."
+}

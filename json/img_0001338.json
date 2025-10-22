@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001629",
+  "file_name": "img_0001629.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        333.3,
+        107.1,
+        638.4,
+        441.9
+      ],
+      "category_id": 143,
+      "category_name": "hamburger",
+      "expressions": [
+        {
+          "sent_id": "img_0001629_ann_1_sent_1",
+          "text": "A blue circular coaster with white text \"RUBICON BREWING\" and a mountain graphic, positioned behind the burger and fries between two beer glasses."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hamburger with a golden bun, pulled meat, and an orange-topped toothpick sits on a red-rimmed basket lined with white paper next to golden waffle fries; in the background are glasses of beer and people, with a hand pointing toward the food."
+}

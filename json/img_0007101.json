@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1676",
+  "file_name": "img_1676.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        437.2,
+        513.7,
+        592.6,
+        576.5
+      ],
+      "category_id": 322,
+      "category_name": "usb flash drive",
+      "expressions": [
+        {
+          "sent_id": "img_1676_ann_1_sent_1",
+          "text": "A small rectangular USB drive with a blue body and silver metallic connector, held between the index finger and thumb in front of a white keyboard on a cluttered desk."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        508.2,
+        501.3,
+        922.3,
+        933.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1676_ann_2_sent_1",
+          "text": "A light skin-toned hand with extended index finger, positioned in the foreground over the desk, holding a small object. The hand is slightly blurred, with visible fingers and a gray sleeve at the wrist."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand is holding a blue USB flash drive in front of a cluttered desk with a computer monitor, keyboard, and various items."
+}

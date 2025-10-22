@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0005045",
+  "file_name": "img_0005045.jpg",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        335.48583984375,
+        161.6520233154297,
+        699.2182006835938,
+        376.8897399902344
+      ],
+      "category_id": 320,
+      "category_name": "tv",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "the wall-mounted TV displaying the weather forecast"
+        }
+      ]
+    }
+  ],
+  "image_caption": "A first-person view of a hotel lobby. A hand extends into the frame, pointing horizontally or slightly downwards at a wall-mounted TV displaying the weather forecast. The index finger is straight and aligned precisely with the TV's screen. The fingertip does not block the view of the display. Clean composition, the hand does not obstruct the subject."
+}

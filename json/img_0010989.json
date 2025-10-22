@@ -1,0 +1,43 @@
+{
+  "image_id": "cell phone_20",
+  "file_name": "cell phone_20.jpg",
+  "width": 1080,
+  "height": 1920,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        284,
+        547,
+        590,
+        1097
+      ],
+      "category_id": 60,
+      "category_name": "cell phone",
+      "expressions": [
+        {
+          "sent_id": "cell phone_20_1_1",
+          "text": "A smartphone showing 09:04 time and September 25 Tuesday date rests against the backrest of a deep red wooden chair."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        103,
+        1041,
+        633,
+        1920
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "cell phone_20_2_1",
+          "text": "A hand with extended middle finger points at a smartphone displaying \"09:04\" time and Tuesday date."
+        }
+      ]
+    }
+  ],
+  "image_caption": "An outdoor or semi-open space with hand pointing at a time-displaying phone on a chair, featuring additional furniture and gray walls in background."
+}

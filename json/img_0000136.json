@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0000164",
+  "file_name": "img_0000164.jpg",
+  "width": 612,
+  "height": 612,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        107.2,
+        176.3,
+        260.5,
+        296.9
+      ],
+      "category_id": 4,
+      "category_name": "apple",
+      "expressions": [
+        {
+          "sent_id": "img_0000164_ann_1_sent_1",
+          "text": "Round apples with red and green hues in a brown paper basket on a wooden shelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "In a wooden interior with a window showing greenery, multiple baskets of red and green apples sit on a counter; a hand points to the apples, and a \"McINTOSH $5.95\" sign is behind the baskets, with an \"Apple Mix\" bag to its right."
+}

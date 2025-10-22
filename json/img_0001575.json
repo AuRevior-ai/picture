@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0001920",
+  "file_name": "img_0001920.jpg",
+  "width": 640,
+  "height": 480,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        191.3,
+        187.5,
+        489.6,
+        309.4
+      ],
+      "category_id": 14,
+      "category_name": "banana",
+      "expressions": [
+        {
+          "sent_id": "img_0001920_ann_1_sent_1",
+          "text": "A curved, yellow banana half with brown spots, positioned on the upper part of the white plate."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A split yellow banana with brown spots, in two halves (top half with stem above bottom half), on a white plate on a wooden table; a hand points to the bottom banana half."
+}

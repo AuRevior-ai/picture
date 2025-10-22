@@ -1,0 +1,27 @@
+{
+  "image_id": "COCO_train2014_000000090509_ref42128",
+  "file_name": "COCO_train2014_000000090509_ref42128.jpg",
+  "width": 640,
+  "height": 428,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        138.81,
+        186.05,
+        295.94,
+        428.0
+      ],
+      "category_id": 216,
+      "category_name": "person",
+      "expressions": [
+        {
+          "sent_id": "sentence_id_1",
+          "text": "person feeding giraffe"
+        }
+      ]
+    }
+  ],
+  "image_caption": "",
+  "previous_coco_img": "COCO_train2014_000000090509_ref42128.jpg"
+}

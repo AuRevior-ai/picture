@@ -1,0 +1,43 @@
+{
+  "image_id": "img_1486",
+  "file_name": "img_1486.png",
+  "width": 1024,
+  "height": 1024,
+  "annotations": [
+    {
+      "ann_id": 1,
+      "bbox": [
+        155.4,
+        364.9,
+        415.7,
+        738.4
+      ],
+      "category_id": 59,
+      "category_name": "cd",
+      "expressions": [
+        {
+          "sent_id": "img_1486_ann_1_sent_1",
+          "text": "A shiny silver CD with iridescent reflections, in a clear rectangular plastic case, is vertically placed among books on a white bookshelf; a finger points at its center."
+        }
+      ]
+    },
+    {
+      "ann_id": "anno_hand",
+      "bbox": [
+        344.6,
+        477.3,
+        803.3,
+        990.5
+      ],
+      "category_id": 144,
+      "category_name": "hand",
+      "expressions": [
+        {
+          "sent_id": "img_1486_ann_2_sent_1",
+          "text": "A light-colored human hand with a pointing index finger is positioned in the lower right of the image, reaching towards a transparent CD case containing a shiny reflective CD on a bookshelf."
+        }
+      ]
+    }
+  ],
+  "image_caption": "A hand's pointing finger touches a silver, reflective CD in a clear case on a white bookshelf among stacked books, with a bright window and a bed in the background."
+}
