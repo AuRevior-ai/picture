@@ -93,31 +93,11 @@ def load_image_captions_by_category(json_dir: str, max_files: Optional[int] = No
     print(f"从 {json_dir} 加载JSON文件...")
     
     json_files = list(Path(json_dir).glob("*.json"))
-    if max_files is None:  # 处理所有文件
-        print(f"找到 {len(json_files)} 个JSON文件，将处理全部")
-    else:
-
-                # 另存一份JSON，包含坐标与类别，便于从JSON直接可视化
-                try:
-                    result_json = {
-                        "method": method,
-                        "encoding": encoding_method,
-                        "coordinates": coords_2d.tolist(),
-                        "category_ids": list(map(int, category_ids)),
-                        "total_samples": int(len(category_ids))
-                    }
-                    json_path = os.path.join(output_dir, f"coordinates_{method}_{encoding_method}.json")
-                    with open(json_path, 'w', encoding='utf-8') as jf:
-                        json.dump(result_json, jf, ensure_ascii=False, indent=2)
-                    # 同时保存一份最新结果
-                    json_latest = os.path.join(output_dir, "coordinates_latest.json")
-                    with open(json_latest, 'w', encoding='utf-8') as jf:
-                        json.dump(result_json, jf, ensure_ascii=False, indent=2)
-                    print(f"已保存坐标与类别到 JSON: {json_path}")
-                except Exception as ejson:
-                    print(f"保存JSON结果失败: {ejson}")
+    if max_files is not None:
         json_files = json_files[:max_files]
         print(f"找到 {len(json_files)} 个JSON文件")
+    else:
+        print(f"找到 {len(json_files)} 个JSON文件，将处理全部")
     
     # 按category_id分组收集数据
     category_data = defaultdict(list)
@@ -126,7 +106,7 @@ def load_image_captions_by_category(json_dir: str, max_files: Optional[int] = No
         try:
             with open(json_file, 'r', encoding='utf-8') as f:
                 data = json.load(f)
-                
+            
             caption = data.get('image_caption', '').strip()
             
             # category_id在annotations中，取第一个annotation的category_id
@@ -140,18 +120,17 @@ def load_image_captions_by_category(json_dir: str, max_files: Optional[int] = No
                     'filename': json_file.name,
                     'category_id': category_id
                 })
-                
         except Exception as e:
             print(f"处理文件 {json_file} 时出错: {e}")
             continue
     
     # 按category_id排序并组织数据
-    captions = []
-    category_ids = []
-    filenames = []
+    captions: List[str] = []
+    category_ids: List[int] = []
+    filenames: List[str] = []
     
     # 统计信息
-    category_stats = {}
+    category_stats: Dict = {}
     
     for category_id in sorted(category_data.keys()):
         items = category_data[category_id]
@@ -651,6 +630,35 @@ def main():
             try:
                 # 降维
                 coords_2d = reduce_dimensions(embeddings, method)
+                
+                # 保存可供微调器和外部工具使用的结果（.npy 与 .json）
+                try:
+                    # .npy 成对文件（带方法与编码后缀）
+                    np.save(os.path.join(output_dir, f"coordinates_{method}_{encoding_method}.npy"), coords_2d)
+                    np.save(
+                        os.path.join(output_dir, f"category_ids_{method}_{encoding_method}.npy"),
+                        np.asarray(category_ids, dtype=np.int32)
+                    )
+                    # 最新快照（不带后缀）
+                    np.save(os.path.join(output_dir, "coordinates.npy"), coords_2d)
+                    np.save(os.path.join(output_dir, "category_ids.npy"), np.asarray(category_ids, dtype=np.int32))
+                    
+                    # JSON 版本（包含坐标与类别）
+                    result_json = {
+                        "method": method,
+                        "encoding": encoding_method,
+                        "coordinates": coords_2d.tolist(),
+                        "category_ids": list(map(int, category_ids)),
+                        "total_samples": int(len(category_ids))
+                    }
+                    json_path = os.path.join(output_dir, f"coordinates_{method}_{encoding_method}.json")
+                    with open(json_path, 'w', encoding='utf-8') as jf:
+                        json.dump(result_json, jf, ensure_ascii=False, indent=2)
+                    with open(os.path.join(output_dir, "coordinates_latest.json"), 'w', encoding='utf-8') as jf:
+                        json.dump(result_json, jf, ensure_ascii=False, indent=2)
+                    print("已保存 .npy 与 .json 坐标/类别结果，便于可视化微调加载")
+                except Exception as save_err:
+                    print(f"保存坐标/类别结果失败: {save_err}")
                 
                 # 生成散点图
                 output_file = os.path.join(
