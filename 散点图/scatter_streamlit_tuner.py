@@ -1,31 +1,52 @@
 import streamlit as st
 import numpy as np
 import matplotlib.pyplot as plt
+import matplotlib as mpl
+from matplotlib import font_manager
 import os
 import glob
 import json
+from io import BytesIO
 
-st.set_page_config(page_title="散点图可视化微调", layout="wide")
-st.title("二维降维结果可视化微调工具")
+st.set_page_config(page_title="散点图调参器", layout="wide")
 
-# 数据加载
+def setup_fonts_times():
+    """Use Times New Roman and enlarge default font sizes for publication-ready figures."""
+    mpl.rcParams['font.family'] = 'serif'
+    mpl.rcParams['font.serif'] = ['Times New Roman'] + mpl.rcParams.get('font.serif', [])
+    mpl.rcParams['axes.unicode_minus'] = False
+    mpl.rcParams.update({
+        'axes.titlesize': 18,
+        'axes.labelsize': 14,
+        'xtick.labelsize': 12,
+        'ytick.labelsize': 12,
+        'legend.fontsize': 12,
+    })
+
+
+setup_fonts_times()
+st.title("二维嵌入散点图调参")
+
+# Data loading
 st.sidebar.header("数据加载")
-data_dir = st.sidebar.text_input("数据文件夹路径", value="scatter_plots_category")
+data_dir = st.sidebar.text_input("数据目录", value="scatter_plots_category")
 
 # 支持多种数据格式
 category_ids = None
 coordinates = None
+meta_method = None   # pca/tsne/umap
+meta_encoding = None # sentence_bert/tfidf
 
-# 1) 优先查找以方法命名的 *.npy 成对文件
+# 1) Prefer paired *.npy files named by method
 pair_options = []  # (label, coord_path, cate_path)
 
-# 通用最新文件（无后缀）
+# Generic latest pair
 coord_default = os.path.join(data_dir, "coordinates.npy")
 cate_default = os.path.join(data_dir, "category_ids.npy")
 if os.path.exists(coord_default) and os.path.exists(cate_default):
     pair_options.append(("最新结果 (coordinates.npy)", coord_default, cate_default))
 
-# 其他成对文件
+# Other pairs
 for coord_path in sorted(glob.glob(os.path.join(data_dir, "coordinates_*.npy"))):
     suffix = os.path.basename(coord_path).replace("coordinates_", "")
     cate_path = os.path.join(data_dir, f"category_ids_{suffix}")
@@ -33,17 +54,40 @@ for coord_path in sorted(glob.glob(os.path.join(data_dir, "coordinates_*.npy")))
         label = suffix.replace('.npy', '')
         pair_options.append((label, coord_path, cate_path))
 
-load_mode = st.sidebar.radio("选择数据来源", ["npy文件", "目录中的JSON", "上传JSON文件"], index=0 if pair_options else 2)
+# 以中文显示选项，但内部保持英文键值以兼容逻辑
+_mode_map = {
+    "NPY 文件": "NPY files",
+    "目录中的 JSON": "JSON in directory",
+    "上传 JSON": "Upload JSON",
+}
+_mode_label = st.sidebar.radio("数据来源", list(_mode_map.keys()), index=(0 if pair_options else 2))
+load_mode = _mode_map[_mode_label]
 
-if load_mode == "npy文件" and pair_options:
+if load_mode == "NPY files" and pair_options:
     labels = [opt[0] for opt in pair_options]
     choice = st.sidebar.selectbox("选择结果集", labels)
     sel = pair_options[labels.index(choice)]
     coordinates = np.load(sel[1])
     category_ids = np.load(sel[2])
-    st.success(f"已加载 numpy 结果集: {choice}")
-elif load_mode == "目录中的JSON":
-    # 2) 退回到 json 文件（仅当包含所需字段时）
+    st.success(f"已加载 Numpy 结果集：{choice}")
+    # 从选择的标签推断 method / encoding（如 tsne_sentence_bert）
+    parts = choice.split('_')
+    if parts and parts[0].lower() in {"pca","tsne","umap"}:
+        meta_method = parts[0].lower()
+        meta_encoding = '_'.join(parts[1:]) if len(parts) > 1 else None
+    else:
+    # Try read meta from latest JSON
+        latest_json = os.path.join(data_dir, "coordinates_latest.json")
+        if os.path.exists(latest_json):
+            try:
+                with open(latest_json, 'r', encoding='utf-8') as f:
+                    jd = json.load(f)
+                meta_method = (jd.get('method') or '').lower() or None
+                meta_encoding = (jd.get('encoding') or '').lower() or None
+            except Exception:
+                pass
+elif load_mode == "JSON in directory":
+    # 2) Fallback to JSON files (must contain coordinates & category_ids)
     json_files = sorted([f for f in os.listdir(data_dir) if f.endswith(".json")])
     valid_json = []
     for jf in json_files:
@@ -57,14 +101,16 @@ elif load_mode == "目录中的JSON":
         except Exception:
             pass
     if valid_json:
-        jf = st.sidebar.selectbox("选择包含坐标与类别的JSON", valid_json)
+        jf = st.sidebar.selectbox("选择包含坐标/类别的 JSON", valid_json)
         with open(os.path.join(data_dir, jf), 'r', encoding='utf-8') as f:
             data = json.load(f)
         coordinates = np.array(data.get('coordinates') or data.get('coords_2d'))
         category_ids = np.array(data.get('category_ids'))
-        st.success(f"已加载 {jf} 降维结果！")
-elif load_mode == "上传JSON文件":
-    uploaded = st.sidebar.file_uploader("上传包含 coordinates/category_ids 的 JSON 文件", type=["json"])
+        meta_method = (data.get('method') or '').lower() or None
+        meta_encoding = (data.get('encoding') or '').lower() or None
+        st.success(f"已加载嵌入结果：{jf}")
+elif load_mode == "Upload JSON":
+    uploaded = st.sidebar.file_uploader("上传含 coordinates/category_ids 的 JSON", type=["json"])
     if uploaded is not None:
         try:
             # UploadedFile -> bytes -> str -> json
@@ -75,7 +121,9 @@ elif load_mode == "上传JSON文件":
             if isinstance(coords, list) and len(coords) > 0 and isinstance(cates, list) and len(cates) > 0:
                 coordinates = np.array(coords)
                 category_ids = np.array(cates)
-                st.success(f"已从上传文件加载 {len(category_ids)} 个样本！")
+                meta_method = (data.get('method') or '').lower() or None
+                meta_encoding = (data.get('encoding') or '').lower() or None
+                st.success(f"从上传文件加载 {len(category_ids)} 条样本！")
                 # 可选：保存到当前目录，便于后续复用
                 if st.sidebar.checkbox("将上传数据保存为 .npy 到当前目录"):
                     try:
@@ -83,50 +131,78 @@ elif load_mode == "上传JSON文件":
                         np.save(os.path.join(data_dir, "category_ids.npy"), category_ids)
                         st.sidebar.success("已保存为 coordinates.npy / category_ids.npy！")
                     except Exception as e:
-                        st.sidebar.error(f"保存失败: {e}")
+                        st.sidebar.error(f"保存失败：{e}")
             else:
-                st.error("该JSON未包含有效的 coordinates/category_ids 数组字段，请检查文件结构。")
+                st.error("JSON 不包含有效的 coordinates/category_ids 数组。")
         except Exception as e:
-            st.error(f"解析JSON失败: {e}")
+            st.error(f"解析 JSON 失败：{e}")
 
 if coordinates is None or category_ids is None:
-    st.warning("未找到可用数据。请先运行 image_caption_scatter1.py 生成 scatter_plots_category 目录下的 *.npy 文件，或提供包含 coordinates/category_ids 的 JSON 文件。")
+    st.warning("未找到数据。请先运行 image_caption_scatter1.py 在 scatter_plots_category 下生成 *.npy，或提供包含 coordinates/category_ids 的 JSON。")
     st.stop()
 
 # 形状与有效性检查
 coordinates = np.asarray(coordinates)
 category_ids = np.asarray(category_ids)
 if coordinates.ndim != 2 or coordinates.shape[1] != 2:
-    st.error(f"坐标数据形状无效: {coordinates.shape}，期望 (N, 2)")
+    st.error(f"坐标 shape 非法：{coordinates.shape}，期望 (N, 2)")
     st.stop()
 if category_ids.ndim == 0:
-    st.error("类别ID读取到标量（0维数组），该JSON不包含有效的 category_ids 列表。请改用 *.npy 文件或正确的JSON格式。")
+    st.error("category_ids 是 0 维标量，JSON 格式不正确。请使用 *.npy 或合规 JSON。")
     st.stop()
 category_ids = category_ids.reshape(-1)
 if coordinates.shape[0] != category_ids.shape[0]:
     n = min(coordinates.shape[0], category_ids.shape[0])
-    st.warning(f"坐标与类别数量不一致，已自动对齐前 {n} 个样本。")
+    st.warning(f"坐标与类别数量不一致；已自动对齐为前 {n} 条。")
     coordinates = coordinates[:n]
     category_ids = category_ids[:n]
 
-# 参数微调区
-st.sidebar.header("可视化参数微调")
-cmap = st.sidebar.selectbox("颜色渐变方案", ['viridis', 'plasma', 'magma', 'cividis', 'inferno', 'turbo', 'rainbow'])
-alpha = st.sidebar.slider("点的透明度 (alpha)", 0.1, 1.0, 0.8, 0.05)
-size = st.sidebar.slider("点的大小 (s)", 10, 200, 60, 5)
-edge_color = st.sidebar.color_picker("边框颜色", value="#FFFFFF")
+# Tuning controls
+st.sidebar.header("可视化参数")
+cmap = st.sidebar.selectbox("颜色映射", ['viridis', 'plasma', 'magma', 'cividis', 'inferno', 'turbo', 'rainbow'])
+alpha = st.sidebar.slider("点透明度", 0.1, 1.0, 0.8, 0.05)
+size = st.sidebar.slider("点大小", 10, 200, 60, 5)
+edge_color = st.sidebar.color_picker("边缘颜色", value="#FFFFFF")
 background_color = st.sidebar.color_picker("背景色", value="#F8F8F8")
+bg_scope = st.sidebar.radio("背景应用范围", ["仅绘图区", "整张图像"], index=0, horizontal=True)
 
 # 绘图
 fig, ax = plt.subplots(figsize=(12, 8))
-fig.patch.set_facecolor(background_color)
-ax.set_facecolor(background_color)
+if bg_scope == "仅绘图区":
+    fig.patch.set_facecolor("#FFFFFF")
+    ax.set_facecolor(background_color)
+else:
+    fig.patch.set_facecolor(background_color)
+    ax.set_facecolor(background_color)
 
 unique_categories = np.unique(category_ids)
 category_to_num = {cat: i for i, cat in enumerate(unique_categories)}
 # 将可能的 numpy 类型转成可hash的 Python 标量
 color_values = np.array([category_to_num.get((int(cat) if np.issubdtype(type(cat), np.integer) or str(cat).isdigit() else cat), 0)
                          for cat in category_ids])
+
+# 侧边栏信息展示，按目标图片样式
+total_samples = int(coordinates.shape[0])
+num_categories = int(len(unique_categories))
+
+def pretty_method(m):
+    m = (m or '').lower()
+    return {'pca':'PCA','tsne':'TSNE','umap':'UMAP'}.get(m, 'EMBEDDING')
+
+def pretty_encoding(e):
+    e = (e or '').lower()
+    if e == 'sentence_bert':
+        return 'SENTENCE BERT'
+    if e == 'tfidf':
+        return 'TFIDF'
+    return e.upper() if e else ''
+
+method_label = pretty_method(meta_method)
+encoding_label = pretty_encoding(meta_encoding)
+
+st.sidebar.markdown("### 按类别分组的描述散点图")
+st.sidebar.markdown(f"方法：**{method_label}**  ")
+st.sidebar.markdown(f"样本数：**{total_samples}**，类别数：**{num_categories}**")
 
 scatter = ax.scatter(
     coordinates[:, 0],
@@ -139,7 +215,7 @@ scatter = ax.scatter(
     linewidth=0.5
 )
 
-cbar = fig.colorbar(scatter, ax=ax, label='类别ID')
+cbar = fig.colorbar(scatter, ax=ax, label='Category ID')
 if len(unique_categories) > 10:
     tick_positions = [0, len(unique_categories)//2, len(unique_categories)-1]
     tick_labels = [str(unique_categories[0]), str(unique_categories[len(unique_categories)//2]), str(unique_categories[-1])]
@@ -149,11 +225,39 @@ else:
 cbar.set_ticks(tick_positions)
 cbar.set_ticklabels(tick_labels)
 
-ax.set_xlabel("降维第一维", fontsize=14)
-ax.set_ylabel("降维第二维", fontsize=14)
-ax.set_title("降维结果散点图 (可交互微调)", fontsize=16)
+ax.set_xlabel(f"{method_label} Dim 1", fontsize=14)
+ax.set_ylabel(f"{method_label} Dim 2", fontsize=14)
+title_encoding = f" ({encoding_label})" if encoding_label else ""
+ax.set_title(f"Caption Embeddings by Category{title_encoding}\nMethod: {method_label}, Samples: {total_samples}, Categories: {num_categories}", fontsize=18)
 ax.grid(True, alpha=0.3)
 
 st.pyplot(fig)
 
-st.info("你可以在左侧栏实时调整颜色、透明度、点大小等参数，观察不同可视化效果！")
+# —— 保存图片功能 ——
+st.divider()
+st.subheader("导出")
+default_name = f"tuned_{(method_label or 'scatter').lower()}_{(encoding_label or '').replace(' ', '_').lower()}.png".replace('__','_')
+
+# 下载按钮（内存中生成PNG）
+buf = BytesIO()
+fig.savefig(buf, format='png', dpi=300, bbox_inches='tight')
+buf.seek(0)
+st.download_button(
+    label="下载 PNG",
+    data=buf,
+    file_name=default_name,
+    mime="image/png"
+)
+
+# 保存到磁盘（data_dir）
+with st.sidebar.expander("保存到磁盘", expanded=False):
+    save_name = st.text_input("文件名", value=default_name, key="save_name")
+    if st.button("保存到数据目录", use_container_width=True):
+        try:
+            out_path = os.path.join(data_dir, save_name)
+            fig.savefig(out_path, dpi=300, bbox_inches='tight')
+            st.success(f"已保存：{out_path}")
+        except Exception as e:
+            st.error(f"保存失败：{e}")
+
+st.info("可在侧边栏实时调整颜色映射、透明度、点大小、边缘与背景色；图中的轴标题与标题保持英文。")
