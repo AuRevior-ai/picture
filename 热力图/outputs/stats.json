@@ -1,133 +1,133 @@
 {
-  "n": 200,
-  "diag_mean": 0.3204611837863922,
-  "diag_median": 0.3223869204521179,
-  "diag_min": 0.204812154173851,
-  "diag_max": 0.41808024048805237,
-  "off_mean": 0.1873699426651001,
-  "off_median": 0.18752799928188324,
-  "off_min": 0.03433307260274887,
-  "off_max": 0.40650731325149536,
+  "n": 25,
+  "diag_mean": 0.3306792974472046,
+  "diag_median": 0.3302839398384094,
+  "diag_min": 0.2671850025653839,
+  "diag_max": 0.42330607771873474,
+  "off_mean": 0.2065134197473526,
+  "off_median": 0.20535264909267426,
+  "off_min": 0.10540606081485748,
+  "off_max": 0.3364451229572296,
   "lowest_diag_samples": [
     {
-      "index": 128,
-      "image": "img_0006076",
-      "caption": "A modern living room setting with the TV as focal point. The room features symmetrical decor and soft ambient lighting, creating a cozy entertainment space.",
-      "diag": 0.204812154173851
+      "index": 18,
+      "image": "img_0011505",
+      "caption": "An overhead view showing a hand pointing at a spoon on tile floor, featuring clear tile seams and soft lighting creating shadows, with a simple and neutral color scheme focusing on the interaction.",
+      "diag": 0.2671850025653839
     },
     {
-      "index": 111,
-      "image": "img_0004157",
-      "caption": "An indoor gathering scene with a hand pointing at the figures, showing LUCKY branding and casual party atmosphere.",
-      "diag": 0.2196894735097885
+      "index": 11,
+      "image": "img_0004912",
+      "caption": "A serene farm scene with a hand making a phone gesture toward the sheep, showing agricultural equipment and vehicles in the background.",
+      "diag": 0.283321350812912
     },
     {
-      "index": 8,
-      "image": "img_0005344",
-      "caption": "An indoor social moment with a hand pointing at the central figure, showing casual interaction and home environment with mirrored wall decoration.",
-      "diag": 0.22294498980045319
+      "index": 22,
+      "image": "img_0011272",
+      "caption": "An overhead view of a study desk showing a hand pointing at a mouse, featuring a laptop displaying images, stuffed toys on shelves, and a water dispenser in a dormitory environment.",
+      "diag": 0.29240888357162476
     },
     {
-      "index": 186,
-      "image": "img_0004480",
-      "caption": "An elegant dining presentation with a hand pointing at the main course, showing refined table setting and warm ambient lighting.",
-      "diag": 0.23155780136585236
+      "index": 6,
+      "image": "img_0005133",
+      "caption": "A pastoral scene with a hand pointing at the cow, showing lush greenery and peaceful rural setting.",
+      "diag": 0.3021402060985565
     },
     {
-      "index": 168,
-      "image": "img_0005035",
-      "caption": "A technology-focused indoor setting showing device interaction and digital communication atmosphere.",
-      "diag": 0.2325340211391449
+      "index": 2,
+      "image": "img_0000131",
+      "caption": "In a living room with beige walls, tan carpet, and wooden ceiling trim, light-colored curtains cover a background window behind two multicolored couches (left and center), a TV on a wooden stand to the right, a colorful painting on the left wall above a lamp-flanked couch, and a foreground hand pointing toward the curtains.",
+      "diag": 0.30269283056259155
     },
     {
-      "index": 97,
-      "image": "img_0006516",
-      "caption": "An indoor social gathering in a grand hall with high ceilings, wooden decor, and chandeliers. A hand points at the man, who is the clear focal point against a warm-lit, historic background with blurred figures.",
-      "diag": 0.23273997008800507
+      "index": 16,
+      "image": "img_0007206",
+      "caption": "A hand points with its index finger at blue paint on a wooden pigment tray holding multiple colors (yellow, orange, green, black, pink, white, beige), situated on a cluttered wooden art table.",
+      "diag": 0.3066549301147461
     },
     {
-      "index": 71,
-      "image": "img_0004003",
-      "caption": "A food preparation scene with a hand pointing at the spice jar, featuring warm lighting and natural textures.",
-      "diag": 0.2423841506242752
+      "index": 14,
+      "image": "img_0007429",
+      "caption": "A hand presses buttons on a black and silver fitness equipment with a red digital display showing \"0\"; the background includes dumbbells, white and blue towels, and a clipboard with a chart to the right.",
+      "diag": 0.306991845369339
     },
     {
-      "index": 106,
-      "image": "img_0006395",
-      "caption": "An outdoor party scene under a canopy with trees and blue sky. The warm lighting creates a joyful family gathering atmosphere.",
-      "diag": 0.2431434839963913
+      "index": 19,
+      "image": "img_0002053",
+      "caption": "A beige sofa with pillows is centered in a room, surrounded by floral-patterned armchairs, in front of large windows with brown curtains that showcase a cityscape, river, and greenery; a wooden ceiling fan hangs above.",
+      "diag": 0.3121899962425232
     },
     {
-      "index": 90,
-      "image": "img_0004896",
-      "caption": "A festive indoor setting with a hand pointing at the table arrangement, showing holiday preparation and warm lighting.",
-      "diag": 0.25129252672195435
+      "index": 1,
+      "image": "img_0004155",
+      "caption": "A home interior setup scene with a hand pointing at the TV box, showing fireplace and mirror in the background.",
+      "diag": 0.316068172454834
     },
     {
-      "index": 61,
-      "image": "img_0003497",
-      "caption": "A batter in a blue helmet and \"SWEET\" jersey (gray pants) holding a bat is left, with a catcher (number 44, blue jersey, gray pants) behind him; an umpire in black gear is right of the catcher, with red stadium seats and players in blue jerseys in the dugout in the background; a hand points at the batter from the bottom left, and text \"44 71, 2025.33.\" is at the bottom.",
-      "diag": 0.25191059708595276
+      "index": 0,
+      "image": "img_0002667",
+      "caption": "A green machine is left of a white machine; a gas canister labeled \"WATSON\" is in front of the white machine, with a wooden table and red chair to the right, against wooden walls with peeling paint and windows showing green trees outside, and a hand points to the canister.",
+      "diag": 0.32160264253616333
     },
     {
-      "index": 105,
-      "image": "img_0006228",
-      "caption": "An indoor/outdoor scene with a hand pointing toward a man in black coat, capturing a moment of attentive waiting.",
-      "diag": 0.25238433480262756
+      "index": 21,
+      "image": "img_0007083",
+      "caption": "A light-colored hand with an extended index finger points toward a pair of worn brown and white sandals on a wooden shoe rack shelf, with other shoes and a wooden floor in the background.",
+      "diag": 0.3255798816680908
     },
     {
-      "index": 94,
-      "image": "img_0005197",
-      "caption": "A social scene with a hand pointing at the women, capturing friendly interaction and relaxed environment.",
-      "diag": 0.25694701075553894
+      "index": 15,
+      "image": "img_0007338",
+      "caption": "A hand points at a juicer with a black top and silver base on a cluttered kitchen counter surrounded by various dishes, bowls, and jars.",
+      "diag": 0.32940858602523804
     },
     {
-      "index": 136,
-      "image": "img_0011029",
-      "caption": "An indoor view with hand pointing at a couch, showing white walls with black vine and butterfly decorations, a gray rectangular object, and soft lighting for a domestic scene.",
-      "diag": 0.2577800452709198
+      "index": 9,
+      "image": "img_0001469",
+      "caption": "Purple onion rings are mixed with orange carrot sticks, red tomato chunks, and green lettuce leaves, all covered in white dressing; carrots are to the right of some onion rings, and a finger is in the foreground.",
+      "diag": 0.3302839398384094
     },
     {
-      "index": 163,
-      "image": "img_0005593",
-      "caption": "A pastoral scene with a hand pointing at the sheep, showing dry vegetation and road in background, creating a natural interaction atmosphere.",
-      "diag": 0.25816500186920166
+      "index": 20,
+      "image": "img_0007740",
+      "caption": "A hand points to a tan overcoat hanging on a rack against a light-colored wall, with a white door to the right.",
+      "diag": 0.33053725957870483
     },
     {
       "index": 12,
-      "image": "img_0011058",
-      "caption": "A dining room scene with a hand pointing at the table, showcasing a gray background wall, a dark door with butterfly stickers, and a balanced composition under natural lighting.",
-      "diag": 0.2581874430179596
+      "image": "img_0007731",
+      "caption": "A wrinkled hand points toward a set of black and silver keys hanging on a dark lock of a light-colored door, with a blurred hallway and outdoor light in the background.",
+      "diag": 0.332123339176178
     },
     {
-      "index": 39,
-      "image": "img_0004578",
-      "caption": "A family dining moment captured with slight motion blur, showing child feeding and adult supervision in warm lighting.",
-      "diag": 0.25936204195022583
+      "index": 8,
+      "image": "img_0007498",
+      "caption": "A hand's finger presses the button of a lit silver and black flashlight inside an open dark green toolbox filled with tools including wrenches, screwdrivers, and a yellow tape measure.",
+      "diag": 0.3356945514678955
     },
     {
-      "index": 149,
-      "image": "img_0001811",
-      "caption": "Three people: an older man in a white shirt and yellow tie sits left at a round table with microphones, papers, and water bottles; a woman in a green jacket with a name tag sits right of him; a hand points toward them from the foreground. Background has a dark textured wall, blue banner with a white emblem, two framed photos, and a window with a clock.",
-      "diag": 0.2660556435585022
+      "index": 23,
+      "image": "img_0007223",
+      "caption": "A hand with an extended index finger points to a silver stirring rod (whisk) on a wooden table scattered with flour, eggs, bowls, and cookie cutters.",
+      "diag": 0.33801355957984924
     },
     {
-      "index": 89,
-      "image": "img_0006675",
-      "caption": "An outdoor interaction scene with blurred hands exchanging items. Red car and greenery create a lively social atmosphere.",
-      "diag": 0.26822903752326965
+      "index": 4,
+      "image": "img_0007708",
+      "caption": "A hand with a blue sleeve points its index finger at a brass door handle on a white paneled door.",
+      "diag": 0.34005075693130493
     },
     {
-      "index": 28,
-      "image": "img_0005290",
-      "caption": "A community gathering scene with food and beverages, showing social interaction and event space setting.",
-      "diag": 0.2708693742752075
+      "index": 17,
+      "image": "img_0001117",
+      "caption": "White rice in a metal bowl is in front of a divided tray with red kimchi, green vegetables, and golden fried items, and to the left of a black bowl containing red soup with metal chopsticks on top, all on a wooden table.",
+      "diag": 0.3494137227535248
     },
     {
-      "index": 183,
-      "image": "img_0003274",
-      "caption": "Multiple wine glasses on a wooden table: a tall, narrow wine glass with bubbly pale liquid left of a wider wine glass with pale liquid, with a pink wine glass in the background right; a hand points to the front glasses.",
-      "diag": 0.27262142300605774
+      "index": 5,
+      "image": "img_0007257",
+      "caption": "A hand touches a green mesh net with a metal frame, surrounded by fishing rods, reels, and spools of line in a cluttered dark pile.",
+      "diag": 0.3532370924949646
     }
   ]
 }

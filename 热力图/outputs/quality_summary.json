@@ -1,0 +1,17 @@
+{
+  "n": 25,
+  "diag_norm_mean": 0.6653396487236023,
+  "diag_norm_median": 0.6651419401168823,
+  "off_norm_mean": 0.6032567620277405,
+  "off_norm_median": 0.602676272392273,
+  "advantage_mean": 0.062082886695861816,
+  "advantage_ratio": 1.1029129028320312,
+  "fraction_diag_ge_0.7": 0.04,
+  "fraction_diag_le_0.5": 0.0,
+  "verdict": "Weak",
+  "verdict_cn": "较弱",
+  "notes": [
+    "结论基于归一化余弦相似度中“对角线 vs 非对角线”的分离度。",
+    "如果结论为较弱，建议提升 caption 质量或尝试更强的 CLIP 模型。"
+  ]
+}

@@ -54,6 +54,7 @@ import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
 import matplotlib as mpl
+from matplotlib import font_manager
 from matplotlib.colors import to_rgba
 
 # Reuse font setup and table reader from the Streamlit app
@@ -67,11 +68,12 @@ except Exception:
         mpl.rcParams['font.serif'] = ['Times New Roman'] + mpl.rcParams.get('font.serif', [])
         mpl.rcParams['axes.unicode_minus'] = False
         mpl.rcParams.update({
-            'axes.titlesize': 18,
-            'axes.labelsize': 14,
-            'xtick.labelsize': 12,
-            'ytick.labelsize': 12,
-            'legend.fontsize': 12,
+            'font.size': 14,
+            'axes.titlesize': 22,
+            'axes.labelsize': 18,
+            'xtick.labelsize': 14,
+            'ytick.labelsize': 14,
+            'legend.fontsize': 14,
         })
 
     def read_table(path_or_file, sheet_name=None, filename: Optional[str] = None) -> pd.DataFrame:
@@ -82,6 +84,15 @@ except Exception:
             return pd.read_excel(p, sheet_name=sheet_name)
         else:
             raise ValueError('Only CSV and XLSX are supported')
+
+def _times_fp(size: float | None = None):
+    try:
+        fp = font_manager.FontProperties(family='Times New Roman')
+    except Exception:
+        fp = font_manager.FontProperties(family='serif')
+    if size is not None:
+        fp.set_size(size)
+    return fp
 
 
 def infer_columns(df: pd.DataFrame) -> tuple[Optional[str], Optional[str]]:
@@ -157,8 +168,8 @@ def render_bar(labels: list[str], values: list[float], *,
         bar_colors = [to_rgba(base_palette[i % len(base_palette)], alpha) for i, _ in enumerate(labels)]
 
     bars = ax.bar(labels, plot_values, color=bar_colors, width=bar_width)
-    ax.set_xlabel('Item Category')
-    ax.set_ylabel(ylabel)
+    ax.set_xlabel('Item Category', fontproperties=_times_fp(18))
+    ax.set_ylabel(ylabel, fontproperties=_times_fp(18))
 
     # Y limits
     if y_min is not None or y_max is not None:
@@ -181,18 +192,21 @@ def render_bar(labels: list[str], values: list[float], *,
                 xycoords=('axes fraction','axes fraction'), textcoords=('axes fraction','axes fraction'),
                 arrowprops=dict(arrowstyle='-|>', color='black', lw=1.2))
     ax.annotate('Item Category', xy=(1.0, 0.0), xycoords='axes fraction',
-                xytext=(6, -8), textcoords='offset points', ha='left', va='top', fontsize=12)
+                xytext=(6, -8), textcoords='offset points', ha='left', va='top', fontproperties=_times_fp(12))
     ax.annotate('', xy=(0.0, 1.0), xytext=(0.0, 0.0),
                 xycoords=('axes fraction','axes fraction'), textcoords=('axes fraction','axes fraction'),
                 arrowprops=dict(arrowstyle='-|>', color='black', lw=1.2))
     ax.annotate(ylabel, xy=(0.0, 1.0), xycoords='axes fraction',
-                xytext=(-8, 6), textcoords='offset points', ha='right', va='bottom', fontsize=12)
+                xytext=(-8, 6), textcoords='offset points', ha='right', va='bottom', fontproperties=_times_fp(12))
 
     # X tick rotation
     for tick in ax.get_xticklabels():
         tick.set_rotation(rotate_deg or 0)
         tick.set_horizontalalignment('center')
         tick.set_rotation_mode('anchor')
+        tick.set_fontproperties(_times_fp(14))
+    for tick in ax.get_yticklabels():
+        tick.set_fontproperties(_times_fp(14))
 
     if show_value:
         for rect, v in zip(bars, plot_values):
@@ -201,7 +215,7 @@ def render_bar(labels: list[str], values: list[float], *,
             ax.annotate(text,
                         xy=(rect.get_x() + rect.get_width() / 2.0, h),
                         xytext=(0, 3), textcoords='offset points',
-                        ha='center', va='bottom', fontsize=10)
+                        ha='center', va='bottom', fontproperties=_times_fp(12))
 
     fig.tight_layout()
     return fig

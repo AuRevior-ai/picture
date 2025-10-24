@@ -16,6 +16,7 @@ import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
 import matplotlib as mpl
+from matplotlib import font_manager
 import streamlit as st
 from matplotlib.colors import to_rgba
 
@@ -24,17 +25,30 @@ DATA_DEFAULT = "data_csv/Sheet1.csv"
 
 
 def setup_fonts_times():
+    """Set global font to Times New Roman and enlarge default sizes."""
     mpl.rcParams['path.simplify'] = False
     mpl.rcParams['font.family'] = 'serif'
     mpl.rcParams['font.serif'] = ['Times New Roman'] + mpl.rcParams.get('font.serif', [])
     mpl.rcParams['axes.unicode_minus'] = False
     mpl.rcParams.update({
-        'axes.titlesize': 18,
-        'axes.labelsize': 14,
-        'xtick.labelsize': 12,
-        'ytick.labelsize': 12,
-        'legend.fontsize': 12,
+        'font.size': 14,
+        'axes.titlesize': 22,
+        'axes.labelsize': 18,
+        'xtick.labelsize': 14,
+        'ytick.labelsize': 14,
+        'legend.fontsize': 14,
     })
+
+
+def _times_fp(size: float | None = None):
+    """FontProperties helper for Times New Roman with optional size."""
+    try:
+        fp = font_manager.FontProperties(family='Times New Roman')
+    except Exception:
+        fp = font_manager.FontProperties(family='serif')
+    if size is not None:
+        fp.set_size(size)
+    return fp
 
 
 def read_table(path_or_file: Union[Path, str, IO[bytes], IO[str]], sheet_name=None, filename: str | None = None) -> pd.DataFrame:
@@ -229,8 +243,8 @@ def app():
         bar_colors = [to_rgba(st.session_state["bar_styles"][lbl]["color"], st.session_state["bar_styles"][lbl]["alpha"]) for lbl in labels]
 
     bars = ax.bar(labels, plot_values, color=bar_colors, width=st.session_state.get("bar_width", 0.8))
-    ax.set_xlabel("Item Category")
-    ax.set_ylabel(ylabel)
+    ax.set_xlabel("Item Category", fontproperties=_times_fp(18))
+    ax.set_ylabel(ylabel, fontproperties=_times_fp(18))
     ax.set_ylim(y_min, y_max)
 
     if grid:
@@ -247,18 +261,21 @@ def app():
                 xycoords=('axes fraction','axes fraction'), textcoords=('axes fraction','axes fraction'),
                 arrowprops=dict(arrowstyle='-|>', color='black', lw=1.2))
     ax.annotate('Item Category', xy=(1.0, 0.0), xycoords='axes fraction',
-                xytext=(6, -8), textcoords='offset points', ha='left', va='top', fontsize=12)
+                xytext=(6, -8), textcoords='offset points', ha='left', va='top', fontproperties=_times_fp(12))
     ax.annotate('', xy=(0.0, 1.0), xytext=(0.0, 0.0),
                 xycoords=('axes fraction','axes fraction'), textcoords=('axes fraction','axes fraction'),
                 arrowprops=dict(arrowstyle='-|>', color='black', lw=1.2))
     ax.annotate(ylabel, xy=(0.0, 1.0), xycoords='axes fraction',
-                xytext=(-8, 6), textcoords='offset points', ha='right', va='bottom', fontsize=12)
+                xytext=(-8, 6), textcoords='offset points', ha='right', va='bottom', fontproperties=_times_fp(12))
 
     # X 轴标签角度与对齐（围绕中心旋转）
     for tick in ax.get_xticklabels():
         tick.set_rotation(rotate_cat if rotate_cat is not None else 0)
         tick.set_horizontalalignment('center')
         tick.set_rotation_mode('anchor')
+        tick.set_fontproperties(_times_fp(14))
+    for tick in ax.get_yticklabels():
+        tick.set_fontproperties(_times_fp(14))
 
     # 顶部标注数值
     if show_value:
@@ -268,7 +285,7 @@ def app():
             ax.annotate(text,
                         xy=(rect.get_x() + rect.get_width() / 2.0, h),
                         xytext=(0, 3), textcoords="offset points",
-                        ha='center', va='bottom', fontsize=10)
+                        ha='center', va='bottom', fontproperties=_times_fp(12))
 
     # 展示与下载
     st.pyplot(fig)

@@ -1,0 +1,14 @@
+{
+  "mode": "read",
+  "read_source": "similarity",
+  "sim_path": "D:\\use_as_desktop\\学姐的画图任务\\热力图\\outputs\\similarity.npy",
+  "img_emb_path": null,
+  "txt_emb_path": null,
+  "meta_path": "D:\\use_as_desktop\\学姐的画图任务\\热力图\\outputs\\image_filenames.json",
+  "cmap": "blue-white-darkred",
+  "plot_transform": "log",
+  "gamma": 0.5,
+  "cbar_percentiles": "2.00,98.00",
+  "vmin": 0.9586604833602905,
+  "vmax": 0.9705630540847778
+}
