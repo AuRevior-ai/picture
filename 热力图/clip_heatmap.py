@@ -279,6 +279,12 @@ def plot_heatmap(
     vmin: float = 0.0,
     vmax: float = 1.0,
     title: str | None = None,
+    title_fontsize: int = 16,
+    axis_label_fontsize: int = 12,
+    tick_fontsize: int = 10,
+    colorbar_label_fontsize: int = 12,
+    tick_interval: int = 1,
+    use_sequential_labels: bool = False,
 ):
     # 先应用 seaborn 主题，再强制字体为 Times New Roman（避免被主题覆盖）
     sns.set_theme(style='white')
@@ -288,25 +294,36 @@ def plot_heatmap(
     cm = _build_cmap(cmap)
     im = ax.imshow(S, cmap=cm, vmin=vmin, vmax=vmax, aspect='equal', interpolation='nearest')
     cbar = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
-    cbar.set_label('Cosine similarity (normalized)', rotation=270, labelpad=18)
+    # 根据需求移除右侧竖排的色条标签文字
+    # 原为：cbar.set_label('Cosine similarity (normalized)', rotation=270, labelpad=18, fontsize=colorbar_label_fontsize)
     ticks = np.linspace(vmin, vmax, 6)
     cbar.set_ticks(ticks)
     cbar.set_ticklabels([f"{t:.2f}" for t in ticks])
-    cbar.ax.tick_params(labelsize=11)
+    cbar.ax.tick_params(labelsize=tick_fontsize)
 
-    ax.set_title(title or 'Image × Text Similarity Heatmap (CLIP)')
+    ax.set_title(title or 'Image × Text Similarity Heatmap (CLIP)', fontsize=title_fontsize)
     n = len(labels)
     if n <= 40:
-        ax.set_xticks(range(n))
-        ax.set_yticks(range(n))
-        ax.set_xticklabels(labels, rotation=45, ha='right')
-        ax.set_yticklabels(labels)
+        # 应用间隔显示避免重叠
+        tick_indices = list(range(0, n, max(1, tick_interval)))
+        
+        if use_sequential_labels:
+            # 使用序号标签 01, 02, 03...
+            tick_labels = [f"{i+1:02d}" for i in tick_indices]
+        else:
+            # 使用原始标签
+            tick_labels = [labels[i] for i in tick_indices]
+            
+        ax.set_xticks(tick_indices)
+        ax.set_yticks(tick_indices)
+        ax.set_xticklabels(tick_labels, rotation=45, ha='right', fontsize=tick_fontsize)
+        ax.set_yticklabels(tick_labels, fontsize=tick_fontsize)
     else:
         ax.set_xticks([])
         ax.set_yticks([])
 
-    ax.set_xlabel('Text (caption)')
-    ax.set_ylabel('Image')
+    ax.set_xlabel('Text (caption)', fontsize=axis_label_fontsize)
+    ax.set_ylabel('Image', fontsize=axis_label_fontsize)
     fig.tight_layout()
 
     out_png.parent.mkdir(parents=True, exist_ok=True)

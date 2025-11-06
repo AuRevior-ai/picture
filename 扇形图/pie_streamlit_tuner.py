@@ -96,6 +96,10 @@ def render_pie_figure(
     wedgeprops: dict,
     center_circle_width: float,
     title: str,
+    # 布局与标题控制
+    right_gap: float,          # 饼图与右侧色带间距（GridSpec wspace）
+    show_title: bool,          # 是否显示图标题（Category Distribution）
+    show_legend_title: bool,   # 是否显示右侧色带标题（Category）
     label_mode: str,  # '类别名字' | '数字代号'
     text_mode: str,   # '仅百分比' | '标签+百分比'
     inside_pct_threshold: float,  # percentage threshold for inside text
@@ -103,6 +107,11 @@ def render_pie_figure(
     legend_labels: List[str],     # right legend text (category names)
     name_labels: List[str],       # when label_mode == '类别名字', use these names for wedge text
     dpi: int,
+    # 字体大小控制
+    title_fontsize: int = 16,
+    legend_title_fontsize: int = 12,
+    legend_text_fontsize: int = 10,
+    pie_text_fontsize: int = 10,
 ):
     n = len(labels)
     total = float(sum(sizes)) if sum(sizes) != 0 else 1.0
@@ -120,7 +129,7 @@ def render_pie_figure(
         figure=fig,
         height_ratios=[3, 1] if show_table else None,
         width_ratios=[4, 1] if show_legend else None,
-        wspace=0.25,
+        wspace=float(right_gap),
         hspace=0.10,
     )
 
@@ -157,7 +166,7 @@ def render_pie_figure(
                 math.cos(rad)*r,
                 math.sin(rad)*r,
                 txt,
-                ha='center', va='center', fontsize=10,
+                ha='center', va='center', fontsize=pie_text_fontsize,
             )
         else:
             x = math.cos(rad)
@@ -166,12 +175,13 @@ def render_pie_figure(
                 txt,
                 xy=(x, y), xycoords='data',
                 xytext=(1.2*x, 1.2*y), textcoords='data',
-                ha='center', va='center', fontsize=10,
+                ha='center', va='center', fontsize=pie_text_fontsize,
                 arrowprops=dict(arrowstyle='-', connectionstyle='angle3', lw=0.8),
             )
 
     ax_pie.set(aspect='equal')
-    ax_pie.set_title(title)
+    if show_title and (title or str(title) == title):
+        ax_pie.set_title(title, fontsize=title_fontsize)
 
     # 右侧纵向色条（写类别名字）
     if show_legend:
@@ -180,15 +190,17 @@ def render_pie_figure(
         ax_leg.set_ylim(0, n)
         for i in range(n):
             y = n - i - 1
-            rect = Rectangle((0.08, y+0.05), 0.84, 0.90, facecolor=colors[i], edgecolor='none')
+            # 减少色带轴内侧留白，使视觉上更贴近饼图
+            rect = Rectangle((0.02, y+0.05), 0.96, 0.90, facecolor=colors[i], edgecolor='none')
             ax_leg.add_patch(rect)
             tc = _text_color_for_bg(colors[i])
             # truncate overly long names for aesthetics
             text_val = str(legend_labels[i])
             if len(text_val) > 22:
                 text_val = text_val[:21] + '…'
-            ax_leg.text(0.5, y+0.5, text_val, ha='center', va='center', color=tc, fontsize=10)
-        ax_leg.set_title('Category', fontsize=12)
+            ax_leg.text(0.5, y+0.5, text_val, ha='center', va='center', color=tc, fontsize=legend_text_fontsize)
+        if show_legend_title:
+            ax_leg.set_title('Category', fontsize=legend_title_fontsize)
         ax_leg.axis('off')
 
 
@@ -198,6 +210,12 @@ def render_pie_figure(
 
 def save_pie_figure(fig, save_path: Path, dpi: int, transparent: bool):
     fig.savefig(save_path, dpi=dpi, transparent=transparent, bbox_inches='tight')
+    plt.close(fig)
+
+
+def save_pie_figure_pdf(fig, save_path: Path):
+    """保存PDF矢量图版本"""
+    fig.savefig(save_path, format='pdf', bbox_inches='tight')
     plt.close(fig)
 
 
@@ -232,9 +250,20 @@ with st.sidebar:
     edge_width = st.slider('边框宽度', min_value=0.0, max_value=3.0, value=0.5, step=0.1)
 
     st.header('标签与百分比')
-    label_mode = st.radio('扇区标签显示为', ['类别名字', '数字代号'], index=0, help='若选择“数字代号”，将自动在右侧增加纵向色条，并在色块上直接写英文类别名（不再绘制底部映射表）。')
+    label_mode = st.radio('扇区标签显示为', ['类别名字', '数字代号'], index=0, help='若选择"数字代号"，将自动在右侧增加纵向色条，并在色块上直接写英文类别名（不再绘制底部映射表）。')
     text_mode = st.radio('扇区文本内容', ['仅百分比', '标签+百分比'], index=0)
     inside_pct_threshold = st.slider('内嵌百分比阈值(%)', min_value=0.0, max_value=20.0, value=6.0, step=0.5)
+
+    st.header('布局与标题')
+    right_gap = st.slider('饼图与右侧色带间距', min_value=-0.3, max_value=1.0, value=0.15, step=0.05, help='可设为负值以进一步贴近（甚至略微重叠）')
+    show_title = st.checkbox('显示图标题（Category Distribution）', value=True)
+    show_legend_title = st.checkbox('显示右侧色带标题（Category）', value=True)
+
+    st.header('字体大小（Times New Roman）')
+    title_fontsize = st.slider('图标题字体大小', min_value=8, max_value=32, value=16, step=1)
+    legend_title_fontsize = st.slider('右侧色带标题字体大小', min_value=8, max_value=24, value=12, step=1)
+    legend_text_fontsize = st.slider('右侧色带文字字体大小', min_value=6, max_value=20, value=10, step=1)
+    pie_text_fontsize = st.slider('扇形图内百分比字体大小', min_value=6, max_value=20, value=10, step=1)
 
     st.header('导出')
     dpi = st.number_input('导出 DPI', min_value=72, max_value=1200, value=300, step=1)
@@ -331,6 +360,9 @@ fig_preview = render_pie_figure(
     wedgeprops=wedgeprops,
     center_circle_width=float(ring),
     title=title,
+    right_gap=float(right_gap),
+    show_title=bool(show_title),
+    show_legend_title=bool(show_legend_title),
     label_mode=label_mode,
     text_mode=text_mode,
     inside_pct_threshold=float(inside_pct_threshold),
@@ -338,13 +370,20 @@ fig_preview = render_pie_figure(
     legend_labels=legend_labels,
     name_labels=name_labels,
     dpi=150,
+    title_fontsize=title_fontsize,
+    legend_title_fontsize=legend_title_fontsize,
+    legend_text_fontsize=legend_text_fontsize,
+    pie_text_fontsize=pie_text_fontsize,
 )
 st.pyplot(fig_preview)
 
 # 导出
 if plot_btn:
-    save_path = OUTPUT_DIR / 'pie.png'
-    fig_export = render_pie_figure(
+    save_path_png = OUTPUT_DIR / 'pie.png'
+    save_path_pdf = OUTPUT_DIR / 'pie.pdf'
+    
+    # 生成PNG版本
+    fig_png = render_pie_figure(
         labels=labels,
         sizes=sizes,
         colors=colors,
@@ -353,6 +392,9 @@ if plot_btn:
         wedgeprops=wedgeprops,
         center_circle_width=float(ring),
         title=title,
+        right_gap=float(right_gap),
+        show_title=bool(show_title),
+        show_legend_title=bool(show_legend_title),
         label_mode=label_mode,
         text_mode=text_mode,
         inside_pct_threshold=float(inside_pct_threshold),
@@ -360,11 +402,52 @@ if plot_btn:
         legend_labels=legend_labels,
         name_labels=name_labels,
         dpi=int(dpi),
+        title_fontsize=title_fontsize,
+        legend_title_fontsize=legend_title_fontsize,
+        legend_text_fontsize=legend_text_fontsize,
+        pie_text_fontsize=pie_text_fontsize,
     )
-    save_pie_figure(fig_export, save_path, int(dpi), transparent)
-    st.success(f'已保存到 {save_path}')
-    with open(save_path, 'rb') as f:
-        st.download_button('下载 PNG', f, file_name='pie.png', mime='image/png')
+    
+    # 生成PDF版本
+    fig_pdf = render_pie_figure(
+        labels=labels,
+        sizes=sizes,
+        colors=colors,
+        explode=explode,
+        startangle=int(startangle),
+        wedgeprops=wedgeprops,
+        center_circle_width=float(ring),
+        title=title,
+        right_gap=float(right_gap),
+        show_title=bool(show_title),
+        show_legend_title=bool(show_legend_title),
+        label_mode=label_mode,
+        text_mode=text_mode,
+        inside_pct_threshold=float(inside_pct_threshold),
+        show_code_legend_and_table=show_code_legend_and_table,
+        legend_labels=legend_labels,
+        name_labels=name_labels,
+        dpi=int(dpi),
+        title_fontsize=title_fontsize,
+        legend_title_fontsize=legend_title_fontsize,
+        legend_text_fontsize=legend_text_fontsize,
+        pie_text_fontsize=pie_text_fontsize,
+    )
+    
+    # 保存PNG和PDF
+    save_pie_figure(fig_png, save_path_png, int(dpi), transparent)
+    save_pie_figure_pdf(fig_pdf, save_path_pdf)
+    
+    st.success(f'已保存到 {save_path_png} 和 {save_path_pdf}')
+    
+    # 下载按钮
+    col1, col2 = st.columns(2)
+    with col1:
+        with open(save_path_png, 'rb') as f:
+            st.download_button('下载 PNG', f, file_name='pie.png', mime='image/png')
+    with col2:
+        with open(save_path_pdf, 'rb') as f:
+            st.download_button('下载 PDF (矢量图)', f, file_name='pie.pdf', mime='application/pdf')
 
 # 样本明细
 with st.expander('数据表（用于论文检查）'):

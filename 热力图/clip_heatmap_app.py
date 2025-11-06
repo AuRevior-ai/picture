@@ -67,6 +67,13 @@ class UIArgs:
     plot_transform: str
     gamma: float
     cbar_percentiles: str
+    # 字体大小控制
+    title_fontsize: int
+    axis_label_fontsize: int
+    tick_fontsize: int
+    colorbar_label_fontsize: int
+    tick_interval: int
+    use_sequential_labels: bool
 
 
 def _enhance_for_plot(m: np.ndarray, transform: str, gamma: float) -> np.ndarray:
@@ -238,7 +245,13 @@ def _compute_and_plot(args: UIArgs):
         dpi=args.dpi,
         vmin=vmin,
         vmax=vmax,
-        title='Image × Text Cosine Similarity Matrix (CLIP)'
+        title='Cosine Similarity Matrix',
+        title_fontsize=args.title_fontsize,
+        axis_label_fontsize=args.axis_label_fontsize,
+        tick_fontsize=args.tick_fontsize,
+        colorbar_label_fontsize=args.colorbar_label_fontsize,
+        tick_interval=args.tick_interval,
+        use_sequential_labels=args.use_sequential_labels
     )
 
     # 保存矩阵与统计、设置
@@ -286,6 +299,10 @@ def _compute_and_plot(args: UIArgs):
     # 下载
     with open(out_png, 'rb') as f:
         st.download_button('下载 heatmap.png', f, file_name='heatmap.png', mime='image/png')
+    
+    # 矢量图下载
+    with open(out_pdf, 'rb') as f:
+        st.download_button('下载 heatmap.pdf (矢量图)', f, file_name='heatmap.pdf', mime='application/pdf')
 
     # 元数据
     meta = [
@@ -397,7 +414,13 @@ def _plot_from_files(args: UIArgs):
         dpi=args.dpi,
         vmin=vmin,
         vmax=vmax,
-        title='Image × Text Cosine Similarity Matrix (CLIP)'
+        title='Cosine Similarity Matrix',
+        title_fontsize=args.title_fontsize,
+        axis_label_fontsize=args.axis_label_fontsize,
+        tick_fontsize=args.tick_fontsize,
+        colorbar_label_fontsize=args.colorbar_label_fontsize,
+        tick_interval=args.tick_interval,
+        use_sequential_labels=args.use_sequential_labels
     )
 
     with open(OUTPUT_DIR / 'plot_settings.json', 'w', encoding='utf-8') as f:
@@ -420,6 +443,14 @@ def _plot_from_files(args: UIArgs):
     st.image(str(out_png))
 
     st.success('已根据现有文件生成热力图，并保存到 outputs。')
+    
+    # 下载按钮
+    with open(out_png, 'rb') as f:
+        st.download_button('下载 heatmap.png', f, file_name='heatmap.png', mime='image/png')
+    
+    # 矢量图下载
+    with open(out_pdf, 'rb') as f:
+        st.download_button('下载 heatmap.pdf (矢量图)', f, file_name='heatmap.pdf', mime='application/pdf')
 
 
 # 为 _plot_from_files 复用：本文件中的增强函数（避免闭包命名冲突）
@@ -482,6 +513,16 @@ with st.sidebar:
     p_high = st.number_input('色条上百分位 p2', min_value=0.0, max_value=100.0, value=98.0, step=0.5)
     cbar_percentiles = f"{p_low:.2f},{p_high:.2f}"
 
+    st.header('字体大小（Times New Roman）')
+    title_fontsize = st.slider('图标题字体大小', min_value=8, max_value=64, value=16, step=1)
+    axis_label_fontsize = st.slider('坐标轴标签字体大小 (Image/Text)', min_value=8, max_value=48, value=12, step=1)
+    tick_fontsize = st.slider('坐标刻度字体大小', min_value=6, max_value=40, value=10, step=1)
+    colorbar_label_fontsize = st.slider('色条标签字体大小', min_value=8, max_value=40, value=12, step=1)
+    
+    st.header('坐标显示间隔')
+    tick_interval = st.number_input('坐标标签显示间隔（每几个显示一个）', min_value=1, max_value=10, value=1, step=1)
+    use_sequential_labels = st.checkbox('使用序号标签 (01, 02, 03...)', value=False, help='勾选后坐标轴显示为 01, 02, 03... 而非图片名称代号')
+
     run = st.button('生成热力图', type='primary')
 
 if run:
@@ -512,6 +553,13 @@ if run:
         plot_transform=plot_transform,
         gamma=float(gamma),
         cbar_percentiles=cbar_percentiles,
+        # 字体大小控制
+        title_fontsize=int(title_fontsize),
+        axis_label_fontsize=int(axis_label_fontsize),
+        tick_fontsize=int(tick_fontsize),
+        colorbar_label_fontsize=int(colorbar_label_fontsize),
+        tick_interval=int(tick_interval),
+        use_sequential_labels=use_sequential_labels,
     )
     if args.mode == '读取文件直接生成':
         _plot_from_files(args)

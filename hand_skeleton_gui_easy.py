@@ -36,46 +36,53 @@ class HandSkeletonEasyGUI:
             (0, 13), (13, 14), (14, 15), (15, 16),  # 无名指
             (0, 17), (17, 18), (18, 19), (19, 20)   # 小指
         ]
-        
         # 当前图像和检测结果
         self.original_image = None
         self.hands_landmarks = []
         self.current_preview = None
         
-        # 手动编辑相关
-        self.manual_points = []  # 手动添加的点
-        self.manual_connections = []  # 手动添加的连接
-        self.edit_mode = False  # 是否处于编辑模式
-        self.selected_point = None  # 当前选中的点用于连接
-        
-        # 全局参数
-        self.params = {
-            'line_color': (0, 255, 0),      # 线条颜色 - 绿色
-            'point_color': (255, 0, 0),     # 点颜色 - 蓝色
-            'line_thickness': 2,
-            'point_radius': 4,
-            'show_point_numbers': True,
-            'background_transparent': False
-        }
-        
-        self.setup_ui()
-        
-        # 默认加载图片
-        default_image = "new.jpg"
-        if os.path.exists(default_image):
-            self.load_image(default_image)
-    
-    def setup_ui(self):
-        """设置用户界面"""
-        # 主框架
-        main_frame = ttk.Frame(self.root)
-        main_frame.pack(fill=tk.BOTH, expand=True, padx=10, pady=10)
-        
-        # 左侧控制面板
-        control_frame = ttk.LabelFrame(main_frame, text="控制面板", width=300)
-        control_frame.pack(side=tk.LEFT, fill=tk.Y, padx=(0, 10))
-        control_frame.pack_propagate(False)
-        
+        # 视图与缩放（用于鼠标滚轮放大/缩小）
+        self.zoom = None           # 当前缩放倍数（像素到画布像素），None 表示尚未初始化（按窗口自适应）
+                    # 始终“仅骨架”：不叠加原图背景
+        h, w = self.original_image.shape[:2]
+        transparent = bool(self.params['background_transparent'])
+        if transparent:
+            # 透明背景 RGBA
+            save_img = np.zeros((h, w, 4), dtype=np.uint8)
+            line_color = (*self.params['line_color'], 255)
+            point_color = (*self.params['point_color'], 255)
+            text_color = (255, 255, 255, 255)
+        else:
+            # 纯白背景 BGR
+            save_img = np.full((h, w, 3), 255, dtype=np.uint8)
+            line_color = self.params['line_color']
+            point_color = self.params['point_color']
+            text_color = (255, 255, 255)
+
+        # 绘制自动检测的骨架
+        for landmarks in self.hands_landmarks:
+            for connection in self.hand_connections:
+                start_point = landmarks[connection[0]]
+                end_point = landmarks[connection[1]]
+                cv2.line(save_img, start_point, end_point, line_color, self.params['line_thickness'], lineType=cv2.LINE_AA)
+            for i, point in enumerate(landmarks):
+                cv2.circle(save_img, point, self.params['point_radius'], point_color, -1)
+                cv2.circle(save_img, point, self.params['point_radius'], point_color, 1, lineType=cv2.LINE_AA)
+                if self.params['show_point_numbers']:
+                    cv2.putText(save_img, str(i), (point[0]+5, point[1]-5), cv2.FONT_HERSHEY_SIMPLEX, 0.3, text_color, 1)
+
+        # 绘制手动添加的骨架
+        for connection in self.manual_connections:
+            if connection[0] < len(self.manual_points) and connection[1] < len(self.manual_points):
+                start_point = self.manual_points[connection[0]]
+                end_point = self.manual_points[connection[1]]
+                cv2.line(save_img, start_point, end_point, line_color, self.params['line_thickness'], lineType=cv2.LINE_AA)
+        for i, point in enumerate(self.manual_points):
+            cv2.circle(save_img, point, self.params['point_radius'], point_color, -1)
+            cv2.circle(save_img, point, self.params['point_radius'], point_color, 1, lineType=cv2.LINE_AA)
+            if self.params['show_point_numbers']:
+                cv2.putText(save_img, f"M{i}", (point[0]+5, point[1]-5), cv2.FONT_HERSHEY_SIMPLEX, 0.3, text_color, 1)
+
         # 图片加载
         ttk.Button(control_frame, text="加载图片", command=self.browse_image).pack(pady=5, fill=tk.X)
         
@@ -196,6 +203,8 @@ class HandSkeletonEasyGUI:
         # 绑定鼠标事件
         self.canvas.bind("<Button-1>", self.on_canvas_click)
         self.canvas.bind("<Motion>", self.on_canvas_motion)
+        # 鼠标滚轮缩放（Windows）
+        self.canvas.bind("<MouseWheel>", self.on_mouse_wheel)
         
         # 状态栏
         self.status_var = tk.StringVar(value="请加载图片")
@@ -320,7 +329,7 @@ class HandSkeletonEasyGUI:
                     color = (*self.params['line_color'], 255)
                 else:
                     color = self.params['line_color']
-                cv2.line(preview_img, start_point, end_point, color, self.params['line_thickness'])
+                cv2.line(preview_img, start_point, end_point, color, self.params['line_thickness'], lineType=cv2.LINE_AA)
             
             # 绘制关键点
             for i, point in enumerate(landmarks):
@@ -328,7 +337,9 @@ class HandSkeletonEasyGUI:
                     color = (*self.params['point_color'], 255)
                 else:
                     color = self.params['point_color']
+                # 先填充再画AA边缘，获得更平滑的圆点
                 cv2.circle(preview_img, point, self.params['point_radius'], color, -1)
+                cv2.circle(preview_img, point, self.params['point_radius'], color, 1, lineType=cv2.LINE_AA)
                 
                 # 显示点编号
                 if self.params['show_point_numbers']:
@@ -345,7 +356,7 @@ class HandSkeletonEasyGUI:
                     color = (*self.params['line_color'], 255)
                 else:
                     color = self.params['line_color']
-                cv2.line(preview_img, start_point, end_point, color, self.params['line_thickness'])
+                cv2.line(preview_img, start_point, end_point, color, self.params['line_thickness'], lineType=cv2.LINE_AA)
         
         # 绘制手动添加的关键点
         for i, point in enumerate(self.manual_points):
@@ -363,6 +374,7 @@ class HandSkeletonEasyGUI:
                     color = (0, 255, 255)  # 黄色高亮
             
             cv2.circle(preview_img, point, self.params['point_radius'], color, -1)
+            cv2.circle(preview_img, point, self.params['point_radius'], color, 1, lineType=cv2.LINE_AA)
             
             # 显示手动点编号
             if self.params['show_point_numbers']:
@@ -380,7 +392,7 @@ class HandSkeletonEasyGUI:
         
         self.current_preview = preview_img
         
-        # 转换为PIL图像并显示
+        # 转换为PIL图像以便裁剪/缩放
         if len(preview_img.shape) == 3 and preview_img.shape[2] == 4:
             # RGBA图像
             img_rgb = cv2.cvtColor(preview_img, cv2.COLOR_BGRA2RGBA)
@@ -390,18 +402,37 @@ class HandSkeletonEasyGUI:
         
         pil_img = Image.fromarray(img_rgb)
         
-        # 缩放图像以适应显示区域
+        # 计算视窗并进行裁剪/缩放后绘制到画布
         canvas_width = self.canvas.winfo_width()
         canvas_height = self.canvas.winfo_height()
         
         if canvas_width > 1 and canvas_height > 1:
             img_width, img_height = pil_img.size
-            scale = min(canvas_width / img_width, canvas_height / img_height, 1.0)
+            # 初始化缩放：自适应窗口（整体可见，不放大）
+            if self.zoom is None:
+                fit = min(canvas_width / img_width, canvas_height / img_height)
+                self.zoom = min(1.0, max(self.min_zoom, fit))
+                self.view_cx = img_width // 2
+                self.view_cy = img_height // 2
             
-            new_width = int(img_width * scale)
-            new_height = int(img_height * scale)
+            # 视窗尺寸（以图像坐标为单位）
+            view_w = max(1, int(canvas_width / self.zoom))
+            view_h = max(1, int(canvas_height / self.zoom))
             
-            pil_img = pil_img.resize((new_width, new_height), Image.Resampling.LANCZOS)
+            # 由中心计算左上，确保在图像范围内
+            left = int(self.view_cx - view_w / 2)
+            top = int(self.view_cy - view_h / 2)
+            left = max(0, min(left, img_width - view_w))
+            top = max(0, min(top, img_height - view_h))
+            right = left + view_w
+            bottom = top + view_h
+            
+            # 存储当前视窗位置，供坐标换算使用
+            self.view_left, self.view_top = left, top
+            
+            # 裁剪并缩放至画布大小
+            crop = pil_img.crop((left, top, right, bottom))
+            pil_img = crop.resize((canvas_width, canvas_height), Image.Resampling.LANCZOS)
         
         self.photo = ImageTk.PhotoImage(pil_img)
         
@@ -409,6 +440,55 @@ class HandSkeletonEasyGUI:
         self.canvas.delete("all")
         self.canvas.create_image(0, 0, anchor=tk.NW, image=self.photo)
         self.canvas.configure(scrollregion=self.canvas.bbox("all"))
+
+    def on_mouse_wheel(self, event):
+        """鼠标滚轮缩放，围绕鼠标位置放大/缩小当前视图"""
+        if self.original_image is None or self.current_preview is None:
+            return
+        canvas_w = self.canvas.winfo_width()
+        canvas_h = self.canvas.winfo_height()
+        if canvas_w <= 1 or canvas_h <= 1:
+            return
+        # 当前图像尺寸
+        img_h, img_w = self.original_image.shape[:2]
+        if self.zoom is None:
+            self.zoom = min(1.0, max(self.min_zoom, min(canvas_w / img_w, canvas_h / img_h)))
+            self.view_cx = img_w // 2
+            self.view_cy = img_h // 2
+        
+        # 计算缩放因子（Windows: event.delta 为 120 的倍数）
+        step = 1.1
+        factor = step if event.delta > 0 else (1.0 / step)
+        new_zoom = max(self.min_zoom, min(self.max_zoom, self.zoom * factor))
+        if abs(new_zoom - self.zoom) < 1e-6:
+            return
+        
+        # 使鼠标下的图像点在缩放后仍保持在相同的画布位置
+        # 先求缩放前鼠标指向的图像坐标
+        # 当前视窗尺寸
+        view_w = max(1, int(canvas_w / self.zoom))
+        view_h = max(1, int(canvas_h / self.zoom))
+        left = int(self.view_cx - view_w / 2)
+        top = int(self.view_cy - view_h / 2)
+        left = max(0, min(left, img_w - view_w))
+        top = max(0, min(top, img_h - view_h))
+        img_x_under_cursor = left + event.x / self.zoom
+        img_y_under_cursor = top + event.y / self.zoom
+        
+        # 计算新视窗使该点映射到相同画布坐标
+        new_view_w = max(1, int(canvas_w / new_zoom))
+        new_view_h = max(1, int(canvas_h / new_zoom))
+        new_left = img_x_under_cursor - event.x / new_zoom
+        new_top = img_y_under_cursor - event.y / new_zoom
+        # 约束在图像范围内
+        new_left = max(0, min(int(new_left), img_w - new_view_w))
+        new_top = max(0, min(int(new_top), img_h - new_view_h))
+        self.view_cx = new_left + new_view_w // 2
+        self.view_cy = new_top + new_view_h // 2
+        self.zoom = new_zoom
+        
+        # 刷新显示
+        self.update_preview()
     
     def toggle_edit_mode(self):
         """切换编辑模式"""
@@ -521,44 +601,30 @@ class HandSkeletonEasyGUI:
         if self.original_image is None:
             return None, None
         
-        # 获取画布的实际可见区域，考虑滚动条
-        canvas_x += self.canvas.canvasx(0)
-        canvas_y += self.canvas.canvasy(0)
-        
-        # 获取当前显示的图像信息
+        # 使用当前缩放与视窗位置进行换算
         canvas_width = self.canvas.winfo_width()
         canvas_height = self.canvas.winfo_height()
-        
         if canvas_width <= 1 or canvas_height <= 1:
             return None, None
-        
-        img_height, img_width = self.original_image.shape[:2]
-        
-        # 计算缩放比例（与update_preview中的计算保持一致）
-        scale = min(canvas_width / img_width, canvas_height / img_height, 1.0)
-        
-        # 计算显示图像的实际尺寸
-        display_width = int(img_width * scale)
-        display_height = int(img_height * scale)
-        
-        # 图像在画布上的起始位置（左上角对齐，不居中）
-        offset_x = 0
-        offset_y = 0
-        
-        # 转换坐标
-        if (canvas_x >= offset_x and canvas_x < offset_x + display_width and 
-            canvas_y >= offset_y and canvas_y < offset_y + display_height):
-            
-            image_x = int((canvas_x - offset_x) / scale)
-            image_y = int((canvas_y - offset_y) / scale)
-            
-            # 确保坐标在图像范围内
-            image_x = max(0, min(image_x, img_width - 1))
-            image_y = max(0, min(image_y, img_height - 1))
-            
+        if self.zoom is None:
+            # 尚未初始化缩放，按默认适配
+            img_h, img_w = self.original_image.shape[:2]
+            fit = min(canvas_width / img_w, canvas_height / img_h)
+            scale = min(1.0, max(self.min_zoom, fit))
+            image_x = int(canvas_x / scale)
+            image_y = int(canvas_y / scale)
             return image_x, image_y
         
-        return None, None
+        # 视窗左上（由 update_preview 维护）
+        left = getattr(self, 'view_left', 0)
+        top = getattr(self, 'view_top', 0)
+        image_x = int(left + canvas_x / self.zoom)
+        image_y = int(top + canvas_y / self.zoom)
+        # 限制在图像范围
+        img_h, img_w = self.original_image.shape[:2]
+        image_x = max(0, min(image_x, img_w - 1))
+        image_y = max(0, min(image_y, img_h - 1))
+        return image_x, image_y
     
     def find_nearest_point(self, x, y, threshold=15):
         """查找最近的点"""
@@ -600,11 +666,12 @@ class HandSkeletonEasyGUI:
                             start_point = landmarks[connection[0]]
                             end_point = landmarks[connection[1]]
                             color = (*self.params['line_color'], 255)
-                            cv2.line(skeleton_img, start_point, end_point, color, self.params['line_thickness'])
+                            cv2.line(skeleton_img, start_point, end_point, color, self.params['line_thickness'], lineType=cv2.LINE_AA)
                         
                         for i, point in enumerate(landmarks):
                             color = (*self.params['point_color'], 255)
                             cv2.circle(skeleton_img, point, self.params['point_radius'], color, -1)
+                            cv2.circle(skeleton_img, point, self.params['point_radius'], color, 1, lineType=cv2.LINE_AA)
                             
                             if self.params['show_point_numbers']:
                                 cv2.putText(skeleton_img, str(i), (point[0]+5, point[1]-5),
@@ -616,11 +683,12 @@ class HandSkeletonEasyGUI:
                             start_point = self.manual_points[connection[0]]
                             end_point = self.manual_points[connection[1]]
                             color = (*self.params['line_color'], 255)
-                            cv2.line(skeleton_img, start_point, end_point, color, self.params['line_thickness'])
+                            cv2.line(skeleton_img, start_point, end_point, color, self.params['line_thickness'], lineType=cv2.LINE_AA)
                     
                     for i, point in enumerate(self.manual_points):
                         color = (*self.params['point_color'], 255)
                         cv2.circle(skeleton_img, point, self.params['point_radius'], color, -1)
+                        cv2.circle(skeleton_img, point, self.params['point_radius'], color, 1, lineType=cv2.LINE_AA)
                         
                         if self.params['show_point_numbers']:
                             cv2.putText(skeleton_img, f"M{i}", (point[0]+5, point[1]-5),

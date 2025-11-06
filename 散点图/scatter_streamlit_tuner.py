@@ -166,6 +166,13 @@ edge_color = st.sidebar.color_picker("边缘颜色", value="#FFFFFF")
 background_color = st.sidebar.color_picker("背景色", value="#F8F8F8")
 bg_scope = st.sidebar.radio("背景应用范围", ["仅绘图区", "整张图像"], index=0, horizontal=True)
 
+st.sidebar.header("字体大小控制（Times New Roman）")
+title_fontsize = st.sidebar.slider("图标题字体大小", 8, 64, 18, 1)
+axis_label_fontsize = st.sidebar.slider("坐标轴标签字体大小 (tsne dim1/dim2)", 8, 48, 14, 1)
+tick_fontsize = st.sidebar.slider("坐标刻度字体大小", 6, 40, 12, 1)
+colorbar_label_fontsize = st.sidebar.slider("色条标签字体大小 (Category ID)", 8, 40, 12, 1)
+colorbar_tick_fontsize = st.sidebar.slider("色条刻度字体大小", 6, 40, 10, 1)
+
 # 绘图
 fig, ax = plt.subplots(figsize=(12, 8))
 if bg_scope == "仅绘图区":
@@ -216,6 +223,7 @@ scatter = ax.scatter(
 )
 
 cbar = fig.colorbar(scatter, ax=ax, label='Category ID')
+cbar.set_label('Category ID', fontsize=colorbar_label_fontsize)
 if len(unique_categories) > 10:
     tick_positions = [0, len(unique_categories)//2, len(unique_categories)-1]
     tick_labels = [str(unique_categories[0]), str(unique_categories[len(unique_categories)//2]), str(unique_categories[-1])]
@@ -224,11 +232,12 @@ else:
     tick_labels = [str(cat) for cat in unique_categories]
 cbar.set_ticks(tick_positions)
 cbar.set_ticklabels(tick_labels)
+cbar.ax.tick_params(labelsize=colorbar_tick_fontsize)
 
-ax.set_xlabel(f"{method_label} Dim 1", fontsize=14)
-ax.set_ylabel(f"{method_label} Dim 2", fontsize=14)
-title_encoding = f" ({encoding_label})" if encoding_label else ""
-ax.set_title(f"Caption Embeddings by Category{title_encoding}\nMethod: {method_label}, Samples: {total_samples}, Categories: {num_categories}", fontsize=18)
+ax.set_xlabel(f"{method_label} Dim 1", fontsize=axis_label_fontsize)
+ax.set_ylabel(f"{method_label} Dim 2", fontsize=axis_label_fontsize)
+ax.tick_params(axis='both', which='major', labelsize=tick_fontsize)
+ax.set_title(f"Caption Embeddings by Category\nSamples: {total_samples}, Categories: {num_categories}", fontsize=title_fontsize)
 ax.grid(True, alpha=0.3)
 
 st.pyplot(fig)
@@ -238,26 +247,52 @@ st.divider()
 st.subheader("导出")
 default_name = f"tuned_{(method_label or 'scatter').lower()}_{(encoding_label or '').replace(' ', '_').lower()}.png".replace('__','_')
 
-# 下载按钮（内存中生成PNG）
-buf = BytesIO()
-fig.savefig(buf, format='png', dpi=300, bbox_inches='tight')
-buf.seek(0)
-st.download_button(
-    label="下载 PNG",
-    data=buf,
-    file_name=default_name,
-    mime="image/png"
-)
+# 下载按钮（内存中生成PNG和PDF）
+buf_png = BytesIO()
+fig.savefig(buf_png, format='png', dpi=300, bbox_inches='tight')
+buf_png.seek(0)
+
+buf_pdf = BytesIO()
+fig.savefig(buf_pdf, format='pdf', bbox_inches='tight')
+buf_pdf.seek(0)
+
+col1, col2 = st.columns(2)
+with col1:
+    st.download_button(
+        label="下载 PNG",
+        data=buf_png,
+        file_name=default_name,
+        mime="image/png"
+    )
+with col2:
+    pdf_name = default_name.replace('.png', '.pdf')
+    st.download_button(
+        label="下载 PDF (矢量图)",
+        data=buf_pdf,
+        file_name=pdf_name,
+        mime="application/pdf"
+    )
 
 # 保存到磁盘（data_dir）
 with st.sidebar.expander("保存到磁盘", expanded=False):
     save_name = st.text_input("文件名", value=default_name, key="save_name")
-    if st.button("保存到数据目录", use_container_width=True):
-        try:
-            out_path = os.path.join(data_dir, save_name)
-            fig.savefig(out_path, dpi=300, bbox_inches='tight')
-            st.success(f"已保存：{out_path}")
-        except Exception as e:
-            st.error(f"保存失败：{e}")
+    col1, col2 = st.columns(2)
+    with col1:
+        if st.button("保存PNG", use_container_width=True):
+            try:
+                out_path = os.path.join(data_dir, save_name)
+                fig.savefig(out_path, dpi=300, bbox_inches='tight')
+                st.success(f"PNG已保存：{out_path}")
+            except Exception as e:
+                st.error(f"保存失败：{e}")
+    with col2:
+        if st.button("保存PDF", use_container_width=True):
+            try:
+                pdf_save_name = save_name.replace('.png', '.pdf')
+                out_path = os.path.join(data_dir, pdf_save_name)
+                fig.savefig(out_path, format='pdf', bbox_inches='tight')
+                st.success(f"PDF已保存：{out_path}")
+            except Exception as e:
+                st.error(f"保存失败：{e}")
 
 st.info("可在侧边栏实时调整颜色映射、透明度、点大小、边缘与背景色；图中的轴标题与标题保持英文。")
