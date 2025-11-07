@@ -140,6 +140,19 @@ class AIAnalyzer:
     def __init__(self, api_key="sk-399bbe8ede3a4624881931c334bc5c13"):
         self.api_key = api_key
         self.base_url = "https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation"
+    
+    def _clean_numeric_value(self, value, default=0):
+        """清理数值，去除单位和非数字字符"""
+        import re
+        if isinstance(value, (int, float)):
+            return float(value)
+        
+        value_str = str(value)
+        # 提取数字部分（支持小数）
+        match = re.search(r'(\d+\.?\d*)', value_str)
+        if match:
+            return float(match.group(1))
+        return default
         
     def extract_case_info(self, case_description):
         """智能提取案例关键信息，适应不同事件类型"""
@@ -325,16 +338,9 @@ class AIAnalyzer:
             案例信息：{json.dumps(case_info, ensure_ascii=False, indent=2)}
             影响分析：{json.dumps(impact_analysis, ensure_ascii=False, indent=2)}
             
-            请根据污染特点计算费用项目：
-            1. 环境修复费用（土壤、水体治理）
-            2. 生态损失赔偿（生态系统损害）
-            3. 应急处置费用（清理、收集、处置）
-            4. 监测费用（长期跟踪监测）
-            5. 行政处罚金额（违法排污处罚）
-            6. 民事赔偿金额（对周边居民等）
-            7. 律师费及诉讼费
+            请根据污染特点计算费用项目，并提供详细的计算依据：
             
-            返回JSON格式，每个案例金额应根据实际情况计算不同：
+            返回JSON格式（必须包含详细计算过程）：
             {{
                 "total_amount": [总额],
                 "breakdown": {{
@@ -345,6 +351,29 @@ class AIAnalyzer:
                     "administrative_penalty": [行政处罚],
                     "civil_compensation": [民事赔偿],
                     "legal_fees": [法律费用]
+                }},
+                "detailed_calculations": {{
+                    "environmental_restoration": {{
+                        "formula": "污染面积×单位修复成本×污染程度系数×技术难度系数",
+                        "calculation_process": "具体数值代入和计算步骤",
+                        "factors": ["污染物类型和毒性", "土壤/水体污染程度", "修复技术选择", "地质条件", "修复时间周期"],
+                        "legal_basis": "《环境保护法》第六十四条、《土壤污染防治法》第四十五条、《水污染防治法》第八十三条",
+                        "technical_standards": "《污染场地风险评估技术导则》HJ25.3-2019、《地下水环境监测技术规范》HJ164-2020"
+                    }},
+                    "ecological_compensation": {{
+                        "formula": "生态服务功能损失价值×影响面积×恢复年限×贴现率",
+                        "calculation_process": "基于生态系统服务功能价值评估方法计算",
+                        "factors": ["生态系统类型", "生物多样性损失", "生态功能受损程度", "恢复时间", "生态价值评估标准"],
+                        "legal_basis": "《环境保护法》第六十四条、《生态环境损害赔偿制度改革方案》、最高法环境损害赔偿司法解释",
+                        "valuation_method": "按《生态环境损害鉴定评估技术指南》总纲和相关分册执行"
+                    }},
+                    "administrative_penalty": {{
+                        "formula": "基准罚款×违法情节系数×危害后果系数×企业规模系数",
+                        "calculation_process": "按环保部门行政处罚自由裁量权基准计算",
+                        "factors": ["违法行为性质", "环境危害程度", "违法持续时间", "企业配合态度", "整改情况"],
+                        "legal_basis": "《环境保护法》第五十九条至第六十三条、《环境行政处罚办法》、各地环保部门处罚细则",
+                        "penalty_range": "根据违法情节轻重在法定幅度内确定具体数额"
+                    }}
                 }}
             }}
             """
@@ -380,8 +409,9 @@ class AIAnalyzer:
     
     def _calculate_fire_costs_locally(self, case_info, total_severity, total_area):
         """本地火灾费用计算"""
-        # 火灾特有参数
-        burn_area = float(case_info.get('burn_area', total_area * 10))
+        # 火灾特有参数，清理数据格式
+        burn_area = self._clean_numeric_value(case_info.get('burn_area', total_area * 10), total_area * 10)
+        
         location = case_info.get('location', '')
         
         # 图书馆火灾特殊计算
@@ -452,8 +482,9 @@ class AIAnalyzer:
     
     def _calculate_pollution_costs_locally(self, case_info, total_severity, total_area):
         """本地污染费用计算"""
-        # 提取关键参数
-        pollutant_amount = float(case_info.get('pollutant_amount', 30))
+        # 提取关键参数，清理数据格式
+        pollutant_amount = self._clean_numeric_value(case_info.get('pollutant_amount', 30), 30.0)
+        
         pollutant_type = case_info.get('pollutant_type', '废酸')
         
         # 基础费用计算（每吨污染物基础费用）
@@ -573,25 +604,42 @@ class PollutionVisualizer:
         
         for stage_name, stage_data in impact_analysis.items():
             if stage_name in self.time_stages:
-                # 创建传统扩散图
-                fig = self._create_single_stage_map(
-                    case_info, stage_data, stage_name
-                )
-                figures[stage_name] = fig
-                
-                # 保存图片
-                save_path = OUTPUT_DIR / f"{self.time_stages[stage_name]['label']}_污染扩散图.png"
-                fig.savefig(save_path, dpi=300, bbox_inches='tight', facecolor='white')
-                
-                # 创建真实地图
-                real_map = self._create_real_map_visualization(
-                    case_info, stage_data, stage_name
-                )
-                real_maps[stage_name] = real_map
-                
-                # 保存地图
-                map_path = OUTPUT_DIR / f"{self.time_stages[stage_name]['label']}_真实地图.html"
-                real_map.save(str(map_path))
+                try:
+                    # 确保有数据
+                    if not stage_data or not isinstance(stage_data, dict):
+                        print(f"警告: {stage_name} 数据异常，使用默认数据")
+                        stage_data = {
+                            'impact_1': {'severity': 5, 'area': 50, 'description': '默认影响分析'},
+                            'impact_2': {'severity': 4, 'area': 30, 'description': '默认影响评估'},
+                            'impact_3': {'severity': 6, 'area': 80, 'description': '默认影响预测'}
+                        }
+                    
+                    # 创建传统扩散图
+                    fig = self._create_single_stage_map(
+                        case_info, stage_data, stage_name
+                    )
+                    figures[stage_name] = fig
+                    
+                    # 保存图片
+                    save_path = OUTPUT_DIR / f"{self.time_stages[stage_name]['label']}_污染扩散图.png"
+                    fig.savefig(save_path, dpi=300, bbox_inches='tight', facecolor='white')
+                    
+                    # 创建真实地图
+                    real_map = self._create_real_map_visualization(
+                        case_info, stage_data, stage_name
+                    )
+                    real_maps[stage_name] = real_map
+                    
+                    # 保存地图
+                    map_path = OUTPUT_DIR / f"{self.time_stages[stage_name]['label']}_真实地图.html"
+                    real_map.save(str(map_path))
+                    
+                    print(f"成功生成 {self.time_stages[stage_name]['label']} 可视化")
+                    
+                except Exception as e:
+                    print(f"生成 {stage_name} 可视化失败: {str(e)}")
+                    import traceback
+                    traceback.print_exc()
         
         return {'figures': figures, 'maps': real_maps}
     
@@ -1133,10 +1181,10 @@ def render_analysis_report():
                     </div>
                     """, unsafe_allow_html=True)
                     
-                    # 描述文本居中对齐，去掉句号
+                    # 描述文本居中对齐，去掉句号，使用深色字体
                     clean_description = description.rstrip('。.')
                     st.markdown(f"""
-                    <div style='text-align: center; padding: 0 0.5rem; color: #555; font-size: 0.9rem; line-height: 1.4;'>
+                    <div style='text-align: center; padding: 0 0.5rem; color: #2c3e50; font-size: 1rem; line-height: 1.4; font-weight: 500;'>
                         {clean_description}
                     </div>
                     """, unsafe_allow_html=True)
