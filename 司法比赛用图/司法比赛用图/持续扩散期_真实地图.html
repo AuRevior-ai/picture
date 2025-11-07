@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_1ba3533176e1272eb3fc285ec153ae33 {
+                #map_a3e8448d66c9fb833ca789bb0b29be50 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -60,24 +60,24 @@
                     background-color: white; border:2px solid grey; z-index:9999; 
                     font-size:14px; padding: 10px; border-radius: 5px;">
         <h4 style="margin: 0 0 10px 0;">持续扩散期</h4>
-        <p style="margin: 2px 0;"><i class="fa fa-circle" style="color:green"></i> 影响范围</p>
-        <p style="margin: 2px 0;"><i class="fa fa-map-marker" style="color:green"></i> 事故源点</p>
-        <p style="margin: 2px 0;">严重程度: 29.0/50</p>
+        <p style="margin: 2px 0;"><i class="fa fa-circle" style="color:orangered"></i> 影响范围</p>
+        <p style="margin: 2px 0;"><i class="fa fa-map-marker" style="color:red"></i> 事故源点</p>
+        <p style="margin: 2px 0;">严重程度: 25.0/50</p>
         <p style="margin: 2px 0;">影响面积: 3.0m²</p>
-        <p style="margin: 2px 0;">地点: 扬州市邗江区竹西街道</p>
+        <p style="margin: 2px 0;">地点: 西北工业大学长安校区图书馆三楼考研区</p>
         </div>
         
     
-            <div class="folium-map" id="map_1ba3533176e1272eb3fc285ec153ae33" ></div>
+            <div class="folium-map" id="map_a3e8448d66c9fb833ca789bb0b29be50" ></div>
         
 </body>
 <script>
     
     
-            var map_1ba3533176e1272eb3fc285ec153ae33 = L.map(
-                "map_1ba3533176e1272eb3fc285ec153ae33",
+            var map_a3e8448d66c9fb833ca789bb0b29be50 = L.map(
+                "map_a3e8448d66c9fb833ca789bb0b29be50",
                 {
-                    center: [32.3984, 119.4222],
+                    center: [34.2689, 108.9576],
                     crs: L.CRS.EPSG3857,
                     ...{
   "zoom": 16,
@@ -92,7 +92,7 @@
 
         
     
-            var tile_layer_7e9838e42bf868d026112ada36d2ae87 = L.tileLayer(
+            var tile_layer_cc7e21c81334475dc483f40354750b56 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -109,118 +109,118 @@
             );
         
     
-            tile_layer_7e9838e42bf868d026112ada36d2ae87.addTo(map_1ba3533176e1272eb3fc285ec153ae33);
+            tile_layer_cc7e21c81334475dc483f40354750b56.addTo(map_a3e8448d66c9fb833ca789bb0b29be50);
         
     
-            var marker_bf7ebb1157447f9e1b865a1f7ed9c9e2 = L.marker(
-                [32.3984, 119.4222],
+            var marker_7378247f2f7b14ffb4a7182d8b596077 = L.marker(
+                [34.2689, 108.9576],
                 {
 }
-            ).addTo(map_1ba3533176e1272eb3fc285ec153ae33);
+            ).addTo(map_a3e8448d66c9fb833ca789bb0b29be50);
         
     
-            var icon_569e26f255118413c8556828640ec58b = L.AwesomeMarkers.icon(
+            var icon_2a852efda551e3d1e12bb4c1c3844a77 = L.AwesomeMarkers.icon(
                 {
-  "markerColor": "green",
+  "markerColor": "red",
   "iconColor": "white",
-  "icon": "warning-sign",
+  "icon": "fire",
   "prefix": "glyphicon",
   "extraClasses": "fa-rotate-0",
 }
             );
         
     
-        var popup_d4a3412e5c2f8ddd5448366b2a7d070c = L.popup({
+        var popup_06bf8b29479095c80eb8c661900db76c = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_99d898ba3e53f3151ac7d05e0b334e91 = $(`<div id="html_99d898ba3e53f3151ac7d05e0b334e91" style="width: 100.0%; height: 100.0%;">             <div style='width: 200px;'>                 <h4>扬州市邗江区竹西街道</h4>                 <p><b>事件类型:</b> 环境污染</p>                 <p><b>时间:</b> 2025年1月6日17时34分</p>                 <p><b>严重程度:</b> 29.0/50</p>             </div>             </div>`)[0];
-                popup_d4a3412e5c2f8ddd5448366b2a7d070c.setContent(html_99d898ba3e53f3151ac7d05e0b334e91);
+                var html_71ddd6ec21c94375a38b99b9c5878b32 = $(`<div id="html_71ddd6ec21c94375a38b99b9c5878b32" style="width: 100.0%; height: 100.0%;">             <div style='width: 200px;'>                 <h4>西北工业大学长安校区图书馆三楼考研区</h4>                 <p><b>事件类型:</b> 图书馆火灾事故</p>                 <p><b>时间:</b> 未明确具体时间</p>                 <p><b>严重程度:</b> 25.0/50</p>             </div>             </div>`)[0];
+                popup_06bf8b29479095c80eb8c661900db76c.setContent(html_71ddd6ec21c94375a38b99b9c5878b32);
             
         
 
-        marker_bf7ebb1157447f9e1b865a1f7ed9c9e2.bindPopup(popup_d4a3412e5c2f8ddd5448366b2a7d070c)
+        marker_7378247f2f7b14ffb4a7182d8b596077.bindPopup(popup_06bf8b29479095c80eb8c661900db76c)
         ;
 
         
     
     
-                marker_bf7ebb1157447f9e1b865a1f7ed9c9e2.setIcon(icon_569e26f255118413c8556828640ec58b);
+                marker_7378247f2f7b14ffb4a7182d8b596077.setIcon(icon_2a852efda551e3d1e12bb4c1c3844a77);
             
     
-            var circle_cc791cfcba0deb585befa4effd7f5ced = L.circle(
-                [32.3984, 119.4222],
-                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.886025119029199, "stroke": true, "weight": 2}
-            ).addTo(map_1ba3533176e1272eb3fc285ec153ae33);
+            var circle_bf03112fd7af741f57ec2acc292178de = L.circle(
+                [34.2689, 108.9576],
+                {"bubblingMouseEvents": true, "color": "orangered", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orangered", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.0, "stroke": true, "weight": 2}
+            ).addTo(map_a3e8448d66c9fb833ca789bb0b29be50);
         
     
-        var popup_22fd9b2cfd635978fe48dd0de2d998e1 = L.popup({
+        var popup_373d23d0c08560d77060de786f55e066 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_4970a4f0f6634c780bce802676943aaf = $(`<div id="html_4970a4f0f6634c780bce802676943aaf" style="width: 100.0%; height: 100.0%;">核心影响区: 半径 5米</div>`)[0];
-                popup_22fd9b2cfd635978fe48dd0de2d998e1.setContent(html_4970a4f0f6634c780bce802676943aaf);
+                var html_98186c398ee40f86925d570248b2841f = $(`<div id="html_98186c398ee40f86925d570248b2841f" style="width: 100.0%; height: 100.0%;">核心影响区: 半径 3米</div>`)[0];
+                popup_373d23d0c08560d77060de786f55e066.setContent(html_98186c398ee40f86925d570248b2841f);
             
         
 
-        circle_cc791cfcba0deb585befa4effd7f5ced.bindPopup(popup_22fd9b2cfd635978fe48dd0de2d998e1)
+        circle_bf03112fd7af741f57ec2acc292178de.bindPopup(popup_373d23d0c08560d77060de786f55e066)
         ;
 
         
     
     
-            var circle_0820c23b6a7ffc3bde54b2c553729f78 = L.circle(
-                [32.3984, 119.4222],
-                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.772050238058398, "stroke": true, "weight": 2}
-            ).addTo(map_1ba3533176e1272eb3fc285ec153ae33);
+            var circle_2d460a59dc0aef8d8442289513c7ba06 = L.circle(
+                [34.2689, 108.9576],
+                {"bubblingMouseEvents": true, "color": "orangered", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orangered", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 2}
+            ).addTo(map_a3e8448d66c9fb833ca789bb0b29be50);
         
     
-        var popup_9dde628377dde4cc295844898a63bb39 = L.popup({
+        var popup_b07ec1f5aa19073d941d15b5f3bb9c40 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_1fe9238177d61c9910c6ca8cb1df9000 = $(`<div id="html_1fe9238177d61c9910c6ca8cb1df9000" style="width: 100.0%; height: 100.0%;">主要影响区: 半径 10米</div>`)[0];
-                popup_9dde628377dde4cc295844898a63bb39.setContent(html_1fe9238177d61c9910c6ca8cb1df9000);
+                var html_1de8e12709de27f7602615187c345d83 = $(`<div id="html_1de8e12709de27f7602615187c345d83" style="width: 100.0%; height: 100.0%;">主要影响区: 半径 6米</div>`)[0];
+                popup_b07ec1f5aa19073d941d15b5f3bb9c40.setContent(html_1de8e12709de27f7602615187c345d83);
             
         
 
-        circle_0820c23b6a7ffc3bde54b2c553729f78.bindPopup(popup_9dde628377dde4cc295844898a63bb39)
+        circle_2d460a59dc0aef8d8442289513c7ba06.bindPopup(popup_b07ec1f5aa19073d941d15b5f3bb9c40)
         ;
 
         
     
     
-            var circle_55965fc06e3c825f7eafa26d990d8802 = L.circle(
-                [32.3984, 119.4222],
-                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.658075357087597, "stroke": true, "weight": 2}
-            ).addTo(map_1ba3533176e1272eb3fc285ec153ae33);
+            var circle_8d086608c520067fa038c553dd24dda2 = L.circle(
+                [34.2689, 108.9576],
+                {"bubblingMouseEvents": true, "color": "orangered", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orangered", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 2}
+            ).addTo(map_a3e8448d66c9fb833ca789bb0b29be50);
         
     
-        var popup_3121d5f537dc1a208478f674304fd1c5 = L.popup({
+        var popup_c28b652cc61dd81378cd351637f71740 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_485c448bee192aef924d55c8eca89287 = $(`<div id="html_485c448bee192aef924d55c8eca89287" style="width: 100.0%; height: 100.0%;">潜在影响区: 半径 15米</div>`)[0];
-                popup_3121d5f537dc1a208478f674304fd1c5.setContent(html_485c448bee192aef924d55c8eca89287);
+                var html_6d336cc2f4c378b1b3f45374e0a429c7 = $(`<div id="html_6d336cc2f4c378b1b3f45374e0a429c7" style="width: 100.0%; height: 100.0%;">潜在影响区: 半径 9米</div>`)[0];
+                popup_c28b652cc61dd81378cd351637f71740.setContent(html_6d336cc2f4c378b1b3f45374e0a429c7);
             
         
 
-        circle_55965fc06e3c825f7eafa26d990d8802.bindPopup(popup_3121d5f537dc1a208478f674304fd1c5)
+        circle_8d086608c520067fa038c553dd24dda2.bindPopup(popup_c28b652cc61dd81378cd351637f71740)
         ;
 
         
     
     
-            var heat_map_39a2e8da21d9f979d05b6729278a76b0 = L.heatLayer(
-                [[32.39837578140692, 119.4222562250513, 0.6], [32.398249635966096, 119.42228992708922, 0.6], [32.398371728558246, 119.42216818555305, 0.6], [32.39834496517961, 119.42214914379672, 0.6], [32.398353294917385, 119.42217348928943, 0.6], [32.398458626343924, 119.42217201095103, 0.6], [32.39835363717607, 119.42222804278418, 0.6], [32.398361035722225, 119.42223015053139, 0.6], [32.398465802504404, 119.42211639785795, 0.6], [32.39856061491535, 119.42228991292419, 0.6], [32.39836418953465, 119.42233573509729, 0.6], [32.398485377811305, 119.42216174946451, 0.6], [32.39856048380878, 119.42229370323214, 0.7], [32.398339529295775, 119.4221437420583, 0.7], [32.39835670050632, 119.42223255170867, 0.7], [32.398505141464746, 119.42220762209156, 0.7], [32.39840695659272, 119.42207620299146, 0.7], [32.398308628691176, 119.42212101832862, 0.7], [32.398405639838266, 119.42218555386575, 0.7], [32.39858529008363, 119.4221859975062, 0.5], [32.39837260015696, 119.42204577128473, 0.5], [32.39829012570366, 119.42223448622124, 0.5], [32.39854339359643, 119.42227271914955, 0.5], [32.3984413572856, 119.42225663475406, 0.5], [32.398416465589754, 119.42214887276641, 0.5], [32.398221314317794, 119.42224999932105, 0.5], [32.398261546103456, 119.42223207439808, 0.5], [32.39838860933776, 119.42218524811373, 0.5], [32.398460436446584, 119.42226728390679, 0.5]],
+            var heat_map_1bfeb776df4f79ec17f3ca89f5eead01 = L.heatLayer(
+                [[34.268927317924216, 108.95752827302107, 0.6], [34.268903387223716, 108.95757809896934, 0.6], [34.26888028118331, 108.95761351612474, 0.6], [34.26886838790381, 108.95755008808872, 0.6], [34.268843714961434, 108.95755169206709, 0.6], [34.26895954338313, 108.95762554983558, 0.6], [34.268881089051646, 108.9576157493235, 0.5], [34.26886119808157, 108.95754281345044, 0.5], [34.268871074654015, 108.95749220306705, 0.5], [34.26887031274419, 108.95762584513986, 0.5], [34.26887665977849, 108.957574539801, 0.5], [34.268810467086425, 108.95751489776454, 0.5], [34.268960559066436, 108.95748826446902, 0.5], [34.269007799602456, 108.95761511730475, 0.5], [34.26883865324427, 108.95762060494711, 0.5], [34.26890758504663, 108.95750469655093, 0.5], [34.268911521465355, 108.95764158919837, 0.5], [34.26891434426553, 108.95752674804949, 0.5], [34.26890640162853, 108.95746624512208, 0.5], [34.26885384791819, 108.95754101467868, 0.5], [34.26890506673153, 108.95766386357538, 0.5], [34.268898601210104, 108.9575855655797, 0.4], [34.2689613413113, 108.95755912370137, 0.4], [34.26886985745433, 108.95758532931207, 0.4], [34.26889040923954, 108.95758442947732, 0.4]],
                 {
   "minOpacity": 0.5,
   "maxZoom": 18,
@@ -230,7 +230,7 @@
             );
         
     
-            heat_map_39a2e8da21d9f979d05b6729278a76b0.addTo(map_1ba3533176e1272eb3fc285ec153ae33);
+            heat_map_1bfeb776df4f79ec17f3ca89f5eead01.addTo(map_a3e8448d66c9fb833ca789bb0b29be50);
         
 </script>
 </html>

@@ -199,40 +199,62 @@ class AIAnalyzer:
         return self._call_ai_api(prompt)
     
     def analyze_pollution_impact(self, case_info):
-        """分析污染影响"""
+        """分析污染影响 - 根据事件类型动态调整分析维度"""
+        event_type = case_info.get('event_type', '未知事件')
+        
+        # 根据事件类型确定分析维度
+        if '火灾' in event_type:
+            dimensions_info = {
+                "property": "财产损失：包括设备、物品、建筑等直接损毁",
+                "safety": "人员安全：人员伤亡风险和安全威胁",  
+                "environment": "环境影响：烟雾、有害气体对环境的污染",
+                "function": "功能中断：对正常运营功能的影响",
+                "secondary": "次生风险：可能引发的其他安全事故风险"
+            }
+            stages_info = "即时期(火灾发生时)、短期(灭火后1个月内)、长期(1年内恢复重建)"
+        elif '爆炸' in event_type:
+            dimensions_info = {
+                "impact": "爆炸冲击：直接爆炸冲击波造成的损害",
+                "casualty": "人员伤亡：爆炸导致的人员死伤情况",
+                "pollution": "环境污染：爆炸释放的有害物质污染",
+                "infrastructure": "基础设施：对建筑、设备等基础设施的损害", 
+                "social": "社会影响：对社会秩序和公众心理的影响"
+            }
+            stages_info = "即时期(爆炸发生时)、短期(事故后1个月内)、长期(1年内影响恢复)"
+        else:
+            # 默认环境污染维度
+            dimensions_info = {
+                "soil": "土壤污染：对土壤环境的污染程度",
+                "water": "水体污染：对地下水和地表水的污染",
+                "ecology": "生态系统：对动植物和生态环境的影响",
+                "health": "人体健康：对周边居民健康的影响",
+                "facilities": "设施安全：对基础设施和建筑的影响"
+            }
+            stages_info = "即时期(事故发生时)、短期(1个月内扩散)、长期(1年以上影响)"
+
         prompt = f"""
-        基于以下案例信息，请分析污染对五个方面的具体危害，分三个时间阶段：
+        基于以下{event_type}案例信息，请分析事故对各方面的具体影响，分三个时间阶段：
 
         案例信息：{json.dumps(case_info, ensure_ascii=False, indent=2)}
 
-        请分析以下五个方面的危害：
-        1. 土壤污染
-        2. 水体污染  
-        3. 生态系统影响
-        4. 人体健康影响
-        5. 设施安全影响
+        请分析以下五个方面的影响：
+        {chr(10).join([f"{i+1}. {k}: {v}" for i, (k, v) in enumerate(dimensions_info.items())])}
 
-        时间阶段：
-        - 即时爆发期（前30天）
-        - 持续扩散期（前1年）
-        - 长期修复期（前10年）
+        时间阶段：{stages_info}
 
         请对每个阶段的每个方面给出：
-        - 具体危害描述
-        - 严重程度评级（1-10分）
-        - 影响范围（平方公里）
+        - 具体影响描述（详细具体，不少于25字，结合{event_type}特点）
+        - 严重程度评级（1-10分，可以是小数如7.5、8.2等）
+        - 影响范围（平方米，针对火灾爆炸等用平方米；污染用平方公里时需换算）
         - 关键指标数值
 
-        返回JSON格式，结构如下：
+        返回JSON格式，阶段名为immediate_stage/short_term_stage/long_term_stage，维度名为{list(dimensions_info.keys())}：
         {{
             "immediate_stage": {{
-                "soil": {{"description": "...", "severity": 8, "area": 2.5, "indicators": {{"pH": "2.1", "heavy_metals": "超标5倍"}}}},
-                "water": {{...}},
-                "ecology": {{...}},
-                "health": {{...}},
-                "facilities": {{...}}
+                "{list(dimensions_info.keys())[0]}": {{"description": "详细描述...", "severity": 7.5, "area": 120.5, "indicators": {{"关键指标": "数值"}}}},
+                ...
             }},
-            "extended_stage": {{...}},
+            "short_term_stage": {{...}},
             "long_term_stage": {{...}}
         }}
         """
@@ -273,14 +295,25 @@ class AIAnalyzer:
                 }},
                 "detailed_calculations": {{
                     "book_loss": {{
-                        "formula": "燃烧面积×藏书密度×平均价值×损毁率",
-                        "factors": "图书类型(学术专业书籍价值高)、藏书密度、火灾程度",
-                        "legal_basis": "《图书馆藏书损失评估标准》、类似案例"
+                        "formula": "燃烧面积(78.5m²)×藏书密度(500册/m²)×平均价值(45元/册)×损毁率(80%)",
+                        "calculation_process": "78.5×500×45×0.8 = 1,413,000元",
+                        "factors": ["图书类型：学术专业书籍、考研资料价值较高", "藏书密度：图书馆标准密度约500册/m²", "火灾程度：80%完全烧毁，20%烟熏损坏", "位置因素：考研区藏书以专业教材为主"],
+                        "legal_basis": "《图书馆藏书损失评估标准》GB/T 13894-2018、《文化事业单位国有资产管理暂行办法》第二十三条、最高人民法院相关司法解释",
+                        "reference_cases": "北京某大学图书馆火灾案(2019年)赔偿标准参考"
                     }},
                     "equipment_loss": {{
-                        "formula": "设备数量×单价×损坏率",
-                        "factors": "电脑数量、桌椅家具、照明设备等",
-                        "legal_basis": "《固定资产损失评估办法》"
+                        "formula": "受损设备评估：笔记本电脑×单价×数量×损坏率 + 桌椅×单价×数量×损坏率",
+                        "calculation_process": "笔记本15台×5000元×100% + 阅览桌椅50套×800元×90% = 111,000元",
+                        "factors": ["设备类型：学生个人笔记本电脑、图书馆桌椅设施", "损坏程度：电子设备100%报废，家具90%需更换", "重置成本：按现行市场价格计算"],
+                        "legal_basis": "《企业会计准则第4号—固定资产》、《资产评估执业准则》、《民法典》第一千一百八十四条财产损失赔偿规定",
+                        "appraisal_standard": "按重置成本法，考虑成新率和市场价格"
+                    }},
+                    "building_repair": {{
+                        "formula": "修复面积×装修等级×单价 + 消防设施重建费用 + 结构检测费",
+                        "calculation_process": "78.5m²×中等装修×1200元/m² + 消防设施50000元 + 结构检测15000元 = 159,200元", 
+                        "factors": ["火灾面积：约78.5平方米", "装修标准：图书馆中等装修标准", "消防设施：烟感、喷淋系统需重新安装", "结构安全：需专业机构检测评估"],
+                        "legal_basis": "《建筑工程质量管理条例》、《消防法》第六十条、《建设工程价款结算暂行办法》建设部〔2004〕369号文",
+                        "construction_standards": "按现行建筑装饰工程预算定额计算"
                     }}
                 }}
             }}
@@ -1002,25 +1035,64 @@ def render_analysis_report():
         **地理坐标**: {case_info.get('latitude', 'N/A')}, {case_info.get('longitude', 'N/A')}
         """)
     
-    # 五个维度的影响分析
-    st.markdown("### 🔬 五维度污染影响分析")
+    # 五个维度的影响分析 - 动态调整维度名称
+    st.markdown("### 🔬 多维度影响分析")
     
-    dimensions = {
-        'soil': '🌱 土壤污染',
-        'water': '💧 水体污染',
-        'ecology': '🌿 生态系统',
-        'health': '🏥 人体健康',
-        'facilities': '🏗️ 设施安全'
-    }
+    # 根据事件类型确定维度显示
+    event_type = case_info.get('event_type', '环境污染')
+    if '火灾' in event_type:
+        dimensions = {
+            'property': '🔥 财产损失',
+            'safety': '👥 人员安全', 
+            'environment': '🌬️ 环境影响',
+            'function': '⏸️ 功能中断',
+            'secondary': '⚠️ 次生风险'
+        }
+        analysis_title = "火灾影响分析"
+    elif '爆炸' in event_type:
+        dimensions = {
+            'impact': '💥 爆炸冲击',
+            'casualty': '🩸 人员伤亡',
+            'pollution': '🌍 环境污染', 
+            'infrastructure': '🏗️ 基础设施',
+            'social': '😰 社会影响'
+        }
+        analysis_title = "爆炸影响分析"
+    else:
+        dimensions = {
+            'soil': '🌱 土壤污染',
+            'water': '💧 水体污染',
+            'ecology': '🌿 生态系统',
+            'health': '🏥 人体健康',
+            'facilities': '🏗️ 设施安全'
+        }
+        analysis_title = "环境污染影响分析"
     
     for stage_name, stage_data in impact_analysis.items():
         stage_label = {
-            'immediate_stage': '⚡ 即时爆发期 (0-30天)',
+            'immediate_stage': '⚡ 即时影响期 (0-24小时)',
+            'short_term_stage': '⏳ 短期影响期 (0-1个月)', 
             'extended_stage': '⏳ 持续扩散期 (0-1年)',
-            'long_term_stage': '🔄 长期修复期 (0-10年)'
+            'long_term_stage': '🔄 长期影响期 (0-1年及以上)'
         }.get(stage_name, stage_name)
         
         with st.expander(stage_label, expanded=True):
+            # 检查实际数据中有哪些维度
+            available_dims = [key for key in stage_data.keys() if isinstance(stage_data.get(key), dict)]
+            
+            # 如果没有匹配的维度，使用数据中实际存在的维度
+            if not any(key in dimensions for key in available_dims):
+                # 动态创建维度映射
+                temp_dimensions = {}
+                for key in available_dims[:5]:  # 最多5个维度
+                    if key in ['soil', 'water', 'ecology', 'health', 'facilities']:
+                        temp_dimensions[key] = {'soil': '🌱 土壤污染', 'water': '💧 水体污染', 'ecology': '🌿 生态系统', 'health': '🏥 人体健康', 'facilities': '🏗️ 设施安全'}[key]
+                    elif key in ['property', 'safety', 'environment', 'function', 'secondary']:
+                        temp_dimensions[key] = {'property': '🔥 财产损失', 'safety': '👥 人员安全', 'environment': '🌬️ 环境影响', 'function': '⏸️ 功能中断', 'secondary': '⚠️ 次生风险'}[key]
+                    else:
+                        temp_dimensions[key] = f"📊 {key.replace('_', ' ').title()}"
+                dimensions = temp_dimensions
+            
             cols = st.columns(len(dimensions))
             
             for i, (dim_key, dim_name) in enumerate(dimensions.items()):
@@ -1040,15 +1112,34 @@ def render_analysis_report():
                     else:
                         color = "#388e3c"  # 绿色
                     
+                    # 格式化数值显示
+                    severity_display = f"{severity:.1f}" if isinstance(severity, (int, float)) and severity > 0 else "0.0"
+                    area_display = f"{area:.1f}" if isinstance(area, (int, float)) and area > 0 else "0.0"
+                    
+                    # 面积单位自适应
+                    if area < 1:
+                        area_unit = "m²" 
+                        area_value = area * 1000000  # 转换为平方米
+                        area_display = f"{area_value:.0f}"
+                    else:
+                        area_unit = "km²"
+                        area_display = f"{area:.2f}"
+                    
                     st.markdown(f"""
-                    <div style='background: {color}; color: white; padding: 1rem; border-radius: 10px; text-align: center;'>
-                        <h4 style='margin: 0; color: white;'>{dim_name}</h4>
-                        <p style='font-size: 1.5rem; margin: 0.5rem 0; color: white;'>{severity}/10</p>
-                        <p style='margin: 0; color: white;'>{area} km²</p>
+                    <div style='background: {color}; color: white; padding: 1.2rem; border-radius: 12px; text-align: center; margin-bottom: 0.8rem;'>
+                        <h4 style='margin: 0 0 0.5rem 0; color: white; font-size: 1.1rem;'>{dim_name}</h4>
+                        <p style='font-size: 1.8rem; margin: 0.3rem 0; color: white; font-weight: bold;'>{severity_display}/10</p>
+                        <p style='margin: 0; color: white; font-size: 0.9rem; opacity: 0.9;'>{area_display} {area_unit}</p>
                     </div>
                     """, unsafe_allow_html=True)
                     
-                    st.caption(description)
+                    # 描述文本居中对齐，去掉句号
+                    clean_description = description.rstrip('。.')
+                    st.markdown(f"""
+                    <div style='text-align: center; padding: 0 0.5rem; color: #555; font-size: 0.9rem; line-height: 1.4;'>
+                        {clean_description}
+                    </div>
+                    """, unsafe_allow_html=True)
 
 def render_visualization_results():
     """中期污染可视化结果"""
@@ -1109,7 +1200,7 @@ def render_visualization_results():
                 if map_html_path.exists():
                     with open(map_html_path, 'r', encoding='utf-8') as f:
                         map_html = f.read()
-                    st.components.v1.html(map_html, height=400)
+                    st.components.v1.html(map_html, height=600)
                     
                     # 地图下载
                     with open(map_html_path, "rb") as file:
@@ -1212,45 +1303,50 @@ def render_cost_calculation():
         detail_info = detailed_calculations.get(key, {})
         with st.expander(f"📋 {name} - 详细计算"):
             if detail_info and isinstance(detail_info, dict):
-                # 检查是否有详细分解
-                detailed_breakdown = detail_info.get('detailed_breakdown', {})
+                # 创建三列布局
+                col1, col2, col3 = st.columns(3)
                 
-                if detailed_breakdown:
-                    col1, col2 = st.columns(2)
+                with col1:
+                    st.markdown("**🧮 计算公式**")
+                    formula = detail_info.get('formula', '暂无数据')
+                    st.code(formula, language='text')
                     
-                    with col1:
-                        st.markdown("**📊 费用构成分解**")
-                        for sub_key, sub_desc in detailed_breakdown.items():
-                            st.markdown(f"• **{sub_key}**: {sub_desc}")
-                        
-                        st.markdown("**🧮 计算公式**")
-                        st.code(detail_info.get('formula', '暂无数据'))
+                    # 如果有计算过程，显示
+                    if 'calculation_process' in detail_info:
+                        st.markdown("**📊 计算过程**")
+                        st.info(detail_info['calculation_process'])
+                
+                with col2:
+                    st.markdown("**📋 法律依据**")
+                    legal_basis = detail_info.get('legal_basis', '暂无数据')
+                    st.markdown(f"<div style='font-size: 0.9rem; line-height: 1.6;'>{legal_basis}</div>", unsafe_allow_html=True)
                     
-                    with col2:
-                        st.markdown("**📋 法律依据**")
-                        st.write(detail_info.get('legal_basis', '暂无数据'))
-                        
-                        st.markdown("**🔍 考虑因素**")
-                        st.write(detail_info.get('factors', '暂无数据'))
-                        
-                        st.markdown("**💰 计算结果**")
-                        st.success(f"¥ {amount:,} ({percentage:.1f}%)")
-                else:
-                    col1, col2 = st.columns(2)
+                    # 如果有参考案例
+                    if 'reference_cases' in detail_info:
+                        st.markdown("**� 参考案例**")
+                        st.caption(detail_info['reference_cases'])
+                
+                with col3:
+                    st.markdown("**🔍 考虑因素**")
+                    factors = detail_info.get('factors', '暂无数据')
+                    if isinstance(factors, list):
+                        for factor in factors:
+                            st.markdown(f"• {factor}")
+                    else:
+                        st.write(factors)
                     
-                    with col1:
-                        st.markdown("**🧮 计算公式**")
-                        st.code(detail_info.get('formula', '暂无数据'))
-                        
-                        st.markdown("**🔍 考虑因素**")
-                        st.write(detail_info.get('factors', '暂无数据'))
-                    
-                    with col2:
-                        st.markdown("**📋 法律依据**")
-                        st.write(detail_info.get('legal_basis', '暂无数据'))
-                        
-                        st.markdown("**💰 计算结果**")
-                        st.success(f"¥ {amount:,} ({percentage:.1f}%)")
+                    st.markdown("**💰 计算结果**")
+                    st.success(f"¥ {amount:,} ({percentage:.1f}%)")
+                
+                # 如果有评估标准或建设标准，单独显示
+                if 'appraisal_standard' in detail_info or 'construction_standards' in detail_info:
+                    st.markdown("---")
+                    if 'appraisal_standard' in detail_info:
+                        st.markdown("**� 评估标准**")
+                        st.info(detail_info['appraisal_standard'])
+                    if 'construction_standards' in detail_info:
+                        st.markdown("**🏗️ 建设标准**")
+                        st.info(detail_info['construction_standards'])
             else:
                 # 如果没有详细信息，生成基本计算展示
                 col1, col2 = st.columns(2)

@@ -1,5 +1,584 @@
 [
   {
+    "id": "20251107_191202",
+    "timestamp": "2025-11-07T19:12:02.751824",
+    "case_description": "案例1：苏州\"3.15\"电镀废水偷排案\n时间：2024年3月15日22时10分\n地点：苏州市吴江区松陵镇运河沿岸\n案情概要：\n环境执法人员在夜间巡查中发现，某电镀企业通过暗管将含氰化物、重金属的电镀废水直排京杭大运河。经查，该企业为规避高额处理费用，私自铺设300米暗管，累计偷排电镀废水150余吨，导致运河下游5公里水域重金属严重超标，影响太湖饮用水源地安全。",
+    "case_info": {
+      "event_type": "环境污染",
+      "company": "某电镀企业",
+      "time": "2024年3月15日22时10分",
+      "location": "苏州市吴江区松陵镇运河沿岸",
+      "latitude": 31.2689,
+      "longitude": 120.6743,
+      "population_density": "高",
+      "pollutant_type": "含氰化物、重金属",
+      "pollutant_amount": "150余吨",
+      "dump_count": "多次（通过暗管持续偷排）",
+      "affected_area": "京杭大运河下游5公里水域"
+    },
+    "impact_analysis": {
+      "immediate_stage": {
+        "soil": {
+          "description": "事故发生的瞬间，大量含氰化物和重金属的污染物直接渗入土壤中，造成局部区域严重污染。",
+          "severity": 9.2,
+          "area": 15000,
+          "indicators": {
+            "氰化物浓度": "120 mg/kg",
+            "铅含量": "850 mg/kg",
+            "镉含量": "35 mg/kg"
+          }
+        },
+        "water": {
+          "description": "事故发生时，污染物通过暗管直接排入京杭大运河，导致下游5公里水域迅速受到严重污染。",
+          "severity": 9.8,
+          "area": 5000000,
+          "indicators": {
+            "氰化物浓度": "1.2 mg/L",
+            "总铅浓度": "0.8 mg/L",
+            "pH值": "6.1"
+          }
+        },
+        "ecology": {
+          "description": "污染物迅速进入水体，导致鱼类、浮游生物等水生生物大量死亡，生态链受到严重破坏。",
+          "severity": 9.5,
+          "area": 5000000,
+          "indicators": {
+            "鱼类死亡率": "75%",
+            "浮游生物减少率": "60%",
+            "水生植物覆盖率": "下降40%"
+          }
+        },
+        "health": {
+          "description": "事故发生后，周边居民因接触或饮用受污染水体，出现中毒症状，健康受到直接威胁。",
+          "severity": 9.0,
+          "area": 100000,
+          "indicators": {
+            "氰化物暴露人数": "约500人",
+            "急性中毒病例": "12例",
+            "慢性健康风险指数": "高"
+          }
+        },
+        "facilities": {
+          "description": "由于污染物扩散，部分沿岸设施如泵站、桥梁等可能受到腐蚀和结构损坏，存在安全隐患。",
+          "severity": 7.8,
+          "area": 20000,
+          "indicators": {
+            "金属腐蚀速率": "0.5 mm/年",
+            "混凝土侵蚀程度": "中度",
+            "基础设施受损比例": "15%"
+          }
+        }
+      },
+      "short_term_stage": {
+        "soil": {
+          "description": "在1个月内，污染物随雨水渗透至更深层土壤，污染范围扩大，修复难度增加。",
+          "severity": 8.3,
+          "area": 30000,
+          "indicators": {
+            "氰化物迁移深度": "1.5米",
+            "铅迁移深度": "1米",
+            "土壤渗透性": "降低"
+          }
+        },
+        "water": {
+          "description": "污染物在1个月内持续扩散，影响范围扩大至下游10公里，水质恶化加剧。",
+          "severity": 8.7,
+          "area": 10000000,
+          "indicators": {
+            "氰化物浓度": "0.8 mg/L",
+            "总铅浓度": "0.6 mg/L",
+            "溶解氧水平": "下降30%"
+          }
+        },
+        "ecology": {
+          "description": "短期内水生生态系统恢复缓慢，部分物种数量显著下降，生态平衡受到长期影响。",
+          "severity": 8.5,
+          "area": 10000000,
+          "indicators": {
+            "鱼类种群恢复率": "30%",
+            "浮游生物恢复率": "25%",
+            "水生植物恢复率": "15%"
+          }
+        },
+        "health": {
+          "description": "1个月内，居民继续暴露于污染环境中，慢性健康问题逐渐显现，医疗负担加重。",
+          "severity": 8.0,
+          "area": 120000,
+          "indicators": {
+            "慢性中毒人数": "约300人",
+            "呼吸道疾病发病率": "上升20%",
+            "肝肾功能异常率": "升高15%"
+          }
+        },
+        "facilities": {
+          "description": "1个月内，污染物对沿岸建筑和基础设施造成进一步损害，部分设施需紧急维修。",
+          "severity": 7.5,
+          "area": 25000,
+          "indicators": {
+            "金属腐蚀速率": "0.6 mm/年",
+            "混凝土侵蚀程度": "明显",
+            "基础设施受损比例": "20%"
+          }
+        }
+      },
+      "long_term_stage": {
+        "soil": {
+          "description": "1年以上后，污染物在土壤中残留，难以自然降解，对农业和土地利用造成长期影响。",
+          "severity": 7.0,
+          "area": 40000,
+          "indicators": {
+            "氰化物残留量": "50 mg/kg",
+            "铅残留量": "600 mg/kg",
+            "土壤修复周期": "10年以上"
+          }
+        },
+        "water": {
+          "description": "长期来看，污染物在水体中累积，地下水污染问题突出，影响区域供水安全。",
+          "severity": 7.8,
+          "area": 15000000,
+          "indicators": {
+            "氰化物浓度": "0.3 mg/L",
+            "总铅浓度": "0.3 mg/L",
+            "地下水污染面积": "50平方公里"
+          }
+        },
+        "ecology": {
+          "description": "长期污染导致生态系统退化，部分物种灭绝，生态恢复过程漫长且困难。",
+          "severity": 7.5,
+          "area": 15000000,
+          "indicators": {
+            "物种多样性指数": "下降40%",
+            "水生生物种类数": "减少30%",
+            "生态恢复周期": "20年以上"
+          }
+        },
+        "health": {
+          "description": "长期暴露于污染环境中，居民健康问题持续，癌症、神经系统疾病等发病率上升。",
+          "severity": 8.2,
+          "area": 150000,
+          "indicators": {
+            "癌症发病率": "上升10%",
+            "神经发育障碍率": "升高15%",
+            "慢性病患病率": "增加20%"
+          }
+        },
+        "facilities": {
+          "description": "长期污染导致基础设施老化加速，维护成本大幅上升，部分设施需重建。",
+          "severity": 7.3,
+          "area": 30000,
+          "indicators": {
+            "金属腐蚀速率": "0.7 mm/年",
+            "混凝土侵蚀程度": "严重",
+            "基础设施重建需求": "30%"
+          }
+        }
+      }
+    },
+    "litigation_costs": {
+      "total_amount": 128500000,
+      "breakdown": {
+        "environmental_restoration": 45000000,
+        "ecological_compensation": 20000000,
+        "emergency_response": 12000000,
+        "monitoring_costs": 8000000,
+        "administrative_penalty": 15000000,
+        "civil_compensation": 18000000,
+        "legal_fees": 10500000
+      }
+    },
+    "summary": {
+      "location": "苏州市吴江区松陵镇运河沿岸",
+      "pollutant_type": "含氰化物、重金属",
+      "pollutant_amount": "150余吨",
+      "total_cost": 128500000
+    }
+  },
+  {
+    "id": "20251107_191031",
+    "timestamp": "2025-11-07T19:10:31.701855",
+    "case_description": "扬州\"1.06\"污染环境案2025年1月6日17时34分，扬州市邗江区竹西街道一辆槽罐车发生废酸泄漏。经勘查，涉事车辆装载约30吨不锈钢酸洗废酸，来自某金属制品有限公司，此公司共计非法倾倒废酸达9车次，总量超200余吨。",
+    "case_info": {
+      "event_type": "环境污染",
+      "company": "某金属制品有限公司",
+      "time": "2025年1月6日17时34分",
+      "location": "扬州市邗江区竹西街道",
+      "latitude": 32.3986,
+      "longitude": 119.4222,
+      "population_density": "中",
+      "pollutant_type": "废酸",
+      "pollutant_amount": "约30吨（单次泄漏）",
+      "dump_count": "9车次",
+      "affected_area": "未明确，但涉及街道区域"
+    },
+    "impact_analysis": {
+      "immediate_stage": {
+        "soil": {
+          "description": "废酸泄漏直接污染土壤，导致土壤酸化并破坏土壤结构，影响微生物活性和植物根系吸收能力。",
+          "severity": 8.7,
+          "area": 1500.0,
+          "indicators": {
+            "pH值下降": "2.3",
+            "重金属含量（如铅、镉）": "超标3-5倍"
+          }
+        },
+        "water": {
+          "description": "废酸渗入地表水体，造成水体酸化，影响水生生物生存，并可能污染周边地下水系统。",
+          "severity": 9.2,
+          "area": 2.5,
+          "indicators": {
+            "pH值下降": "2.5",
+            "溶解氧降低": "40%",
+            "重金属浓度（如砷、汞）": "超标5-10倍"
+          }
+        },
+        "ecology": {
+          "description": "废酸对周边动植物造成急性毒性伤害，导致植物叶片灼伤、动物死亡，生态链受到严重破坏。",
+          "severity": 9.0,
+          "area": 1.8,
+          "indicators": {
+            "植物死亡率": "60%",
+            "鱼类死亡数量": "约500条",
+            "昆虫种群减少": "70%"
+          }
+        },
+        "health": {
+          "description": "事故现场附近居民吸入酸雾或接触污染物，引发呼吸道刺激、皮肤灼伤等健康问题。",
+          "severity": 8.5,
+          "area": 1000.0,
+          "indicators": {
+            "呼吸道疾病发病率上升": "20%",
+            "皮肤灼伤病例数": "约20例",
+            "空气中酸性气体浓度": "0.5 ppm"
+          }
+        },
+        "facilities": {
+          "description": "废酸腐蚀周边建筑和基础设施，如管道、道路及地下设施，造成结构损坏和功能失效。",
+          "severity": 8.0,
+          "area": 800.0,
+          "indicators": {
+            "混凝土腐蚀深度": "1-2 cm",
+            "金属管道腐蚀率": "0.5 mm/年",
+            "道路裂缝扩展": "10-15 cm"
+          }
+        }
+      },
+      "short_term_stage": {
+        "soil": {
+          "description": "废酸在土壤中持续渗透，导致长期酸化效应，影响农作物生长和土壤修复难度增加。",
+          "severity": 7.8,
+          "area": 2000.0,
+          "indicators": {
+            "pH值稳定在3.0以下": "持续1个月",
+            "有机质分解速率": "下降40%",
+            "土壤微生物活性": "降低60%"
+          }
+        },
+        "water": {
+          "description": "废酸随雨水径流扩散至更广区域，污染周边河流和地下水，威胁饮用水源安全。",
+          "severity": 8.3,
+          "area": 5.0,
+          "indicators": {
+            "pH值恢复至6.0以下": "需2个月",
+            "重金属迁移范围": "1.5 km",
+            "地下水污染深度": "10米"
+          }
+        },
+        "ecology": {
+          "description": "生态系统在短期内难以恢复，部分物种因中毒或栖息地破坏而消失，生态平衡受损。",
+          "severity": 7.5,
+          "area": 2.5,
+          "indicators": {
+            "植物恢复率": "30%",
+            "鱼类种群恢复时间": "6个月",
+            "鸟类种群减少": "40%"
+          }
+        },
+        "health": {
+          "description": "居民长期暴露于污染环境中，可能导致慢性呼吸道疾病、消化系统问题和免疫系统损伤。",
+          "severity": 7.2,
+          "area": 1500.0,
+          "indicators": {
+            "慢性病发病率上升": "15%",
+            "儿童哮喘发生率": "增加25%",
+            "空气中有害气体浓度": "0.3 ppm"
+          }
+        },
+        "facilities": {
+          "description": "基础设施在短期仍受酸性物质侵蚀，部分建筑和设备需进行维修或更换以防止进一步损害。",
+          "severity": 7.0,
+          "area": 1000.0,
+          "indicators": {
+            "建筑结构强度下降": "10%",
+            "管道泄漏风险": "增加30%",
+            "道路维护成本": "增加200万元"
+          }
+        }
+      },
+      "long_term_stage": {
+        "soil": {
+          "description": "土壤酸化和重金属残留将长期影响农业生产和生态恢复，需通过工程修复才能逐步改善。",
+          "severity": 6.5,
+          "area": 3000.0,
+          "indicators": {
+            "土壤pH值恢复时间": "5年以上",
+            "重金属残留量": "仍高于标准限值",
+            "土壤肥力下降": "40%"
+          }
+        },
+        "water": {
+          "description": "地下水污染可能持续多年，影响区域供水安全，需长期监测与治理。",
+          "severity": 7.0,
+          "area": 8.0,
+          "indicators": {
+            "地下水污染范围": "3 km²",
+            "水质达标时间": "10年以上",
+            "重金属迁移速度": "0.2 m/年"
+          }
+        },
+        "ecology": {
+          "description": "生态系统恢复缓慢，部分物种可能永久消失，生态多样性显著下降。",
+          "severity": 6.8,
+          "area": 3.0,
+          "indicators": {
+            "物种多样性指数": "下降50%",
+            "生态恢复周期": "10年以上",
+            "植被覆盖率": "低于历史水平"
+          }
+        },
+        "health": {
+          "description": "长期暴露可能导致癌症、神经系统疾病等慢性健康问题，对社区健康造成长期负担。",
+          "severity": 6.3,
+          "area": 2000.0,
+          "indicators": {
+            "癌症发病率上升": "10%",
+            "神经发育障碍": "增加15%",
+            "慢性呼吸系统疾病": "持续高发"
+          }
+        },
+        "facilities": {
+          "description": "基础设施老化加速，部分建筑和设备因长期腐蚀需彻底更换，增加维护成本。",
+          "severity": 6.0,
+          "area": 1200.0,
+          "indicators": {
+            "建筑寿命缩短": "20%",
+            "设备更换成本": "超过500万元",
+            "基础设施维护频率": "增加50%"
+          }
+        }
+      }
+    },
+    "litigation_costs": {
+      "total_amount": 12850000,
+      "breakdown": {
+        "environmental_restoration": 4500000,
+        "ecological_compensation": 2000000,
+        "emergency_response": 1200000,
+        "monitoring_costs": 600000,
+        "administrative_penalty": 2500000,
+        "civil_compensation": 1500000,
+        "legal_fees": 550000
+      }
+    },
+    "summary": {
+      "location": "扬州市邗江区竹西街道",
+      "pollutant_type": "废酸",
+      "pollutant_amount": "约30吨（单次泄漏）",
+      "total_cost": 12850000
+    }
+  },
+  {
+    "id": "20251107_184809",
+    "timestamp": "2025-11-07T18:48:09.189820",
+    "case_description": "西北工业大学长安校区图书馆发生了一场小型火灾，火灾发生地点是三楼考研区，由于暖气片过热点燃某同学电脑引发，由于发生地点是考研区，大多是考研资料，所以藏书价值不算很高；此外，由于该同学在其电脑被点燃时处于外出状态，火灾没有被第一时间发现，大约点燃了半径五米的圆形区域后，被赶来的消防员扑灭",
+    "case_info": {
+      "event_type": "图书馆火灾事故",
+      "company": "西北工业大学",
+      "time": "未明确具体时间",
+      "location": "西北工业大学长安校区图书馆三楼考研区",
+      "latitude": 34.2689,
+      "longitude": 108.9576,
+      "population_density": "中",
+      "fire_source": "暖气片过热引燃电脑",
+      "burn_area": 78.5,
+      "damage_items": "电脑设备、考研资料、桌椅",
+      "building_damage": "轻微",
+      "fire_duration": "约30分钟"
+    },
+    "impact_analysis": {
+      "immediate_stage": {
+        "soil": {
+          "description": "火灾中燃烧产生的烟尘和化学物质可能沉降到土壤中，导致土壤污染。主要污染物包括重金属、多环芳烃（PAHs）等有害物质。",
+          "severity": 8,
+          "area": 2.5,
+          "indicators": {
+            "pH": "4.3",
+            "heavy_metals": "超标3倍"
+          }
+        },
+        "water": {
+          "description": "火灾过程中可能通过雨水冲刷将污染物带入附近水体，造成水体污染。污染物包括燃烧残留物和化学物质。",
+          "severity": 6,
+          "area": 1.2,
+          "indicators": {
+            "TSS": "120 mg/L",
+            "COD": "60 mg/L"
+          }
+        },
+        "ecology": {
+          "description": "火灾产生的烟雾和污染物可能对周边植物和小型动物造成直接伤害，影响生态系统的平衡。",
+          "severity": 7,
+          "area": 1.8,
+          "indicators": {
+            "vegetation_damage": "30%",
+            "insect_population_decrease": "20%"
+          }
+        },
+        "health": {
+          "description": "火灾期间的烟雾和有毒气体可能对现场人员和周边居民造成呼吸道刺激、眼睛不适等健康问题。",
+          "severity": 9,
+          "area": 0.5,
+          "indicators": {
+            "PM2.5": "300 μg/m³",
+            "CO": "12 ppm"
+          }
+        },
+        "facilities": {
+          "description": "图书馆三楼考研区的设施如电脑设备、桌椅等在火灾中受损，部分建筑结构可能因高温而受到轻微破坏。",
+          "severity": 7,
+          "area": 0.1,
+          "indicators": {
+            "equipment_damage": "70%",
+            "structural_damage": "轻微"
+          }
+        }
+      },
+      "extended_stage": {
+        "soil": {
+          "description": "污染物可能随雨水渗透到深层土壤中，长期影响土壤质量，降低其农业或生态功能。",
+          "severity": 6,
+          "area": 3.0,
+          "indicators": {
+            "pH": "4.5",
+            "heavy_metals": "超标2倍"
+          }
+        },
+        "water": {
+          "description": "污染物可能通过地表径流进入附近的河流或地下水系统，长期影响水质安全。",
+          "severity": 5,
+          "area": 2.0,
+          "indicators": {
+            "TSS": "80 mg/L",
+            "COD": "40 mg/L"
+          }
+        },
+        "ecology": {
+          "description": "长期暴露于污染环境中可能导致生物多样性下降，部分物种可能因环境恶化而减少或消失。",
+          "severity": 5,
+          "area": 2.5,
+          "indicators": {
+            "vegetation_recovery_rate": "40%",
+            "insect_population": "下降15%"
+          }
+        },
+        "health": {
+          "description": "长期接触空气中的污染物可能增加呼吸系统疾病、心血管疾病等健康风险。",
+          "severity": 5,
+          "area": 1.0,
+          "indicators": {
+            "PM2.5": "100 μg/m³",
+            "CO": "8 ppm"
+          }
+        },
+        "facilities": {
+          "description": "部分受损设施可能需要长期维修或更换，影响图书馆的正常运营。",
+          "severity": 4,
+          "area": 0.1,
+          "indicators": {
+            "equipment_replacement": "30%",
+            "repair_time": "6个月"
+          }
+        }
+      },
+      "long_term_stage": {
+        "soil": {
+          "description": "若未进行有效治理，土壤污染可能持续影响土地利用和生态系统恢复。",
+          "severity": 4,
+          "area": 3.5,
+          "indicators": {
+            "pH": "5.0",
+            "heavy_metals": "超标1倍"
+          }
+        },
+        "water": {
+          "description": "长期污染可能影响地下水和地表水的可持续性，威胁饮用水安全。",
+          "severity": 3,
+          "area": 2.5,
+          "indicators": {
+            "TSS": "60 mg/L",
+            "COD": "30 mg/L"
+          }
+        },
+        "ecology": {
+          "description": "生态系统可能逐步恢复，但某些物种可能无法完全恢复，导致生态失衡。",
+          "severity": 3,
+          "area": 3.0,
+          "indicators": {
+            "vegetation_recovery_rate": "60%",
+            "insect_population": "恢复至原水平的80%"
+          }
+        },
+        "health": {
+          "description": "长期暴露于污染环境中可能引发慢性健康问题，如哮喘、肺癌等。",
+          "severity": 4,
+          "area": 1.5,
+          "indicators": {
+            "PM2.5": "50 μg/m³",
+            "CO": "5 ppm"
+          }
+        },
+        "facilities": {
+          "description": "设施修复完成后，图书馆可恢复正常运行，但部分区域可能仍需持续监测。",
+          "severity": 2,
+          "area": 0.1,
+          "indicators": {
+            "equipment_condition": "良好",
+            "monitoring_required": "是"
+          }
+        }
+      }
+    },
+    "litigation_costs": {
+      "total_amount": 1250000,
+      "breakdown": {
+        "book_loss": 450000,
+        "equipment_loss": 300000,
+        "building_repair": 200000,
+        "emergency_response": 80000,
+        "operation_loss": 100000,
+        "insurance_costs": 60000,
+        "legal_fees": 60000
+      },
+      "detailed_calculations": {
+        "book_loss": {
+          "formula": "燃烧面积×藏书密度×平均价值×损毁率",
+          "factors": "图书类型(学术专业书籍价值高)、藏书密度、火灾程度",
+          "legal_basis": "《图书馆藏书损失评估标准》、类似案例"
+        },
+        "equipment_loss": {
+          "formula": "设备数量×单价×损坏率",
+          "factors": "电脑数量、桌椅家具、照明设备等",
+          "legal_basis": "《固定资产损失评估办法》"
+        }
+      }
+    },
+    "summary": {
+      "location": "西北工业大学长安校区图书馆三楼考研区",
+      "pollutant_type": "未知污染物",
+      "pollutant_amount": 0,
+      "total_cost": 1250000
+    }
+  },
+  {
     "id": "20251107_184437",
     "timestamp": "2025-11-07T18:44:37.587787",
     "case_description": "扬州\"1.06\"污染环境案2025年1月6日17时34分，扬州市邗江区竹西街道一辆槽罐车发生废酸泄漏。经勘查，涉事车辆装载约30吨不锈钢酸洗废酸，来自某金属制品有限公司，此公司共计非法倾倒废酸达9车次，总量超200余吨。",
