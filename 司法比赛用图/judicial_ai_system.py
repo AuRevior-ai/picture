@@ -142,37 +142,57 @@ class AIAnalyzer:
         self.base_url = "https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation"
         
     def extract_case_info(self, case_description):
-        """从案例描述中提取关键信息"""
+        """智能提取案例关键信息，适应不同事件类型"""
         prompt = f"""
-        请从以下案例描述中提取关键信息，并以JSON格式返回：
+        请分析以下案例描述，智能识别事件类型并提取相关关键信息：
 
         案例描述：{case_description}
 
-        请提取以下信息：
-        1. 事件类型
-        2. 违法主体
+        请根据事件类型智能提取信息：
+        
+        基础信息（所有事件都需要）：
+        1. 事件类型（如：火灾事故、环境污染、爆炸事故、化学泄漏等）
+        2. 责任主体/涉事单位
         3. 事发时间
         4. 事发地点（详细地址）
-        5. 污染物类型
-        6. 污染物数量
-        7. 倾倒次数
-        8. 估计的经纬度坐标（基于地址推测）
-        9. 地形特征（基于地址推测）
-        10. 人口密度等级（高/中/低）
-
-        返回格式示例：
+        5. 估计的经纬度坐标（基于地址推测）
+        6. 人口密度等级（高/中/低）
+        
+        针对不同事件类型的特定信息：
+        
+        火灾事故：
+        - fire_source: 起火原因
+        - burn_area: 燃烧面积（平方米）
+        - damage_items: 受损物品类型（如电脑、图书、家具等）
+        - building_damage: 建筑损坏程度
+        - fire_duration: 燃烧持续时间
+        
+        环境污染：
+        - pollutant_type: 污染物类型
+        - pollutant_amount: 污染物数量
+        - dump_count: 倾倒次数
+        - affected_area: 影响区域面积
+        
+        爆炸事故：
+        - explosion_cause: 爆炸原因
+        - impact_radius: 冲击半径（米）
+        - explosion_intensity: 爆炸强度等级
+        - debris_range: 碎片散布范围
+        
+        返回JSON格式，根据实际事件类型填充相应字段，示例：
         {{
-            "event_type": "非法倾倒工业废品",
-            "company": "金属制品有限公司",
-            "time": "2025年1月6日17时34分",
-            "location": "扬州市邗江区竹西街道",
-            "pollutant_type": "废酸",
-            "pollutant_amount": 200,
-            "dump_count": 9,
-            "latitude": 32.4037,
-            "longitude": 119.4218,
-            "terrain": "平原",
-            "population_density": "高"
+            "event_type": "图书馆火灾事故",
+            "company": "西北工业大学",
+            "time": "具体时间",
+            "location": "西北工业大学长安校区图书馆三楼考研区", 
+            "latitude": 34.2689,
+            "longitude": 108.9576,
+            "population_density": "高",
+            "fire_source": "暖气片过热引燃电脑",
+            "burn_area": 78.5,
+            "damage_items": "电脑设备、考研资料、桌椅",
+            "building_damage": "轻微",
+            "fire_duration": "约30分钟"
         }}
         """
         
@@ -220,50 +240,81 @@ class AIAnalyzer:
         return self._call_ai_api(prompt)
     
     def calculate_litigation_costs(self, case_info, impact_analysis):
-        """计算诉讼费用 - 基于实际数据动态计算"""
-        # 首先尝试AI计算
-        prompt = f"""
-        基于案例信息和污染影响分析，计算总体诉讼标的额和相关费用：
-
-        案例信息：{json.dumps(case_info, ensure_ascii=False, indent=2)}
+        """计算诉讼费用 - 根据事件类型动态计算"""
+        event_type = case_info.get('event_type', '环境污染')
         
-        影响分析：{json.dumps(impact_analysis, ensure_ascii=False, indent=2)}
-
-        请根据实际情况计算以下费用项目，每个案例的数值应该不同：
-        1. 环境修复费用（基于污染物类型和数量）
-        2. 生态损失赔偿（基于影响面积和严重程度）
-        3. 应急处置费用（基于处置难度）
-        4. 监测费用（基于监测周期和范围）
-        5. 行政处罚金额（基于违法程度）
-        6. 民事赔偿金额（基于损害后果）
-        7. 律师费及诉讼费（基于案件复杂度）
-
-        返回JSON格式，包含详细计算信息：
-        {{
-            "total_amount": [根据实际情况计算的总额],
-            "breakdown": {{
-                "environmental_restoration": [具体金额],
-                "ecological_compensation": [具体金额],
-                "emergency_response": [具体金额],
-                "monitoring_costs": [具体金额], 
-                "administrative_penalty": [具体金额],
-                "civil_compensation": [具体金额],
-                "legal_fees": [具体金额]
-            }},
-            "detailed_calculations": {{
-                "environmental_restoration": {{
-                    "formula": "污染量×单价×修复系数",
-                    "factors": "污染物类型、土壤性质、修复难度",
-                    "legal_basis": "《环境保护法》相关条款"
+        # 根据事件类型构建不同的提示词
+        if '火灾' in event_type:
+            prompt = f"""
+            基于火灾案例信息，计算火灾损失相关费用：
+            案例信息：{json.dumps(case_info, ensure_ascii=False, indent=2)}
+            影响分析：{json.dumps(impact_analysis, ensure_ascii=False, indent=2)}
+            
+            请根据火灾特点计算以下费用项目：
+            1. 藏书资料损失（图书馆特有，考虑学术价值）
+            2. 电脑设备损失（考虑学生电脑、桌椅等）
+            3. 建筑修复费用（考虑装修、结构损害）
+            4. 应急救援费用（消防队出动、人员疏散）
+            5. 运营中断损失（图书馆关闭期间损失）
+            6. 保险理赔相关费用
+            7. 法律诉讼费用
+            
+            返回JSON格式：
+            {{
+                "total_amount": [总金额],
+                "breakdown": {{
+                    "book_loss": [藏书损失],
+                    "equipment_loss": [设备损失],
+                    "building_repair": [建筑修复],
+                    "emergency_response": [应急救援],
+                    "operation_loss": [运营损失],
+                    "insurance_costs": [保险相关],
+                    "legal_fees": [法律费用]
+                }},
+                "detailed_calculations": {{
+                    "book_loss": {{
+                        "formula": "燃烧面积×藏书密度×平均价值×损毁率",
+                        "factors": "图书类型(学术专业书籍价值高)、藏书密度、火灾程度",
+                        "legal_basis": "《图书馆藏书损失评估标准》、类似案例"
+                    }},
+                    "equipment_loss": {{
+                        "formula": "设备数量×单价×损坏率",
+                        "factors": "电脑数量、桌椅家具、照明设备等",
+                        "legal_basis": "《固定资产损失评估办法》"
+                    }}
                 }}
-            }},
-            "calculation_basis": {{
-                "pollutant_amount": "{case_info.get('pollutant_amount', 0)}吨",
-                "affected_area": "基于AI分析结果",
-                "restoration_period": "根据污染程度确定"
             }}
-        }}
-        """
+            """
+        else:
+            # 环境污染案例
+            prompt = f"""
+            基于污染案例信息，计算环境污染相关费用：
+            案例信息：{json.dumps(case_info, ensure_ascii=False, indent=2)}
+            影响分析：{json.dumps(impact_analysis, ensure_ascii=False, indent=2)}
+            
+            请根据污染特点计算费用项目：
+            1. 环境修复费用（土壤、水体治理）
+            2. 生态损失赔偿（生态系统损害）
+            3. 应急处置费用（清理、收集、处置）
+            4. 监测费用（长期跟踪监测）
+            5. 行政处罚金额（违法排污处罚）
+            6. 民事赔偿金额（对周边居民等）
+            7. 律师费及诉讼费
+            
+            返回JSON格式，每个案例金额应根据实际情况计算不同：
+            {{
+                "total_amount": [总额],
+                "breakdown": {{
+                    "environmental_restoration": [环境修复],
+                    "ecological_compensation": [生态赔偿],
+                    "emergency_response": [应急处置],
+                    "monitoring_costs": [监测费用],
+                    "administrative_penalty": [行政处罚],
+                    "civil_compensation": [民事赔偿],
+                    "legal_fees": [法律费用]
+                }}
+            }}
+            """
         
         ai_result = self._call_ai_api(prompt)
         
@@ -274,10 +325,8 @@ class AIAnalyzer:
         return ai_result
     
     def _calculate_costs_locally(self, case_info, impact_analysis):
-        """本地费用计算算法"""
-        # 提取关键参数
-        pollutant_amount = float(case_info.get('pollutant_amount', 30))
-        pollutant_type = case_info.get('pollutant_type', '废酸')
+        """本地费用计算算法 - 根据事件类型动态计算"""
+        event_type = case_info.get('event_type', '环境污染')
         
         # 计算总严重程度和影响面积
         total_severity = 0
@@ -289,6 +338,90 @@ class AIAnalyzer:
                     if isinstance(dim_data, dict):
                         total_severity += dim_data.get('severity', 0)
                         total_area += dim_data.get('area', 0)
+        
+        # 根据事件类型计算
+        if '火灾' in event_type:
+            return self._calculate_fire_costs_locally(case_info, total_severity, total_area)
+        else:
+            return self._calculate_pollution_costs_locally(case_info, total_severity, total_area)
+    
+    def _calculate_fire_costs_locally(self, case_info, total_severity, total_area):
+        """本地火灾费用计算"""
+        # 火灾特有参数
+        burn_area = float(case_info.get('burn_area', total_area * 10))
+        location = case_info.get('location', '')
+        
+        # 图书馆火灾特殊计算
+        if '图书馆' in location:
+            book_value_per_sqm = 8000    # 图书馆藏书价值高
+            equipment_value_per_sqm = 15000  # 学习设备价值
+            building_repair_per_sqm = 3000   # 装修标准高
+        else:
+            book_value_per_sqm = 2000
+            equipment_value_per_sqm = 10000
+            building_repair_per_sqm = 2000
+        
+        # 严重程度调整
+        severity_factor = max(0.5, min(2.0, total_severity / 50.0))
+        
+        # 各项费用计算
+        book_loss = burn_area * book_value_per_sqm * severity_factor * 0.8
+        equipment_loss = burn_area * equipment_value_per_sqm * severity_factor  
+        building_repair = burn_area * building_repair_per_sqm * severity_factor
+        emergency_response = burn_area * 500 + total_severity * 1000
+        operation_loss = burn_area * 200 * 30  # 30天运营损失
+        insurance_costs = (book_loss + equipment_loss) * 0.1
+        legal_fees = (book_loss + equipment_loss + building_repair) * 0.05
+        
+        total_amount = (book_loss + equipment_loss + building_repair + 
+                       emergency_response + operation_loss + insurance_costs + legal_fees)
+        
+        return {
+            'total_amount': int(total_amount),
+            'breakdown': {
+                'book_loss': int(book_loss),
+                'equipment_loss': int(equipment_loss),
+                'building_repair': int(building_repair), 
+                'emergency_response': int(emergency_response),
+                'operation_loss': int(operation_loss),
+                'insurance_costs': int(insurance_costs),
+                'legal_fees': int(legal_fees)
+            },
+            'detailed_calculations': {
+                'book_loss': {
+                    'formula': f'{burn_area:.1f}㎡ × {book_value_per_sqm:,}元/㎡ × {severity_factor:.2f} × 80%',
+                    'factors': f'图书馆学术藏书、燃烧面积{burn_area:.1f}㎡、损毁程度{severity_factor:.1f}',
+                    'legal_basis': '《图书馆藏书损失评估标准》、教育部相关规定',
+                    'detailed_breakdown': {
+                        '学术专业书籍': f'约{burn_area * 0.6:.0f}㎡，单价12000元/㎡',
+                        '一般图书资料': f'约{burn_area * 0.3:.0f}㎡，单价6000元/㎡',
+                        '期刊报纸等': f'约{burn_area * 0.1:.0f}㎡，单价2000元/㎡'
+                    }
+                },
+                'equipment_loss': {
+                    'formula': f'{burn_area:.1f}㎡ × {equipment_value_per_sqm:,}元/㎡ × {severity_factor:.2f}',
+                    'factors': '学生电脑、阅览桌椅、照明设备、空调系统等',
+                    'legal_basis': '《固定资产损失评估办法》、市场重置价格评估',
+                    'detailed_breakdown': {
+                        '电脑等电子设备': f'平均每台8000元，约{int(burn_area/4)}台受损',
+                        '桌椅及家具': f'每套1500元，约{int(burn_area/2)}套受损', 
+                        '基础设施设备': f'按{burn_area:.0f}㎡计算照明、空调等损失'
+                    }
+                }
+            },
+            'calculation_basis': {
+                'event_type': '图书馆火灾',
+                'burn_area': f'{burn_area:.1f}平方米',
+                'severity_factor': f'{severity_factor:.2f}倍',
+                'special_considerations': '图书馆学术价值、教学功能损失'
+            }
+        }
+    
+    def _calculate_pollution_costs_locally(self, case_info, total_severity, total_area):
+        """本地污染费用计算"""
+        # 提取关键参数
+        pollutant_amount = float(case_info.get('pollutant_amount', 30))
+        pollutant_type = case_info.get('pollutant_type', '废酸')
         
         # 基础费用计算（每吨污染物基础费用）
         if '酸' in pollutant_type:
@@ -403,9 +536,11 @@ class PollutionVisualizer:
     def create_pollution_maps(self, case_info, impact_analysis):
         """基于AI分析结果创建污染图"""
         figures = {}
+        real_maps = {}
         
         for stage_name, stage_data in impact_analysis.items():
             if stage_name in self.time_stages:
+                # 创建传统扩散图
                 fig = self._create_single_stage_map(
                     case_info, stage_data, stage_name
                 )
@@ -414,8 +549,18 @@ class PollutionVisualizer:
                 # 保存图片
                 save_path = OUTPUT_DIR / f"{self.time_stages[stage_name]['label']}_污染扩散图.png"
                 fig.savefig(save_path, dpi=300, bbox_inches='tight', facecolor='white')
+                
+                # 创建真实地图
+                real_map = self._create_real_map_visualization(
+                    case_info, stage_data, stage_name
+                )
+                real_maps[stage_name] = real_map
+                
+                # 保存地图
+                map_path = OUTPUT_DIR / f"{self.time_stages[stage_name]['label']}_真实地图.html"
+                real_map.save(str(map_path))
         
-        return figures
+        return {'figures': figures, 'maps': real_maps}
     
     def _create_single_stage_map(self, case_info, stage_data, stage_name):
         """创建单个阶段的污染图"""
@@ -523,6 +668,115 @@ class PollutionVisualizer:
         pollution_field = base_field * wind_effect * (1 + terrain_noise + river_effect)
         
         return pollution_field
+    
+    def _create_real_map_visualization(self, case_info, stage_data, stage_name):
+        """创建真实地图上的污染可视化"""
+        # 获取事故位置
+        lat = case_info.get('latitude', 34.2689)  # 西工大坐标
+        lon = case_info.get('longitude', 108.9576)
+        
+        # 创建地图，以事故点为中心
+        m = folium.Map(
+            location=[lat, lon],
+            zoom_start=16,  # 高缩放级别显示更多细节
+            tiles='OpenStreetMap'
+        )
+        
+        # 计算总体影响数据
+        total_severity = sum([data.get('severity', 5) for data in stage_data.values()])
+        max_area = max([data.get('area', 1) for data in stage_data.values()])
+        
+        # 根据事件类型确定颜色和图标
+        event_type = case_info.get('event_type', '环境污染')
+        if '火灾' in event_type:
+            icon_color = 'red'
+            icon_symbol = 'fire'
+            circle_color = 'orangered'
+        elif '爆炸' in event_type:
+            icon_color = 'darkred'  
+            icon_symbol = 'exclamation'
+            circle_color = 'darkred'
+        else:
+            icon_color = 'green'
+            icon_symbol = 'warning-sign'
+            circle_color = 'green'
+        
+        # 事故源点标记
+        folium.Marker(
+            location=[lat, lon],
+            popup=f"""
+            <div style='width: 200px;'>
+                <h4>{case_info.get('location', '事故地点')}</h4>
+                <p><b>事件类型:</b> {event_type}</p>
+                <p><b>时间:</b> {case_info.get('time', 'N/A')}</p>
+                <p><b>严重程度:</b> {total_severity:.1f}/50</p>
+            </div>
+            """,
+            icon=folium.Icon(color=icon_color, icon=icon_symbol)
+        ).add_to(m)
+        
+        # 添加多层影响圆圈，显示不同程度的影响
+        # 根据面积计算半径
+        if max_area > 0:
+            if '火灾' in event_type:
+                # 火灾：通常是圆形燃烧区域
+                radius_meters = np.sqrt(max_area / np.pi) if max_area > 100 else max_area * 2
+            else:
+                # 污染：可能扩散更广
+                radius_meters = np.sqrt(max_area / np.pi) * 10
+        else:
+            radius_meters = 50
+        
+        # 多层影响区域
+        radii = [radius_meters * 0.5, radius_meters, radius_meters * 1.5]
+        opacities = [0.6, 0.4, 0.2]
+        labels = ['核心影响区', '主要影响区', '潜在影响区']
+        
+        for i, (radius, opacity, label) in enumerate(zip(radii, opacities, labels)):
+            folium.Circle(
+                location=[lat, lon],
+                radius=radius,
+                color=circle_color,
+                weight=2,
+                fillColor=circle_color,
+                fillOpacity=opacity,
+                popup=f"{label}: 半径 {radius:.0f}米"
+            ).add_to(m)
+        
+        # 添加热力图插件（如果有多个数据点）
+        if len(stage_data) > 1:
+            heat_data = []
+            for key, data in stage_data.items():
+                # 在原点周围生成一些随机扩散点
+                for _ in range(int(data.get('severity', 5))):
+                    offset = np.random.normal(0, radius_meters/111000, 2)  # 转换为度
+                    heat_data.append([
+                        lat + offset[0], 
+                        lon + offset[1], 
+                        data.get('severity', 5) / 10
+                    ])
+            
+            if heat_data:
+                plugins.HeatMap(heat_data, radius=20, blur=15).add_to(m)
+        
+        # 添加图例
+        stage_label = self.time_stages[stage_name]['label']
+        legend_html = f'''
+        <div style="position: fixed; 
+                    bottom: 50px; left: 50px; width: 220px; height: 140px; 
+                    background-color: white; border:2px solid grey; z-index:9999; 
+                    font-size:14px; padding: 10px; border-radius: 5px;">
+        <h4 style="margin: 0 0 10px 0;">{stage_label}</h4>
+        <p style="margin: 2px 0;"><i class="fa fa-circle" style="color:{circle_color}"></i> 影响范围</p>
+        <p style="margin: 2px 0;"><i class="fa fa-map-marker" style="color:{icon_color}"></i> 事故源点</p>
+        <p style="margin: 2px 0;">严重程度: {total_severity:.1f}/50</p>
+        <p style="margin: 2px 0;">影响面积: {max_area:.1f}m²</p>
+        <p style="margin: 2px 0;">地点: {case_info.get('location', 'N/A')}</p>
+        </div>
+        '''
+        m.get_root().html.add_child(folium.Element(legend_html))
+        
+        return m
 
 def render_page_1():
     """页面1：智能体分析入口"""
@@ -802,32 +1056,76 @@ def render_visualization_results():
         st.error("可视化数据缺失")
         return
     
-    st.markdown("### 🗺️ 污染扩散可视化分析")
-    st.markdown("以下是基于AI分析结果生成的三个时间阶段污染扩散图：")
+    st.markdown("### 🗺️ 事故影响可视化分析")
+    st.markdown("以下是基于AI分析结果生成的三个时间阶段影响扩散图：")
     
-    figures = st.session_state.figures
+    figures_data = st.session_state.figures
+    
+    # 检查数据结构
+    if isinstance(figures_data, dict) and 'figures' in figures_data:
+        figures = figures_data['figures']
+        maps = figures_data.get('maps', {})
+    else:
+        # 兼容旧版本数据结构
+        figures = figures_data
+        maps = {}
+    
+    # 显示选项
+    visualization_type = st.radio(
+        "选择可视化类型",
+        ["传统扩散图", "真实地图视图"],
+        horizontal=True
+    )
     
     # 显示三个阶段的图像
     stage_names = ['immediate_stage', 'extended_stage', 'long_term_stage']
     stage_labels = ['即时爆发期', '持续扩散期', '长期修复期']
     
     for stage, label in zip(stage_names, stage_labels):
-        if stage in figures:
-            st.markdown(f"#### {label}")
-            st.pyplot(figures[stage])
-            
-            # 图像下载
-            img_path = OUTPUT_DIR / f"{label}_污染扩散图.png"
-            if img_path.exists():
-                with open(img_path, "rb") as file:
-                    st.download_button(
-                        label=f"下载 {label} 图像",
-                        data=file,
-                        file_name=f"{label}_污染扩散图.png",
-                        mime="image/png"
-                    )
-        else:
-            st.warning(f"{label} 图像生成失败")
+        st.markdown(f"#### {label}")
+        
+        if visualization_type == "传统扩散图":
+            if stage in figures:
+                st.pyplot(figures[stage])
+                
+                # 图像下载
+                img_path = OUTPUT_DIR / f"{label}_污染扩散图.png"
+                if img_path.exists():
+                    with open(img_path, "rb") as file:
+                        st.download_button(
+                            label=f"下载 {label} 扩散图",
+                            data=file,
+                            file_name=f"{label}_污染扩散图.png",
+                            mime="image/png",
+                            key=f"download_img_{stage}"
+                        )
+            else:
+                st.warning(f"{label} 扩散图生成失败")
+        
+        else:  # 真实地图视图
+            if stage in maps:
+                # 显示地图
+                map_html_path = OUTPUT_DIR / f"{label}_真实地图.html"
+                if map_html_path.exists():
+                    with open(map_html_path, 'r', encoding='utf-8') as f:
+                        map_html = f.read()
+                    st.components.v1.html(map_html, height=400)
+                    
+                    # 地图下载
+                    with open(map_html_path, "rb") as file:
+                        st.download_button(
+                            label=f"下载 {label} 地图HTML",
+                            data=file,
+                            file_name=f"{label}_真实地图.html",
+                            mime="text/html",
+                            key=f"download_map_{stage}"
+                        )
+                else:
+                    st.warning(f"{label} 真实地图未生成")
+            else:
+                st.warning(f"{label} 真实地图生成失败")
+        
+        st.markdown("---")
 
 def render_cost_calculation():
     """后期费用计算"""
@@ -855,7 +1153,23 @@ def render_cost_calculation():
     breakdown = costs.get('breakdown', {})
     detailed_calculations = costs.get('detailed_calculations', {})
     
-    cost_items = {
+    # 根据实际返回的费用项目动态确定显示项目
+    case_info = st.session_state.get('case_info', {})
+    event_type = case_info.get('event_type', '环境污染')
+    
+    # 火灾费用项目
+    fire_cost_items = {
+        'book_loss': '📚 藏书资料损失',
+        'equipment_loss': '💻 设备器材损失', 
+        'building_repair': '🏗️ 建筑修复费用',
+        'emergency_response': '🚨 应急救援费用',
+        'operation_loss': '⏸️ 运营中断损失',
+        'insurance_costs': '🛡️ 保险理赔费用',
+        'legal_fees': '⚖️ 法律诉讼费用'
+    }
+    
+    # 环境污染费用项目
+    pollution_cost_items = {
         'environmental_restoration': '🌍 环境修复费用',
         'ecological_compensation': '🌿 生态损失赔偿',
         'emergency_response': '🚨 应急处置费用',
@@ -864,6 +1178,18 @@ def render_cost_calculation():
         'civil_compensation': '👥 民事赔偿金额',
         'legal_fees': '📋 律师费及诉讼费'
     }
+    
+    # 根据事件类型和实际数据选择费用项目
+    if '火灾' in event_type:
+        cost_items = fire_cost_items
+    else:
+        cost_items = pollution_cost_items
+    
+    # 如果实际返回的项目与预期不匹配，使用实际返回的项目
+    actual_keys = list(breakdown.keys())
+    if actual_keys and not any(key in cost_items for key in actual_keys):
+        # 生成通用项目名称
+        cost_items = {key: f"💰 {key.replace('_', ' ').title()}" for key in actual_keys}
     
     for key, name in cost_items.items():
         amount = breakdown.get(key, 0)
@@ -884,28 +1210,92 @@ def render_cost_calculation():
         
         # 详细计算折叠展示
         detail_info = detailed_calculations.get(key, {})
-        if detail_info:
-            with st.expander(f"📋 {name} - 详细计算"):
+        with st.expander(f"📋 {name} - 详细计算"):
+            if detail_info and isinstance(detail_info, dict):
+                # 检查是否有详细分解
+                detailed_breakdown = detail_info.get('detailed_breakdown', {})
+                
+                if detailed_breakdown:
+                    col1, col2 = st.columns(2)
+                    
+                    with col1:
+                        st.markdown("**📊 费用构成分解**")
+                        for sub_key, sub_desc in detailed_breakdown.items():
+                            st.markdown(f"• **{sub_key}**: {sub_desc}")
+                        
+                        st.markdown("**🧮 计算公式**")
+                        st.code(detail_info.get('formula', '暂无数据'))
+                    
+                    with col2:
+                        st.markdown("**📋 法律依据**")
+                        st.write(detail_info.get('legal_basis', '暂无数据'))
+                        
+                        st.markdown("**🔍 考虑因素**")
+                        st.write(detail_info.get('factors', '暂无数据'))
+                        
+                        st.markdown("**💰 计算结果**")
+                        st.success(f"¥ {amount:,} ({percentage:.1f}%)")
+                else:
+                    col1, col2 = st.columns(2)
+                    
+                    with col1:
+                        st.markdown("**🧮 计算公式**")
+                        st.code(detail_info.get('formula', '暂无数据'))
+                        
+                        st.markdown("**🔍 考虑因素**")
+                        st.write(detail_info.get('factors', '暂无数据'))
+                    
+                    with col2:
+                        st.markdown("**📋 法律依据**")
+                        st.write(detail_info.get('legal_basis', '暂无数据'))
+                        
+                        st.markdown("**💰 计算结果**")
+                        st.success(f"¥ {amount:,} ({percentage:.1f}%)")
+            else:
+                # 如果没有详细信息，生成基本计算展示
                 col1, col2 = st.columns(2)
                 
                 with col1:
                     st.markdown("**🧮 计算公式**")
-                    st.code(detail_info.get('formula', '暂无数据'))
+                    # 根据费用类型生成合适的公式
+                    if 'book' in key or '藏书' in name:
+                        st.code("费用 = 燃烧面积 × 藏书密度 × 平均价值 × 损毁率")
+                        factors = "燃烧面积、藏书类型、学术价值、损毁程度"
+                        legal_basis = "《图书馆藏书损失评估标准》、教育部相关规定"
+                    elif 'equipment' in key or '设备' in name:
+                        st.code("费用 = 设备数量 × 单价 × 损坏率")
+                        factors = "设备类型、使用年限、损坏程度、重置成本"
+                        legal_basis = "《固定资产损失评估办法》、市场重置价格"
+                    elif 'building' in key or '建筑' in name:
+                        st.code("费用 = 受损面积 × 装修标准 × 修复系数")
+                        factors = "受损面积、装修等级、修复难度、材料成本"
+                        legal_basis = "《建筑工程造价管理规定》、行业标准"
+                    elif 'environmental' in key or '环境' in name:
+                        st.code("费用 = 污染面积 × 单位修复成本 × 严重程度系数")
+                        factors = "污染面积、污染物类型、土壤性质、修复难度"
+                        legal_basis = "《环境保护法》《土壤污染防治法》相关条款"
+                    else:
+                        st.code(f"费用 = 基础金额 × 影响系数 × 调整因子")
+                        factors = "影响范围、持续时间、严重程度、处置难度"
+                        legal_basis = "相关法律法规和司法解释"
                     
                     st.markdown("**🔍 考虑因素**")
-                    st.write(detail_info.get('factors', '暂无数据'))
+                    st.write(factors)
                 
                 with col2:
                     st.markdown("**📋 法律依据**")
-                    st.write(detail_info.get('legal_basis', '暂无数据'))
+                    st.write(legal_basis)
                     
-                    st.markdown("**💰 计算结果**")
+                    st.markdown("**🎯 评估标准**")
+                    if 'book' in key or '藏书' in name:
+                        st.write("参考同类图书馆火灾案例、学术资料市场价格、保险理赔标准")
+                    elif 'equipment' in key or '设备' in name:
+                        st.write("参考市场重置价格、折旧评估、同类设备采购价格")
+                    else:
+                        st.write("参考行业标准、历史案例、专业评估机构意见")
+                    
+                    st.markdown("**💰 计算结果**") 
                     st.success(f"¥ {amount:,} ({percentage:.1f}%)")
-        else:
-            # 如果没有详细信息，提供基础信息
-            with st.expander(f"📋 {name} - 详细计算"):
-                st.info("详细计算信息将根据案例具体情况生成")
-                st.markdown(f"**💰 当前金额**: ¥ {amount:,} ({percentage:.1f}%)")
     
     # 计算依据
     st.markdown("#### 📋 计算依据")

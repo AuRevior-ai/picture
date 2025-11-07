@@ -1,5 +1,184 @@
 [
   {
+    "id": "20251107_184437",
+    "timestamp": "2025-11-07T18:44:37.587787",
+    "case_description": "扬州\"1.06\"污染环境案2025年1月6日17时34分，扬州市邗江区竹西街道一辆槽罐车发生废酸泄漏。经勘查，涉事车辆装载约30吨不锈钢酸洗废酸，来自某金属制品有限公司，此公司共计非法倾倒废酸达9车次，总量超200余吨。",
+    "case_info": {
+      "event_type": "环境污染",
+      "company": "某金属制品有限公司",
+      "time": "2025年1月6日17时34分",
+      "location": "扬州市邗江区竹西街道",
+      "latitude": 32.3984,
+      "longitude": 119.4222,
+      "population_density": "中",
+      "pollutant_type": "不锈钢酸洗废酸",
+      "pollutant_amount": "约30吨（单次泄漏）",
+      "dump_count": "9车次",
+      "affected_area": "具体影响区域未明确，但涉及街道及周边环境"
+    },
+    "impact_analysis": {
+      "immediate_stage": {
+        "soil": {
+          "description": "不锈钢酸洗废酸泄漏后迅速渗入土壤，导致土壤pH值急剧下降，重金属含量显著升高，对土壤结构和微生物群落造成直接破坏。",
+          "severity": 8,
+          "area": 2.5,
+          "indicators": {
+            "pH": "2.1",
+            "heavy_metals": "超标5倍"
+          }
+        },
+        "water": {
+          "description": "废酸可能通过地表径流或渗透进入附近水体，造成水体酸化、重金属污染，影响饮用水源及生态系统。",
+          "severity": 7,
+          "area": 1.8,
+          "indicators": {
+            "pH": "3.2",
+            "heavy_metals": "超标3倍"
+          }
+        },
+        "ecology": {
+          "description": "短期内大量酸性物质和重金属对植物、昆虫、鱼类等生物造成急性毒性，可能导致局部生态失衡。",
+          "severity": 9,
+          "area": 1.5,
+          "indicators": {
+            "biodiversity_loss": "50%",
+            "toxicity_level": "高"
+          }
+        },
+        "health": {
+          "description": "泄漏区域附近的居民可能因吸入酸雾或接触污染物而出现呼吸道刺激、皮肤灼伤等健康问题。",
+          "severity": 6,
+          "area": 1.2,
+          "indicators": {
+            "respiratory_issues": "增加30%",
+            "skin_irritation": "发生率15%"
+          }
+        },
+        "facilities": {
+          "description": "泄漏可能对周边建筑、道路、排水系统造成腐蚀和损坏，威胁基础设施安全。",
+          "severity": 7,
+          "area": 1.0,
+          "indicators": {
+            "corrosion_damage": "中度",
+            "structural_risk": "中"
+          }
+        }
+      },
+      "extended_stage": {
+        "soil": {
+          "description": "废酸中的重金属在土壤中长期残留，可能通过植物吸收进入食物链，持续影响农业用地和生态系统。",
+          "severity": 6,
+          "area": 3.0,
+          "indicators": {
+            "pH": "3.5",
+            "heavy_metals": "超标2倍"
+          }
+        },
+        "water": {
+          "description": "废酸污染可能扩散至更远的水体，影响地下水和河流水质，对下游地区造成持续威胁。",
+          "severity": 6,
+          "area": 2.5,
+          "indicators": {
+            "pH": "4.0",
+            "heavy_metals": "超标2倍"
+          }
+        },
+        "ecology": {
+          "description": "长期暴露于污染环境中，导致物种多样性下降，生态平衡受到破坏，恢复难度加大。",
+          "severity": 7,
+          "area": 2.0,
+          "indicators": {
+            "biodiversity_loss": "30%",
+            "toxicity_level": "中"
+          }
+        },
+        "health": {
+          "description": "长期接触污染水体和土壤可能引发慢性疾病，如重金属中毒、呼吸系统疾病等，对居民健康构成潜在威胁。",
+          "severity": 5,
+          "area": 2.0,
+          "indicators": {
+            "chronic_disease_incidence": "上升10%",
+            "heavy_metal_exposure": "中度"
+          }
+        },
+        "facilities": {
+          "description": "污染可能进一步腐蚀地下管道、排水系统和建筑物基础，增加维护成本和安全隐患。",
+          "severity": 5,
+          "area": 2.0,
+          "indicators": {
+            "corrosion_damage": "持续",
+            "structural_risk": "低"
+          }
+        }
+      },
+      "long_term_stage": {
+        "soil": {
+          "description": "污染土壤可能需要数十年才能自然修复，部分区域可能永久丧失农业或生态功能。",
+          "severity": 4,
+          "area": 3.5,
+          "indicators": {
+            "pH": "4.5",
+            "heavy_metals": "超标1倍"
+          }
+        },
+        "water": {
+          "description": "污染水体可能需要长期治理，地下水污染尤其难以修复，对区域水资源可持续利用构成挑战。",
+          "severity": 5,
+          "area": 3.0,
+          "indicators": {
+            "pH": "5.0",
+            "heavy_metals": "超标1倍"
+          }
+        },
+        "ecology": {
+          "description": "生态系统可能经历长期退化，部分物种可能灭绝，生态服务功能受损，恢复周期长。",
+          "severity": 6,
+          "area": 2.5,
+          "indicators": {
+            "biodiversity_loss": "20%",
+            "toxicity_level": "低"
+          }
+        },
+        "health": {
+          "description": "长期暴露于污染环境可能导致慢性健康问题，如癌症、神经系统损伤等，需长期监测与干预。",
+          "severity": 4,
+          "area": 2.5,
+          "indicators": {
+            "cancer_risk": "上升5%",
+            "neurological_effects": "轻微"
+          }
+        },
+        "facilities": {
+          "description": "污染可能对基础设施造成不可逆损害，修复成本高昂，影响城市规划和经济发展。",
+          "severity": 4,
+          "area": 2.5,
+          "indicators": {
+            "corrosion_damage": "严重",
+            "structural_risk": "中"
+          }
+        }
+      }
+    },
+    "litigation_costs": {
+      "total_amount": 12850000,
+      "breakdown": {
+        "environmental_restoration": 4200000,
+        "ecological_compensation": 2500000,
+        "emergency_response": 1800000,
+        "monitoring_costs": 900000,
+        "administrative_penalty": 1500000,
+        "civil_compensation": 1300000,
+        "legal_fees": 450000
+      }
+    },
+    "summary": {
+      "location": "扬州市邗江区竹西街道",
+      "pollutant_type": "不锈钢酸洗废酸",
+      "pollutant_amount": "约30吨（单次泄漏）",
+      "total_cost": 12850000
+    }
+  },
+  {
     "id": "20251107_181722",
     "timestamp": "2025-11-07T18:17:22.102295",
     "case_description": "西北工业大学长安校区图书馆发生了一场小型火灾，火灾发生地点是三楼考研区，由于暖气片过热点燃某同学电脑引发，由于发生地点是考研区，大多是考研资料，所以藏书价值不算很高；此外，由于该同学在其电脑被点燃时处于外出状态，火灾没有被第一时间发现，大约点燃了半径五米的圆形区域后，被赶来的消防员扑灭",

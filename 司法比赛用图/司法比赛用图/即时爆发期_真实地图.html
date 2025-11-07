@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e23302bb26a474548acad89333db0d64 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+        <div style="position: fixed; 
+                    bottom: 50px; left: 50px; width: 220px; height: 140px; 
+                    background-color: white; border:2px solid grey; z-index:9999; 
+                    font-size:14px; padding: 10px; border-radius: 5px;">
+        <h4 style="margin: 0 0 10px 0;">即时爆发期</h4>
+        <p style="margin: 2px 0;"><i class="fa fa-circle" style="color:green"></i> 影响范围</p>
+        <p style="margin: 2px 0;"><i class="fa fa-map-marker" style="color:green"></i> 事故源点</p>
+        <p style="margin: 2px 0;">严重程度: 37.0/50</p>
+        <p style="margin: 2px 0;">影响面积: 2.5m²</p>
+        <p style="margin: 2px 0;">地点: 扬州市邗江区竹西街道</p>
+        </div>
+        
+    
+            <div class="folium-map" id="map_e23302bb26a474548acad89333db0d64" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e23302bb26a474548acad89333db0d64 = L.map(
+                "map_e23302bb26a474548acad89333db0d64",
+                {
+                    center: [32.3984, 119.4222],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 16,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_97c7936bde8ca3730d239529be257e8b = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_97c7936bde8ca3730d239529be257e8b.addTo(map_e23302bb26a474548acad89333db0d64);
+        
+    
+            var marker_f30c44a6aeb3629527b1bf4a64471699 = L.marker(
+                [32.3984, 119.4222],
+                {
+}
+            ).addTo(map_e23302bb26a474548acad89333db0d64);
+        
+    
+            var icon_362cf327b024e775f665662b8b067f0c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_29c17f30e00ae8a3088e558148898efc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_efcf02dca4809de0bf80e0e3ccd34e09 = $(`<div id="html_efcf02dca4809de0bf80e0e3ccd34e09" style="width: 100.0%; height: 100.0%;">             <div style='width: 200px;'>                 <h4>扬州市邗江区竹西街道</h4>                 <p><b>事件类型:</b> 环境污染</p>                 <p><b>时间:</b> 2025年1月6日17时34分</p>                 <p><b>严重程度:</b> 37.0/50</p>             </div>             </div>`)[0];
+                popup_29c17f30e00ae8a3088e558148898efc.setContent(html_efcf02dca4809de0bf80e0e3ccd34e09);
+            
+        
+
+        marker_f30c44a6aeb3629527b1bf4a64471699.bindPopup(popup_29c17f30e00ae8a3088e558148898efc)
+        ;
+
+        
+    
+    
+                marker_f30c44a6aeb3629527b1bf4a64471699.setIcon(icon_362cf327b024e775f665662b8b067f0c);
+            
+    
+            var circle_efeef77f556dcc60841ba08244a58ad3 = L.circle(
+                [32.3984, 119.4222],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.460310290381928, "stroke": true, "weight": 2}
+            ).addTo(map_e23302bb26a474548acad89333db0d64);
+        
+    
+        var popup_f22e43b1bfb29a2dfc47fc3f411e7518 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e95449a3d099bf0d141551dcbfd26317 = $(`<div id="html_e95449a3d099bf0d141551dcbfd26317" style="width: 100.0%; height: 100.0%;">核心影响区: 半径 4米</div>`)[0];
+                popup_f22e43b1bfb29a2dfc47fc3f411e7518.setContent(html_e95449a3d099bf0d141551dcbfd26317);
+            
+        
+
+        circle_efeef77f556dcc60841ba08244a58ad3.bindPopup(popup_f22e43b1bfb29a2dfc47fc3f411e7518)
+        ;
+
+        
+    
+    
+            var circle_cc3a41f05185c49ccf3197a533deadd2 = L.circle(
+                [32.3984, 119.4222],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.920620580763856, "stroke": true, "weight": 2}
+            ).addTo(map_e23302bb26a474548acad89333db0d64);
+        
+    
+        var popup_54c2ad89c7b5508edf3235da7461e0c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_706abd8069d7a744f6ee645a7364b28a = $(`<div id="html_706abd8069d7a744f6ee645a7364b28a" style="width: 100.0%; height: 100.0%;">主要影响区: 半径 9米</div>`)[0];
+                popup_54c2ad89c7b5508edf3235da7461e0c8.setContent(html_706abd8069d7a744f6ee645a7364b28a);
+            
+        
+
+        circle_cc3a41f05185c49ccf3197a533deadd2.bindPopup(popup_54c2ad89c7b5508edf3235da7461e0c8)
+        ;
+
+        
+    
+    
+            var circle_6c62b2a07334f50f4bf168272a4b43de = L.circle(
+                [32.3984, 119.4222],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.380930871145784, "stroke": true, "weight": 2}
+            ).addTo(map_e23302bb26a474548acad89333db0d64);
+        
+    
+        var popup_4551da4415b431e50d5dc36f982dc098 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e401b194368750dd76af4c1ac3082f53 = $(`<div id="html_e401b194368750dd76af4c1ac3082f53" style="width: 100.0%; height: 100.0%;">潜在影响区: 半径 13米</div>`)[0];
+                popup_4551da4415b431e50d5dc36f982dc098.setContent(html_e401b194368750dd76af4c1ac3082f53);
+            
+        
+
+        circle_6c62b2a07334f50f4bf168272a4b43de.bindPopup(popup_4551da4415b431e50d5dc36f982dc098)
+        ;
+
+        
+    
+    
+            var heat_map_4c44377fd4c53807157162d435998d73 = L.heatLayer(
+                [[32.39832945923421, 119.42232945651071, 0.8], [32.3984988497831, 119.4222467484239, 0.8], [32.398339335051695, 119.4223970501583, 0.8], [32.39857600748962, 119.4223024651799, 0.8], [32.39843209223091, 119.42223434083114, 0.8], [32.39842503140288, 119.42220259199568, 0.8], [32.398454247599496, 119.42222666766133, 0.8], [32.39843385793683, 119.42216484346328, 0.8], [32.398441203884296, 119.4222901193731, 0.7], [32.39834986725179, 119.42219942975419, 0.7], [32.39843150932638, 119.42229570428879, 0.7], [32.39839337770898, 119.42218648021414, 0.7], [32.398353874606855, 119.4223286425282, 0.7], [32.398412740651715, 119.42216505716316, 0.7], [32.39844529605432, 119.42219886147872, 0.7], [32.3984480774082, 119.42216496292919, 0.9], [32.39836632437148, 119.42221552069876, 0.9], [32.39819132607829, 119.42228390662865, 0.9], [32.398399576591515, 119.42201948572942, 0.9], [32.39842941486026, 119.42216673572557, 0.9], [32.39831951617795, 119.42213697857976, 0.9], [32.398308752945276, 119.42217041480525, 0.9], [32.39839801190611, 119.42222004959291, 0.9], [32.39837075447897, 119.42225710408606, 0.9], [32.398376250943535, 119.42222289295444, 0.6], [32.39843734074991, 119.42226250219365, 0.6], [32.398433456110816, 119.4223474634194, 0.6], [32.39834841811202, 119.42211607409104, 0.6], [32.39841458990528, 119.42234876452392, 0.6], [32.398450701757795, 119.42211403218829, 0.6], [32.39845204714474, 119.42227471566078, 0.7], [32.39835868295148, 119.42205015530355, 0.7], [32.398450731849806, 119.4220873482402, 0.7], [32.39835752065093, 119.42215124686844, 0.7], [32.398417579746614, 119.42222189886382, 0.7], [32.398444941881685, 119.42229524897128, 0.7], [32.39841934642538, 119.42223282058399, 0.7]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 20,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_4c44377fd4c53807157162d435998d73.addTo(map_e23302bb26a474548acad89333db0d64);
+        
+</script>
+</html>
