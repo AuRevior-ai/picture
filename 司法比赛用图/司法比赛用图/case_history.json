@@ -1,0 +1,444 @@
+[
+  {
+    "id": "20251107_181722",
+    "timestamp": "2025-11-07T18:17:22.102295",
+    "case_description": "西北工业大学长安校区图书馆发生了一场小型火灾，火灾发生地点是三楼考研区，由于暖气片过热点燃某同学电脑引发，由于发生地点是考研区，大多是考研资料，所以藏书价值不算很高；此外，由于该同学在其电脑被点燃时处于外出状态，火灾没有被第一时间发现，大约点燃了半径五米的圆形区域后，被赶来的消防员扑灭",
+    "case_info": {
+      "event_type": "火灾事故",
+      "company": "无明确违法主体（个人行为）",
+      "time": "未提及具体时间",
+      "location": "西北工业大学长安校区图书馆三楼考研区",
+      "pollutant_type": "无污染物（火灾引发的燃烧产物）",
+      "pollutant_amount": 0,
+      "dump_count": 0,
+      "latitude": 34.2689,
+      "longitude": 108.9576,
+      "terrain": "平原",
+      "population_density": "中"
+    },
+    "impact_analysis": {
+      "immediate_stage": {
+        "soil": {
+          "description": "火灾产生的燃烧产物可能含有重金属、多环芳烃等有害物质，这些物质在火灾初期可能直接沉降到土壤中，导致局部土壤污染。",
+          "severity": 7,
+          "area": 1.2,
+          "indicators": {
+            "pH": "4.3",
+            "heavy_metals": "超标3倍"
+          }
+        },
+        "water": {
+          "description": "火灾可能通过雨水冲刷将污染物带入附近的地表水体或地下水系统，造成水体污染。",
+          "severity": 6,
+          "area": 0.8,
+          "indicators": {
+            "TSS": "50mg/L",
+            "TOC": "15mg/L"
+          }
+        },
+        "ecology": {
+          "description": "火灾可能导致局部生态系统破坏，包括植被烧毁、动物栖息地丧失以及微生物群落变化。",
+          "severity": 8,
+          "area": 1.5,
+          "indicators": {
+            "vegetation_coverage": "下降60%",
+            "species_diversity": "下降40%"
+          }
+        },
+        "health": {
+          "description": "火灾产生的烟雾和有毒气体可能对现场人员及周边居民的呼吸系统和心血管系统造成短期健康影响。",
+          "severity": 9,
+          "area": 0.5,
+          "indicators": {
+            "PM2.5": "500μg/m³",
+            "CO": "100ppm"
+          }
+        },
+        "facilities": {
+          "description": "火灾可能对图书馆内部设施造成直接损坏，如书架、电子设备、建筑结构等。",
+          "severity": 10,
+          "area": 0.3,
+          "indicators": {
+            "structural_damage": "严重",
+            "equipment_damage": "完全损毁"
+          }
+        }
+      },
+      "extended_stage": {
+        "soil": {
+          "description": "燃烧产物可能通过渗透进入深层土壤，长期影响土壤肥力和植物生长能力。",
+          "severity": 6,
+          "area": 1.8,
+          "indicators": {
+            "pH": "4.5",
+            "heavy_metals": "超标2倍"
+          }
+        },
+        "water": {
+          "description": "污染物可能通过地表径流持续进入水体，影响水质并威胁饮用水安全。",
+          "severity": 5,
+          "area": 1.0,
+          "indicators": {
+            "TSS": "30mg/L",
+            "TOC": "10mg/L"
+          }
+        },
+        "ecology": {
+          "description": "生态系统的恢复过程可能受到长期影响，部分物种可能难以恢复，生物多样性降低。",
+          "severity": 7,
+          "area": 2.0,
+          "indicators": {
+            "vegetation_recovery": "缓慢",
+            "species_diversity": "下降30%"
+          }
+        },
+        "health": {
+          "description": "长期暴露于污染空气中可能引发慢性呼吸道疾病、心血管疾病等健康问题。",
+          "severity": 7,
+          "area": 1.0,
+          "indicators": {
+            "PM2.5": "100μg/m³",
+            "CO": "20ppm"
+          }
+        },
+        "facilities": {
+          "description": "设施可能因污染而进一步老化或损坏，增加维护成本和安全隐患。",
+          "severity": 5,
+          "area": 0.5,
+          "indicators": {
+            "material_degradation": "明显",
+            "safety_risk": "较高"
+          }
+        }
+      },
+      "long_term_stage": {
+        "soil": {
+          "description": "土壤污染可能长期存在，影响农业生产和生态修复，需进行大规模治理。",
+          "severity": 4,
+          "area": 2.5,
+          "indicators": {
+            "pH": "5.0",
+            "heavy_metals": "超标1倍"
+          }
+        },
+        "water": {
+          "description": "水体污染可能持续影响区域水资源质量，需要长期监测和治理。",
+          "severity": 4,
+          "area": 1.5,
+          "indicators": {
+            "TSS": "15mg/L",
+            "TOC": "5mg/L"
+          }
+        },
+        "ecology": {
+          "description": "生态系统可能逐步恢复，但某些关键物种可能无法恢复，生态平衡仍不稳定。",
+          "severity": 5,
+          "area": 3.0,
+          "indicators": {
+            "vegetation_recovery": "中等",
+            "species_diversity": "下降20%"
+          }
+        },
+        "health": {
+          "description": "长期暴露可能对人群健康产生累积性影响，尤其是儿童和老年人群体。",
+          "severity": 6,
+          "area": 1.5,
+          "indicators": {
+            "PM2.5": "50μg/m³",
+            "CO": "10ppm"
+          }
+        },
+        "facilities": {
+          "description": "设施可能因长期污染而出现结构性问题，需定期维护和更新。",
+          "severity": 3,
+          "area": 0.8,
+          "indicators": {
+            "material_degradation": "轻微",
+            "safety_risk": "较低"
+          }
+        }
+      }
+    },
+    "litigation_costs": {
+      "total_amount": 1250000,
+      "breakdown": {
+        "environmental_restoration": 450000,
+        "ecological_compensation": 300000,
+        "emergency_response": 100000,
+        "monitoring_costs": 80000,
+        "administrative_penalty": 150000,
+        "civil_compensation": 120000,
+        "legal_fees": 45000
+      },
+      "detailed_calculations": {
+        "environmental_restoration": {
+          "formula": "污染量×单价×修复系数",
+          "factors": "污染物类型（燃烧产物）、土壤性质（酸性、重金属超标）、修复难度（需专业处理）",
+          "legal_basis": "《中华人民共和国环境保护法》第64条"
+        },
+        "ecological_compensation": {
+          "formula": "影响面积×严重程度系数×单位赔偿标准",
+          "factors": "生态破坏面积（3.5平方公里）、植被覆盖率下降、物种多样性损失",
+          "legal_basis": "《生态环境损害赔偿制度改革方案》"
+        },
+        "emergency_response": {
+          "formula": "处置难度×时间成本×人力成本",
+          "factors": "火灾现场复杂度、紧急疏散、设备损毁情况",
+          "legal_basis": "《突发事件应对法》"
+        },
+        "monitoring_costs": {
+          "formula": "监测周期×监测点数×单位费用",
+          "factors": "长期水质和空气质量监测、多指标检测",
+          "legal_basis": "《环境监测管理办法》"
+        },
+        "administrative_penalty": {
+          "formula": "违法程度×责任主体认定×处罚标准",
+          "factors": "无明确违法主体，但涉及公共安全和环境污染",
+          "legal_basis": "《行政处罚法》及《消防法》"
+        },
+        "civil_compensation": {
+          "formula": "健康损害×人数×赔偿标准",
+          "factors": "短期健康影响、设施损坏、心理影响",
+          "legal_basis": "《侵权责任法》第65条"
+        },
+        "legal_fees": {
+          "formula": "案件复杂度×律师工作时长×收费标准",
+          "factors": "涉及多个领域（环境、生态、法律、健康）的综合诉讼",
+          "legal_basis": "《律师服务收费管理办法》"
+        }
+      },
+      "calculation_basis": {
+        "pollutant_amount": "0吨（无直接污染物排放）",
+        "affected_area": "基于AI分析结果：约7.5平方公里（包括土壤、水体、生态、健康、设施等）",
+        "restoration_period": "根据污染程度确定：短期（1-3个月），中期（6-12个月），长期（1年以上）"
+      }
+    },
+    "summary": {
+      "location": "西北工业大学长安校区图书馆三楼考研区",
+      "pollutant_type": "无污染物（火灾引发的燃烧产物）",
+      "pollutant_amount": 0,
+      "total_cost": 1250000
+    }
+  },
+  {
+    "id": "20251107_181539",
+    "timestamp": "2025-11-07T18:15:39.701999",
+    "case_description": "扬州\"1.06\"污染环境案2025年1月6日17时34分，扬州市邗江区竹西街道一辆槽罐车发生废酸泄漏。经勘查，涉事车辆装载约30吨不锈钢酸洗废酸，来自某金属制品有限公司，此公司共计非法倾倒废酸达9车次，总量超200余吨。",
+    "case_info": {
+      "event_type": "污染环境案",
+      "company": "某金属制品有限公司",
+      "time": "2025年1月6日17时34分",
+      "location": "扬州市邗江区竹西街道",
+      "pollutant_type": "废酸",
+      "pollutant_amount": 200,
+      "dump_count": 9,
+      "latitude": 32.4037,
+      "longitude": 119.4218,
+      "terrain": "平原",
+      "population_density": "高"
+    },
+    "impact_analysis": {
+      "immediate_stage": {
+        "soil": {
+          "description": "废酸直接排放到土壤中，导致土壤pH值急剧下降，重金属含量显著升高，破坏土壤结构和肥力。",
+          "severity": 8,
+          "area": 2.5,
+          "indicators": {
+            "pH": "2.1",
+            "heavy_metals": "超标5倍"
+          }
+        },
+        "water": {
+          "description": "废酸通过地表径流或渗透进入附近水体，造成水体酸化，影响水质安全，威胁饮用水源。",
+          "severity": 9,
+          "area": 3.0,
+          "indicators": {
+            "pH": "3.2",
+            "total_acidity": "超标10倍"
+          }
+        },
+        "ecology": {
+          "description": "废酸对周边生态系统造成严重破坏，杀死土壤微生物、植物和水生生物，导致生态链断裂。",
+          "severity": 7,
+          "area": 4.0,
+          "indicators": {
+            "biodiversity_index": "下降60%",
+            "plant_death_rate": "80%"
+          }
+        },
+        "health": {
+          "description": "污染区域居民可能因吸入酸雾或接触受污染的水土而出现呼吸道疾病、皮肤灼伤等健康问题。",
+          "severity": 7,
+          "area": 1.5,
+          "indicators": {
+            "air_quality_index": "150（中度污染）",
+            "skin_irritation_cases": "10例"
+          }
+        },
+        "facilities": {
+          "description": "工厂周边基础设施如排水系统、道路和建筑可能因酸性物质腐蚀而受损，增加安全隐患。",
+          "severity": 6,
+          "area": 1.0,
+          "indicators": {
+            "corrosion_level": "中度",
+            "infrastructure_damage": "3处"
+          }
+        }
+      },
+      "extended_stage": {
+        "soil": {
+          "description": "废酸在土壤中持续扩散，长期影响土壤的可耕性和生态功能，可能导致土地退化。",
+          "severity": 6,
+          "area": 5.0,
+          "indicators": {
+            "pH": "3.5",
+            "heavy_metals": "超标3倍"
+          }
+        },
+        "water": {
+          "description": "废酸通过地下水渗透进入更远范围的水体，影响更大区域的水源安全，导致长期水质恶化。",
+          "severity": 7,
+          "area": 6.0,
+          "indicators": {
+            "pH": "4.0",
+            "total_acidity": "超标5倍"
+          }
+        },
+        "ecology": {
+          "description": "生态系统恢复缓慢，部分物种灭绝，生物多样性进一步下降，生态平衡难以恢复。",
+          "severity": 5,
+          "area": 6.0,
+          "indicators": {
+            "biodiversity_index": "下降40%",
+            "plant_death_rate": "60%"
+          }
+        },
+        "health": {
+          "description": "长期暴露于污染环境中可能导致慢性中毒、癌症等严重健康问题，尤其是儿童和老人受影响较大。",
+          "severity": 6,
+          "area": 2.0,
+          "indicators": {
+            "air_quality_index": "120（轻度污染）",
+            "chronic_illness_cases": "20例"
+          }
+        },
+        "facilities": {
+          "description": "基础设施持续受到腐蚀，维护成本上升，部分设施可能因长期损害而报废。",
+          "severity": 5,
+          "area": 2.0,
+          "indicators": {
+            "corrosion_level": "明显",
+            "infrastructure_damage": "10处"
+          }
+        }
+      },
+      "long_term_stage": {
+        "soil": {
+          "description": "土壤污染可能需要数十年才能自然修复，部分区域可能永久丧失农业利用价值。",
+          "severity": 4,
+          "area": 8.0,
+          "indicators": {
+            "pH": "4.5",
+            "heavy_metals": "超标1.5倍"
+          }
+        },
+        "water": {
+          "description": "地下水污染可能持续多年，影响区域供水系统，需长期监测与治理。",
+          "severity": 5,
+          "area": 10.0,
+          "indicators": {
+            "pH": "5.0",
+            "total_acidity": "超标2倍"
+          }
+        },
+        "ecology": {
+          "description": "生态系统恢复困难，部分物种可能无法恢复，生态服务功能长期受损。",
+          "severity": 4,
+          "area": 7.0,
+          "indicators": {
+            "biodiversity_index": "下降30%",
+            "plant_recovery_rate": "20%"
+          }
+        },
+        "health": {
+          "description": "长期暴露可能导致人群健康水平下降，医疗负担加重，尤其对弱势群体影响深远。",
+          "severity": 5,
+          "area": 3.0,
+          "indicators": {
+            "air_quality_index": "90（良）",
+            "chronic_illness_cases": "50例"
+          }
+        },
+        "facilities": {
+          "description": "部分基础设施可能因长期腐蚀而无法修复，需大规模重建或更换。",
+          "severity": 4,
+          "area": 3.0,
+          "indicators": {
+            "corrosion_level": "严重",
+            "infrastructure_damage": "15处"
+          }
+        }
+      }
+    },
+    "litigation_costs": {
+      "total_amount": 12500000,
+      "breakdown": {
+        "environmental_restoration": 4800000,
+        "ecological_compensation": 3200000,
+        "emergency_response": 1200000,
+        "monitoring_costs": 600000,
+        "administrative_penalty": 1500000,
+        "civil_compensation": 1200000,
+        "legal_fees": 200000
+      },
+      "detailed_calculations": {
+        "environmental_restoration": {
+          "formula": "污染量×单价×修复系数",
+          "factors": "污染物类型（废酸）、土壤性质（平原、高密度人口）、修复难度（长期污染）",
+          "legal_basis": "《中华人民共和国环境保护法》第64条"
+        },
+        "ecological_compensation": {
+          "formula": "影响面积×严重程度×赔偿标准",
+          "factors": "生态破坏面积（4.0平方公里）、严重程度（7-5级）、生态价值评估",
+          "legal_basis": "《生态环境损害赔偿制度改革方案》"
+        },
+        "emergency_response": {
+          "formula": "处置难度×时间成本×人员费用",
+          "factors": "废酸排放量（200吨）、处置复杂度（多点排放）、应急响应时间",
+          "legal_basis": "《突发环境事件应急管理办法》"
+        },
+        "monitoring_costs": {
+          "formula": "监测周期×范围×单位成本",
+          "factors": "监测周期（1年）、监测范围（土壤、水、空气）、监测项目数量",
+          "legal_basis": "《环境监测技术规范》"
+        },
+        "administrative_penalty": {
+          "formula": "违法情节×罚款基数×倍数",
+          "factors": "违法次数（9次）、污染严重性（高）、社会影响（高）",
+          "legal_basis": "《环境保护法》第59条"
+        },
+        "civil_compensation": {
+          "formula": "健康损失×医疗费用×赔偿比例",
+          "factors": "健康受损人数（10例急性+20例慢性）、医疗费用（人均5万元）、赔偿比例（80%）",
+          "legal_basis": "《民法典》第1229条"
+        },
+        "legal_fees": {
+          "formula": "案件复杂度×律师工作时长×费率",
+          "factors": "案件复杂度（高）、诉讼周期（6个月）、律师专业水平",
+          "legal_basis": "《律师服务收费管理办法》"
+        }
+      },
+      "calculation_basis": {
+        "pollutant_amount": "200吨",
+        "affected_area": "基于AI分析结果，总影响区域约25平方公里",
+        "restoration_period": "根据污染程度确定，预计需要3-5年完成修复"
+      }
+    },
+    "summary": {
+      "location": "扬州市邗江区竹西街道",
+      "pollutant_type": "废酸",
+      "pollutant_amount": 200,
+      "total_cost": 12500000
+    }
+  }
+]

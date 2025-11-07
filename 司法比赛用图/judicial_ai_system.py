@@ -39,23 +39,100 @@ st.set_page_config(
 # 字体配置
 @st.cache_data
 def setup_fonts():
+    """设置中文字体"""
+    # 尝试多种中文字体
+    chinese_fonts = ['SimHei', 'Microsoft YaHei', 'KaiTi', 'FangSong', 'STSong']
+    
+    # 获取可用字体
     available_fonts = [f.name for f in fm.fontManager.ttflist]
-    chinese_fonts = ['Microsoft YaHei', 'SimHei', 'KaiTi', 'FangSong']
-    available_chinese = [font for font in chinese_fonts if font in available_fonts]
     
-    if available_chinese:
-        plt.rcParams['font.sans-serif'] = available_chinese + ['DejaVu Sans']
-    else:
-        plt.rcParams['font.sans-serif'] = ['DejaVu Sans', 'Arial Unicode MS']
+    # 找到可用的中文字体
+    for font in chinese_fonts:
+        if font in available_fonts:
+            plt.rcParams['font.sans-serif'] = [font] + plt.rcParams['font.sans-serif']
+            break
     
+    # 设置负号显示
     plt.rcParams['axes.unicode_minus'] = False
-    plt.rcParams['font.family'] = ['Times New Roman', 'serif']
+    
+    return True
 
+# 初始化字体
 setup_fonts()
 
 # 创建输出目录
 OUTPUT_DIR = Path("司法比赛用图")
 OUTPUT_DIR.mkdir(exist_ok=True)
+
+class HistoryManager:
+    """历史案例管理器"""
+    
+    def __init__(self):
+        self.history_file = OUTPUT_DIR / "case_history.json"
+    
+    def save_case(self, case_description, case_info, impact_analysis, litigation_costs):
+        """保存案例到历史记录"""
+        try:
+            # 生成案例ID
+            case_id = datetime.now().strftime("%Y%m%d_%H%M%S")
+            
+            # 构建案例数据
+            case_data = {
+                "id": case_id,
+                "timestamp": datetime.now().isoformat(),
+                "case_description": case_description,
+                "case_info": case_info,
+                "impact_analysis": impact_analysis,
+                "litigation_costs": litigation_costs,
+                "summary": {
+                    "location": case_info.get('location', '未知地点'),
+                    "pollutant_type": case_info.get('pollutant_type', '未知污染物'),
+                    "pollutant_amount": case_info.get('pollutant_amount', 0),
+                    "total_cost": litigation_costs.get('total_amount', 0)
+                }
+            }
+            
+            # 读取现有历史记录
+            history = self.load_history()
+            
+            # 添加新案例到开头
+            history.insert(0, case_data)
+            
+            # 只保留最近20个案例
+            history = history[:20]
+            
+            # 保存到文件
+            with open(self.history_file, 'w', encoding='utf-8') as f:
+                json.dump(history, f, ensure_ascii=False, indent=2)
+            
+            return True
+            
+        except Exception as e:
+            st.error(f"保存案例失败: {str(e)}")
+            return False
+    
+    def load_history(self):
+        """加载历史记录"""
+        try:
+            if self.history_file.exists():
+                with open(self.history_file, 'r', encoding='utf-8') as f:
+                    return json.load(f)
+            return []
+        except Exception:
+            return []
+    
+    def delete_case(self, case_id):
+        """删除指定案例"""
+        try:
+            history = self.load_history()
+            history = [case for case in history if case.get('id') != case_id]
+            
+            with open(self.history_file, 'w', encoding='utf-8') as f:
+                json.dump(history, f, ensure_ascii=False, indent=2)
+            
+            return True
+        except Exception:
+            return False
 
 class AIAnalyzer:
     """AI分析器 - 使用阿里云API进行智能分析"""
@@ -143,7 +220,8 @@ class AIAnalyzer:
         return self._call_ai_api(prompt)
     
     def calculate_litigation_costs(self, case_info, impact_analysis):
-        """计算诉讼费用"""
+        """计算诉讼费用 - 基于实际数据动态计算"""
+        # 首先尝试AI计算
         prompt = f"""
         基于案例信息和污染影响分析，计算总体诉讼标的额和相关费用：
 
@@ -151,36 +229,131 @@ class AIAnalyzer:
         
         影响分析：{json.dumps(impact_analysis, ensure_ascii=False, indent=2)}
 
-        请计算以下费用项目：
-        1. 环境修复费用
-        2. 生态损失赔偿
-        3. 应急处置费用
-        4. 监测费用
-        5. 行政处罚金额
-        6. 民事赔偿金额
-        7. 律师费及诉讼费
+        请根据实际情况计算以下费用项目，每个案例的数值应该不同：
+        1. 环境修复费用（基于污染物类型和数量）
+        2. 生态损失赔偿（基于影响面积和严重程度）
+        3. 应急处置费用（基于处置难度）
+        4. 监测费用（基于监测周期和范围）
+        5. 行政处罚金额（基于违法程度）
+        6. 民事赔偿金额（基于损害后果）
+        7. 律师费及诉讼费（基于案件复杂度）
 
-        返回JSON格式：
+        返回JSON格式，包含详细计算信息：
         {{
-            "total_amount": 15800000,
+            "total_amount": [根据实际情况计算的总额],
             "breakdown": {{
-                "environmental_restoration": 8500000,
-                "ecological_compensation": 3200000,
-                "emergency_response": 1200000,
-                "monitoring_costs": 800000,
-                "administrative_penalty": 1500000,
-                "civil_compensation": 400000,
-                "legal_fees": 200000
+                "environmental_restoration": [具体金额],
+                "ecological_compensation": [具体金额],
+                "emergency_response": [具体金额],
+                "monitoring_costs": [具体金额], 
+                "administrative_penalty": [具体金额],
+                "civil_compensation": [具体金额],
+                "legal_fees": [具体金额]
+            }},
+            "detailed_calculations": {{
+                "environmental_restoration": {{
+                    "formula": "污染量×单价×修复系数",
+                    "factors": "污染物类型、土壤性质、修复难度",
+                    "legal_basis": "《环境保护法》相关条款"
+                }}
             }},
             "calculation_basis": {{
-                "restoration_area": "25.5平方公里",
-                "restoration_period": "10年",
-                "unit_cost": "33.3万元/平方公里/年"
+                "pollutant_amount": "{case_info.get('pollutant_amount', 0)}吨",
+                "affected_area": "基于AI分析结果",
+                "restoration_period": "根据污染程度确定"
             }}
         }}
         """
         
-        return self._call_ai_api(prompt)
+        ai_result = self._call_ai_api(prompt)
+        
+        # 如果AI计算失败，使用本地算法
+        if "error" in ai_result:
+            return self._calculate_costs_locally(case_info, impact_analysis)
+        
+        return ai_result
+    
+    def _calculate_costs_locally(self, case_info, impact_analysis):
+        """本地费用计算算法"""
+        # 提取关键参数
+        pollutant_amount = float(case_info.get('pollutant_amount', 30))
+        pollutant_type = case_info.get('pollutant_type', '废酸')
+        
+        # 计算总严重程度和影响面积
+        total_severity = 0
+        total_area = 0
+        
+        for stage_data in impact_analysis.values():
+            if isinstance(stage_data, dict):
+                for dim_data in stage_data.values():
+                    if isinstance(dim_data, dict):
+                        total_severity += dim_data.get('severity', 0)
+                        total_area += dim_data.get('area', 0)
+        
+        # 基础费用计算（每吨污染物基础费用）
+        if '酸' in pollutant_type:
+            base_cost_per_ton = 120000  # 酸性污染物处理费用高
+        elif '重金属' in pollutant_type:
+            base_cost_per_ton = 150000
+        else:
+            base_cost_per_ton = 80000
+        
+        base_cost = pollutant_amount * base_cost_per_ton
+        
+        # 严重程度调整系数
+        severity_factor = max(1.0, total_severity / 100.0)
+        area_factor = max(1.0, total_area / 50.0)
+        
+        # 各项费用计算
+        env_restoration = base_cost * 0.45 * severity_factor
+        eco_compensation = base_cost * 0.25 * area_factor
+        emergency_response = base_cost * 0.12
+        monitoring_costs = base_cost * 0.08 * area_factor
+        admin_penalty = base_cost * 0.06 * pollutant_amount / 30  # 基于倾倒量
+        civil_compensation = base_cost * 0.03
+        legal_fees = base_cost * 0.01
+        
+        total_amount = (env_restoration + eco_compensation + emergency_response + 
+                       monitoring_costs + admin_penalty + civil_compensation + legal_fees)
+        
+        # 构建详细计算信息
+        detailed_calculations = {
+            'environmental_restoration': {
+                'formula': f'{pollutant_amount}吨 × {base_cost_per_ton:,}元/吨 × 45% × {severity_factor:.2f}',
+                'factors': f'污染物类型({pollutant_type})、严重程度系数({severity_factor:.2f})',
+                'legal_basis': '《环境保护法》第64条，污染环境罪处罚标准'
+            },
+            'ecological_compensation': {
+                'formula': f'{pollutant_amount}吨 × {base_cost_per_ton:,}元/吨 × 25% × {area_factor:.2f}',
+                'factors': f'影响面积({total_area:.1f}km²)、面积系数({area_factor:.2f})',
+                'legal_basis': '《生态环境损害赔偿制度改革方案》相关规定'
+            },
+            'emergency_response': {
+                'formula': f'{pollutant_amount}吨 × {base_cost_per_ton:,}元/吨 × 12%',
+                'factors': '应急处置标准费用，包括人员设备调用',
+                'legal_basis': '《突发环境事件应急管理办法》费用标准'
+            }
+        }
+        
+        return {
+            'total_amount': int(total_amount),
+            'breakdown': {
+                'environmental_restoration': int(env_restoration),
+                'ecological_compensation': int(eco_compensation), 
+                'emergency_response': int(emergency_response),
+                'monitoring_costs': int(monitoring_costs),
+                'administrative_penalty': int(admin_penalty),
+                'civil_compensation': int(civil_compensation),
+                'legal_fees': int(legal_fees)
+            },
+            'detailed_calculations': detailed_calculations,
+            'calculation_basis': {
+                'pollutant_amount': f'{pollutant_amount}吨',
+                'base_cost_per_ton': f'{base_cost_per_ton:,}元/吨',
+                'severity_factor': f'{severity_factor:.2f}',
+                'area_factor': f'{area_factor:.2f}'
+            }
+        }
     
     def _call_ai_api(self, prompt):
         """调用阿里云API"""
@@ -265,14 +438,30 @@ class PollutionVisualizer:
         # 生成现实感的污染扩散模式
         Z = self._generate_realistic_pollution_field(X, Y, lon, lat, total_severity, max_area)
         
-        # 专业颜色方案
-        colors = ['#0066CC', '#00CCFF', '#66FF00', '#FFFF00', '#FFAA00', 
-                 '#FF6600', '#FF3300', '#CC0000', '#990099']
+        # 增强污染区域的可见性
+        if np.max(Z) > 0:
+            # 对于轻微污染，放大对比度
+            if total_severity < 20:
+                Z = Z ** 0.7  # 降低指数使低值区域更突出
+            # 确保最小污染值有一定可见性
+            Z = Z + np.max(Z) * 0.1
+        
+        # 更鲜明的污染颜色方案 - 蓝到红渐变
+        colors = ['#E3F2FD', '#BBDEFB', '#90CAF9', '#64B5F6', '#42A5F5',
+                 '#FFEB3B', '#FFC107', '#FF9800', '#FF5722', '#F44336', '#E91E63']
         cmap = mcolors.LinearSegmentedColormap.from_list('pollution', colors, N=256)
         
-        # 绘制污染区域
-        levels = np.linspace(0, np.max(Z), 30)
-        contourf = ax.contourf(X, Y, Z, levels=levels, cmap=cmap, alpha=0.8)
+        # 绘制污染区域 - 使用更多等高线突出污染区
+        z_max = np.max(Z)
+        if z_max > 0:
+            # 非线性等高线分布，让污染区域更突出
+            levels_low = np.linspace(0, z_max * 0.3, 10)  # 低值区域密集
+            levels_high = np.linspace(z_max * 0.3, z_max, 20)  # 高值区域更密集
+            levels = np.concatenate([levels_low, levels_high[1:]])
+        else:
+            levels = np.linspace(0, 1, 30)
+        
+        contourf = ax.contourf(X, Y, Z, levels=levels, cmap=cmap, alpha=0.9)
         
         # 关键等高线
         critical_levels = [np.max(Z) * p for p in [0.2, 0.4, 0.6, 0.8]]
@@ -343,6 +532,14 @@ def render_page_1():
         <p style='color: #666; font-size: 1.2rem; margin-bottom: 2rem;'>Environmental Legal AI Analysis System</p>
     </div>
     """, unsafe_allow_html=True)
+    
+    # 顶部功能选择
+    col1, col2 = st.columns([3, 1])
+    
+    with col2:
+        if st.button("📚 历史案例", use_container_width=True):
+            st.session_state.current_page = 'history'
+            st.rerun()
     
     # 案例输入区域
     st.markdown("### 📝 案例描述输入")
@@ -456,7 +653,22 @@ def render_analyzing_page():
         
         # 完成
         progress_bar.progress(100)
-        status_text.text("✅ 分析完成！正在跳转到结果页面...")
+        status_text.text("✅ 分析完成！正在保存案例...")
+        
+        # 保存到历史记录
+        history_manager = HistoryManager()
+        save_success = history_manager.save_case(
+            st.session_state.case_description,
+            case_info,
+            impact_analysis,
+            litigation_costs
+        )
+        
+        if save_success:
+            status_text.text("✅ 分析完成！案例已保存，正在跳转到结果页面...")
+        else:
+            status_text.text("✅ 分析完成！正在跳转到结果页面...")
+        
         time.sleep(1)
         
         st.session_state.current_page = 'results'
@@ -641,6 +853,7 @@ def render_cost_calculation():
     st.markdown("#### 📊 费用构成明细")
     
     breakdown = costs.get('breakdown', {})
+    detailed_calculations = costs.get('detailed_calculations', {})
     
     cost_items = {
         'environmental_restoration': '🌍 环境修复费用',
@@ -656,14 +869,43 @@ def render_cost_calculation():
         amount = breakdown.get(key, 0)
         percentage = (amount / total_amount * 100) if total_amount > 0 else 0
         
+        # 主要费用显示 - 修复颜色对比度
         st.markdown(f"""
-        <div style='background: #f5f5f5; padding: 1rem; margin: 0.5rem 0; border-radius: 10px; border-left: 5px solid #1f4e79;'>
+        <div style='background: #ffffff; padding: 1.2rem; margin: 0.8rem 0; border-radius: 12px; border: 1px solid #e0e0e0; box-shadow: 0 2px 4px rgba(0,0,0,0.1);'>
             <div style='display: flex; justify-content: space-between; align-items: center;'>
-                <span style='font-weight: bold;'>{name}</span>
-                <span style='color: #1f4e79; font-weight: bold;'>¥ {amount:,} ({percentage:.1f}%)</span>
+                <span style='color: #2c3e50; font-weight: bold; font-size: 1.1rem;'>{name}</span>
+                <span style='color: #1f4e79; font-weight: bold; font-size: 1.1rem;'>¥ {amount:,}</span>
+            </div>
+            <div style='margin-top: 0.5rem;'>
+                <span style='color: #7f8c8d; font-size: 0.9rem;'>占比: {percentage:.1f}%</span>
             </div>
         </div>
         """, unsafe_allow_html=True)
+        
+        # 详细计算折叠展示
+        detail_info = detailed_calculations.get(key, {})
+        if detail_info:
+            with st.expander(f"📋 {name} - 详细计算"):
+                col1, col2 = st.columns(2)
+                
+                with col1:
+                    st.markdown("**🧮 计算公式**")
+                    st.code(detail_info.get('formula', '暂无数据'))
+                    
+                    st.markdown("**🔍 考虑因素**")
+                    st.write(detail_info.get('factors', '暂无数据'))
+                
+                with col2:
+                    st.markdown("**📋 法律依据**")
+                    st.write(detail_info.get('legal_basis', '暂无数据'))
+                    
+                    st.markdown("**💰 计算结果**")
+                    st.success(f"¥ {amount:,} ({percentage:.1f}%)")
+        else:
+            # 如果没有详细信息，提供基础信息
+            with st.expander(f"📋 {name} - 详细计算"):
+                st.info("详细计算信息将根据案例具体情况生成")
+                st.markdown(f"**💰 当前金额**: ¥ {amount:,} ({percentage:.1f}%)")
     
     # 计算依据
     st.markdown("#### 📋 计算依据")
@@ -676,8 +918,77 @@ def render_cost_calculation():
     
     **单位成本**: {basis.get('unit_cost', 'N/A')}
     
-    **计算依据**: 根据《环境保护法》、《土壤污染防治法》等相关法律法规，结合当地环境修复市场价格和生态损失评估标准进行计算。
+            **计算依据**: 根据《环境保护法》、《土壤污染防治法》等相关法律法规，结合当地环境修复市场价格和生态损失评估标准进行计算。
     """)
+
+def render_history_page():
+    """历史案例页面"""
+    st.markdown("""
+    <div style='background: #1f4e79; padding: 1.5rem; margin-bottom: 2rem; border-radius: 10px;'>
+        <h2 style='color: white; text-align: center; margin: 0;'>📚 历史案例管理</h2>
+    </div>
+    """, unsafe_allow_html=True)
+    
+    history_manager = HistoryManager()
+    history = history_manager.load_history()
+    
+    if not history:
+        st.info("暂无历史案例，请先进行案例分析。")
+        if st.button("🏠 返回首页"):
+            st.session_state.current_page = 'input'
+            st.rerun()
+        return
+    
+    # 案例列表
+    st.markdown(f"### 📋 案例列表 (共 {len(history)} 个)")
+    
+    for i, case in enumerate(history):
+        summary = case.get("summary", {})
+        timestamp = datetime.fromisoformat(case["timestamp"]).strftime("%Y-%m-%d %H:%M")
+        
+        with st.container():
+            col1, col2, col3, col4 = st.columns([3, 2, 2, 1])
+            
+            with col1:
+                st.markdown(f"""
+                **{summary.get('location', '未知地点')}**  
+                污染物: {summary.get('pollutant_type', '未知')} ({summary.get('pollutant_amount', 0)}吨)
+                """)
+            
+            with col2:
+                total_cost = summary.get('total_cost', 0)
+                st.markdown(f"""
+                **总费用**: ¥{total_cost:,}  
+                **分析时间**: {timestamp}
+                """)
+            
+            with col3:
+                if st.button(f"📊 查看分析", key=f"view_{case['id']}"):
+                    # 加载案例到session state
+                    st.session_state.case_description = case['case_description']
+                    st.session_state.case_info = case['case_info']
+                    st.session_state.impact_analysis = case['impact_analysis']
+                    st.session_state.litigation_costs = case['litigation_costs']
+                    # 重新生成图像
+                    visualizer = PollutionVisualizer()
+                    figures = visualizer.create_pollution_maps(case['case_info'], case['impact_analysis'])
+                    st.session_state.figures = figures
+                    st.session_state.current_page = 'results'
+                    st.rerun()
+            
+            with col4:
+                if st.button(f"🗑️", key=f"delete_{case['id']}", help="删除案例"):
+                    if history_manager.delete_case(case['id']):
+                        st.success("案例已删除")
+                        time.sleep(1)
+                        st.rerun()
+        
+        st.divider()
+    
+    # 返回首页按钮
+    if st.button("🏠 返回首页", type="primary", use_container_width=True):
+        st.session_state.current_page = 'input'
+        st.rerun()
 
 def main():
     """主函数"""
@@ -700,6 +1011,8 @@ def main():
         render_analyzing_page()
     elif st.session_state.current_page == 'results':
         render_results_page()
+    elif st.session_state.current_page == 'history':
+        render_history_page()
 
 if __name__ == "__main__":
     main()
