@@ -1,0 +1,38 @@
+{
+  "law_id": "HJ-2015-001",
+  "law_name": "中华人民共和国环境保护法",
+  "promulgation_date": "2014-04-24",
+  "effective_date": "2015-01-01",
+  "law_type": "环境保护综合法",
+  "legislative_authority": "全国人民代表大会常务委员会",
+  "chapter_count": 7,
+  "article_count": 70,
+  "key_articles": [
+    {
+      "article_id": "第四十二条",
+      "content": "排放污染物的企业事业单位和其他生产经营者，应当采取措施，防治在生产建设或者其他活动中产生的废气、废水、废渣、医疗废物、粉尘、恶臭气体、放射性物质以及噪声、振动、光辐射、电磁辐射等对环境的污染和危害。",
+      "keywords": ["排放", "污染物", "防治", "责任主体"],
+      "applicable_scenarios": ["企业排污", "污染防治", "环境管理"],
+      "penalty_clause": false,
+      "interpretation": "明确了排污者的污染防治主体责任"
+    },
+    {
+      "article_id": "第五十九条",
+      "content": "企业事业单位和其他生产经营者违法排放污染物，受到罚款处罚，被责令改正，拒不改正的，依法作出处罚决定的行政机关可以自责令改正之日的次日起，按照原处罚数额按日连续处罚。",
+      "keywords": ["按日计罚", "拒不改正", "连续处罚"],
+      "applicable_scenarios": ["违法排污", "行政处罚", "强制执行"],
+      "penalty_clause": true,
+      "interpretation": "创新性规定了按日计罚制度，加大违法成本"
+    },
+    {
+      "article_id": "第六十四条",
+      "content": "因污染环境和破坏生态造成损害的，应当依照《中华人民共和国侵权责任法》的有关规定承担侵权责任。",
+      "keywords": ["侵权责任", "损害赔偿", "生态破坏"],
+      "applicable_scenarios": ["环境侵权", "民事赔偿", "公益诉讼"],
+      "penalty_clause": false,
+      "interpretation": "衔接了环境侵权与民事赔偿责任"
+    }
+  ],
+  "keywords": ["环境保护", "污染防治", "法律责任", "监督管理"],
+  "related_laws": ["水污染防治法", "大气污染防治法", "固体废物污染环境防治法"]
+}

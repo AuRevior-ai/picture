@@ -1,0 +1,55 @@
+{
+  "case_id": "YZ-2025-001",
+  "case_name": "扬州废酸倾倒案",
+  "occurrence_time": "2025-01-06 17:34:00",
+  "location": {
+    "province": "江苏省",
+    "city": "扬州市", 
+    "district": "邗江区",
+    "street": "竹西街道",
+    "coordinates": "119.4275°E, 32.4619°N"
+  },
+  "responsible_entity": {
+    "name": "某金属制品有限公司",
+    "type": "工业企业",
+    "industry": "金属制品加工"
+  },
+  "pollution_info": {
+    "pollutant_type": "废酸",
+    "pollutant_component": "盐酸、硫酸混合废酸，pH值<2",
+    "total_amount": 200,
+    "unit": "吨",
+    "dump_times": 9,
+    "dump_method": "槽罐车直接倾倒",
+    "pollution_radius": 5,
+    "radius_unit": "米"
+  },
+  "case_description": "2025年1月6日17时34分，某金属制品有限公司为降低处理成本，使用槽罐车在扬州市邗江区竹西街道非法倾倒不锈钢酸洗过程中产生的废酸，共计非法倾倒9次，总量超200吨。由于现场人员外出，火灾未及时发现，导致约半径5米圆形区域受到污染。",
+  "environment_impact": {
+    "soil_impact": "土壤酸化，pH值显著下降，重金属溶出风险",
+    "water_impact": "地下水污染风险，但未直接排入水体",
+    "ecological_impact": "局部植被破坏，生态系统服务功能受损",
+    "health_risk": "低风险，但存在腐蚀性和刺激性危害"
+  },
+  "emergency_response": {
+    "discovery_time": "倾倒后约30分钟",
+    "response_agency": "扬州市生态环境局、公安消防",
+    "response_measures": "现场围堵、中和处理、土壤清理",
+    "cost_estimation": 150000
+  },
+  "legal_applicability": [
+    "环境保护法-第四十二条",
+    "环境保护法-第五十九条", 
+    "水污染防治法-第三十九条",
+    "刑法-第三百三十八条"
+  ],
+  "punitive_measures": {
+    "administrative": "责令改正，按日计罚，罚款100万元",
+    "civil_compensation": "生态环境修复费用280万元",
+    "criminal_responsibility": "涉嫌污染环境罪，移送司法机关"
+  },
+  "keywords": ["废酸", "非法倾倒", "金属制品", "土壤污染", "按日计罚"],
+  "data_source": "扬州市生态环境局2025年典型案例通报",
+  "create_time": "2025-01-10",
+  "update_time": "2025-01-10"
+}

@@ -67,6 +67,12 @@ def _numeric_like_ratio(series: pd.Series) -> float:
     return float(s.notna().mean())
 
 
+def hex_to_rgb(hex_color):
+    """将十六进制颜色转换为 RGB 元组（0-1范围）"""
+    hex_color = hex_color.lstrip('#')
+    return tuple(int(hex_color[i:i+2], 16) / 255.0 for i in (0, 2, 4))
+
+
 def build_palette(name: str, n: int):
     if name == '论文调色板（冷暖）':
         return sns.color_palette('vlag', n)
@@ -76,6 +82,84 @@ def build_palette(name: str, n: int):
         from matplotlib.colors import LinearSegmentedColormap
         cmap = LinearSegmentedColormap.from_list('bwd', ['#08306b', '#ffffff', '#7f0000'], N=256)
         return [cmap(i / (n - 1)) for i in range(n)]
+    # 新增配色方案 - 论文级专业配色
+    if name == '论文专业配色（深蓝主红辅）':
+        # 主体：深蓝→浅蓝→红色，适合论文图表
+        if n <= 2:
+            hex_colors = ['#336699', '#E74C3C'][:n]
+            return [hex_to_rgb(c) for c in hex_colors]
+        elif n <= 3:
+            hex_colors = ['#336699', '#87CEEB', '#E74C3C'][:n]  # 中蓝→天蓝→淡红
+            return [hex_to_rgb(c) for c in hex_colors]
+        elif n <= 5:
+            hex_colors = ['#336699', '#4682B4', '#87CEEB', '#B0E0E6', '#E74C3C'][:n]  # 中蓝→钢蓝→天蓝→浅蓝→淡红
+            return [hex_to_rgb(c) for c in hex_colors]
+        else:
+            # 使用调整后的中蓝→浅蓝→淡红的三色渐变
+            from matplotlib.colors import LinearSegmentedColormap
+            cmap = LinearSegmentedColormap.from_list('论文配色', ['#336699', '#87CEEB', '#E74C3C'], N=256)
+            return [cmap(i / (n - 1)) for i in range(n)]
+    if name == '蓝红渐变（论文级）':
+        # Blue to Red/Maroon Gradient - 中蓝→浅蓝→淡红色三色渐变
+        from matplotlib.colors import LinearSegmentedColormap
+        cmap = LinearSegmentedColormap.from_list('blue_red_grad', ['#336699', '#87CEEB', '#E74C3C'], N=256)
+        return [cmap(i / (n - 1)) for i in range(n)]
+    if name == '冷暖对比（专业版）':
+        # 中蓝→浅蓝→淡红的冷暖对比配色（调浅版本）
+        hex_colors = ['#336699', '#4682B4', '#6495ED', '#87CEEB', '#B0E0E6', '#FF6666', '#E74C3C', '#DC3545']
+        if n <= len(hex_colors):
+            selected_colors = hex_colors[:n]
+            return [hex_to_rgb(c) for c in selected_colors]
+        else:
+            # 如果需要更多颜色，重复使用
+            extended_colors = (hex_colors * ((n // len(hex_colors)) + 1))[:n]
+            return [hex_to_rgb(c) for c in extended_colors]
+    if name == '深蓝浅蓝红色（图片风格）':
+        # 深色调整为稍浅：中蓝→浅蓝→淡红色渐变
+        hex_colors = ['#336699', '#4682B4', '#6495ED', '#87CEEB', '#ADD8E6', '#FF9999', '#FF6666', '#E74C3C']
+        if n <= len(hex_colors):
+            selected_colors = hex_colors[:n]
+            return [hex_to_rgb(c) for c in hex_colors]
+        else:
+            # 使用调整后的中蓝→浅蓝→淡红色渐变
+            from matplotlib.colors import LinearSegmentedColormap
+            cmap = LinearSegmentedColormap.from_list('深蓝浅蓝红', ['#336699', '#87CEEB', '#ADD8E6', '#E74C3C'], N=256)
+            return [cmap(i / (n - 1)) for i in range(n)]
+    if name == '清新学术（蓝绿粉）':
+        # 基于新指定颜色的清新学术配色：深蓝→淡绿→淡粉的渐变
+        base_colors = ['#1e386b', '#c8e5b3', '#f3b1b8']
+        if n <= 3:
+            selected_colors = base_colors[:n]
+            return [hex_to_rgb(c) for c in selected_colors]
+        elif n <= 6:
+            # 扩展版本：添加中间过渡色
+            hex_colors = ['#1e386b', '#4a6fa5', '#c8e5b3', '#d5ebc1', '#f3b1b8', '#f8c9ce'][:n]
+            return [hex_to_rgb(c) for c in hex_colors]
+        else:
+            # 更丰富的渐变：从深蓝经过淡绿到淡粉
+            from matplotlib.colors import LinearSegmentedColormap
+            cmap = LinearSegmentedColormap.from_list('清新学术', ['#1e386b', '#c8e5b3', '#f3b1b8'], N=256)
+            return [cmap(i / (n - 1)) for i in range(n)]
+    if name == '论文柔和（三色平衡）':
+        # 基于指定颜色的柔和学术配色，增加更多过渡层次
+        if n <= 9:
+            hex_colors = ['#1e386b', '#2d4a7c', '#4a6fa5', '#6b9dc2', '#c8e5b3', '#d0e8bb', '#d5ebc1', '#f3b1b8', '#f8c9ce'][:n]
+            return [hex_to_rgb(c) for c in hex_colors]
+        else:
+            # 创建从深蓝到淡绿到淡粉的柔和渐变
+            from matplotlib.colors import LinearSegmentedColormap
+            colors = ['#1e386b', '#4a6fa5', '#6b9dc2', '#c8e5b3', '#d5ebc1', '#f3b1b8']
+            cmap = LinearSegmentedColormap.from_list('论文柔和', colors, N=256)
+            return [cmap(i / (n - 1)) for i in range(n)]
+    if name == '中性色系（信息图适用）':
+        # 偏灰的绿色、倾向中性色的配色方案
+        hex_colors = ['#9ACD32', '#B3D6B3', '#8FBC8F', '#708090', '#808080', '#696969', '#A9A9A9', '#D3D3D3']
+        if n <= len(hex_colors):
+            selected_colors = hex_colors[:n]
+            return [hex_to_rgb(c) for c in selected_colors]
+        else:
+            extended_colors = (hex_colors * ((n // len(hex_colors)) + 1))[:n]
+            return [hex_to_rgb(c) for c in extended_colors]
     return sns.color_palette(name, n_colors=n)
 
 
@@ -242,7 +326,19 @@ with st.sidebar:
     sort_by = st.selectbox('排序方式', ['按值降序', '按值升序', '按标签字母序'])
 
     st.header('样式')
-    palette = st.selectbox('颜色方案', ['论文调色板（冷暖）', 'Viridis', '深蓝-白-暗红', 'tab20'])
+    palette = st.selectbox('颜色方案', [
+        '清新学术（蓝绿粉）',           # 新增：基于新指定颜色
+        '论文柔和（三色平衡）',         # 新增：柔和学术风  
+        '深蓝浅蓝红色（图片风格）',     # 完全符合图片要求的配色
+        '论文调色板（冷暖）', 
+        '论文专业配色（深蓝主红辅）',  
+        '蓝红渐变（论文级）',          
+        '冷暖对比（专业版）',          
+        '中性色系（信息图适用）',       
+        'Viridis', 
+        '深蓝-白-暗红', 
+        'tab20'
+    ])
     startangle = st.slider('起始角度（度）', min_value=0, max_value=360, value=90, step=1)
     explode_small = st.checkbox('突出最小扇区', value=False)
     ring = st.slider('环形内径比例（0 表示实心，最大 0.8）', min_value=0.0, max_value=0.8, value=0.0, step=0.05)

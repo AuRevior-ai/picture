@@ -1,0 +1,56 @@
+{
+  "case_id": "NJ-2024-003", 
+  "case_name": "南京化工废料非法填埋案",
+  "occurrence_time": "2024-06-22 15:30:00",
+  "location": {
+    "province": "江苏省",
+    "city": "南京市",
+    "district": "江宁区",
+    "specific_location": "麒麟科技创新园未开发地块",
+    "coordinates": "118.8790°E, 32.0175°N"
+  },
+  "responsible_entity": {
+    "name": "某化工企业",
+    "type": "工业企业", 
+    "industry": "化工原料生产"
+  },
+  "pollution_info": {
+    "pollutant_type": "化工废料",
+    "pollutant_component": "苯系物、卤代烃等有机溶剂",
+    "total_amount": 80,
+    "unit": "吨",
+    "dump_method": "非法填埋",
+    "discovery_method": "园区施工挖出",
+    "pollution_depth": 3,
+    "depth_unit": "米"
+  },
+  "case_description": "2024年6月22日，麒麟科技创新园施工过程中挖出大量刺鼻化工废料。经溯源调查，某化工企业将生产过程中产生的有机溶剂废料运至未开发地块非法填埋，累计填埋量约80吨。废料渗透导致周边土壤和地下水严重污染，威胁在建科技园区安全。",
+  "environment_impact": {
+    "soil_impact": "土壤有机污染，苯系物浓度超标50倍",
+    "groundwater_impact": "地下水VOCs超标，潜水层污染",
+    "ecological_impact": "土壤微生物系统破坏，生态功能丧失",
+    "health_risk": "中高风险，苯系物具有致癌性",
+    "project_impact": "威胁科技园区建设安全"
+  },
+  "emergency_response": {
+    "discovery_circumstance": "施工过程中发现",
+    "response_agency": "南京市生态环境局、园区管委会",
+    "response_measures": "危险废物鉴定、现场隔离、土壤修复",
+    "cost_estimation": 800000
+  },
+  "legal_applicability": [
+    "土壤污染防治法-第二十八条",
+    "土壤污染防治法-第四十五条",
+    "固体废物污染环境防治法-第七十九条",
+    "刑法-第三百三十八条"
+  ],
+  "punitive_measures": {
+    "administrative": "责令限期修复，罚款150万元",
+    "civil_compensation": "土壤地下水修复费用600万元",
+    "criminal_responsibility": "涉嫌污染环境罪，立案侦查"
+  },
+  "keywords": ["化工废料", "非法填埋", "土壤污染", "地下水", "有机溶剂"],
+  "data_source": "南京市生态环境局2024年重大环境案件",
+  "create_time": "2024-06-28",
+  "update_time": "2024-09-10"
+}

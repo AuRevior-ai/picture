@@ -1,0 +1,27 @@
+{
+  "mapping_type": "pollutant_cost_standard",
+  "description": "污染物类型与虚拟治理成本标准的映射关系",
+  "mapping_data": {
+    "废酸": {
+      "standard_file": "虚拟治理成本标准.json",
+      "standard_reference": "cost_standards[0]",
+      "recommended_cost": 1500,
+      "unit": "元/吨",
+      "adjustment_factors": ["浓度", "腐蚀性", "处理难度"]
+    },
+    "电镀废水": {
+      "standard_file": "虚拟治理成本标准.json", 
+      "standard_reference": "cost_standards[1]",
+      "recommended_cost": 5000,
+      "unit": "元/吨",
+      "adjustment_factors": ["重金属种类", "氰化物浓度", "毒性等级"]
+    },
+    "化工废料": {
+      "standard_file": "虚拟治理成本标准.json",
+      "standard_reference": "cost_standards[2]", 
+      "recommended_cost": 3000,
+      "unit": "元/吨",
+      "adjustment_factors": ["挥发性", "持久性", "生物累积性"]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "index_type": "keyword_search_index",
+  "description": "关键词快速检索索引，用于智能检索和法律条文匹配",
+  "keywords": {
+    "废酸": {
+      "related_cases": ["扬州废酸倾倒案"],
+      "related_laws": ["环境保护法-第四十二条", "水污染防治法-第三十九条"],
+      "related_standards": ["虚拟治理成本标准.json-废酸"]
+    },
+    "暗管偷排": {
+      "related_cases": ["苏州电镀废水偷排案"],
+      "related_laws": ["水污染防治法-第三十九条", "刑法-第三百三十八条"],
+      "related_standards": ["虚拟治理成本标准.json-电镀废水"]
+    },
+    "土壤污染": {
+      "related_cases": ["南京化工废料填埋案"],
+      "related_laws": ["土壤污染防治法-第二十八条", "土壤污染防治法-第四十五条"],
+      "related_standards": ["虚拟治理成本标准.json-化工废料"]
+    },
+    "按日计罚": {
+      "related_laws": ["环境保护法-第五十九条"],
+      "applicable_scenarios": ["拒不改正的违法排污行为"]
+    }
+  }
+}

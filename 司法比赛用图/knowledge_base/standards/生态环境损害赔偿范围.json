@@ -1,0 +1,56 @@
+{
+  "standard_id": "EC-2023-001",
+  "standard_name": "生态环境损害赔偿范围认定标准",
+  "basis": "《生态环境损害赔偿制度改革方案》（中办发〔2017〕68号）",
+  "compensation_items": [
+    {
+      "item_name": "应急处置费用",
+      "description": "控制、减轻、消除污染所采取的合理应急处置措施产生的费用",
+      "inclusion_scope": [
+        "污染清理费用",
+        "现场管控费用", 
+        "应急监测费用",
+        "人员疏散安置费用"
+      ],
+      "calculation_method": "实际发生金额",
+      "document_requirements": ["应急处置方案", "费用明细", "支付凭证"]
+    },
+    {
+      "item_name": "生态环境修复费用",
+      "description": "恢复受损生态环境至基线状态所需的费用",
+      "inclusion_scope": [
+        "实际修复工程费用",
+        "修复效果评估费用",
+        "长期监测费用"
+      ],
+      "calculation_method": ["实际修复成本法", "虚拟治理成本法", "恢复价值法"],
+      "preference_order": "实际成本法 > 虚拟治理成本法 > 恢复价值法"
+    },
+    {
+      "item_name": "生态环境服务功能期间损失",
+      "description": "从损害发生到恢复至基线状态期间，生态环境服务功能的损失",
+      "inclusion_scope": [
+        "水源涵养功能损失",
+        "气候调节功能损失", 
+        "生物多样性维护功能损失"
+      ],
+      "calculation_method": "生态环境修复费用的30%-50%",
+      "basis": "《生态环境损害鉴定评估技术指南》"
+    },
+    {
+      "item_name": "调查评估费用",
+      "description": "生态环境损害调查、鉴定、评估等合理费用",
+      "inclusion_scope": [
+        "现场调查费用",
+        "监测分析费用",
+        "鉴定评估费用",
+        "专家咨询费用"
+      ],
+      "calculation_method": "实际发生金额"
+    }
+  ],
+  "calculation_formula": {
+    "total_compensation": "应急处置费用 + 生态环境修复费用 + 生态环境服务功能期间损失 + 调查评估费用",
+    "simplified_formula": "虚拟治理成本 × (1 + 期间损失系数0.4) + 应急处置基础费用"
+  }
+}

@@ -1,0 +1,54 @@
+
+{
+  "mapping_type": "law_case_association",
+  "description": "建立环境污染案例与适用法律条文之间的关联映射",
+  "mapping_data": {
+    "扬州废酸倾倒案": {
+      "applicable_laws": [
+        {
+          "law_name": "环境保护法",
+          "article_id": "第四十二条",
+          "applicable_reason": "违法排放污染物"
+        },
+        {
+          "law_name": "环境保护法", 
+          "article_id": "第五十九条",
+          "applicable_reason": "拒不改正可按日计罚"
+        },
+        {
+          "law_name": "刑法",
+          "article_id": "第三百三十八条",
+          "applicable_reason": "非法倾倒危险废物三吨以上"
+        }
+      ]
+    },
+    "苏州电镀废水偷排案": {
+      "applicable_laws": [
+        {
+          "law_name": "水污染防治法",
+          "article_id": "第三十九条",
+          "applicable_reason": "私设暗管逃避监管"
+        },
+        {
+          "law_name": "刑法",
+          "article_id": "第三百三十八条", 
+          "applicable_reason": "向重要水域排放有毒物质"
+        }
+      ]
+    },
+    "南京化工废料填埋案": {
+      "applicable_laws": [
+        {
+          "law_name": "土壤污染防治法",
+          "article_id": "第二十八条",
+          "applicable_reason": "非法填埋有毒有害物质"
+        },
+        {
+          "law_name": "土壤污染防治法",
+          "article_id": "第四十五条",
+          "applicable_reason": "土壤污染责任人修复义务"
+        }
+      ]
+    }
+  }
+}
